@@ -178,5 +178,46 @@
   "settingsResetBody": "This permanently deletes your cards, review history, bookmarks, and mock scores on this device. This cannot be undone.",
   "settingsResetConfirm": "Yes, reset everything",
   "settingsResetDone": "Learning progress has been reset.",
-  "actionCancel": "Cancel"
+  "actionCancel": "Cancel",
+  "lessonCheckAnswer": "Check",
+  "lessonShowAnswer": "Show answer",
+  "lessonSkipListening": "Skip listening step",
+  "lessonRepairBadge": "Let's try again",
+  "lessonLeaveTitle": "Leave session?",
+  "lessonLeaveBody": "Your progress is saved on this device. You can resume later.",
+  "lessonKeepStudying": "Keep studying",
+  "lessonSaveAndExit": "Save & exit",
+  "lessonUndoneNotice": "Last answer undone.",
+  "lessonTypeHint": "Type in Italian",
+  "lessonArticleOptionalHint": "Article optional, but try including it (e.g. la strada).",
+  "lessonOrderClear": "Clear",
+  "lessonReportIssue": "Report issue",
+  "lessonReportSaved": "Issue saved locally for review.",
+  "lessonCompleteTitle": "Session complete",
+  "lessonCompleteSummary": "Completed {steps} steps · {correct} independent recalls",
+  "@lessonCompleteSummary": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      },
+      "correct": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonBackToHome": "Back to Home",
+  "reviewStartSession": "Start review session",
+  "reviewAllCaughtUp": "All caught up for now",
+  "reviewAllCaughtUpBody": "Complete Lesson 1 or practise voluntarily below while you wait for your next scheduled reviews.",
+  "reviewExtraPracticeTitle": "Voluntary extra practice",
+  "reviewExtraPracticeDesc": "Practise all 8 Lesson 1 words without changing your review schedule.",
+  "reviewStartExtraPractice": "Practise Lesson 1 words",
+  "reviewBookmarkedTitle": "Saved words ({count})",
+  "@reviewBookmarkedTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }
