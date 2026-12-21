@@ -95,16 +95,13 @@ void main() {
       await tester.pumpAndSettle();
 
       // Fresh launch lands on onboarding.
-      expect(
-        find.byKey(const Key('bootstrap_onboarding_continue')),
-        findsOneWidget,
-      );
-      await tester.tap(find.byKey(const Key('bootstrap_onboarding_continue')));
+      expect(find.byKey(const Key('onboarding_skip_button')), findsOneWidget);
+      await tester.tap(find.byKey(const Key('onboarding_skip_button')));
       await tester.pumpAndSettle();
 
-      // Now inside AppShell on Learn tab with bundled pack loaded.
+      // Now inside AppShell on Learn tab with bundled Lesson 1 loaded.
       expect(find.byType(AppShell), findsOneWidget);
-      expect(find.textContaining('8 concepts'), findsOneWidget);
+      expect(find.text('La strada e le sue parti'), findsOneWidget);
       expect(find.byType(DraftBadge), findsOneWidget);
 
       // Switch to Dictionary tab and open Settings.

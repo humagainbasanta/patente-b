@@ -30,6 +30,6 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    expect(find.text('Patente Italiano'), findsWidgets);
+    expect(find.text('Learn Italian for Patente B'), findsOneWidget);
   });
 }

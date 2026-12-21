@@ -170,4 +170,178 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get placeholderTabComingSoon =>
       'Questa sezione sarà collegata nella prossima tappa.';
+
+  @override
+  String get onboardingSkip => 'Salta configurazione';
+
+  @override
+  String onboardingStepOf(int current, int total) {
+    return 'Passaggio $current di $total';
+  }
+
+  @override
+  String get onboardingWelcomeTitle => 'Impara l\'italiano per la Patente B';
+
+  @override
+  String get onboardingScopeNotice =>
+      'App di studio offline indipendente — non affiliata ad autorità governative. L\'esame ufficiale della Patente B è in italiano.';
+
+  @override
+  String get onboardingLanguagePrompt => 'Scegli la lingua di supporto';
+
+  @override
+  String get onboardingLangEnglish => 'English';
+
+  @override
+  String get onboardingLangEnglishDesc => 'Spiegazioni e guida in inglese';
+
+  @override
+  String get onboardingLangNepali => 'नेपाली (Nepali)';
+
+  @override
+  String get onboardingLangNepaliDesc => 'नेपालीमा व्याख्या र सहयोग';
+
+  @override
+  String get onboardingVoiceTitle => 'Verifica voce italiana offline';
+
+  @override
+  String get onboardingVoiceDesc =>
+      'La pronuncia usa la voce italiana offline del dispositivo. Puoi comunque studiare con il testo se non è installata.';
+
+  @override
+  String get onboardingVoiceReady => 'Voce italiana offline pronta';
+
+  @override
+  String get onboardingGoalTitle => 'Imposta un obiettivo quotidiano';
+
+  @override
+  String get onboardingGoalDesc =>
+      'Sessioni brevi ogni giorno aiutano la memoria. Puoi riposare quando vuoi senza perdere i progressi.';
+
+  @override
+  String onboardingGoalMinutes(int minutes) {
+    return '$minutes min / giorno';
+  }
+
+  @override
+  String get onboardingStartLearning => 'Inizia a studiare';
+
+  @override
+  String get actionBack => 'Indietro';
+
+  @override
+  String get homeTodayTitle => 'Studio di oggi';
+
+  @override
+  String homeGoalSummary(int minutes, int scored) {
+    return 'Obiettivo: $minutes min · $scored risposte oggi';
+  }
+
+  @override
+  String homeDueTitle(int count) {
+    return '$count schede da ripassare';
+  }
+
+  @override
+  String get homeReviewNow => 'Ripassa ora';
+
+  @override
+  String get homeStartLesson => 'Inizia lezione';
+
+  @override
+  String get homeResumeLesson => 'Riprendi lezione';
+
+  @override
+  String get homePractiseAgain => 'Esercitati di nuovo';
+
+  @override
+  String homeLessonProgress(int done, int total) {
+    return 'Passaggio $done di $total';
+  }
+
+  @override
+  String get homePathHeading => 'Modulo 01 · Vocabolario della strada';
+
+  @override
+  String homeConceptsPractised(int count, int total) {
+    return '$count di $total parole esercitate';
+  }
+
+  @override
+  String get settingsTitle => 'Impostazioni';
+
+  @override
+  String get settingsLanguageSection => 'Lingua e studio';
+
+  @override
+  String get settingsSupportLanguage => 'Lingua di supporto';
+
+  @override
+  String get settingsDailyGoal => 'Obiettivo quotidiano';
+
+  @override
+  String get settingsAllowNewBacklog =>
+      'Includi nuove schede anche con molti ripassi';
+
+  @override
+  String get settingsAudioSection => 'Pronuncia e audio';
+
+  @override
+  String get settingsDefaultSpeed => 'Velocità audio predefinita';
+
+  @override
+  String get settingsSpeedNormal => 'Normale 1,0×';
+
+  @override
+  String get settingsSpeedSlow => 'Lento 0,75×';
+
+  @override
+  String get settingsAccessibilitySection => 'Accessibilità';
+
+  @override
+  String get settingsHighContrast => 'Tema ad alto contrasto';
+
+  @override
+  String get settingsReduceMotion => 'Riduci animazioni';
+
+  @override
+  String settingsFontScaleInfo(int percent) {
+    return 'Scala testo attuale: $percent% (regolabile nelle impostazioni Android)';
+  }
+
+  @override
+  String get settingsContentSection => 'Contenuti e stato offline';
+
+  @override
+  String get settingsOfflinePromise =>
+      '100% offline — nessun account, nessun cloud, nessuna pubblicità o tracciamento.';
+
+  @override
+  String get settingsDataSection => 'Dati e privacy';
+
+  @override
+  String get settingsExportButton => 'Esporta progressi (JSON)';
+
+  @override
+  String get settingsExportWarning =>
+      'Questa esportazione locale contiene la cronologia di studio e può includere risposte digitate.';
+
+  @override
+  String get settingsResetButton => 'Azzera tutti i progressi';
+
+  @override
+  String get settingsResetTitle => 'Azzerare tutti i progressi?';
+
+  @override
+  String get settingsResetBody =>
+      'Elimina definitivamente schede, cronologia dei ripassi, segnalibri e punteggi su questo dispositivo. Non può essere annullato.';
+
+  @override
+  String get settingsResetConfirm => 'Sì, azzera tutto';
+
+  @override
+  String get settingsResetDone => 'I progressi di studio sono stati azzerati.';
+
+  @override
+  String get actionCancel => 'Annulla';
 }

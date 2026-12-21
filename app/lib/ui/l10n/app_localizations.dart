@@ -396,6 +396,312 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This section will be connected in the next milestone.'**
   String get placeholderTabComingSoon;
+
+  /// No description provided for @onboardingSkip.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip setup'**
+  String get onboardingSkip;
+
+  /// No description provided for @onboardingStepOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {current} of {total}'**
+  String onboardingStepOf(int current, int total);
+
+  /// No description provided for @onboardingWelcomeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Learn Italian for Patente B'**
+  String get onboardingWelcomeTitle;
+
+  /// No description provided for @onboardingScopeNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Independent offline study app — not affiliated with government authorities. The official Patente B exam is in Italian.'**
+  String get onboardingScopeNotice;
+
+  /// No description provided for @onboardingLanguagePrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your support language'**
+  String get onboardingLanguagePrompt;
+
+  /// No description provided for @onboardingLangEnglish.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get onboardingLangEnglish;
+
+  /// No description provided for @onboardingLangEnglishDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Explanations and guidance in English'**
+  String get onboardingLangEnglishDesc;
+
+  /// No description provided for @onboardingLangNepali.
+  ///
+  /// In en, this message translates to:
+  /// **'नेपाली (Nepali)'**
+  String get onboardingLangNepali;
+
+  /// No description provided for @onboardingLangNepaliDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'नेपालीमा व्याख्या र सहयोग'**
+  String get onboardingLangNepaliDesc;
+
+  /// No description provided for @onboardingVoiceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Check offline Italian voice'**
+  String get onboardingVoiceTitle;
+
+  /// No description provided for @onboardingVoiceDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Pronunciation uses your device\'s offline Italian voice. You can always study with text even if no voice is installed yet.'**
+  String get onboardingVoiceDesc;
+
+  /// No description provided for @onboardingVoiceReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline Italian voice ready'**
+  String get onboardingVoiceReady;
+
+  /// No description provided for @onboardingGoalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Set a calm daily goal'**
+  String get onboardingGoalTitle;
+
+  /// No description provided for @onboardingGoalDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Short daily sessions build lasting recall. You can rest any day without losing progress.'**
+  String get onboardingGoalDesc;
+
+  /// No description provided for @onboardingGoalMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} min / day'**
+  String onboardingGoalMinutes(int minutes);
+
+  /// No description provided for @onboardingStartLearning.
+  ///
+  /// In en, this message translates to:
+  /// **'Start learning'**
+  String get onboardingStartLearning;
+
+  /// No description provided for @actionBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get actionBack;
+
+  /// No description provided for @homeTodayTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s study'**
+  String get homeTodayTitle;
+
+  /// No description provided for @homeGoalSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily goal: {minutes} min · {scored} reviews today'**
+  String homeGoalSummary(int minutes, int scored);
+
+  /// No description provided for @homeDueTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} cards due for review'**
+  String homeDueTitle(int count);
+
+  /// No description provided for @homeReviewNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Review now'**
+  String get homeReviewNow;
+
+  /// No description provided for @homeStartLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Start lesson'**
+  String get homeStartLesson;
+
+  /// No description provided for @homeResumeLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume lesson'**
+  String get homeResumeLesson;
+
+  /// No description provided for @homePractiseAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise again'**
+  String get homePractiseAgain;
+
+  /// No description provided for @homeLessonProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {done} of {total}'**
+  String homeLessonProgress(int done, int total);
+
+  /// No description provided for @homePathHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Module 01 · Road vocabulary'**
+  String get homePathHeading;
+
+  /// No description provided for @homeConceptsPractised.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} of {total} words practised'**
+  String homeConceptsPractised(int count, int total);
+
+  /// No description provided for @settingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settingsTitle;
+
+  /// No description provided for @settingsLanguageSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Language & study'**
+  String get settingsLanguageSection;
+
+  /// No description provided for @settingsSupportLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Support language'**
+  String get settingsSupportLanguage;
+
+  /// No description provided for @settingsDailyGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily goal'**
+  String get settingsDailyGoal;
+
+  /// No description provided for @settingsAllowNewBacklog.
+  ///
+  /// In en, this message translates to:
+  /// **'Include new cards during large backlog'**
+  String get settingsAllowNewBacklog;
+
+  /// No description provided for @settingsAudioSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Pronunciation & audio'**
+  String get settingsAudioSection;
+
+  /// No description provided for @settingsDefaultSpeed.
+  ///
+  /// In en, this message translates to:
+  /// **'Default audio speed'**
+  String get settingsDefaultSpeed;
+
+  /// No description provided for @settingsSpeedNormal.
+  ///
+  /// In en, this message translates to:
+  /// **'Normal 1.0×'**
+  String get settingsSpeedNormal;
+
+  /// No description provided for @settingsSpeedSlow.
+  ///
+  /// In en, this message translates to:
+  /// **'Slow 0.75×'**
+  String get settingsSpeedSlow;
+
+  /// No description provided for @settingsAccessibilitySection.
+  ///
+  /// In en, this message translates to:
+  /// **'Accessibility'**
+  String get settingsAccessibilitySection;
+
+  /// No description provided for @settingsHighContrast.
+  ///
+  /// In en, this message translates to:
+  /// **'High contrast theme'**
+  String get settingsHighContrast;
+
+  /// No description provided for @settingsReduceMotion.
+  ///
+  /// In en, this message translates to:
+  /// **'Reduce motion'**
+  String get settingsReduceMotion;
+
+  /// No description provided for @settingsFontScaleInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Current text scale: {percent}% (adjust in Android Display settings)'**
+  String settingsFontScaleInfo(int percent);
+
+  /// No description provided for @settingsContentSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Content & offline status'**
+  String get settingsContentSection;
+
+  /// No description provided for @settingsOfflinePromise.
+  ///
+  /// In en, this message translates to:
+  /// **'100% offline — no account, no cloud upload, no ads or tracking.'**
+  String get settingsOfflinePromise;
+
+  /// No description provided for @settingsDataSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Data & privacy'**
+  String get settingsDataSection;
+
+  /// No description provided for @settingsExportButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Export progress (JSON)'**
+  String get settingsExportButton;
+
+  /// No description provided for @settingsExportWarning.
+  ///
+  /// In en, this message translates to:
+  /// **'This local export contains your learning history and may include typed Italian answers.'**
+  String get settingsExportWarning;
+
+  /// No description provided for @settingsResetButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset all learning progress'**
+  String get settingsResetButton;
+
+  /// No description provided for @settingsResetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset all learning progress?'**
+  String get settingsResetTitle;
+
+  /// No description provided for @settingsResetBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This permanently deletes your cards, review history, bookmarks, and mock scores on this device. This cannot be undone.'**
+  String get settingsResetBody;
+
+  /// No description provided for @settingsResetConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes, reset everything'**
+  String get settingsResetConfirm;
+
+  /// No description provided for @settingsResetDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Learning progress has been reset.'**
+  String get settingsResetDone;
+
+  /// No description provided for @actionCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get actionCancel;
 }
 
 class _AppLocalizationsDelegate

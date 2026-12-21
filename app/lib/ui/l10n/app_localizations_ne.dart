@@ -168,4 +168,178 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get placeholderTabComingSoon => 'यो भाग अर्को चरणमा जोडिनेछ।';
+
+  @override
+  String get onboardingSkip => 'सेटअप छोड्नुहोस्';
+
+  @override
+  String onboardingStepOf(int current, int total) {
+    return 'चरण $current / $total';
+  }
+
+  @override
+  String get onboardingWelcomeTitle => 'Patente B को लागि इटालियन सिक्नुहोस्';
+
+  @override
+  String get onboardingScopeNotice =>
+      'स्वतन्त्र अफलाइन अध्ययन एप — सरकारी निकायसँग आबद्ध छैन। आधिकारिक Patente B परीक्षा इटालियन भाषामा हुन्छ।';
+
+  @override
+  String get onboardingLanguagePrompt => 'सहयोगी भाषा छान्नुहोस्';
+
+  @override
+  String get onboardingLangEnglish => 'English';
+
+  @override
+  String get onboardingLangEnglishDesc => 'अङ्ग्रेजीमा व्याख्या र मार्गदर्शन';
+
+  @override
+  String get onboardingLangNepali => 'नेपाली (Nepali)';
+
+  @override
+  String get onboardingLangNepaliDesc => 'नेपालीमा व्याख्या र सहयोग';
+
+  @override
+  String get onboardingVoiceTitle => 'अफलाइन इटालियन आवाज जाँच गर्नुहोस्';
+
+  @override
+  String get onboardingVoiceDesc =>
+      'उच्चारणका लागि उपकरणको अफलाइन इटालियन आवाज प्रयोग हुन्छ। आवाज नभए पनि पाठबाट अध्ययन गर्न सकिन्छ।';
+
+  @override
+  String get onboardingVoiceReady => 'अफलाइन इटालियन आवाज तयार छ';
+
+  @override
+  String get onboardingGoalTitle => 'दैनिक अध्ययन लक्ष्य तय गर्नुहोस्';
+
+  @override
+  String get onboardingGoalDesc =>
+      'दैनिक छोटो अभ्यासले दीर्घकालीन सम्झना बढाउँछ। कुनै दिन विश्राम लिँदा प्रगति हराउँदैन।';
+
+  @override
+  String onboardingGoalMinutes(int minutes) {
+    return '$minutes मिनेट / दिन';
+  }
+
+  @override
+  String get onboardingStartLearning => 'अध्ययन सुरु गर्नुहोस्';
+
+  @override
+  String get actionBack => 'पछाडि';
+
+  @override
+  String get homeTodayTitle => 'आजको अध्ययन';
+
+  @override
+  String homeGoalSummary(int minutes, int scored) {
+    return 'दैनिक लक्ष्य: $minutes मिनेट · आज $scored अभ्यास';
+  }
+
+  @override
+  String homeDueTitle(int count) {
+    return 'दोहोर्‍याउन बाँकी $count कार्डहरू';
+  }
+
+  @override
+  String get homeReviewNow => 'अहिले दोहोर्‍याउनुहोस्';
+
+  @override
+  String get homeStartLesson => 'पाठ सुरु गर्नुहोस्';
+
+  @override
+  String get homeResumeLesson => 'पाठ निरन्तर गर्नुहोस्';
+
+  @override
+  String get homePractiseAgain => 'फेरि अभ्यास गर्नुहोस्';
+
+  @override
+  String homeLessonProgress(int done, int total) {
+    return 'चरण $done / $total';
+  }
+
+  @override
+  String get homePathHeading => 'मोड्युल ०१ · सडक शब्दावली';
+
+  @override
+  String homeConceptsPractised(int count, int total) {
+    return '$total मध्ये $count शब्द अभ्यास गरियो';
+  }
+
+  @override
+  String get settingsTitle => 'सेटिङहरू';
+
+  @override
+  String get settingsLanguageSection => 'भाषा र अध्ययन';
+
+  @override
+  String get settingsSupportLanguage => 'सहयोगी भाषा';
+
+  @override
+  String get settingsDailyGoal => 'दैनिक लक्ष्य';
+
+  @override
+  String get settingsAllowNewBacklog =>
+      'धेरै बाँकी हुँदा पनि नयाँ कार्ड समावेश गर्नुहोस्';
+
+  @override
+  String get settingsAudioSection => 'उच्चारण र अडियो';
+
+  @override
+  String get settingsDefaultSpeed => 'पूर्वनिर्धारित अडियो गति';
+
+  @override
+  String get settingsSpeedNormal => 'सामान्य 1.0×';
+
+  @override
+  String get settingsSpeedSlow => 'बिस्तारै 0.75×';
+
+  @override
+  String get settingsAccessibilitySection => 'पहुँचयोग्यता';
+
+  @override
+  String get settingsHighContrast => 'उच्च कन्ट्रास्ट थिम';
+
+  @override
+  String get settingsReduceMotion => 'एनिमेसन कम गर्नुहोस्';
+
+  @override
+  String settingsFontScaleInfo(int percent) {
+    return 'हालको अक्षर आकार: $percent% (Android डिस्प्ले सेटिङबाट बदल्न सकिन्छ)';
+  }
+
+  @override
+  String get settingsContentSection => 'सामग्री र अफलाइन स्थिति';
+
+  @override
+  String get settingsOfflinePromise =>
+      '१००% अफलाइन — खाता आवश्यक छैन, क्लाउड अपलोड छैन, विज्ञापन वा ट्र्याकिङ छैन।';
+
+  @override
+  String get settingsDataSection => 'डेटा र गोपनीयता';
+
+  @override
+  String get settingsExportButton => 'प्रगति निर्यात गर्नुहोस् (JSON)';
+
+  @override
+  String get settingsExportWarning =>
+      'यो स्थानीय निर्यातमा तपाईँको अध्ययन इतिहास र टाइप गरिएका इटालियन उत्तरहरू हुन सक्छन्।';
+
+  @override
+  String get settingsResetButton => 'सबै अध्ययन प्रगति रिसेट गर्नुहोस्';
+
+  @override
+  String get settingsResetTitle => 'सबै अध्ययन प्रगति रिसेट गर्ने?';
+
+  @override
+  String get settingsResetBody =>
+      'यसले यस उपकरणका सबै कार्ड, अभ्यास इतिहास, बुकमार्क र परीक्षा नतिजाहरू स्थायी रूपमा मेटाउनेछ। यसलाई पूर्ववत गर्न सकिँदैन।';
+
+  @override
+  String get settingsResetConfirm => 'हो, सबै रिसेट गर्नुहोस्';
+
+  @override
+  String get settingsResetDone => 'अध्ययन प्रगति रिसेट गरियो।';
+
+  @override
+  String get actionCancel => 'रद्द गर्नुहोस्';
 }

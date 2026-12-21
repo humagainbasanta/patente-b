@@ -170,4 +170,179 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get placeholderTabComingSoon =>
       'This section will be connected in the next milestone.';
+
+  @override
+  String get onboardingSkip => 'Skip setup';
+
+  @override
+  String onboardingStepOf(int current, int total) {
+    return 'Step $current of $total';
+  }
+
+  @override
+  String get onboardingWelcomeTitle => 'Learn Italian for Patente B';
+
+  @override
+  String get onboardingScopeNotice =>
+      'Independent offline study app — not affiliated with government authorities. The official Patente B exam is in Italian.';
+
+  @override
+  String get onboardingLanguagePrompt => 'Choose your support language';
+
+  @override
+  String get onboardingLangEnglish => 'English';
+
+  @override
+  String get onboardingLangEnglishDesc =>
+      'Explanations and guidance in English';
+
+  @override
+  String get onboardingLangNepali => 'नेपाली (Nepali)';
+
+  @override
+  String get onboardingLangNepaliDesc => 'नेपालीमा व्याख्या र सहयोग';
+
+  @override
+  String get onboardingVoiceTitle => 'Check offline Italian voice';
+
+  @override
+  String get onboardingVoiceDesc =>
+      'Pronunciation uses your device\'s offline Italian voice. You can always study with text even if no voice is installed yet.';
+
+  @override
+  String get onboardingVoiceReady => 'Offline Italian voice ready';
+
+  @override
+  String get onboardingGoalTitle => 'Set a calm daily goal';
+
+  @override
+  String get onboardingGoalDesc =>
+      'Short daily sessions build lasting recall. You can rest any day without losing progress.';
+
+  @override
+  String onboardingGoalMinutes(int minutes) {
+    return '$minutes min / day';
+  }
+
+  @override
+  String get onboardingStartLearning => 'Start learning';
+
+  @override
+  String get actionBack => 'Back';
+
+  @override
+  String get homeTodayTitle => 'Today\'s study';
+
+  @override
+  String homeGoalSummary(int minutes, int scored) {
+    return 'Daily goal: $minutes min · $scored reviews today';
+  }
+
+  @override
+  String homeDueTitle(int count) {
+    return '$count cards due for review';
+  }
+
+  @override
+  String get homeReviewNow => 'Review now';
+
+  @override
+  String get homeStartLesson => 'Start lesson';
+
+  @override
+  String get homeResumeLesson => 'Resume lesson';
+
+  @override
+  String get homePractiseAgain => 'Practise again';
+
+  @override
+  String homeLessonProgress(int done, int total) {
+    return 'Step $done of $total';
+  }
+
+  @override
+  String get homePathHeading => 'Module 01 · Road vocabulary';
+
+  @override
+  String homeConceptsPractised(int count, int total) {
+    return '$count of $total words practised';
+  }
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get settingsLanguageSection => 'Language & study';
+
+  @override
+  String get settingsSupportLanguage => 'Support language';
+
+  @override
+  String get settingsDailyGoal => 'Daily goal';
+
+  @override
+  String get settingsAllowNewBacklog =>
+      'Include new cards during large backlog';
+
+  @override
+  String get settingsAudioSection => 'Pronunciation & audio';
+
+  @override
+  String get settingsDefaultSpeed => 'Default audio speed';
+
+  @override
+  String get settingsSpeedNormal => 'Normal 1.0×';
+
+  @override
+  String get settingsSpeedSlow => 'Slow 0.75×';
+
+  @override
+  String get settingsAccessibilitySection => 'Accessibility';
+
+  @override
+  String get settingsHighContrast => 'High contrast theme';
+
+  @override
+  String get settingsReduceMotion => 'Reduce motion';
+
+  @override
+  String settingsFontScaleInfo(int percent) {
+    return 'Current text scale: $percent% (adjust in Android Display settings)';
+  }
+
+  @override
+  String get settingsContentSection => 'Content & offline status';
+
+  @override
+  String get settingsOfflinePromise =>
+      '100% offline — no account, no cloud upload, no ads or tracking.';
+
+  @override
+  String get settingsDataSection => 'Data & privacy';
+
+  @override
+  String get settingsExportButton => 'Export progress (JSON)';
+
+  @override
+  String get settingsExportWarning =>
+      'This local export contains your learning history and may include typed Italian answers.';
+
+  @override
+  String get settingsResetButton => 'Reset all learning progress';
+
+  @override
+  String get settingsResetTitle => 'Reset all learning progress?';
+
+  @override
+  String get settingsResetBody =>
+      'This permanently deletes your cards, review history, bookmarks, and mock scores on this device. This cannot be undone.';
+
+  @override
+  String get settingsResetConfirm => 'Yes, reset everything';
+
+  @override
+  String get settingsResetDone => 'Learning progress has been reset.';
+
+  @override
+  String get actionCancel => 'Cancel';
 }

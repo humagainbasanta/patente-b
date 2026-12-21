@@ -66,5 +66,117 @@
   "examTrueLabel": "Vero",
   "examFalseLabel": "Falso",
   "offlineIndicatorLabel": "Offline ready",
-  "placeholderTabComingSoon": "This section will be connected in the next milestone."
+  "placeholderTabComingSoon": "This section will be connected in the next milestone.",
+  "onboardingSkip": "Skip setup",
+  "onboardingStepOf": "Step {current} of {total}",
+  "@onboardingStepOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingWelcomeTitle": "Learn Italian for Patente B",
+  "onboardingScopeNotice": "Independent offline study app — not affiliated with government authorities. The official Patente B exam is in Italian.",
+  "onboardingLanguagePrompt": "Choose your support language",
+  "onboardingLangEnglish": "English",
+  "onboardingLangEnglishDesc": "Explanations and guidance in English",
+  "onboardingLangNepali": "नेपाली (Nepali)",
+  "onboardingLangNepaliDesc": "नेपालीमा व्याख्या र सहयोग",
+  "onboardingVoiceTitle": "Check offline Italian voice",
+  "onboardingVoiceDesc": "Pronunciation uses your device's offline Italian voice. You can always study with text even if no voice is installed yet.",
+  "onboardingVoiceReady": "Offline Italian voice ready",
+  "onboardingGoalTitle": "Set a calm daily goal",
+  "onboardingGoalDesc": "Short daily sessions build lasting recall. You can rest any day without losing progress.",
+  "onboardingGoalMinutes": "{minutes} min / day",
+  "@onboardingGoalMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingStartLearning": "Start learning",
+  "actionBack": "Back",
+  "homeTodayTitle": "Today's study",
+  "homeGoalSummary": "Daily goal: {minutes} min · {scored} reviews today",
+  "@homeGoalSummary": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "scored": {
+        "type": "int"
+      }
+    }
+  },
+  "homeDueTitle": "{count} cards due for review",
+  "@homeDueTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeReviewNow": "Review now",
+  "homeStartLesson": "Start lesson",
+  "homeResumeLesson": "Resume lesson",
+  "homePractiseAgain": "Practise again",
+  "homeLessonProgress": "Step {done} of {total}",
+  "@homeLessonProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homePathHeading": "Module 01 · Road vocabulary",
+  "homeConceptsPractised": "{count} of {total} words practised",
+  "@homeConceptsPractised": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "settingsLanguageSection": "Language & study",
+  "settingsSupportLanguage": "Support language",
+  "settingsDailyGoal": "Daily goal",
+  "settingsAllowNewBacklog": "Include new cards during large backlog",
+  "settingsAudioSection": "Pronunciation & audio",
+  "settingsDefaultSpeed": "Default audio speed",
+  "settingsSpeedNormal": "Normal 1.0×",
+  "settingsSpeedSlow": "Slow 0.75×",
+  "settingsAccessibilitySection": "Accessibility",
+  "settingsHighContrast": "High contrast theme",
+  "settingsReduceMotion": "Reduce motion",
+  "settingsFontScaleInfo": "Current text scale: {percent}% (adjust in Android Display settings)",
+  "@settingsFontScaleInfo": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsContentSection": "Content & offline status",
+  "settingsOfflinePromise": "100% offline — no account, no cloud upload, no ads or tracking.",
+  "settingsDataSection": "Data & privacy",
+  "settingsExportButton": "Export progress (JSON)",
+  "settingsExportWarning": "This local export contains your learning history and may include typed Italian answers.",
+  "settingsResetButton": "Reset all learning progress",
+  "settingsResetTitle": "Reset all learning progress?",
+  "settingsResetBody": "This permanently deletes your cards, review history, bookmarks, and mock scores on this device. This cannot be undone.",
+  "settingsResetConfirm": "Yes, reset everything",
+  "settingsResetDone": "Learning progress has been reset.",
+  "actionCancel": "Cancel"
 }
