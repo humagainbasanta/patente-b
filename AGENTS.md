@@ -1,5 +1,7 @@
 # Shared collaboration protocol — all four agents
 
+> **Owner update 2026-12-21:** roles, layout, toolchain and contracts are now fixed by `docs/adr/0001-shared-contracts.md`, which overrides this file where they conflict. Claude is the integrator (reviews and merges every PR) and also covers content/data QA until a fourth agent joins. The repository is public. `main` is protected: pull requests only. Issue board: `docs/issues/M1-board.md`. Kickoff prompts: `docs/kickoff/`.
+
 ## Authority and ownership
 Product owner has final approval. Codex is proposed technical integrator; Claude owns learning domain and tests; Antigravity owns UI and accessibility; Muse (fourth agent, exact tooling to confirm) owns content/data QA. These are working assignments, not evidence that agents have been connected. If any agent cannot use Git, it supplies patches and handoff notes to integrator; never pretend shared memory exists.
 
