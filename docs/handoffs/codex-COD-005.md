@@ -1,8 +1,8 @@
 # COD-005 / Codex / 2026-12-21 23:55 UTC
 
 Base SHA: `6e4ff21` (`origin/main`)
-Branch / latest commit: `agent/codex-cod-005` / `6e4ff21` (changes awaiting commit)
-Status: review preparation
+Branch / implementation commit: `agent/codex-cod-005` / `cb661d6`
+Status: review
 
 Completed:
 - Created a fresh branch from `origin/main`; left superseded COD-003 untouched.
@@ -29,6 +29,6 @@ APK sizes (`stat -f '%N %z bytes'`):
 - `app-armeabi-v7a-release.apk`: 18,492,888 bytes.
 - `app-x86_64-release.apk`: 21,996,588 bytes.
 
-Remaining work: final diff review, commit, push, open draft PR, observe CI. Then start COD-006 from fresh `origin/main` after COD-005 PR is open.
+Remaining work: push, open draft PR, observe CI. Then start COD-006 from fresh `origin/main` after COD-005 PR is open.
 Known limitations / decisions needing approval: absent `key.properties` produces a debug-signed test release; the fallback does not provide a store signing identity. Flutter emits a future compatibility warning for `flutter_tts` applying Kotlin Gradle Plugin, but both APK builds passed.
 Next agent instructions: work on COD-005 only in this branch; do not resume COD-003 or modify Antigravity UI or Claude-owned packages/content.
