@@ -1,0 +1,2133 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'learner_database.dart';
+
+// ignore_for_file: type=lint
+class $LearnerCardsTable extends LearnerCards
+    with TableInfo<$LearnerCardsTable, LearnerCard> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $LearnerCardsTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _cardIdMeta = const VerificationMeta('cardId');
+  @override
+  late final GeneratedColumn<String> cardId = GeneratedColumn<String>(
+    'card_id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _statusMeta = const VerificationMeta('status');
+  @override
+  late final GeneratedColumn<String> status = GeneratedColumn<String>(
+    'status',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _stabilityMeta = const VerificationMeta(
+    'stability',
+  );
+  @override
+  late final GeneratedColumn<double> stability = GeneratedColumn<double>(
+    'stability',
+    aliasedName,
+    true,
+    type: DriftSqlType.double,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _difficultyMeta = const VerificationMeta(
+    'difficulty',
+  );
+  @override
+  late final GeneratedColumn<double> difficulty = GeneratedColumn<double>(
+    'difficulty',
+    aliasedName,
+    true,
+    type: DriftSqlType.double,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _stepMeta = const VerificationMeta('step');
+  @override
+  late final GeneratedColumn<int> step = GeneratedColumn<int>(
+    'step',
+    aliasedName,
+    true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _dueUtcUsMeta = const VerificationMeta(
+    'dueUtcUs',
+  );
+  @override
+  late final GeneratedColumn<int> dueUtcUs = GeneratedColumn<int>(
+    'due_utc_us',
+    aliasedName,
+    true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _lastReviewUtcUsMeta = const VerificationMeta(
+    'lastReviewUtcUs',
+  );
+  @override
+  late final GeneratedColumn<int> lastReviewUtcUs = GeneratedColumn<int>(
+    'last_review_utc_us',
+    aliasedName,
+    true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+  );
+  static const VerificationMeta _repsMeta = const VerificationMeta('reps');
+  @override
+  late final GeneratedColumn<int> reps = GeneratedColumn<int>(
+    'reps',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _lapsesMeta = const VerificationMeta('lapses');
+  @override
+  late final GeneratedColumn<int> lapses = GeneratedColumn<int>(
+    'lapses',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _schedulerConfigMeta = const VerificationMeta(
+    'schedulerConfig',
+  );
+  @override
+  late final GeneratedColumn<String> schedulerConfig = GeneratedColumn<String>(
+    'scheduler_config',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [
+    cardId,
+    status,
+    stability,
+    difficulty,
+    step,
+    dueUtcUs,
+    lastReviewUtcUs,
+    reps,
+    lapses,
+    schedulerConfig,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'learner_cards';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<LearnerCard> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('card_id')) {
+      context.handle(
+        _cardIdMeta,
+        cardId.isAcceptableOrUnknown(data['card_id']!, _cardIdMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_cardIdMeta);
+    }
+    if (data.containsKey('status')) {
+      context.handle(
+        _statusMeta,
+        status.isAcceptableOrUnknown(data['status']!, _statusMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_statusMeta);
+    }
+    if (data.containsKey('stability')) {
+      context.handle(
+        _stabilityMeta,
+        stability.isAcceptableOrUnknown(data['stability']!, _stabilityMeta),
+      );
+    }
+    if (data.containsKey('difficulty')) {
+      context.handle(
+        _difficultyMeta,
+        difficulty.isAcceptableOrUnknown(data['difficulty']!, _difficultyMeta),
+      );
+    }
+    if (data.containsKey('step')) {
+      context.handle(
+        _stepMeta,
+        step.isAcceptableOrUnknown(data['step']!, _stepMeta),
+      );
+    }
+    if (data.containsKey('due_utc_us')) {
+      context.handle(
+        _dueUtcUsMeta,
+        dueUtcUs.isAcceptableOrUnknown(data['due_utc_us']!, _dueUtcUsMeta),
+      );
+    }
+    if (data.containsKey('last_review_utc_us')) {
+      context.handle(
+        _lastReviewUtcUsMeta,
+        lastReviewUtcUs.isAcceptableOrUnknown(
+          data['last_review_utc_us']!,
+          _lastReviewUtcUsMeta,
+        ),
+      );
+    }
+    if (data.containsKey('reps')) {
+      context.handle(
+        _repsMeta,
+        reps.isAcceptableOrUnknown(data['reps']!, _repsMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_repsMeta);
+    }
+    if (data.containsKey('lapses')) {
+      context.handle(
+        _lapsesMeta,
+        lapses.isAcceptableOrUnknown(data['lapses']!, _lapsesMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_lapsesMeta);
+    }
+    if (data.containsKey('scheduler_config')) {
+      context.handle(
+        _schedulerConfigMeta,
+        schedulerConfig.isAcceptableOrUnknown(
+          data['scheduler_config']!,
+          _schedulerConfigMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_schedulerConfigMeta);
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {cardId};
+  @override
+  LearnerCard map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return LearnerCard(
+      cardId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}card_id'],
+      )!,
+      status: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}status'],
+      )!,
+      stability: attachedDatabase.typeMapping.read(
+        DriftSqlType.double,
+        data['${effectivePrefix}stability'],
+      ),
+      difficulty: attachedDatabase.typeMapping.read(
+        DriftSqlType.double,
+        data['${effectivePrefix}difficulty'],
+      ),
+      step: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}step'],
+      ),
+      dueUtcUs: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}due_utc_us'],
+      ),
+      lastReviewUtcUs: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}last_review_utc_us'],
+      ),
+      reps: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}reps'],
+      )!,
+      lapses: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}lapses'],
+      )!,
+      schedulerConfig: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}scheduler_config'],
+      )!,
+    );
+  }
+
+  @override
+  $LearnerCardsTable createAlias(String alias) {
+    return $LearnerCardsTable(attachedDatabase, alias);
+  }
+}
+
+class LearnerCard extends DataClass implements Insertable<LearnerCard> {
+  final String cardId;
+  final String status;
+  final double? stability;
+  final double? difficulty;
+  final int? step;
+  final int? dueUtcUs;
+  final int? lastReviewUtcUs;
+  final int reps;
+  final int lapses;
+  final String schedulerConfig;
+  const LearnerCard({
+    required this.cardId,
+    required this.status,
+    this.stability,
+    this.difficulty,
+    this.step,
+    this.dueUtcUs,
+    this.lastReviewUtcUs,
+    required this.reps,
+    required this.lapses,
+    required this.schedulerConfig,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['card_id'] = Variable<String>(cardId);
+    map['status'] = Variable<String>(status);
+    if (!nullToAbsent || stability != null) {
+      map['stability'] = Variable<double>(stability);
+    }
+    if (!nullToAbsent || difficulty != null) {
+      map['difficulty'] = Variable<double>(difficulty);
+    }
+    if (!nullToAbsent || step != null) {
+      map['step'] = Variable<int>(step);
+    }
+    if (!nullToAbsent || dueUtcUs != null) {
+      map['due_utc_us'] = Variable<int>(dueUtcUs);
+    }
+    if (!nullToAbsent || lastReviewUtcUs != null) {
+      map['last_review_utc_us'] = Variable<int>(lastReviewUtcUs);
+    }
+    map['reps'] = Variable<int>(reps);
+    map['lapses'] = Variable<int>(lapses);
+    map['scheduler_config'] = Variable<String>(schedulerConfig);
+    return map;
+  }
+
+  LearnerCardsCompanion toCompanion(bool nullToAbsent) {
+    return LearnerCardsCompanion(
+      cardId: Value(cardId),
+      status: Value(status),
+      stability: stability == null && nullToAbsent
+          ? const Value.absent()
+          : Value(stability),
+      difficulty: difficulty == null && nullToAbsent
+          ? const Value.absent()
+          : Value(difficulty),
+      step: step == null && nullToAbsent ? const Value.absent() : Value(step),
+      dueUtcUs: dueUtcUs == null && nullToAbsent
+          ? const Value.absent()
+          : Value(dueUtcUs),
+      lastReviewUtcUs: lastReviewUtcUs == null && nullToAbsent
+          ? const Value.absent()
+          : Value(lastReviewUtcUs),
+      reps: Value(reps),
+      lapses: Value(lapses),
+      schedulerConfig: Value(schedulerConfig),
+    );
+  }
+
+  factory LearnerCard.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return LearnerCard(
+      cardId: serializer.fromJson<String>(json['cardId']),
+      status: serializer.fromJson<String>(json['status']),
+      stability: serializer.fromJson<double?>(json['stability']),
+      difficulty: serializer.fromJson<double?>(json['difficulty']),
+      step: serializer.fromJson<int?>(json['step']),
+      dueUtcUs: serializer.fromJson<int?>(json['dueUtcUs']),
+      lastReviewUtcUs: serializer.fromJson<int?>(json['lastReviewUtcUs']),
+      reps: serializer.fromJson<int>(json['reps']),
+      lapses: serializer.fromJson<int>(json['lapses']),
+      schedulerConfig: serializer.fromJson<String>(json['schedulerConfig']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'cardId': serializer.toJson<String>(cardId),
+      'status': serializer.toJson<String>(status),
+      'stability': serializer.toJson<double?>(stability),
+      'difficulty': serializer.toJson<double?>(difficulty),
+      'step': serializer.toJson<int?>(step),
+      'dueUtcUs': serializer.toJson<int?>(dueUtcUs),
+      'lastReviewUtcUs': serializer.toJson<int?>(lastReviewUtcUs),
+      'reps': serializer.toJson<int>(reps),
+      'lapses': serializer.toJson<int>(lapses),
+      'schedulerConfig': serializer.toJson<String>(schedulerConfig),
+    };
+  }
+
+  LearnerCard copyWith({
+    String? cardId,
+    String? status,
+    Value<double?> stability = const Value.absent(),
+    Value<double?> difficulty = const Value.absent(),
+    Value<int?> step = const Value.absent(),
+    Value<int?> dueUtcUs = const Value.absent(),
+    Value<int?> lastReviewUtcUs = const Value.absent(),
+    int? reps,
+    int? lapses,
+    String? schedulerConfig,
+  }) => LearnerCard(
+    cardId: cardId ?? this.cardId,
+    status: status ?? this.status,
+    stability: stability.present ? stability.value : this.stability,
+    difficulty: difficulty.present ? difficulty.value : this.difficulty,
+    step: step.present ? step.value : this.step,
+    dueUtcUs: dueUtcUs.present ? dueUtcUs.value : this.dueUtcUs,
+    lastReviewUtcUs: lastReviewUtcUs.present
+        ? lastReviewUtcUs.value
+        : this.lastReviewUtcUs,
+    reps: reps ?? this.reps,
+    lapses: lapses ?? this.lapses,
+    schedulerConfig: schedulerConfig ?? this.schedulerConfig,
+  );
+  LearnerCard copyWithCompanion(LearnerCardsCompanion data) {
+    return LearnerCard(
+      cardId: data.cardId.present ? data.cardId.value : this.cardId,
+      status: data.status.present ? data.status.value : this.status,
+      stability: data.stability.present ? data.stability.value : this.stability,
+      difficulty: data.difficulty.present
+          ? data.difficulty.value
+          : this.difficulty,
+      step: data.step.present ? data.step.value : this.step,
+      dueUtcUs: data.dueUtcUs.present ? data.dueUtcUs.value : this.dueUtcUs,
+      lastReviewUtcUs: data.lastReviewUtcUs.present
+          ? data.lastReviewUtcUs.value
+          : this.lastReviewUtcUs,
+      reps: data.reps.present ? data.reps.value : this.reps,
+      lapses: data.lapses.present ? data.lapses.value : this.lapses,
+      schedulerConfig: data.schedulerConfig.present
+          ? data.schedulerConfig.value
+          : this.schedulerConfig,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('LearnerCard(')
+          ..write('cardId: $cardId, ')
+          ..write('status: $status, ')
+          ..write('stability: $stability, ')
+          ..write('difficulty: $difficulty, ')
+          ..write('step: $step, ')
+          ..write('dueUtcUs: $dueUtcUs, ')
+          ..write('lastReviewUtcUs: $lastReviewUtcUs, ')
+          ..write('reps: $reps, ')
+          ..write('lapses: $lapses, ')
+          ..write('schedulerConfig: $schedulerConfig')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode => Object.hash(
+    cardId,
+    status,
+    stability,
+    difficulty,
+    step,
+    dueUtcUs,
+    lastReviewUtcUs,
+    reps,
+    lapses,
+    schedulerConfig,
+  );
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is LearnerCard &&
+          other.cardId == this.cardId &&
+          other.status == this.status &&
+          other.stability == this.stability &&
+          other.difficulty == this.difficulty &&
+          other.step == this.step &&
+          other.dueUtcUs == this.dueUtcUs &&
+          other.lastReviewUtcUs == this.lastReviewUtcUs &&
+          other.reps == this.reps &&
+          other.lapses == this.lapses &&
+          other.schedulerConfig == this.schedulerConfig);
+}
+
+class LearnerCardsCompanion extends UpdateCompanion<LearnerCard> {
+  final Value<String> cardId;
+  final Value<String> status;
+  final Value<double?> stability;
+  final Value<double?> difficulty;
+  final Value<int?> step;
+  final Value<int?> dueUtcUs;
+  final Value<int?> lastReviewUtcUs;
+  final Value<int> reps;
+  final Value<int> lapses;
+  final Value<String> schedulerConfig;
+  final Value<int> rowid;
+  const LearnerCardsCompanion({
+    this.cardId = const Value.absent(),
+    this.status = const Value.absent(),
+    this.stability = const Value.absent(),
+    this.difficulty = const Value.absent(),
+    this.step = const Value.absent(),
+    this.dueUtcUs = const Value.absent(),
+    this.lastReviewUtcUs = const Value.absent(),
+    this.reps = const Value.absent(),
+    this.lapses = const Value.absent(),
+    this.schedulerConfig = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  LearnerCardsCompanion.insert({
+    required String cardId,
+    required String status,
+    this.stability = const Value.absent(),
+    this.difficulty = const Value.absent(),
+    this.step = const Value.absent(),
+    this.dueUtcUs = const Value.absent(),
+    this.lastReviewUtcUs = const Value.absent(),
+    required int reps,
+    required int lapses,
+    required String schedulerConfig,
+    this.rowid = const Value.absent(),
+  }) : cardId = Value(cardId),
+       status = Value(status),
+       reps = Value(reps),
+       lapses = Value(lapses),
+       schedulerConfig = Value(schedulerConfig);
+  static Insertable<LearnerCard> custom({
+    Expression<String>? cardId,
+    Expression<String>? status,
+    Expression<double>? stability,
+    Expression<double>? difficulty,
+    Expression<int>? step,
+    Expression<int>? dueUtcUs,
+    Expression<int>? lastReviewUtcUs,
+    Expression<int>? reps,
+    Expression<int>? lapses,
+    Expression<String>? schedulerConfig,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (cardId != null) 'card_id': cardId,
+      if (status != null) 'status': status,
+      if (stability != null) 'stability': stability,
+      if (difficulty != null) 'difficulty': difficulty,
+      if (step != null) 'step': step,
+      if (dueUtcUs != null) 'due_utc_us': dueUtcUs,
+      if (lastReviewUtcUs != null) 'last_review_utc_us': lastReviewUtcUs,
+      if (reps != null) 'reps': reps,
+      if (lapses != null) 'lapses': lapses,
+      if (schedulerConfig != null) 'scheduler_config': schedulerConfig,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  LearnerCardsCompanion copyWith({
+    Value<String>? cardId,
+    Value<String>? status,
+    Value<double?>? stability,
+    Value<double?>? difficulty,
+    Value<int?>? step,
+    Value<int?>? dueUtcUs,
+    Value<int?>? lastReviewUtcUs,
+    Value<int>? reps,
+    Value<int>? lapses,
+    Value<String>? schedulerConfig,
+    Value<int>? rowid,
+  }) {
+    return LearnerCardsCompanion(
+      cardId: cardId ?? this.cardId,
+      status: status ?? this.status,
+      stability: stability ?? this.stability,
+      difficulty: difficulty ?? this.difficulty,
+      step: step ?? this.step,
+      dueUtcUs: dueUtcUs ?? this.dueUtcUs,
+      lastReviewUtcUs: lastReviewUtcUs ?? this.lastReviewUtcUs,
+      reps: reps ?? this.reps,
+      lapses: lapses ?? this.lapses,
+      schedulerConfig: schedulerConfig ?? this.schedulerConfig,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (cardId.present) {
+      map['card_id'] = Variable<String>(cardId.value);
+    }
+    if (status.present) {
+      map['status'] = Variable<String>(status.value);
+    }
+    if (stability.present) {
+      map['stability'] = Variable<double>(stability.value);
+    }
+    if (difficulty.present) {
+      map['difficulty'] = Variable<double>(difficulty.value);
+    }
+    if (step.present) {
+      map['step'] = Variable<int>(step.value);
+    }
+    if (dueUtcUs.present) {
+      map['due_utc_us'] = Variable<int>(dueUtcUs.value);
+    }
+    if (lastReviewUtcUs.present) {
+      map['last_review_utc_us'] = Variable<int>(lastReviewUtcUs.value);
+    }
+    if (reps.present) {
+      map['reps'] = Variable<int>(reps.value);
+    }
+    if (lapses.present) {
+      map['lapses'] = Variable<int>(lapses.value);
+    }
+    if (schedulerConfig.present) {
+      map['scheduler_config'] = Variable<String>(schedulerConfig.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('LearnerCardsCompanion(')
+          ..write('cardId: $cardId, ')
+          ..write('status: $status, ')
+          ..write('stability: $stability, ')
+          ..write('difficulty: $difficulty, ')
+          ..write('step: $step, ')
+          ..write('dueUtcUs: $dueUtcUs, ')
+          ..write('lastReviewUtcUs: $lastReviewUtcUs, ')
+          ..write('reps: $reps, ')
+          ..write('lapses: $lapses, ')
+          ..write('schedulerConfig: $schedulerConfig, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
+class $LearnerEventsTable extends LearnerEvents
+    with TableInfo<$LearnerEventsTable, LearnerEvent> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $LearnerEventsTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _sequenceMeta = const VerificationMeta(
+    'sequence',
+  );
+  @override
+  late final GeneratedColumn<int> sequence = GeneratedColumn<int>(
+    'sequence',
+    aliasedName,
+    false,
+    hasAutoIncrement: true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultConstraints: GeneratedColumn.constraintIsAlways(
+      'PRIMARY KEY AUTOINCREMENT',
+    ),
+  );
+  static const VerificationMeta _eventIdMeta = const VerificationMeta(
+    'eventId',
+  );
+  @override
+  late final GeneratedColumn<String> eventId = GeneratedColumn<String>(
+    'event_id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+    defaultConstraints: GeneratedColumn.constraintIsAlways('UNIQUE'),
+  );
+  static const VerificationMeta _sessionIdMeta = const VerificationMeta(
+    'sessionId',
+  );
+  @override
+  late final GeneratedColumn<String> sessionId = GeneratedColumn<String>(
+    'session_id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _cardIdMeta = const VerificationMeta('cardId');
+  @override
+  late final GeneratedColumn<String> cardId = GeneratedColumn<String>(
+    'card_id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _atUtcUsMeta = const VerificationMeta(
+    'atUtcUs',
+  );
+  @override
+  late final GeneratedColumn<int> atUtcUs = GeneratedColumn<int>(
+    'at_utc_us',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _payloadMeta = const VerificationMeta(
+    'payload',
+  );
+  @override
+  late final GeneratedColumn<String> payload = GeneratedColumn<String>(
+    'payload',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [
+    sequence,
+    eventId,
+    sessionId,
+    cardId,
+    atUtcUs,
+    payload,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'learner_events';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<LearnerEvent> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('sequence')) {
+      context.handle(
+        _sequenceMeta,
+        sequence.isAcceptableOrUnknown(data['sequence']!, _sequenceMeta),
+      );
+    }
+    if (data.containsKey('event_id')) {
+      context.handle(
+        _eventIdMeta,
+        eventId.isAcceptableOrUnknown(data['event_id']!, _eventIdMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_eventIdMeta);
+    }
+    if (data.containsKey('session_id')) {
+      context.handle(
+        _sessionIdMeta,
+        sessionId.isAcceptableOrUnknown(data['session_id']!, _sessionIdMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_sessionIdMeta);
+    }
+    if (data.containsKey('card_id')) {
+      context.handle(
+        _cardIdMeta,
+        cardId.isAcceptableOrUnknown(data['card_id']!, _cardIdMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_cardIdMeta);
+    }
+    if (data.containsKey('at_utc_us')) {
+      context.handle(
+        _atUtcUsMeta,
+        atUtcUs.isAcceptableOrUnknown(data['at_utc_us']!, _atUtcUsMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_atUtcUsMeta);
+    }
+    if (data.containsKey('payload')) {
+      context.handle(
+        _payloadMeta,
+        payload.isAcceptableOrUnknown(data['payload']!, _payloadMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_payloadMeta);
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {sequence};
+  @override
+  LearnerEvent map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return LearnerEvent(
+      sequence: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}sequence'],
+      )!,
+      eventId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}event_id'],
+      )!,
+      sessionId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}session_id'],
+      )!,
+      cardId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}card_id'],
+      )!,
+      atUtcUs: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}at_utc_us'],
+      )!,
+      payload: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}payload'],
+      )!,
+    );
+  }
+
+  @override
+  $LearnerEventsTable createAlias(String alias) {
+    return $LearnerEventsTable(attachedDatabase, alias);
+  }
+}
+
+class LearnerEvent extends DataClass implements Insertable<LearnerEvent> {
+  final int sequence;
+  final String eventId;
+  final String sessionId;
+  final String cardId;
+  final int atUtcUs;
+  final String payload;
+  const LearnerEvent({
+    required this.sequence,
+    required this.eventId,
+    required this.sessionId,
+    required this.cardId,
+    required this.atUtcUs,
+    required this.payload,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['sequence'] = Variable<int>(sequence);
+    map['event_id'] = Variable<String>(eventId);
+    map['session_id'] = Variable<String>(sessionId);
+    map['card_id'] = Variable<String>(cardId);
+    map['at_utc_us'] = Variable<int>(atUtcUs);
+    map['payload'] = Variable<String>(payload);
+    return map;
+  }
+
+  LearnerEventsCompanion toCompanion(bool nullToAbsent) {
+    return LearnerEventsCompanion(
+      sequence: Value(sequence),
+      eventId: Value(eventId),
+      sessionId: Value(sessionId),
+      cardId: Value(cardId),
+      atUtcUs: Value(atUtcUs),
+      payload: Value(payload),
+    );
+  }
+
+  factory LearnerEvent.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return LearnerEvent(
+      sequence: serializer.fromJson<int>(json['sequence']),
+      eventId: serializer.fromJson<String>(json['eventId']),
+      sessionId: serializer.fromJson<String>(json['sessionId']),
+      cardId: serializer.fromJson<String>(json['cardId']),
+      atUtcUs: serializer.fromJson<int>(json['atUtcUs']),
+      payload: serializer.fromJson<String>(json['payload']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'sequence': serializer.toJson<int>(sequence),
+      'eventId': serializer.toJson<String>(eventId),
+      'sessionId': serializer.toJson<String>(sessionId),
+      'cardId': serializer.toJson<String>(cardId),
+      'atUtcUs': serializer.toJson<int>(atUtcUs),
+      'payload': serializer.toJson<String>(payload),
+    };
+  }
+
+  LearnerEvent copyWith({
+    int? sequence,
+    String? eventId,
+    String? sessionId,
+    String? cardId,
+    int? atUtcUs,
+    String? payload,
+  }) => LearnerEvent(
+    sequence: sequence ?? this.sequence,
+    eventId: eventId ?? this.eventId,
+    sessionId: sessionId ?? this.sessionId,
+    cardId: cardId ?? this.cardId,
+    atUtcUs: atUtcUs ?? this.atUtcUs,
+    payload: payload ?? this.payload,
+  );
+  LearnerEvent copyWithCompanion(LearnerEventsCompanion data) {
+    return LearnerEvent(
+      sequence: data.sequence.present ? data.sequence.value : this.sequence,
+      eventId: data.eventId.present ? data.eventId.value : this.eventId,
+      sessionId: data.sessionId.present ? data.sessionId.value : this.sessionId,
+      cardId: data.cardId.present ? data.cardId.value : this.cardId,
+      atUtcUs: data.atUtcUs.present ? data.atUtcUs.value : this.atUtcUs,
+      payload: data.payload.present ? data.payload.value : this.payload,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('LearnerEvent(')
+          ..write('sequence: $sequence, ')
+          ..write('eventId: $eventId, ')
+          ..write('sessionId: $sessionId, ')
+          ..write('cardId: $cardId, ')
+          ..write('atUtcUs: $atUtcUs, ')
+          ..write('payload: $payload')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode =>
+      Object.hash(sequence, eventId, sessionId, cardId, atUtcUs, payload);
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is LearnerEvent &&
+          other.sequence == this.sequence &&
+          other.eventId == this.eventId &&
+          other.sessionId == this.sessionId &&
+          other.cardId == this.cardId &&
+          other.atUtcUs == this.atUtcUs &&
+          other.payload == this.payload);
+}
+
+class LearnerEventsCompanion extends UpdateCompanion<LearnerEvent> {
+  final Value<int> sequence;
+  final Value<String> eventId;
+  final Value<String> sessionId;
+  final Value<String> cardId;
+  final Value<int> atUtcUs;
+  final Value<String> payload;
+  const LearnerEventsCompanion({
+    this.sequence = const Value.absent(),
+    this.eventId = const Value.absent(),
+    this.sessionId = const Value.absent(),
+    this.cardId = const Value.absent(),
+    this.atUtcUs = const Value.absent(),
+    this.payload = const Value.absent(),
+  });
+  LearnerEventsCompanion.insert({
+    this.sequence = const Value.absent(),
+    required String eventId,
+    required String sessionId,
+    required String cardId,
+    required int atUtcUs,
+    required String payload,
+  }) : eventId = Value(eventId),
+       sessionId = Value(sessionId),
+       cardId = Value(cardId),
+       atUtcUs = Value(atUtcUs),
+       payload = Value(payload);
+  static Insertable<LearnerEvent> custom({
+    Expression<int>? sequence,
+    Expression<String>? eventId,
+    Expression<String>? sessionId,
+    Expression<String>? cardId,
+    Expression<int>? atUtcUs,
+    Expression<String>? payload,
+  }) {
+    return RawValuesInsertable({
+      if (sequence != null) 'sequence': sequence,
+      if (eventId != null) 'event_id': eventId,
+      if (sessionId != null) 'session_id': sessionId,
+      if (cardId != null) 'card_id': cardId,
+      if (atUtcUs != null) 'at_utc_us': atUtcUs,
+      if (payload != null) 'payload': payload,
+    });
+  }
+
+  LearnerEventsCompanion copyWith({
+    Value<int>? sequence,
+    Value<String>? eventId,
+    Value<String>? sessionId,
+    Value<String>? cardId,
+    Value<int>? atUtcUs,
+    Value<String>? payload,
+  }) {
+    return LearnerEventsCompanion(
+      sequence: sequence ?? this.sequence,
+      eventId: eventId ?? this.eventId,
+      sessionId: sessionId ?? this.sessionId,
+      cardId: cardId ?? this.cardId,
+      atUtcUs: atUtcUs ?? this.atUtcUs,
+      payload: payload ?? this.payload,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (sequence.present) {
+      map['sequence'] = Variable<int>(sequence.value);
+    }
+    if (eventId.present) {
+      map['event_id'] = Variable<String>(eventId.value);
+    }
+    if (sessionId.present) {
+      map['session_id'] = Variable<String>(sessionId.value);
+    }
+    if (cardId.present) {
+      map['card_id'] = Variable<String>(cardId.value);
+    }
+    if (atUtcUs.present) {
+      map['at_utc_us'] = Variable<int>(atUtcUs.value);
+    }
+    if (payload.present) {
+      map['payload'] = Variable<String>(payload.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('LearnerEventsCompanion(')
+          ..write('sequence: $sequence, ')
+          ..write('eventId: $eventId, ')
+          ..write('sessionId: $sessionId, ')
+          ..write('cardId: $cardId, ')
+          ..write('atUtcUs: $atUtcUs, ')
+          ..write('payload: $payload')
+          ..write(')'))
+        .toString();
+  }
+}
+
+class $LearnerSessionsTable extends LearnerSessions
+    with TableInfo<$LearnerSessionsTable, LearnerSession> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $LearnerSessionsTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _sessionIdMeta = const VerificationMeta(
+    'sessionId',
+  );
+  @override
+  late final GeneratedColumn<String> sessionId = GeneratedColumn<String>(
+    'session_id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _cursorMeta = const VerificationMeta('cursor');
+  @override
+  late final GeneratedColumn<int> cursor = GeneratedColumn<int>(
+    'cursor',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _updatedAtUtcUsMeta = const VerificationMeta(
+    'updatedAtUtcUs',
+  );
+  @override
+  late final GeneratedColumn<int> updatedAtUtcUs = GeneratedColumn<int>(
+    'updated_at_utc_us',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _lastEventIdMeta = const VerificationMeta(
+    'lastEventId',
+  );
+  @override
+  late final GeneratedColumn<String> lastEventId = GeneratedColumn<String>(
+    'last_event_id',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [
+    sessionId,
+    cursor,
+    updatedAtUtcUs,
+    lastEventId,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'learner_sessions';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<LearnerSession> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('session_id')) {
+      context.handle(
+        _sessionIdMeta,
+        sessionId.isAcceptableOrUnknown(data['session_id']!, _sessionIdMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_sessionIdMeta);
+    }
+    if (data.containsKey('cursor')) {
+      context.handle(
+        _cursorMeta,
+        cursor.isAcceptableOrUnknown(data['cursor']!, _cursorMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_cursorMeta);
+    }
+    if (data.containsKey('updated_at_utc_us')) {
+      context.handle(
+        _updatedAtUtcUsMeta,
+        updatedAtUtcUs.isAcceptableOrUnknown(
+          data['updated_at_utc_us']!,
+          _updatedAtUtcUsMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_updatedAtUtcUsMeta);
+    }
+    if (data.containsKey('last_event_id')) {
+      context.handle(
+        _lastEventIdMeta,
+        lastEventId.isAcceptableOrUnknown(
+          data['last_event_id']!,
+          _lastEventIdMeta,
+        ),
+      );
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {sessionId};
+  @override
+  LearnerSession map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return LearnerSession(
+      sessionId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}session_id'],
+      )!,
+      cursor: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}cursor'],
+      )!,
+      updatedAtUtcUs: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}updated_at_utc_us'],
+      )!,
+      lastEventId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}last_event_id'],
+      ),
+    );
+  }
+
+  @override
+  $LearnerSessionsTable createAlias(String alias) {
+    return $LearnerSessionsTable(attachedDatabase, alias);
+  }
+}
+
+class LearnerSession extends DataClass implements Insertable<LearnerSession> {
+  final String sessionId;
+  final int cursor;
+  final int updatedAtUtcUs;
+  final String? lastEventId;
+  const LearnerSession({
+    required this.sessionId,
+    required this.cursor,
+    required this.updatedAtUtcUs,
+    this.lastEventId,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['session_id'] = Variable<String>(sessionId);
+    map['cursor'] = Variable<int>(cursor);
+    map['updated_at_utc_us'] = Variable<int>(updatedAtUtcUs);
+    if (!nullToAbsent || lastEventId != null) {
+      map['last_event_id'] = Variable<String>(lastEventId);
+    }
+    return map;
+  }
+
+  LearnerSessionsCompanion toCompanion(bool nullToAbsent) {
+    return LearnerSessionsCompanion(
+      sessionId: Value(sessionId),
+      cursor: Value(cursor),
+      updatedAtUtcUs: Value(updatedAtUtcUs),
+      lastEventId: lastEventId == null && nullToAbsent
+          ? const Value.absent()
+          : Value(lastEventId),
+    );
+  }
+
+  factory LearnerSession.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return LearnerSession(
+      sessionId: serializer.fromJson<String>(json['sessionId']),
+      cursor: serializer.fromJson<int>(json['cursor']),
+      updatedAtUtcUs: serializer.fromJson<int>(json['updatedAtUtcUs']),
+      lastEventId: serializer.fromJson<String?>(json['lastEventId']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'sessionId': serializer.toJson<String>(sessionId),
+      'cursor': serializer.toJson<int>(cursor),
+      'updatedAtUtcUs': serializer.toJson<int>(updatedAtUtcUs),
+      'lastEventId': serializer.toJson<String?>(lastEventId),
+    };
+  }
+
+  LearnerSession copyWith({
+    String? sessionId,
+    int? cursor,
+    int? updatedAtUtcUs,
+    Value<String?> lastEventId = const Value.absent(),
+  }) => LearnerSession(
+    sessionId: sessionId ?? this.sessionId,
+    cursor: cursor ?? this.cursor,
+    updatedAtUtcUs: updatedAtUtcUs ?? this.updatedAtUtcUs,
+    lastEventId: lastEventId.present ? lastEventId.value : this.lastEventId,
+  );
+  LearnerSession copyWithCompanion(LearnerSessionsCompanion data) {
+    return LearnerSession(
+      sessionId: data.sessionId.present ? data.sessionId.value : this.sessionId,
+      cursor: data.cursor.present ? data.cursor.value : this.cursor,
+      updatedAtUtcUs: data.updatedAtUtcUs.present
+          ? data.updatedAtUtcUs.value
+          : this.updatedAtUtcUs,
+      lastEventId: data.lastEventId.present
+          ? data.lastEventId.value
+          : this.lastEventId,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('LearnerSession(')
+          ..write('sessionId: $sessionId, ')
+          ..write('cursor: $cursor, ')
+          ..write('updatedAtUtcUs: $updatedAtUtcUs, ')
+          ..write('lastEventId: $lastEventId')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode =>
+      Object.hash(sessionId, cursor, updatedAtUtcUs, lastEventId);
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is LearnerSession &&
+          other.sessionId == this.sessionId &&
+          other.cursor == this.cursor &&
+          other.updatedAtUtcUs == this.updatedAtUtcUs &&
+          other.lastEventId == this.lastEventId);
+}
+
+class LearnerSessionsCompanion extends UpdateCompanion<LearnerSession> {
+  final Value<String> sessionId;
+  final Value<int> cursor;
+  final Value<int> updatedAtUtcUs;
+  final Value<String?> lastEventId;
+  final Value<int> rowid;
+  const LearnerSessionsCompanion({
+    this.sessionId = const Value.absent(),
+    this.cursor = const Value.absent(),
+    this.updatedAtUtcUs = const Value.absent(),
+    this.lastEventId = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  LearnerSessionsCompanion.insert({
+    required String sessionId,
+    required int cursor,
+    required int updatedAtUtcUs,
+    this.lastEventId = const Value.absent(),
+    this.rowid = const Value.absent(),
+  }) : sessionId = Value(sessionId),
+       cursor = Value(cursor),
+       updatedAtUtcUs = Value(updatedAtUtcUs);
+  static Insertable<LearnerSession> custom({
+    Expression<String>? sessionId,
+    Expression<int>? cursor,
+    Expression<int>? updatedAtUtcUs,
+    Expression<String>? lastEventId,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (sessionId != null) 'session_id': sessionId,
+      if (cursor != null) 'cursor': cursor,
+      if (updatedAtUtcUs != null) 'updated_at_utc_us': updatedAtUtcUs,
+      if (lastEventId != null) 'last_event_id': lastEventId,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  LearnerSessionsCompanion copyWith({
+    Value<String>? sessionId,
+    Value<int>? cursor,
+    Value<int>? updatedAtUtcUs,
+    Value<String?>? lastEventId,
+    Value<int>? rowid,
+  }) {
+    return LearnerSessionsCompanion(
+      sessionId: sessionId ?? this.sessionId,
+      cursor: cursor ?? this.cursor,
+      updatedAtUtcUs: updatedAtUtcUs ?? this.updatedAtUtcUs,
+      lastEventId: lastEventId ?? this.lastEventId,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (sessionId.present) {
+      map['session_id'] = Variable<String>(sessionId.value);
+    }
+    if (cursor.present) {
+      map['cursor'] = Variable<int>(cursor.value);
+    }
+    if (updatedAtUtcUs.present) {
+      map['updated_at_utc_us'] = Variable<int>(updatedAtUtcUs.value);
+    }
+    if (lastEventId.present) {
+      map['last_event_id'] = Variable<String>(lastEventId.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('LearnerSessionsCompanion(')
+          ..write('sessionId: $sessionId, ')
+          ..write('cursor: $cursor, ')
+          ..write('updatedAtUtcUs: $updatedAtUtcUs, ')
+          ..write('lastEventId: $lastEventId, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
+abstract class _$LearnerDatabase extends GeneratedDatabase {
+  _$LearnerDatabase(QueryExecutor e) : super(e);
+  $LearnerDatabaseManager get managers => $LearnerDatabaseManager(this);
+  late final $LearnerCardsTable learnerCards = $LearnerCardsTable(this);
+  late final $LearnerEventsTable learnerEvents = $LearnerEventsTable(this);
+  late final $LearnerSessionsTable learnerSessions = $LearnerSessionsTable(
+    this,
+  );
+  @override
+  Iterable<TableInfo<Table, Object?>> get allTables =>
+      allSchemaEntities.whereType<TableInfo<Table, Object?>>();
+  @override
+  List<DatabaseSchemaEntity> get allSchemaEntities => [
+    learnerCards,
+    learnerEvents,
+    learnerSessions,
+  ];
+}
+
+typedef $$LearnerCardsTableCreateCompanionBuilder =
+    LearnerCardsCompanion Function({
+      required String cardId,
+      required String status,
+      Value<double?> stability,
+      Value<double?> difficulty,
+      Value<int?> step,
+      Value<int?> dueUtcUs,
+      Value<int?> lastReviewUtcUs,
+      required int reps,
+      required int lapses,
+      required String schedulerConfig,
+      Value<int> rowid,
+    });
+typedef $$LearnerCardsTableUpdateCompanionBuilder =
+    LearnerCardsCompanion Function({
+      Value<String> cardId,
+      Value<String> status,
+      Value<double?> stability,
+      Value<double?> difficulty,
+      Value<int?> step,
+      Value<int?> dueUtcUs,
+      Value<int?> lastReviewUtcUs,
+      Value<int> reps,
+      Value<int> lapses,
+      Value<String> schedulerConfig,
+      Value<int> rowid,
+    });
+
+class $$LearnerCardsTableFilterComposer
+    extends Composer<_$LearnerDatabase, $LearnerCardsTable> {
+  $$LearnerCardsTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<String> get cardId => $composableBuilder(
+    column: $table.cardId,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get status => $composableBuilder(
+    column: $table.status,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<double> get stability => $composableBuilder(
+    column: $table.stability,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<double> get difficulty => $composableBuilder(
+    column: $table.difficulty,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get step => $composableBuilder(
+    column: $table.step,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get dueUtcUs => $composableBuilder(
+    column: $table.dueUtcUs,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get lastReviewUtcUs => $composableBuilder(
+    column: $table.lastReviewUtcUs,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get reps => $composableBuilder(
+    column: $table.reps,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get lapses => $composableBuilder(
+    column: $table.lapses,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get schedulerConfig => $composableBuilder(
+    column: $table.schedulerConfig,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$LearnerCardsTableOrderingComposer
+    extends Composer<_$LearnerDatabase, $LearnerCardsTable> {
+  $$LearnerCardsTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<String> get cardId => $composableBuilder(
+    column: $table.cardId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get status => $composableBuilder(
+    column: $table.status,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<double> get stability => $composableBuilder(
+    column: $table.stability,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<double> get difficulty => $composableBuilder(
+    column: $table.difficulty,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get step => $composableBuilder(
+    column: $table.step,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get dueUtcUs => $composableBuilder(
+    column: $table.dueUtcUs,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get lastReviewUtcUs => $composableBuilder(
+    column: $table.lastReviewUtcUs,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get reps => $composableBuilder(
+    column: $table.reps,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get lapses => $composableBuilder(
+    column: $table.lapses,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get schedulerConfig => $composableBuilder(
+    column: $table.schedulerConfig,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$LearnerCardsTableAnnotationComposer
+    extends Composer<_$LearnerDatabase, $LearnerCardsTable> {
+  $$LearnerCardsTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<String> get cardId =>
+      $composableBuilder(column: $table.cardId, builder: (column) => column);
+
+  GeneratedColumn<String> get status =>
+      $composableBuilder(column: $table.status, builder: (column) => column);
+
+  GeneratedColumn<double> get stability =>
+      $composableBuilder(column: $table.stability, builder: (column) => column);
+
+  GeneratedColumn<double> get difficulty => $composableBuilder(
+    column: $table.difficulty,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<int> get step =>
+      $composableBuilder(column: $table.step, builder: (column) => column);
+
+  GeneratedColumn<int> get dueUtcUs =>
+      $composableBuilder(column: $table.dueUtcUs, builder: (column) => column);
+
+  GeneratedColumn<int> get lastReviewUtcUs => $composableBuilder(
+    column: $table.lastReviewUtcUs,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<int> get reps =>
+      $composableBuilder(column: $table.reps, builder: (column) => column);
+
+  GeneratedColumn<int> get lapses =>
+      $composableBuilder(column: $table.lapses, builder: (column) => column);
+
+  GeneratedColumn<String> get schedulerConfig => $composableBuilder(
+    column: $table.schedulerConfig,
+    builder: (column) => column,
+  );
+}
+
+class $$LearnerCardsTableTableManager
+    extends
+        RootTableManager<
+          _$LearnerDatabase,
+          $LearnerCardsTable,
+          LearnerCard,
+          $$LearnerCardsTableFilterComposer,
+          $$LearnerCardsTableOrderingComposer,
+          $$LearnerCardsTableAnnotationComposer,
+          $$LearnerCardsTableCreateCompanionBuilder,
+          $$LearnerCardsTableUpdateCompanionBuilder,
+          (
+            LearnerCard,
+            BaseReferences<_$LearnerDatabase, $LearnerCardsTable, LearnerCard>,
+          ),
+          LearnerCard,
+          PrefetchHooks Function()
+        > {
+  $$LearnerCardsTableTableManager(
+    _$LearnerDatabase db,
+    $LearnerCardsTable table,
+  ) : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$LearnerCardsTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () =>
+              $$LearnerCardsTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () =>
+              $$LearnerCardsTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<String> cardId = const Value.absent(),
+                Value<String> status = const Value.absent(),
+                Value<double?> stability = const Value.absent(),
+                Value<double?> difficulty = const Value.absent(),
+                Value<int?> step = const Value.absent(),
+                Value<int?> dueUtcUs = const Value.absent(),
+                Value<int?> lastReviewUtcUs = const Value.absent(),
+                Value<int> reps = const Value.absent(),
+                Value<int> lapses = const Value.absent(),
+                Value<String> schedulerConfig = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => LearnerCardsCompanion(
+                cardId: cardId,
+                status: status,
+                stability: stability,
+                difficulty: difficulty,
+                step: step,
+                dueUtcUs: dueUtcUs,
+                lastReviewUtcUs: lastReviewUtcUs,
+                reps: reps,
+                lapses: lapses,
+                schedulerConfig: schedulerConfig,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                required String cardId,
+                required String status,
+                Value<double?> stability = const Value.absent(),
+                Value<double?> difficulty = const Value.absent(),
+                Value<int?> step = const Value.absent(),
+                Value<int?> dueUtcUs = const Value.absent(),
+                Value<int?> lastReviewUtcUs = const Value.absent(),
+                required int reps,
+                required int lapses,
+                required String schedulerConfig,
+                Value<int> rowid = const Value.absent(),
+              }) => LearnerCardsCompanion.insert(
+                cardId: cardId,
+                status: status,
+                stability: stability,
+                difficulty: difficulty,
+                step: step,
+                dueUtcUs: dueUtcUs,
+                lastReviewUtcUs: lastReviewUtcUs,
+                reps: reps,
+                lapses: lapses,
+                schedulerConfig: schedulerConfig,
+                rowid: rowid,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$LearnerCardsTable, LearnerCard>(table),
+                  BaseReferences<
+                    _$LearnerDatabase,
+                    $LearnerCardsTable,
+                    LearnerCard
+                  >(db, table, e),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$LearnerCardsTableProcessedTableManager =
+    ProcessedTableManager<
+      _$LearnerDatabase,
+      $LearnerCardsTable,
+      LearnerCard,
+      $$LearnerCardsTableFilterComposer,
+      $$LearnerCardsTableOrderingComposer,
+      $$LearnerCardsTableAnnotationComposer,
+      $$LearnerCardsTableCreateCompanionBuilder,
+      $$LearnerCardsTableUpdateCompanionBuilder,
+      (
+        LearnerCard,
+        BaseReferences<_$LearnerDatabase, $LearnerCardsTable, LearnerCard>,
+      ),
+      LearnerCard,
+      PrefetchHooks Function()
+    >;
+typedef $$LearnerEventsTableCreateCompanionBuilder =
+    LearnerEventsCompanion Function({
+      Value<int> sequence,
+      required String eventId,
+      required String sessionId,
+      required String cardId,
+      required int atUtcUs,
+      required String payload,
+    });
+typedef $$LearnerEventsTableUpdateCompanionBuilder =
+    LearnerEventsCompanion Function({
+      Value<int> sequence,
+      Value<String> eventId,
+      Value<String> sessionId,
+      Value<String> cardId,
+      Value<int> atUtcUs,
+      Value<String> payload,
+    });
+
+class $$LearnerEventsTableFilterComposer
+    extends Composer<_$LearnerDatabase, $LearnerEventsTable> {
+  $$LearnerEventsTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<int> get sequence => $composableBuilder(
+    column: $table.sequence,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get eventId => $composableBuilder(
+    column: $table.eventId,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get sessionId => $composableBuilder(
+    column: $table.sessionId,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get cardId => $composableBuilder(
+    column: $table.cardId,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get atUtcUs => $composableBuilder(
+    column: $table.atUtcUs,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get payload => $composableBuilder(
+    column: $table.payload,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$LearnerEventsTableOrderingComposer
+    extends Composer<_$LearnerDatabase, $LearnerEventsTable> {
+  $$LearnerEventsTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<int> get sequence => $composableBuilder(
+    column: $table.sequence,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get eventId => $composableBuilder(
+    column: $table.eventId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get sessionId => $composableBuilder(
+    column: $table.sessionId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get cardId => $composableBuilder(
+    column: $table.cardId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get atUtcUs => $composableBuilder(
+    column: $table.atUtcUs,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get payload => $composableBuilder(
+    column: $table.payload,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$LearnerEventsTableAnnotationComposer
+    extends Composer<_$LearnerDatabase, $LearnerEventsTable> {
+  $$LearnerEventsTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<int> get sequence =>
+      $composableBuilder(column: $table.sequence, builder: (column) => column);
+
+  GeneratedColumn<String> get eventId =>
+      $composableBuilder(column: $table.eventId, builder: (column) => column);
+
+  GeneratedColumn<String> get sessionId =>
+      $composableBuilder(column: $table.sessionId, builder: (column) => column);
+
+  GeneratedColumn<String> get cardId =>
+      $composableBuilder(column: $table.cardId, builder: (column) => column);
+
+  GeneratedColumn<int> get atUtcUs =>
+      $composableBuilder(column: $table.atUtcUs, builder: (column) => column);
+
+  GeneratedColumn<String> get payload =>
+      $composableBuilder(column: $table.payload, builder: (column) => column);
+}
+
+class $$LearnerEventsTableTableManager
+    extends
+        RootTableManager<
+          _$LearnerDatabase,
+          $LearnerEventsTable,
+          LearnerEvent,
+          $$LearnerEventsTableFilterComposer,
+          $$LearnerEventsTableOrderingComposer,
+          $$LearnerEventsTableAnnotationComposer,
+          $$LearnerEventsTableCreateCompanionBuilder,
+          $$LearnerEventsTableUpdateCompanionBuilder,
+          (
+            LearnerEvent,
+            BaseReferences<
+              _$LearnerDatabase,
+              $LearnerEventsTable,
+              LearnerEvent
+            >,
+          ),
+          LearnerEvent,
+          PrefetchHooks Function()
+        > {
+  $$LearnerEventsTableTableManager(
+    _$LearnerDatabase db,
+    $LearnerEventsTable table,
+  ) : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$LearnerEventsTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () =>
+              $$LearnerEventsTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () =>
+              $$LearnerEventsTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<int> sequence = const Value.absent(),
+                Value<String> eventId = const Value.absent(),
+                Value<String> sessionId = const Value.absent(),
+                Value<String> cardId = const Value.absent(),
+                Value<int> atUtcUs = const Value.absent(),
+                Value<String> payload = const Value.absent(),
+              }) => LearnerEventsCompanion(
+                sequence: sequence,
+                eventId: eventId,
+                sessionId: sessionId,
+                cardId: cardId,
+                atUtcUs: atUtcUs,
+                payload: payload,
+              ),
+          createCompanionCallback:
+              ({
+                Value<int> sequence = const Value.absent(),
+                required String eventId,
+                required String sessionId,
+                required String cardId,
+                required int atUtcUs,
+                required String payload,
+              }) => LearnerEventsCompanion.insert(
+                sequence: sequence,
+                eventId: eventId,
+                sessionId: sessionId,
+                cardId: cardId,
+                atUtcUs: atUtcUs,
+                payload: payload,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$LearnerEventsTable, LearnerEvent>(table),
+                  BaseReferences<
+                    _$LearnerDatabase,
+                    $LearnerEventsTable,
+                    LearnerEvent
+                  >(db, table, e),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$LearnerEventsTableProcessedTableManager =
+    ProcessedTableManager<
+      _$LearnerDatabase,
+      $LearnerEventsTable,
+      LearnerEvent,
+      $$LearnerEventsTableFilterComposer,
+      $$LearnerEventsTableOrderingComposer,
+      $$LearnerEventsTableAnnotationComposer,
+      $$LearnerEventsTableCreateCompanionBuilder,
+      $$LearnerEventsTableUpdateCompanionBuilder,
+      (
+        LearnerEvent,
+        BaseReferences<_$LearnerDatabase, $LearnerEventsTable, LearnerEvent>,
+      ),
+      LearnerEvent,
+      PrefetchHooks Function()
+    >;
+typedef $$LearnerSessionsTableCreateCompanionBuilder =
+    LearnerSessionsCompanion Function({
+      required String sessionId,
+      required int cursor,
+      required int updatedAtUtcUs,
+      Value<String?> lastEventId,
+      Value<int> rowid,
+    });
+typedef $$LearnerSessionsTableUpdateCompanionBuilder =
+    LearnerSessionsCompanion Function({
+      Value<String> sessionId,
+      Value<int> cursor,
+      Value<int> updatedAtUtcUs,
+      Value<String?> lastEventId,
+      Value<int> rowid,
+    });
+
+class $$LearnerSessionsTableFilterComposer
+    extends Composer<_$LearnerDatabase, $LearnerSessionsTable> {
+  $$LearnerSessionsTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<String> get sessionId => $composableBuilder(
+    column: $table.sessionId,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get cursor => $composableBuilder(
+    column: $table.cursor,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get updatedAtUtcUs => $composableBuilder(
+    column: $table.updatedAtUtcUs,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get lastEventId => $composableBuilder(
+    column: $table.lastEventId,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$LearnerSessionsTableOrderingComposer
+    extends Composer<_$LearnerDatabase, $LearnerSessionsTable> {
+  $$LearnerSessionsTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<String> get sessionId => $composableBuilder(
+    column: $table.sessionId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get cursor => $composableBuilder(
+    column: $table.cursor,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get updatedAtUtcUs => $composableBuilder(
+    column: $table.updatedAtUtcUs,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get lastEventId => $composableBuilder(
+    column: $table.lastEventId,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$LearnerSessionsTableAnnotationComposer
+    extends Composer<_$LearnerDatabase, $LearnerSessionsTable> {
+  $$LearnerSessionsTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<String> get sessionId =>
+      $composableBuilder(column: $table.sessionId, builder: (column) => column);
+
+  GeneratedColumn<int> get cursor =>
+      $composableBuilder(column: $table.cursor, builder: (column) => column);
+
+  GeneratedColumn<int> get updatedAtUtcUs => $composableBuilder(
+    column: $table.updatedAtUtcUs,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get lastEventId => $composableBuilder(
+    column: $table.lastEventId,
+    builder: (column) => column,
+  );
+}
+
+class $$LearnerSessionsTableTableManager
+    extends
+        RootTableManager<
+          _$LearnerDatabase,
+          $LearnerSessionsTable,
+          LearnerSession,
+          $$LearnerSessionsTableFilterComposer,
+          $$LearnerSessionsTableOrderingComposer,
+          $$LearnerSessionsTableAnnotationComposer,
+          $$LearnerSessionsTableCreateCompanionBuilder,
+          $$LearnerSessionsTableUpdateCompanionBuilder,
+          (
+            LearnerSession,
+            BaseReferences<
+              _$LearnerDatabase,
+              $LearnerSessionsTable,
+              LearnerSession
+            >,
+          ),
+          LearnerSession,
+          PrefetchHooks Function()
+        > {
+  $$LearnerSessionsTableTableManager(
+    _$LearnerDatabase db,
+    $LearnerSessionsTable table,
+  ) : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$LearnerSessionsTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () =>
+              $$LearnerSessionsTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () =>
+              $$LearnerSessionsTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<String> sessionId = const Value.absent(),
+                Value<int> cursor = const Value.absent(),
+                Value<int> updatedAtUtcUs = const Value.absent(),
+                Value<String?> lastEventId = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => LearnerSessionsCompanion(
+                sessionId: sessionId,
+                cursor: cursor,
+                updatedAtUtcUs: updatedAtUtcUs,
+                lastEventId: lastEventId,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                required String sessionId,
+                required int cursor,
+                required int updatedAtUtcUs,
+                Value<String?> lastEventId = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => LearnerSessionsCompanion.insert(
+                sessionId: sessionId,
+                cursor: cursor,
+                updatedAtUtcUs: updatedAtUtcUs,
+                lastEventId: lastEventId,
+                rowid: rowid,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$LearnerSessionsTable, LearnerSession>(table),
+                  BaseReferences<
+                    _$LearnerDatabase,
+                    $LearnerSessionsTable,
+                    LearnerSession
+                  >(db, table, e),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$LearnerSessionsTableProcessedTableManager =
+    ProcessedTableManager<
+      _$LearnerDatabase,
+      $LearnerSessionsTable,
+      LearnerSession,
+      $$LearnerSessionsTableFilterComposer,
+      $$LearnerSessionsTableOrderingComposer,
+      $$LearnerSessionsTableAnnotationComposer,
+      $$LearnerSessionsTableCreateCompanionBuilder,
+      $$LearnerSessionsTableUpdateCompanionBuilder,
+      (
+        LearnerSession,
+        BaseReferences<
+          _$LearnerDatabase,
+          $LearnerSessionsTable,
+          LearnerSession
+        >,
+      ),
+      LearnerSession,
+      PrefetchHooks Function()
+    >;
+
+class $LearnerDatabaseManager {
+  final _$LearnerDatabase _db;
+  $LearnerDatabaseManager(this._db);
+  $$LearnerCardsTableTableManager get learnerCards =>
+      $$LearnerCardsTableTableManager(_db, _db.learnerCards);
+  $$LearnerEventsTableTableManager get learnerEvents =>
+      $$LearnerEventsTableTableManager(_db, _db.learnerEvents);
+  $$LearnerSessionsTableTableManager get learnerSessions =>
+      $$LearnerSessionsTableTableManager(_db, _db.learnerSessions);
+}
