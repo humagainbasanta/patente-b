@@ -1,0 +1,70 @@
+{
+  "@@locale": "en",
+  "appTitle": "Patente Italiano",
+  "@appTitle": {
+    "description": "Application display name"
+  },
+  "navLearn": "Learn",
+  "navReview": "Review",
+  "navDictionary": "Dictionary",
+  "navExam": "Exam",
+  "navProgress": "Progress",
+  "navSettingsTooltip": "Settings",
+  "navDueBadgeSemantics": "{count} cards due for review",
+  "@navDueBadgeSemantics": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "draftBadgeLabel": "Draft – not reviewed",
+  "draftDialogTitle": "Draft study content",
+  "draftDialogBody": "This content is a study draft and has not yet been verified by a human language and driving-theory reviewer. Always verify road rules against official sources.",
+  "draftDialogClose": "Close",
+  "fallbackEnglishChip": "English (Nepali pending)",
+  "fallbackEnglishSemantics": "Shown in English because the Nepali translation is pending",
+  "audioListenLabel": "Listen",
+  "audioSlowLabel": "Slow 0.75×",
+  "audioStopLabel": "Stop",
+  "audioListenSemantics": "Play Italian pronunciation at normal speed",
+  "audioSlowSemantics": "Play Italian pronunciation at 0.75× slow speed",
+  "audioStopSemantics": "Stop audio playback",
+  "audioSpeakingAnnouncement": "Playing Italian pronunciation",
+  "audioUnavailableTitle": "Offline Italian voice unavailable",
+  "audioUnavailableSubtitle": "You can keep studying with text, or install an offline Italian voice in Android Settings.",
+  "audioInstallGuideButton": "How to install",
+  "audioInstallGuideTitle": "Install an offline Italian voice",
+  "audioInstallGuideSteps": "1. Open Android Settings.\n2. Go to System → Languages → Text-to-speech output.\n3. Tap the settings icon next to Speech Recognition & Synthesis.\n4. Choose Install voice data → Italian (Italy) and download an offline voice.\n5. Return to Patente Italiano and tap Re-check.",
+  "audioRecheckButton": "Re-check voice",
+  "mediaPendingLabel": "Visual diagram pending",
+  "mediaErrorLabel": "Image unavailable",
+  "masteryNew": "New",
+  "masteryLearning": "Learning",
+  "masteryPractising": "Practising",
+  "masteryStrong": "Strong",
+  "masteryNeedsReview": "Needs review",
+  "masterySemantics": "Mastery level: {label}",
+  "@masterySemantics": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackCorrect": "Correct",
+  "feedbackCorrectWithWarning": "Correct — check details",
+  "feedbackIncorrect": "Not quite",
+  "feedbackSkipped": "Answer revealed",
+  "confidencePrompt": "How well do you know this?",
+  "confidenceNeedToLearn": "Need to learn well",
+  "confidenceUnderstand": "I understand this",
+  "confidenceKnowWell": "I know this well",
+  "confidenceOverrideNotice": "Scheduled for review again so you can practise it independently.",
+  "actionContinue": "Continue",
+  "actionUndo": "Undo",
+  "examTrueLabel": "Vero",
+  "examFalseLabel": "Falso",
+  "offlineIndicatorLabel": "Offline ready",
+  "placeholderTabComingSoon": "This section will be connected in the next milestone."
+}
