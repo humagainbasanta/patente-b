@@ -425,4 +425,122 @@ class AppLocalizationsEn extends AppLocalizations {
   String reviewBookmarkedTitle(int count) {
     return 'Saved words ($count)';
   }
+
+  @override
+  String get dictSearchHint => 'Search Italian, English, or Nepali...';
+
+  @override
+  String get dictFilterAll => 'All';
+
+  @override
+  String get dictFilterNeedsReview => 'Needs review';
+
+  @override
+  String get dictFilterSaved => 'Saved';
+
+  @override
+  String get dictEmptyResult => 'No matching words found.';
+
+  @override
+  String get dictClearFilters => 'Clear filters';
+
+  @override
+  String get dictBookmarkSemantics => 'Save word';
+
+  @override
+  String get dictUnbookmarkSemantics => 'Remove saved word';
+
+  @override
+  String dictPluralLabel(String plural) {
+    return 'Plural: $plural';
+  }
+
+  @override
+  String get dictRelatedHeading => 'Related & easily confused terms';
+
+  @override
+  String get dictPractiseWord => 'Practise this word';
+
+  @override
+  String get progressDueNow => 'Due now';
+
+  @override
+  String get progressActiveWeek => 'Active this week';
+
+  @override
+  String get progressDelayedRecall => 'Delayed recall (≥24h)';
+
+  @override
+  String get progressNotEnoughData =>
+      'Review on another day to see delayed recall';
+
+  @override
+  String get progressMasteryHeading => 'Word mastery breakdown';
+
+  @override
+  String get progressErrorsHeading => 'Recurring errors';
+
+  @override
+  String get progressNoErrorsYet => 'No recurring errors recorded yet.';
+
+  @override
+  String get progressReadinessHeading => 'Exam readiness estimate';
+
+  @override
+  String get progressReadinessDisclaimer =>
+      'Heuristic estimate based on recent timed mocks (≤3 errors), not a guarantee of passing the official exam.';
+
+  @override
+  String get examDraftPracticeBanner =>
+      'Draft practice preview — the core pack does not yet include the 30-question official Patente B exam bank.';
+
+  @override
+  String get examRulesSummary =>
+      'Official Patente B rules: 30 Vero/Falso questions · 20 minutes (no pause) · pass with ≤3 errors · Italian only during the test.';
+
+  @override
+  String get examStartPreview => 'Start draft practice preview';
+
+  @override
+  String examQuestionOf(int current, int total) {
+    return 'Question $current of $total';
+  }
+
+  @override
+  String get examOverviewButton => 'Overview';
+
+  @override
+  String get examFlagQuestion => 'Flag';
+
+  @override
+  String get examPrevious => 'Previous';
+
+  @override
+  String get examNext => 'Next';
+
+  @override
+  String get examFinish => 'Finish';
+
+  @override
+  String get examFinishDialogTitle => 'Submit practice exam?';
+
+  @override
+  String examFinishDialogBody(int answered, int total, int unanswered) {
+    return 'Answered: $answered of $total · Unanswered: $unanswered (counted as errors).';
+  }
+
+  @override
+  String get examSubmitConfirm => 'Submit exam';
+
+  @override
+  String get examPassed => 'Passed';
+
+  @override
+  String get examNotPassed => 'Not passed';
+
+  @override
+  String get examReviewHeading => 'Post-submit review';
+
+  @override
+  String get examShowStudyExplanation => 'Unofficial study note';
 }

@@ -424,4 +424,122 @@ class AppLocalizationsIt extends AppLocalizations {
   String reviewBookmarkedTitle(int count) {
     return 'Parole salvate ($count)';
   }
+
+  @override
+  String get dictSearchHint => 'Cerca in italiano, inglese o nepalese...';
+
+  @override
+  String get dictFilterAll => 'Tutti';
+
+  @override
+  String get dictFilterNeedsReview => 'Da ripassare';
+
+  @override
+  String get dictFilterSaved => 'Salvati';
+
+  @override
+  String get dictEmptyResult => 'Nessuna parola trovata.';
+
+  @override
+  String get dictClearFilters => 'Azzera filtri';
+
+  @override
+  String get dictBookmarkSemantics => 'Salva parola';
+
+  @override
+  String get dictUnbookmarkSemantics => 'Rimuovi parola salvata';
+
+  @override
+  String dictPluralLabel(String plural) {
+    return 'Plurale: $plural';
+  }
+
+  @override
+  String get dictRelatedHeading => 'Termini correlati o confondibili';
+
+  @override
+  String get dictPractiseWord => 'Esercita questa parola';
+
+  @override
+  String get progressDueNow => 'Da ripassare ora';
+
+  @override
+  String get progressActiveWeek => 'Attivo questa settimana';
+
+  @override
+  String get progressDelayedRecall => 'Richiamo differito (≥24h)';
+
+  @override
+  String get progressNotEnoughData =>
+      'Ripassa in un altro giorno per vedere il richiamo differito';
+
+  @override
+  String get progressMasteryHeading => 'Padronanza delle parole';
+
+  @override
+  String get progressErrorsHeading => 'Errori ricorrenti';
+
+  @override
+  String get progressNoErrorsYet => 'Nessun errore ricorrente registrato.';
+
+  @override
+  String get progressReadinessHeading => 'Stima di preparazione all\'esame';
+
+  @override
+  String get progressReadinessDisclaimer =>
+      'Stima euristica basata sulle simulazioni a tempo recenti (≤3 errori), non una garanzia di superamento dell\'esame ufficiale.';
+
+  @override
+  String get examDraftPracticeBanner =>
+      'Anteprima pratica in bozza — il pacchetto base non include ancora il listato ufficiale da 30 domande Patente B.';
+
+  @override
+  String get examRulesSummary =>
+      'Regole ufficiali Patente B: 30 domande Vero/Falso · 20 minuti (senza pausa) · idoneo con ≤3 errori · solo italiano durante la prova.';
+
+  @override
+  String get examStartPreview => 'Avvia anteprima pratica';
+
+  @override
+  String examQuestionOf(int current, int total) {
+    return 'Domanda $current di $total';
+  }
+
+  @override
+  String get examOverviewButton => 'Elenco';
+
+  @override
+  String get examFlagQuestion => 'Segna';
+
+  @override
+  String get examPrevious => 'Precedente';
+
+  @override
+  String get examNext => 'Successiva';
+
+  @override
+  String get examFinish => 'Consegna';
+
+  @override
+  String get examFinishDialogTitle => 'Consegnare la prova pratica?';
+
+  @override
+  String examFinishDialogBody(int answered, int total, int unanswered) {
+    return 'Risposte: $answered di $total · Senza risposta: $unanswered (contano come errori).';
+  }
+
+  @override
+  String get examSubmitConfirm => 'Consegna prova';
+
+  @override
+  String get examPassed => 'Idoneo';
+
+  @override
+  String get examNotPassed => 'Non idoneo';
+
+  @override
+  String get examReviewHeading => 'Revisione dopo la consegna';
+
+  @override
+  String get examShowStudyExplanation => 'Nota di studio non ufficiale';
 }

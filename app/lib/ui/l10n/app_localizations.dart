@@ -846,6 +846,222 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Saved words ({count})'**
   String reviewBookmarkedTitle(int count);
+
+  /// No description provided for @dictSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search Italian, English, or Nepali...'**
+  String get dictSearchHint;
+
+  /// No description provided for @dictFilterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get dictFilterAll;
+
+  /// No description provided for @dictFilterNeedsReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs review'**
+  String get dictFilterNeedsReview;
+
+  /// No description provided for @dictFilterSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get dictFilterSaved;
+
+  /// No description provided for @dictEmptyResult.
+  ///
+  /// In en, this message translates to:
+  /// **'No matching words found.'**
+  String get dictEmptyResult;
+
+  /// No description provided for @dictClearFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear filters'**
+  String get dictClearFilters;
+
+  /// No description provided for @dictBookmarkSemantics.
+  ///
+  /// In en, this message translates to:
+  /// **'Save word'**
+  String get dictBookmarkSemantics;
+
+  /// No description provided for @dictUnbookmarkSemantics.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove saved word'**
+  String get dictUnbookmarkSemantics;
+
+  /// No description provided for @dictPluralLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Plural: {plural}'**
+  String dictPluralLabel(String plural);
+
+  /// No description provided for @dictRelatedHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Related & easily confused terms'**
+  String get dictRelatedHeading;
+
+  /// No description provided for @dictPractiseWord.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise this word'**
+  String get dictPractiseWord;
+
+  /// No description provided for @progressDueNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Due now'**
+  String get progressDueNow;
+
+  /// No description provided for @progressActiveWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Active this week'**
+  String get progressActiveWeek;
+
+  /// No description provided for @progressDelayedRecall.
+  ///
+  /// In en, this message translates to:
+  /// **'Delayed recall (≥24h)'**
+  String get progressDelayedRecall;
+
+  /// No description provided for @progressNotEnoughData.
+  ///
+  /// In en, this message translates to:
+  /// **'Review on another day to see delayed recall'**
+  String get progressNotEnoughData;
+
+  /// No description provided for @progressMasteryHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Word mastery breakdown'**
+  String get progressMasteryHeading;
+
+  /// No description provided for @progressErrorsHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Recurring errors'**
+  String get progressErrorsHeading;
+
+  /// No description provided for @progressNoErrorsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No recurring errors recorded yet.'**
+  String get progressNoErrorsYet;
+
+  /// No description provided for @progressReadinessHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Exam readiness estimate'**
+  String get progressReadinessHeading;
+
+  /// No description provided for @progressReadinessDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Heuristic estimate based on recent timed mocks (≤3 errors), not a guarantee of passing the official exam.'**
+  String get progressReadinessDisclaimer;
+
+  /// No description provided for @examDraftPracticeBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft practice preview — the core pack does not yet include the 30-question official Patente B exam bank.'**
+  String get examDraftPracticeBanner;
+
+  /// No description provided for @examRulesSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Official Patente B rules: 30 Vero/Falso questions · 20 minutes (no pause) · pass with ≤3 errors · Italian only during the test.'**
+  String get examRulesSummary;
+
+  /// No description provided for @examStartPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Start draft practice preview'**
+  String get examStartPreview;
+
+  /// No description provided for @examQuestionOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Question {current} of {total}'**
+  String examQuestionOf(int current, int total);
+
+  /// No description provided for @examOverviewButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Overview'**
+  String get examOverviewButton;
+
+  /// No description provided for @examFlagQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Flag'**
+  String get examFlagQuestion;
+
+  /// No description provided for @examPrevious.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous'**
+  String get examPrevious;
+
+  /// No description provided for @examNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get examNext;
+
+  /// No description provided for @examFinish.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish'**
+  String get examFinish;
+
+  /// No description provided for @examFinishDialogTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit practice exam?'**
+  String get examFinishDialogTitle;
+
+  /// No description provided for @examFinishDialogBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Answered: {answered} of {total} · Unanswered: {unanswered} (counted as errors).'**
+  String examFinishDialogBody(int answered, int total, int unanswered);
+
+  /// No description provided for @examSubmitConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit exam'**
+  String get examSubmitConfirm;
+
+  /// No description provided for @examPassed.
+  ///
+  /// In en, this message translates to:
+  /// **'Passed'**
+  String get examPassed;
+
+  /// No description provided for @examNotPassed.
+  ///
+  /// In en, this message translates to:
+  /// **'Not passed'**
+  String get examNotPassed;
+
+  /// No description provided for @examReviewHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Post-submit review'**
+  String get examReviewHeading;
+
+  /// No description provided for @examShowStudyExplanation.
+  ///
+  /// In en, this message translates to:
+  /// **'Unofficial study note'**
+  String get examShowStudyExplanation;
 }
 
 class _AppLocalizationsDelegate

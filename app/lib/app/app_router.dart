@@ -2,9 +2,13 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../features/dictionary/dictionary_detail_screen.dart';
+import '../features/dictionary/dictionary_screen.dart';
+import '../features/exam/exam_screen.dart';
 import '../features/home/home_screen.dart';
 import '../features/lesson/lesson_player_screen.dart';
 import '../features/onboarding/onboarding_screen.dart';
+import '../features/progress/progress_screen.dart';
 import '../features/review/review_screen.dart';
 import '../features/settings/settings_screen.dart';
 import '../ui/ui.dart';
@@ -91,16 +95,12 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.dictionary,
-                builder: (context, state) => const _BootstrapPlaceholderScreen(
-                  destination: AppDestination.dictionary,
-                ),
+                builder: (context, state) => const DictionaryScreen(),
                 routes: [
                   GoRoute(
                     path: ':conceptId',
-                    builder: (context, state) => _BootstrapPlaceholderScreen(
-                      destination: AppDestination.dictionary,
-                      customTitle:
-                          state.pathParameters['conceptId'] ?? 'Dictionary',
+                    builder: (context, state) => DictionaryDetailScreen(
+                      conceptId: state.pathParameters['conceptId'] ?? '',
                     ),
                   ),
                 ],
@@ -111,9 +111,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.exam,
-                builder: (context, state) => const _BootstrapPlaceholderScreen(
-                  destination: AppDestination.exam,
-                ),
+                builder: (context, state) => const ExamScreen(),
               ),
             ],
           ),
@@ -121,9 +119,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.progress,
-                builder: (context, state) => const _BootstrapPlaceholderScreen(
-                  destination: AppDestination.progress,
-                ),
+                builder: (context, state) => const ProgressScreen(),
               ),
             ],
           ),
@@ -157,58 +153,6 @@ class _AppShellScaffold extends ConsumerWidget {
       dueCount: dueCount,
       showDraftBadge: isDraft,
       body: navigationShell,
-    );
-  }
-}
-
-class _BootstrapPlaceholderScreen extends ConsumerWidget {
-  const _BootstrapPlaceholderScreen({
-    required this.destination,
-    this.customTitle,
-  });
-
-  final AppDestination? destination;
-  final String? customTitle;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final l10n = AppLocalizations.of(context);
-    final contentAsync = ref.watch(contentRepositoryProvider);
-    final body = contentAsync.when(
-      loading: () => Center(
-        child: Text(l10n.appTitle, style: context.appTypography.title),
-      ),
-      error: (err, _) => Center(
-        child: Padding(
-          padding: const EdgeInsets.all(AppSpacing.space4),
-          child: Text('$err'),
-        ),
-      ),
-      data: (content) => ListView(
-        padding: const EdgeInsets.all(AppSpacing.space4),
-        children: [
-          Text(
-            customTitle ?? destination?.label(l10n) ?? l10n.appTitle,
-            style: context.appTypography.headline,
-          ),
-          const SizedBox(height: AppSpacing.space2),
-          Text(
-            '${content.packId} · ${content.version} (${content.concepts.length} concepts, ${content.lessons.length} lesson)',
-            style: context.appTypography.bodyMedium,
-          ),
-          const SizedBox(height: AppSpacing.space3),
-          Text(
-            l10n.placeholderTabComingSoon,
-            style: context.appTypography.bodyLarge,
-          ),
-        ],
-      ),
-    );
-
-    if (destination != null) return body;
-    return Scaffold(
-      appBar: AppBar(title: Text(customTitle ?? l10n.appTitle)),
-      body: SafeArea(child: body),
     );
   }
 }

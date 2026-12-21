@@ -219,5 +219,71 @@
         "type": "int"
       }
     }
-  }
+  },
+  "dictSearchHint": "Search Italian, English, or Nepali...",
+  "dictFilterAll": "All",
+  "dictFilterNeedsReview": "Needs review",
+  "dictFilterSaved": "Saved",
+  "dictEmptyResult": "No matching words found.",
+  "dictClearFilters": "Clear filters",
+  "dictBookmarkSemantics": "Save word",
+  "dictUnbookmarkSemantics": "Remove saved word",
+  "dictPluralLabel": "Plural: {plural}",
+  "@dictPluralLabel": {
+    "placeholders": {
+      "plural": {
+        "type": "String"
+      }
+    }
+  },
+  "dictRelatedHeading": "Related & easily confused terms",
+  "dictPractiseWord": "Practise this word",
+  "progressDueNow": "Due now",
+  "progressActiveWeek": "Active this week",
+  "progressDelayedRecall": "Delayed recall (≥24h)",
+  "progressNotEnoughData": "Review on another day to see delayed recall",
+  "progressMasteryHeading": "Word mastery breakdown",
+  "progressErrorsHeading": "Recurring errors",
+  "progressNoErrorsYet": "No recurring errors recorded yet.",
+  "progressReadinessHeading": "Exam readiness estimate",
+  "progressReadinessDisclaimer": "Heuristic estimate based on recent timed mocks (≤3 errors), not a guarantee of passing the official exam.",
+  "examDraftPracticeBanner": "Draft practice preview — the core pack does not yet include the 30-question official Patente B exam bank.",
+  "examRulesSummary": "Official Patente B rules: 30 Vero/Falso questions · 20 minutes (no pause) · pass with ≤3 errors · Italian only during the test.",
+  "examStartPreview": "Start draft practice preview",
+  "examQuestionOf": "Question {current} of {total}",
+  "@examQuestionOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examOverviewButton": "Overview",
+  "examFlagQuestion": "Flag",
+  "examPrevious": "Previous",
+  "examNext": "Next",
+  "examFinish": "Finish",
+  "examFinishDialogTitle": "Submit practice exam?",
+  "examFinishDialogBody": "Answered: {answered} of {total} · Unanswered: {unanswered} (counted as errors).",
+  "@examFinishDialogBody": {
+    "placeholders": {
+      "answered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "unanswered": {
+        "type": "int"
+      }
+    }
+  },
+  "examSubmitConfirm": "Submit exam",
+  "examPassed": "Passed",
+  "examNotPassed": "Not passed",
+  "examReviewHeading": "Post-submit review",
+  "examShowStudyExplanation": "Unofficial study note"
 }
