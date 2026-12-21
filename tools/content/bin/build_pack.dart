@@ -1,0 +1,31 @@
+// Usage: dart run bin/build_pack.dart [--check] [--out <file>]
+// Run from tools/content. --check validates only (CI).
+import 'dart:io';
+
+import 'package:content_tools/pack_builder.dart';
+
+void main(List<String> args) {
+  final repo = Directory.current.parent.parent.path;
+  final check = args.contains('--check');
+  final outIdx = args.indexOf('--out');
+  final out =
+      outIdx >= 0 ? args[outIdx + 1] : '$repo/app/assets/content/pack.json';
+
+  final pack = buildPack(repo, version: '1.0.0-draft');
+  final report = validatePack(pack);
+  for (final w in report.warnings) {
+    stdout.writeln('warning: $w');
+  }
+  for (final e in report.errors) {
+    stderr.writeln('error: $e');
+  }
+  stdout.writeln('${(pack['concepts'] as List).length} concepts, '
+      '${(pack['lessons'] as List).length} lessons, '
+      '${report.errors.length} errors, ${report.warnings.length} warnings');
+  if (!report.ok) exit(1);
+  if (check) return;
+  File(out)
+    ..createSync(recursive: true)
+    ..writeAsStringSync(encodePack(pack));
+  stdout.writeln('wrote $out');
+}
