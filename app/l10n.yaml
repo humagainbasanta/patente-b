@@ -5,4 +5,3 @@ output-class: AppLocalizations
 output-dir: lib/ui/l10n
 nullable-getter: false
 format: true
-header: "// ignore_for_file: deprecated_member_use"

@@ -1,5 +1,4 @@
-// ignore: deprecated_member_use
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Typography scale with Devanagari (`ne`) line-height headroom and 200% text
 /// scaling support (`docs/ui/DESIGN.md` §2.2).

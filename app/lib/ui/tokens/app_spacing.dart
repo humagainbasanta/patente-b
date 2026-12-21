@@ -1,5 +1,4 @@
-// ignore: deprecated_member_use
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 8dp spacing rhythm specified in `docs/ui/DESIGN.md` §2.3.
 abstract final class AppSpacing {

@@ -1,5 +1,4 @@
-// ignore: deprecated_member_use
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Calm motion tokens that honour both system `disableAnimations` and an
 /// in-app "Reduce motion" override (`docs/ui/DESIGN.md` §2.3).

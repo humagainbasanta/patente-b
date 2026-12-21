@@ -1,6 +1,5 @@
-// ignore: deprecated_member_use
-import 'package:flutter/material.dart';
 import 'package:learning/learning.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Immutable fill/ink/border triplet for semantic states.
 ///

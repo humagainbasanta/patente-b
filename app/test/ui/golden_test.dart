@@ -1,8 +1,10 @@
+@Tags(['golden'])
+library;
+
 import 'dart:typed_data';
 
-// ignore: deprecated_member_use
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:patente_italiano/ui/ui.dart';
 
 /// Golden comparator with a small pixel-diff tolerance (2%) so goldens verify
