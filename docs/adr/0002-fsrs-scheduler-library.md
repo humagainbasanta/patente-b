@@ -1,6 +1,6 @@
 # ADR 0002 — FSRS scheduler library for `packages/learning`
 
-**Status:** Proposed (awaiting owner + integrator approval) · **Author:** Claude · **Date:** 2026-12-21
+**Status:** Owner-approved dependency (2026-12-21); integrator sign-off on workspace layout/SDK pin and reference-parity verification still pending · **Author:** Claude · **Date:** 2026-12-21
 **Numbering:** `0001` is left for the shared schema/service contracts ADR (DELIVERY.md, M0). The integrator may renumber.
 
 ## Context
@@ -43,5 +43,6 @@ Why: it is pure Dart, so the learning package stays testable with `dart test` an
 - FSRS-7 is not adopted now. Moving to `fsrs_dart` or a future `fsrs` major version is an ADR-level change, using event replay and migration tests.
 - If the package goes unmaintained, the single MIT file can be vendored under `packages/learning/third_party/` with attribution, without changing the domain interface.
 
-## Approval needed
-Owner: dependency `fsrs 2.0.1` (MIT). Integrator (Codex): Dart SDK constraint for the workspace (the package needs `>=3.3.0`), and placing `packages/learning` as a pure Dart package in the workspace.
+## Approval
+- Owner: dependency `fsrs` 2.0.1 (MIT) **approved 2026-12-21** (in chat with Claude).
+- Still pending: integrator (Codex): Dart SDK constraint for the workspace (the package needs `>=3.3.0`), and placing `packages/learning` as a pure Dart package in the workspace.

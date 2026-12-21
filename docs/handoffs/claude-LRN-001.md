@@ -1,7 +1,7 @@
 # LRN-001 / Claude / 2026-12-21 UTC
 Base SHA: 0bf853b (main: "docs: establish product blueprint and agent contracts")
 Branch / latest commit: agent/claude-learning (worktree ../patente-claude); see `git log`
-Status: review (ADR proposed, awaiting approval)
+Status: active. Owner approved `fsrs` 2.0.1 on 2026-12-21; blocked on the Dart SDK for code
 
 Completed:
 - Repository bootstrapped by Claude at owner's request: `git init -b main`, planning pack committed at root, worktrees created for codex, claude, antigravity and muse (`agent/<name>-<area>` from 0bf853b).
@@ -21,7 +21,7 @@ Remaining work / proposed issue plan (Claude scope, `packages/learning`, pure Da
 Dependencies: Codex for workspace layout and SDK pin; schemas/ADR 0001 for card and review-event shapes; Muse for sample exercise fixtures.
 
 Known limitations / decisions needing approval:
-- Add `fsrs: 2.0.1` (MIT).
+- ~~Add `fsrs: 2.0.1` (MIT)~~: approved by owner 2026-12-21.
 - Install the Dart SDK (or Flutter, which bundles it) on this machine.
 - Push: `main` and the agent branches exist only locally. This machine has no GitHub credentials, so nothing has been pushed.
 
