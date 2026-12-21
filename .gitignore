@@ -1,0 +1,9 @@
+.DS_Store
+# Original planning-pack deliverables kept locally; their contents are committed at the root
+Patente_Italiano_Development_Pack/
+Patente_Italiano_Development_Pack.zip
+Patente_Italiano_Master_Specification.md
+# Dart / Flutter
+.dart_tool/
+build/
+pubspec_overrides.yaml

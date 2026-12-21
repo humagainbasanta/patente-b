@@ -1,0 +1,138 @@
+[
+  {
+    "id": "voc_strada",
+    "lemma_it": "strada",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le strade",
+    "meaning_en": "road",
+    "meaning_ne": "सडक",
+    "definition_it": "Via destinata alla circolazione.",
+    "example_it": "La strada è lunga.",
+    "example_en": "The road is long.",
+    "image_brief": "Entire road including adjacent pavement",
+    "source_ids": [
+      "R24"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_carreggiata",
+    "lemma_it": "carreggiata",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le carreggiate",
+    "meaning_en": "carriageway",
+    "meaning_ne": "सवारी चल्ने सडकको भाग",
+    "definition_it": "Parte della strada destinata allo scorrimento dei veicoli.",
+    "example_it": "La carreggiata è bagnata.",
+    "example_en": "The carriageway is wet.",
+    "image_brief": "Highlight carriageway only",
+    "source_ids": [
+      "R24"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_corsia",
+    "lemma_it": "corsia",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le corsie",
+    "meaning_en": "traffic lane",
+    "meaning_ne": "सवारी लेन",
+    "definition_it": "Parte longitudinale della strada per una fila di veicoli.",
+    "example_it": "La corsia è stretta.",
+    "example_en": "The lane is narrow.",
+    "image_brief": "Highlight one lane only",
+    "source_ids": [
+      "R24"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_marciapiede",
+    "lemma_it": "marciapiede",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i marciapiedi",
+    "meaning_en": "pavement",
+    "meaning_ne": "फुटपाथ",
+    "definition_it": "Parte della strada destinata ai pedoni.",
+    "example_it": "Il marciapiede è largo.",
+    "example_en": "The pavement is wide.",
+    "image_brief": "Raised pedestrian pavement",
+    "source_ids": [
+      "R24"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_pedone",
+    "lemma_it": "pedone",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i pedoni",
+    "meaning_en": "pedestrian",
+    "meaning_ne": "पैदल यात्री",
+    "definition_it": "Persona che si sposta a piedi.",
+    "example_it": "Il pedone cammina.",
+    "example_en": "The pedestrian walks.",
+    "image_brief": "Person walking on sidewalk",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_incrocio",
+    "lemma_it": "incrocio",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "gli incroci",
+    "meaning_en": "intersection",
+    "meaning_ne": "चोक",
+    "definition_it": "Punto in cui si incontrano più strade.",
+    "example_it": "Vedo un incrocio.",
+    "example_en": "I see an intersection.",
+    "image_brief": "Four-way intersection",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_rotatoria",
+    "lemma_it": "rotatoria",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le rotatorie",
+    "meaning_en": "roundabout",
+    "meaning_ne": "गोल चोक",
+    "definition_it": "Intersezione con circolazione intorno a un’isola centrale.",
+    "example_it": "Vedo una rotatoria.",
+    "example_en": "I see a roundabout.",
+    "image_brief": "Roundabout with central island",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_semaforo",
+    "lemma_it": "semaforo",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i semafori",
+    "meaning_en": "traffic light",
+    "meaning_ne": "ट्राफिक बत्ती",
+    "definition_it": "Dispositivo luminoso che regola il traffico.",
+    "example_it": "Il semaforo è rosso.",
+    "example_en": "The traffic light is red.",
+    "image_brief": "Italian traffic signal with red light",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Draft vocabulary seed v0.1",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "lemma_it",
+      "pos",
+      "article_it",
+      "plural_it",
+      "meaning_en",
+      "meaning_ne",
+      "definition_it",
+      "example_it",
+      "example_en",
+      "image_brief",
+      "source_ids",
+      "status"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^voc_[a-z0-9_]+$"
+      },
+      "lemma_it": {
+        "type": "string",
+        "minLength": 1
+      },
+      "pos": {
+        "enum": [
+          "noun",
+          "verb",
+          "adjective",
+          "adverb",
+          "phrase"
+        ]
+      },
+      "article_it": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "plural_it": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "meaning_en": {
+        "type": "string",
+        "minLength": 1
+      },
+      "meaning_ne": {
+        "type": "string",
+        "minLength": 1
+      },
+      "definition_it": {
+        "type": "string",
+        "minLength": 1
+      },
+      "example_it": {
+        "type": "string",
+        "minLength": 1
+      },
+      "example_en": {
+        "type": "string",
+        "minLength": 1
+      },
+      "image_brief": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+      "status": {
+        "enum": [
+          "draft",
+          "schema_validated",
+          "language_reviewed",
+          "rule_reviewed",
+          "approved",
+          "published",
+          "rejected"
+        ]
+      }
+    }
+  }
+}
