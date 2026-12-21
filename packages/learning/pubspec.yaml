@@ -4,7 +4,9 @@ version: 0.0.1
 publish_to: none
 
 environment:
-  sdk: ^3.3.0
+  sdk: '>=3.5.0 <4.0.0'
+
+resolution: workspace
 
 dependencies:
   # Pinned exactly per docs/adr/0002-fsrs-scheduler-library.md (owner-approved 2026-12-21).
