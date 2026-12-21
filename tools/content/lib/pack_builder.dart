@@ -8,6 +8,8 @@ import 'dart:io';
 
 import 'package:learning/learning.dart';
 
+import 'sha256.dart';
+
 const packFormat = 1;
 const exerciseTypes = {
   'discover',
@@ -43,6 +45,21 @@ ValidationReport validatePack(Map<String, Object?> pack) {
     for (final i in (pack['images'] as List?) ?? const [])
       (i as Map)['id'] as String: i
   };
+  for (final i in images.values) {
+    final m = i.cast<String, Object?>();
+    final at = 'image ${m['id']}';
+    final alt = (m['alt_text'] as Map?) ?? const {};
+    if (alt['it'] == null || alt['en'] == null) {
+      r.errors.add('$at: needs Italian and English alt text');
+    }
+    if (alt['ne'] == null) r.warnings.add('$at: alt text missing ne');
+    for (final f in ['file', 'sha256', 'license', 'origin']) {
+      if (m[f] == null) r.errors.add('$at: missing $f');
+    }
+    if (m['review_status'] != 'approved') {
+      r.warnings.add('$at: review_status ${m['review_status']}');
+    }
+  }
   if (concepts.isEmpty) r.errors.add('pack: no concepts');
   if (lessons.isEmpty) r.errors.add('pack: no lessons');
 
@@ -131,11 +148,15 @@ void _validateExercise(
   if (type != 'discover' && prompt['ne'] == null) {
     r.warnings.add('$at: prompt missing ne');
   }
-  if (type == 'image_choice' || prompt['image'] != null) {
-    final img = prompt['image'] ??
-        ((e['options'] as List?)?.map((o) => (o as Map)['image']).firstOrNull);
-    if (img == null || !images.containsKey(img)) {
-      r.errors.add('$at: visual exercise without an approved image asset');
+  if (prompt['image'] != null && !images.containsKey(prompt['image'])) {
+    r.errors.add('$at: visual exercise without an approved image asset');
+  }
+  if (type == 'image_choice') {
+    final opts = (e['options'] as List?) ?? const [];
+    if (opts.isEmpty ||
+        opts.any((o) => !images.containsKey((o as Map)['image']))) {
+      r.errors.add('$at: visual exercise without an approved image asset '
+          '(every option needs one)');
     }
   }
   if (type != 'discover') {
@@ -212,6 +233,16 @@ Map<String, Object?> buildPack(String repoRoot, {required String version}) {
       .where((i) =>
           i['review_status'] == 'approved' || i['review_status'] == 'draft')
       .toList();
+  for (final i in images) {
+    final f = File('$repoRoot/content/${i['file']}');
+    if (!f.existsSync()) {
+      throw StateError('image ${i['id']}: file ${i['file']} not found');
+    }
+    final digest = sha256Hex(f.readAsBytesSync());
+    if (digest != i['sha256']) {
+      throw StateError('image ${i['id']}: sha256 mismatch for ${i['file']}');
+    }
+  }
   final imageByConcept = {for (final i in images) i['concept_id']: i};
   final lessonFiles = Directory('$repoRoot/content/lessons')
       .listSync()
