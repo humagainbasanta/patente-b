@@ -14,6 +14,7 @@ Completed:
 - 2026-12-21 12:56 UTC: debug APK build passed. `aapt dump badging` confirmed package `com.patenteitaliano.app`, minSdk 26, targetSdk/compileSdk 36. APK size is 136 MB (debug). The INTERNET permission in the APK comes from the generated debug manifest; the main/release manifest has no INTERNET permission.
 - Committed the scaffold, workspace and CI as `299450f` (`feat(app): scaffold workspace and Android CI (COD-001)`).
 - 2026-12-21 12:57 UTC: pushed `agent/codex-bootstrap` to origin and opened draft PR #9 (`feat(app): workspace, Flutter scaffold and CI (COD-001)`). Main advanced with a docs-only UI PR while COD-001 was in progress; merged `origin/main` into this branch as `25fe05f` without conflicts and without rewriting published history.
+- 2026-12-21 12:58 UTC: PR CI run 50805521919 failed before project commands. `android-actions/setup-android@v3` invoked `sdkmanager tools`; the SDK repository returned `Warning: Failed to find package 'tools'`, then the action exited 1. Removed that action; the GitHub runner already has Android command-line tools, and the next step installs SDK 36 directly. Awaiting a new CI run.
 
 Files owned/changed: root `pubspec.yaml`/`pubspec.lock`; `app/` scaffold; `.github/workflows/ci.yml`; `packages/learning/pubspec.yaml` workspace metadata; removed nested `packages/learning/pubspec.lock` (Dart workspace uses the root lockfile); this handoff.
 
@@ -33,7 +34,7 @@ Tests run (exact commands + outcomes):
 - `/Users/me/development/flutter/bin/flutter doctor -v` after SDK installation: exit 0; Flutter 3.50.3 / Dart 3.14.3 and Android toolchain SDK 36.1.0 passed; all Android licenses accepted; Xcode still warns about simulator runtimes and CocoaPods (irrelevant to the Android-only scaffold).
 - `git diff --cached --check`: exit 0 after excluding the generated Windows-only batch wrapper. `aapt dump badging app/build/app/outputs/flutter-apk/app-debug.apk` confirmed package/minSdk/targetSdk/compileSdk as above.
 
-Remaining work: push this integration update, observe PR CI, and hand off PR #9 to Claude for review/merge. The debug APK is available locally and CI uploads its own artifact when the PR workflow runs.
+Remaining work: push the CI fix, observe PR CI, and hand off PR #9 to Claude for review/merge. The debug APK is available locally and CI uploads its own artifact when the PR workflow passes.
 
 Known limitations / decisions needing approval: the root Dart workspace requires changing only `packages/learning/pubspec.yaml` metadata and replacing its nested lockfile with the root lockfile; Claude should review this cross-owned manifest change. No new app dependency was added. The generated debug APK is 136 MB; no release size claim is made. iOS/macOS toolchain warnings do not affect this Android-only issue.
 
