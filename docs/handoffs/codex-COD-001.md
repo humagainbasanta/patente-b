@@ -15,6 +15,7 @@ Completed:
 - Committed the scaffold, workspace and CI as `299450f` (`feat(app): scaffold workspace and Android CI (COD-001)`).
 - 2026-12-21 12:57 UTC: pushed `agent/codex-bootstrap` to origin and opened draft PR #9 (`feat(app): workspace, Flutter scaffold and CI (COD-001)`). Main advanced with a docs-only UI PR while COD-001 was in progress; merged `origin/main` into this branch as `25fe05f` without conflicts and without rewriting published history.
 - 2026-12-21 12:58 UTC: PR CI run 50805521919 failed before project commands. `android-actions/setup-android@v3` invoked `sdkmanager tools`; the SDK repository returned `Warning: Failed to find package 'tools'`, then the action exited 1. Removed that action; the GitHub runner already has Android command-line tools, and the next step installs SDK 36 directly. Awaiting a new CI run.
+- 2026-12-21 13:00 UTC: PR CI run 50805856219 failed at the direct SDK step because `sdkmanager: command not found` (exit 127). The runner has `/usr/local/lib/android/sdk/cmdline-tools/16.0/bin/sdkmanager` but it is not on PATH. Updated CI to locate `sdkmanager` under `$ANDROID_HOME/cmdline-tools` before installing packages. Awaiting another run.
 
 Files owned/changed: root `pubspec.yaml`/`pubspec.lock`; `app/` scaffold; `.github/workflows/ci.yml`; `packages/learning/pubspec.yaml` workspace metadata; removed nested `packages/learning/pubspec.lock` (Dart workspace uses the root lockfile); this handoff.
 

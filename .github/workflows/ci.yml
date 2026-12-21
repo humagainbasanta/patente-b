@@ -18,7 +18,10 @@ jobs:
           flutter-version: '3.50.3'
           channel: stable
       - name: Install Android SDK 36
-        run: sdkmanager 'platforms;android-36' 'build-tools;36.1.0' 'platform-tools'
+        run: |
+          sdkmanager_path=$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager -print -quit)
+          test -n "$sdkmanager_path"
+          "$sdkmanager_path" 'platforms;android-36' 'build-tools;36.1.0' 'platform-tools'
       - name: Resolve workspace
         run: flutter pub get
       - name: Resolve content tools
