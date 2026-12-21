@@ -1,0 +1,1324 @@
+{
+  "pack_id": "core",
+  "format": 1,
+  "version": "1.0.0-draft",
+  "content_status": "draft",
+  "locales": [
+    "it",
+    "en",
+    "ne"
+  ],
+  "images": [
+    {
+      "id": "img_voc_strada",
+      "concept_id": "voc_strada",
+      "kind": "illustration",
+      "file": "media/lesson1/strada.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "73b51fad97996b128006a9d4e45a00be8d5b42fd67775c958704862fb26fd8b4",
+      "alt_text": {
+        "it": "Una strada urbana: carreggiata al centro e marciapiedi ai lati, tutta evidenziata.",
+        "en": "An urban street with the carriageway and both pavements highlighted.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_carreggiata",
+      "concept_id": "voc_carreggiata",
+      "kind": "illustration",
+      "file": "media/lesson1/carreggiata.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "1d30773d108bf0a2ca1f75718e5674a1520c139aebced7fd6c5084169a857c84",
+      "alt_text": {
+        "it": "La stessa strada con evidenziata solo la carreggiata, dove passano i veicoli.",
+        "en": "The same street with only the carriageway, where vehicles drive, highlighted.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_corsia",
+      "concept_id": "voc_corsia",
+      "kind": "illustration",
+      "file": "media/lesson1/corsia.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "4b5b0e0e2bcc2dacd98ff3d65c9bdee5ee593315ebf00a8d7f5ae23446cb3dbc",
+      "alt_text": {
+        "it": "Due corsie nello stesso senso, separate da una linea tratteggiata; una corsia è evidenziata.",
+        "en": "Two lanes in the same direction, separated by a dashed line; one lane is highlighted.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_marciapiede",
+      "concept_id": "voc_marciapiede",
+      "kind": "illustration",
+      "file": "media/lesson1/marciapiede.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "f4695cd64f3a5ec6b12fc8e25822bf81aab57fb3fa2559f5f1938f0703e483d2",
+      "alt_text": {
+        "it": "La stessa strada con evidenziato un solo marciapiede rialzato.",
+        "en": "The same street with one raised pavement highlighted.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_pedone",
+      "concept_id": "voc_pedone",
+      "kind": "illustration",
+      "file": "media/lesson1/pedone.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "cf8d3a3ef819fc43c4fe21c78c909d0c0c962d1fef63d8ccca6c83bc4ee74ba0",
+      "alt_text": {
+        "it": "Un pedone visto da dietro che cammina sul marciapiede.",
+        "en": "A pedestrian seen from behind, walking on the pavement.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_incrocio",
+      "concept_id": "voc_incrocio",
+      "kind": "illustration",
+      "file": "media/lesson1/incrocio.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "2a0af5a37dba4467d16c4797ade90698f1523b20faea701831cbba841a93cb83",
+      "alt_text": {
+        "it": "Un incrocio a quattro vie visto dall'alto.",
+        "en": "A four-way crossroads seen from above.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_rotatoria",
+      "concept_id": "voc_rotatoria",
+      "kind": "illustration",
+      "file": "media/lesson1/rotatoria.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "c122cf435606b4b7373b58d7e46a76e3897bdc8bdca05d43ab2422ac403ee838",
+      "alt_text": {
+        "it": "Una rotatoria vista dall'alto con isola centrale verde e quattro ingressi.",
+        "en": "A roundabout seen from above with a green central island and four entries.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_semaforo",
+      "concept_id": "voc_semaforo",
+      "kind": "illustration",
+      "file": "media/lesson1/semaforo.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "d8c193f18ee1fa2b43f7130a84b4bdc853a407c76680a5527c92f326864deb2d",
+      "alt_text": {
+        "it": "Un semaforo veicolare a tre luci con il rosso acceso.",
+        "en": "A three-light vehicle traffic light with the red light on.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    }
+  ],
+  "concepts": [
+    {
+      "id": "voc_strada",
+      "lemma_it": "strada",
+      "pos": "noun",
+      "article_it": "la",
+      "plural_it": "le strade",
+      "meaning_en": "road",
+      "meaning_ne": "सडक",
+      "definition_it": "Via destinata alla circolazione.",
+      "example_it": "La strada è lunga.",
+      "example_en": "The road is long.",
+      "image_brief": "Entire road including adjacent pavement",
+      "source_ids": [
+        "R24"
+      ],
+      "status": "draft",
+      "image": "img_voc_strada"
+    },
+    {
+      "id": "voc_carreggiata",
+      "lemma_it": "carreggiata",
+      "pos": "noun",
+      "article_it": "la",
+      "plural_it": "le carreggiate",
+      "meaning_en": "carriageway",
+      "meaning_ne": "सवारी चल्ने सडकको भाग",
+      "definition_it": "Parte della strada destinata allo scorrimento dei veicoli.",
+      "example_it": "La carreggiata è bagnata.",
+      "example_en": "The carriageway is wet.",
+      "image_brief": "Highlight carriageway only",
+      "source_ids": [
+        "R24"
+      ],
+      "status": "draft",
+      "image": "img_voc_carreggiata"
+    },
+    {
+      "id": "voc_corsia",
+      "lemma_it": "corsia",
+      "pos": "noun",
+      "article_it": "la",
+      "plural_it": "le corsie",
+      "meaning_en": "traffic lane",
+      "meaning_ne": "सवारी लेन",
+      "definition_it": "Parte longitudinale della strada per una fila di veicoli.",
+      "example_it": "La corsia è stretta.",
+      "example_en": "The lane is narrow.",
+      "image_brief": "Highlight one lane only",
+      "source_ids": [
+        "R24"
+      ],
+      "status": "draft",
+      "image": "img_voc_corsia"
+    },
+    {
+      "id": "voc_marciapiede",
+      "lemma_it": "marciapiede",
+      "pos": "noun",
+      "article_it": "il",
+      "plural_it": "i marciapiedi",
+      "meaning_en": "pavement",
+      "meaning_ne": "फुटपाथ",
+      "definition_it": "Parte della strada destinata ai pedoni.",
+      "example_it": "Il marciapiede è largo.",
+      "example_en": "The pavement is wide.",
+      "image_brief": "Raised pedestrian pavement",
+      "source_ids": [
+        "R24"
+      ],
+      "status": "draft",
+      "image": "img_voc_marciapiede"
+    },
+    {
+      "id": "voc_pedone",
+      "lemma_it": "pedone",
+      "pos": "noun",
+      "article_it": "il",
+      "plural_it": "i pedoni",
+      "meaning_en": "pedestrian",
+      "meaning_ne": "पैदल यात्री",
+      "definition_it": "Persona che si sposta a piedi.",
+      "example_it": "Il pedone cammina.",
+      "example_en": "The pedestrian walks.",
+      "image_brief": "Person walking on sidewalk",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": "img_voc_pedone"
+    },
+    {
+      "id": "voc_incrocio",
+      "lemma_it": "incrocio",
+      "pos": "noun",
+      "article_it": "l'",
+      "plural_it": "gli incroci",
+      "meaning_en": "intersection",
+      "meaning_ne": "चोक",
+      "definition_it": "Punto in cui si incontrano più strade.",
+      "example_it": "Vedo un incrocio.",
+      "example_en": "I see an intersection.",
+      "image_brief": "Four-way intersection",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": "img_voc_incrocio"
+    },
+    {
+      "id": "voc_rotatoria",
+      "lemma_it": "rotatoria",
+      "pos": "noun",
+      "article_it": "la",
+      "plural_it": "le rotatorie",
+      "meaning_en": "roundabout",
+      "meaning_ne": "गोल चोक",
+      "definition_it": "Intersezione con circolazione intorno a un’isola centrale.",
+      "example_it": "Vedo una rotatoria.",
+      "example_en": "I see a roundabout.",
+      "image_brief": "Roundabout with central island",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": "img_voc_rotatoria"
+    },
+    {
+      "id": "voc_semaforo",
+      "lemma_it": "semaforo",
+      "pos": "noun",
+      "article_it": "il",
+      "plural_it": "i semafori",
+      "meaning_en": "traffic light",
+      "meaning_ne": "ट्राफिक बत्ती",
+      "definition_it": "Dispositivo luminoso che regola il traffico.",
+      "example_it": "Il semaforo è rosso.",
+      "example_en": "The traffic light is red.",
+      "image_brief": "Italian traffic signal with red light",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": "img_voc_semaforo"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "les_road_01",
+      "order": 1,
+      "topic_id": "top_road_parts",
+      "title": {
+        "it": "La strada e le sue parti",
+        "en": "The road and its parts",
+        "ne": "सडक र यसका भागहरू"
+      },
+      "concept_ids": [
+        "voc_strada",
+        "voc_carreggiata",
+        "voc_corsia",
+        "voc_marciapiede",
+        "voc_pedone",
+        "voc_incrocio",
+        "voc_rotatoria",
+        "voc_semaforo"
+      ],
+      "status": "draft",
+      "steps": [
+        {
+          "id": "ex_voc_strada_discover",
+          "type": "discover",
+          "concept_id": "voc_strada",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "la strada"
+          }
+        },
+        {
+          "id": "ex_voc_carreggiata_discover",
+          "type": "discover",
+          "concept_id": "voc_carreggiata",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "la carreggiata"
+          }
+        },
+        {
+          "id": "ex_voc_corsia_discover",
+          "type": "discover",
+          "concept_id": "voc_corsia",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "la corsia"
+          }
+        },
+        {
+          "id": "ex_voc_marciapiede_discover",
+          "type": "discover",
+          "concept_id": "voc_marciapiede",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "il marciapiede"
+          }
+        },
+        {
+          "id": "ex_voc_pedone_discover",
+          "type": "discover",
+          "concept_id": "voc_pedone",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "il pedone"
+          }
+        },
+        {
+          "id": "ex_voc_incrocio_discover",
+          "type": "discover",
+          "concept_id": "voc_incrocio",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "l'incrocio"
+          }
+        },
+        {
+          "id": "ex_voc_rotatoria_discover",
+          "type": "discover",
+          "concept_id": "voc_rotatoria",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "la rotatoria"
+          }
+        },
+        {
+          "id": "ex_voc_semaforo_discover",
+          "type": "discover",
+          "concept_id": "voc_semaforo",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "il semaforo"
+          }
+        },
+        {
+          "id": "ex_voc_strada_meaning",
+          "type": "choice",
+          "concept_id": "voc_strada",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la strada",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_strada",
+              "text": {
+                "en": "road",
+                "ne": "सडक"
+              }
+            },
+            {
+              "id": "voc_carreggiata",
+              "text": {
+                "en": "carriageway",
+                "ne": "सवारी चल्ने सडकको भाग"
+              }
+            },
+            {
+              "id": "voc_corsia",
+              "text": {
+                "en": "traffic lane",
+                "ne": "सवारी लेन"
+              }
+            },
+            {
+              "id": "voc_marciapiede",
+              "text": {
+                "en": "pavement",
+                "ne": "फुटपाथ"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_strada"
+          },
+          "feedback": {
+            "en": "‘La strada’ is the whole road, including the pavement — not just where cars drive."
+          }
+        },
+        {
+          "id": "ex_voc_carreggiata_meaning",
+          "type": "choice",
+          "concept_id": "voc_carreggiata",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la carreggiata",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_strada",
+              "text": {
+                "en": "road",
+                "ne": "सडक"
+              }
+            },
+            {
+              "id": "voc_corsia",
+              "text": {
+                "en": "traffic lane",
+                "ne": "सवारी लेन"
+              }
+            },
+            {
+              "id": "voc_marciapiede",
+              "text": {
+                "en": "pavement",
+                "ne": "फुटपाथ"
+              }
+            },
+            {
+              "id": "voc_carreggiata",
+              "text": {
+                "en": "carriageway",
+                "ne": "सवारी चल्ने सडकको भाग"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_carreggiata"
+          },
+          "feedback": {
+            "en": "‘La carreggiata’ is only the part where vehicles drive. ‘La strada’ is the whole road."
+          }
+        },
+        {
+          "id": "ex_voc_corsia_meaning",
+          "type": "choice",
+          "concept_id": "voc_corsia",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la corsia",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_strada",
+              "text": {
+                "en": "road",
+                "ne": "सडक"
+              }
+            },
+            {
+              "id": "voc_marciapiede",
+              "text": {
+                "en": "pavement",
+                "ne": "फुटपाथ"
+              }
+            },
+            {
+              "id": "voc_corsia",
+              "text": {
+                "en": "traffic lane",
+                "ne": "सवारी लेन"
+              }
+            },
+            {
+              "id": "voc_carreggiata",
+              "text": {
+                "en": "carriageway",
+                "ne": "सवारी चल्ने सडकको भाग"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_corsia"
+          },
+          "feedback": {
+            "en": "‘La corsia’ is one lane for a single line of vehicles. The carriageway can have several lanes."
+          }
+        },
+        {
+          "id": "ex_voc_marciapiede_meaning",
+          "type": "choice",
+          "concept_id": "voc_marciapiede",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "il marciapiede",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_strada",
+              "text": {
+                "en": "road",
+                "ne": "सडक"
+              }
+            },
+            {
+              "id": "voc_marciapiede",
+              "text": {
+                "en": "pavement",
+                "ne": "फुटपाथ"
+              }
+            },
+            {
+              "id": "voc_carreggiata",
+              "text": {
+                "en": "carriageway",
+                "ne": "सवारी चल्ने सडकको भाग"
+              }
+            },
+            {
+              "id": "voc_pedone",
+              "text": {
+                "en": "pedestrian",
+                "ne": "पैदल यात्री"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_marciapiede"
+          },
+          "feedback": {
+            "en": "‘Il marciapiede’ is the raised part for pedestrians, outside the carriageway."
+          }
+        },
+        {
+          "id": "ex_voc_pedone_meaning",
+          "type": "choice",
+          "concept_id": "voc_pedone",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "il pedone",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_pedone",
+              "text": {
+                "en": "pedestrian",
+                "ne": "पैदल यात्री"
+              }
+            },
+            {
+              "id": "voc_marciapiede",
+              "text": {
+                "en": "pavement",
+                "ne": "फुटपाथ"
+              }
+            },
+            {
+              "id": "voc_semaforo",
+              "text": {
+                "en": "traffic light",
+                "ne": "ट्राफिक बत्ती"
+              }
+            },
+            {
+              "id": "voc_incrocio",
+              "text": {
+                "en": "intersection",
+                "ne": "चोक"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_pedone"
+          },
+          "feedback": {
+            "en": "‘Il pedone’ is a person on foot. They use ‘il marciapiede’."
+          }
+        },
+        {
+          "id": "ex_voc_incrocio_meaning",
+          "type": "choice",
+          "concept_id": "voc_incrocio",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "l'incrocio",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_rotatoria",
+              "text": {
+                "en": "roundabout",
+                "ne": "गोल चोक"
+              }
+            },
+            {
+              "id": "voc_semaforo",
+              "text": {
+                "en": "traffic light",
+                "ne": "ट्राफिक बत्ती"
+              }
+            },
+            {
+              "id": "voc_strada",
+              "text": {
+                "en": "road",
+                "ne": "सडक"
+              }
+            },
+            {
+              "id": "voc_incrocio",
+              "text": {
+                "en": "intersection",
+                "ne": "चोक"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_incrocio"
+          },
+          "feedback": {
+            "en": "‘L’incrocio’ is where roads meet. A roundabout is a special kind: ‘la rotatoria’."
+          }
+        },
+        {
+          "id": "ex_voc_rotatoria_meaning",
+          "type": "choice",
+          "concept_id": "voc_rotatoria",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la rotatoria",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_semaforo",
+              "text": {
+                "en": "traffic light",
+                "ne": "ट्राफिक बत्ती"
+              }
+            },
+            {
+              "id": "voc_corsia",
+              "text": {
+                "en": "traffic lane",
+                "ne": "सवारी लेन"
+              }
+            },
+            {
+              "id": "voc_rotatoria",
+              "text": {
+                "en": "roundabout",
+                "ne": "गोल चोक"
+              }
+            },
+            {
+              "id": "voc_incrocio",
+              "text": {
+                "en": "intersection",
+                "ne": "चोक"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_rotatoria"
+          },
+          "feedback": {
+            "en": "‘La rotatoria’ has traffic moving around a central island."
+          }
+        },
+        {
+          "id": "ex_voc_semaforo_meaning",
+          "type": "choice",
+          "concept_id": "voc_semaforo",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "il semaforo",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_pedone",
+              "text": {
+                "en": "pedestrian",
+                "ne": "पैदल यात्री"
+              }
+            },
+            {
+              "id": "voc_semaforo",
+              "text": {
+                "en": "traffic light",
+                "ne": "ट्राफिक बत्ती"
+              }
+            },
+            {
+              "id": "voc_incrocio",
+              "text": {
+                "en": "intersection",
+                "ne": "चोक"
+              }
+            },
+            {
+              "id": "voc_rotatoria",
+              "text": {
+                "en": "roundabout",
+                "ne": "गोल चोक"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_semaforo"
+          },
+          "feedback": {
+            "en": "‘Il semaforo’ is the traffic light that controls traffic."
+          }
+        },
+        {
+          "id": "ex_voc_strada_image",
+          "type": "image_choice",
+          "concept_id": "voc_strada",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la strada",
+            "en": "Which picture shows this?"
+          },
+          "options": [
+            {
+              "id": "voc_carreggiata",
+              "image": "img_voc_carreggiata"
+            },
+            {
+              "id": "voc_strada",
+              "image": "img_voc_strada"
+            },
+            {
+              "id": "voc_corsia",
+              "image": "img_voc_corsia"
+            },
+            {
+              "id": "voc_marciapiede",
+              "image": "img_voc_marciapiede"
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_strada"
+          },
+          "feedback": {
+            "en": "‘La strada’ is the whole road: the carriageway plus the pavements."
+          }
+        },
+        {
+          "id": "ex_voc_carreggiata_image",
+          "type": "image_choice",
+          "concept_id": "voc_carreggiata",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la carreggiata",
+            "en": "Which picture shows this?"
+          },
+          "options": [
+            {
+              "id": "voc_strada",
+              "image": "img_voc_strada"
+            },
+            {
+              "id": "voc_corsia",
+              "image": "img_voc_corsia"
+            },
+            {
+              "id": "voc_carreggiata",
+              "image": "img_voc_carreggiata"
+            },
+            {
+              "id": "voc_marciapiede",
+              "image": "img_voc_marciapiede"
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_carreggiata"
+          },
+          "feedback": {
+            "en": "‘La carreggiata’ is only the part where vehicles drive — not the pavements."
+          }
+        },
+        {
+          "id": "ex_voc_corsia_image",
+          "type": "image_choice",
+          "concept_id": "voc_corsia",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la corsia",
+            "en": "Which picture shows this?"
+          },
+          "options": [
+            {
+              "id": "voc_strada",
+              "image": "img_voc_strada"
+            },
+            {
+              "id": "voc_carreggiata",
+              "image": "img_voc_carreggiata"
+            },
+            {
+              "id": "voc_marciapiede",
+              "image": "img_voc_marciapiede"
+            },
+            {
+              "id": "voc_corsia",
+              "image": "img_voc_corsia"
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_corsia"
+          },
+          "feedback": {
+            "en": "‘La corsia’ is one single lane of the carriageway."
+          }
+        },
+        {
+          "id": "ex_voc_marciapiede_image",
+          "type": "image_choice",
+          "concept_id": "voc_marciapiede",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "il marciapiede",
+            "en": "Which picture shows this?"
+          },
+          "options": [
+            {
+              "id": "voc_marciapiede",
+              "image": "img_voc_marciapiede"
+            },
+            {
+              "id": "voc_strada",
+              "image": "img_voc_strada"
+            },
+            {
+              "id": "voc_carreggiata",
+              "image": "img_voc_carreggiata"
+            },
+            {
+              "id": "voc_corsia",
+              "image": "img_voc_corsia"
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_marciapiede"
+          },
+          "feedback": {
+            "en": "‘Il marciapiede’ is the raised pavement for pedestrians, beside the carriageway."
+          }
+        },
+        {
+          "id": "ex_voc_strada_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_strada",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "la strada",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_strada",
+              "text": {
+                "it": "la strada"
+              }
+            },
+            {
+              "id": "voc_carreggiata",
+              "text": {
+                "it": "la carreggiata"
+              }
+            },
+            {
+              "id": "voc_corsia",
+              "text": {
+                "it": "la corsia"
+              }
+            },
+            {
+              "id": "voc_marciapiede",
+              "text": {
+                "it": "il marciapiede"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_strada"
+          },
+          "feedback": {
+            "en": "‘La strada’ is the whole road, including the pavement — not just where cars drive."
+          }
+        },
+        {
+          "id": "ex_voc_corsia_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_corsia",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "la corsia",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_strada",
+              "text": {
+                "it": "la strada"
+              }
+            },
+            {
+              "id": "voc_marciapiede",
+              "text": {
+                "it": "il marciapiede"
+              }
+            },
+            {
+              "id": "voc_corsia",
+              "text": {
+                "it": "la corsia"
+              }
+            },
+            {
+              "id": "voc_carreggiata",
+              "text": {
+                "it": "la carreggiata"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_corsia"
+          },
+          "feedback": {
+            "en": "‘La corsia’ is one lane for a single line of vehicles. The carriageway can have several lanes."
+          }
+        },
+        {
+          "id": "ex_voc_pedone_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_pedone",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "il pedone",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_pedone",
+              "text": {
+                "it": "il pedone"
+              }
+            },
+            {
+              "id": "voc_marciapiede",
+              "text": {
+                "it": "il marciapiede"
+              }
+            },
+            {
+              "id": "voc_semaforo",
+              "text": {
+                "it": "il semaforo"
+              }
+            },
+            {
+              "id": "voc_incrocio",
+              "text": {
+                "it": "l'incrocio"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_pedone"
+          },
+          "feedback": {
+            "en": "‘Il pedone’ is a person on foot. They use ‘il marciapiede’."
+          }
+        },
+        {
+          "id": "ex_voc_rotatoria_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_rotatoria",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "la rotatoria",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_semaforo",
+              "text": {
+                "it": "il semaforo"
+              }
+            },
+            {
+              "id": "voc_corsia",
+              "text": {
+                "it": "la corsia"
+              }
+            },
+            {
+              "id": "voc_rotatoria",
+              "text": {
+                "it": "la rotatoria"
+              }
+            },
+            {
+              "id": "voc_incrocio",
+              "text": {
+                "it": "l'incrocio"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_rotatoria"
+          },
+          "feedback": {
+            "en": "‘La rotatoria’ has traffic moving around a central island."
+          }
+        },
+        {
+          "id": "ex_voc_strada_typed",
+          "type": "typed",
+          "concept_id": "voc_strada",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian word for “road”.",
+            "ne": "“सडक” को इटालियन शब्द लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "la strada"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘La strada’ is the whole road, including the pavement — not just where cars drive."
+          }
+        },
+        {
+          "id": "ex_voc_corsia_typed",
+          "type": "typed",
+          "concept_id": "voc_corsia",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian word for “traffic lane”.",
+            "ne": "“सवारी लेन” को इटालियन शब्द लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "la corsia"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘La corsia’ is one lane for a single line of vehicles. The carriageway can have several lanes."
+          }
+        },
+        {
+          "id": "ex_voc_pedone_typed",
+          "type": "typed",
+          "concept_id": "voc_pedone",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian word for “pedestrian”.",
+            "ne": "“पैदल यात्री” को इटालियन शब्द लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "il pedone"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘Il pedone’ is a person on foot. They use ‘il marciapiede’."
+          }
+        },
+        {
+          "id": "ex_voc_semaforo_typed",
+          "type": "typed",
+          "concept_id": "voc_semaforo",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian word for “traffic light”.",
+            "ne": "“ट्राफिक बत्ती” को इटालियन शब्द लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "il semaforo"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘Il semaforo’ is the traffic light that controls traffic."
+          }
+        },
+        {
+          "id": "ex_tf_semaforo",
+          "type": "true_false",
+          "concept_id": "voc_semaforo",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "it": "Il semaforo regola il traffico.",
+            "en": "True or false?",
+            "ne": "सही कि गलत?"
+          },
+          "answer": {
+            "value": true
+          },
+          "feedback": {
+            "en": "Vero: a traffic light controls traffic."
+          }
+        },
+        {
+          "id": "ex_tf_corsia",
+          "type": "true_false",
+          "concept_id": "voc_corsia",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "it": "La corsia è tutta la strada.",
+            "en": "True or false?",
+            "ne": "सही कि गलत?"
+          },
+          "answer": {
+            "value": false
+          },
+          "feedback": {
+            "en": "Falso: a lane is one part of the carriageway, not the whole road."
+          }
+        },
+        {
+          "id": "ex_tf_pedone",
+          "type": "true_false",
+          "concept_id": "voc_pedone",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "it": "Il pedone cammina sul marciapiede.",
+            "en": "True or false?",
+            "ne": "सही कि गलत?"
+          },
+          "answer": {
+            "value": true
+          },
+          "feedback": {
+            "en": "Vero: pedestrians walk on the pavement."
+          }
+        },
+        {
+          "id": "ex_order_strada",
+          "type": "order",
+          "concept_id": "voc_strada",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "en": "Put the words in order: “The road is long.”",
+            "ne": "शब्दहरू क्रममा राख्नुहोस्: “सडक लामो छ।”"
+          },
+          "tokens": [
+            "La",
+            "strada",
+            "è",
+            "lunga"
+          ],
+          "answer": {
+            "accepted": [
+              [
+                "La",
+                "strada",
+                "è",
+                "lunga"
+              ]
+            ]
+          },
+          "feedback": {
+            "en": "La strada è lunga. — subject, verb ‘è’ (is), adjective."
+          }
+        }
+      ]
+    }
+  ]
+}
