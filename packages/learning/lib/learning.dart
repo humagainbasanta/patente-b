@@ -6,6 +6,7 @@ export 'src/fsrs_adapter.dart' show toFsrsRating;
 export 'src/grader.dart';
 export 'src/model.dart';
 export 'src/normalise.dart';
+export 'src/queue.dart';
 export 'src/rating.dart';
 export 'src/scheduler.dart';
 export 'src/service.dart';
