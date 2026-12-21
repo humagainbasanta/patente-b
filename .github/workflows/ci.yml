@@ -40,6 +40,15 @@ jobs:
       - name: Test content tools
         run: dart test
         working-directory: tools/content
+      - name: Validate bundled content and media
+        working-directory: tools/content
+        run: |
+          dart run bin/build_pack.dart --check
+          dart run bin/build_pack.dart --out "$RUNNER_TEMP/pack.json"
+          cmp "$RUNNER_TEMP/pack.json" ../../app/assets/content/pack.json
+          for source in ../../content/media/lesson1/*.webp; do
+            cmp "$source" "../../app/assets/media/lesson1/$(basename "$source")"
+          done
       - name: Build debug APK
         run: flutter build apk --debug
         working-directory: app
