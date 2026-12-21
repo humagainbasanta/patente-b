@@ -23,8 +23,28 @@ void main() {
       expect(lesson.steps, hasLength(32));
       expect(lesson.title('ne').usedEnglishFallback, isFalse);
       final concept = repository.getConcept('voc_strada')!;
+      expect(concept.pos, 'noun');
+      expect(concept.displayIt, 'la strada');
+      expect(concept.exampleEn, isNotEmpty);
       expect(concept.meaning('ne').text, 'सडक');
       expect(concept.meaning('ne').usedEnglishFallback, isFalse);
+
+      final incrocio = repository.getConcept('voc_incrocio')!;
+      expect(incrocio.displayIt, "l'incrocio");
+      expect(
+        repository.search('l’incrocio').map((item) => item.id),
+        contains('voc_incrocio'),
+      );
+      expect(
+        repository.search('rotatoria').map((item) => item.id),
+        contains('voc_rotatoria'),
+      );
+      expect(
+        repository
+            .search('traffic light', supportLocale: 'ne')
+            .map((i) => i.id),
+        contains('voc_semaforo'),
+      );
 
       final image = repository.getImage(concept.imageId!)!;
       expect(image.isDraft, isTrue);

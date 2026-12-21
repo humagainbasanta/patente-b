@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/services.dart';
+import 'package:learning/learning.dart';
 
 /// The selected support text and whether English was used as a fallback.
 class LocalizedText {
@@ -26,10 +27,12 @@ class ContentConcept {
   ContentConcept._(Map<String, Object?> data)
     : id = _string(data, 'id'),
       lemmaIt = _string(data, 'lemma_it'),
+      pos = _string(data, 'pos'),
       articleIt = data['article_it'] as String?,
       pluralIt = data['plural_it'] as String?,
       definitionIt = _string(data, 'definition_it'),
       exampleIt = _string(data, 'example_it'),
+      exampleEn = data['example_en'] as String?,
       sourceIds = List.unmodifiable(
         _stringList(data['source_ids'], 'concept source_ids'),
       ),
@@ -42,14 +45,27 @@ class ContentConcept {
 
   final String id;
   final String lemmaIt;
+  final String pos;
   final String? articleIt;
   final String? pluralIt;
   final String definitionIt;
   final String exampleIt;
+  final String? exampleEn;
   final List<String> sourceIds;
   final String? imageId;
   final String status;
   final Map<String, String?> _meanings;
+
+  /// Canonical Italian display string with article when present (e.g.
+  /// `la strada`, `l'incrocio`).
+  String get displayIt {
+    final article = articleIt?.trim();
+    if (article == null || article.isEmpty) return lemmaIt;
+    if (article.endsWith("'") || article.endsWith('’')) {
+      return '$article$lemmaIt';
+    }
+    return '$article $lemmaIt';
+  }
 
   bool get isDraft => status != 'approved' && status != 'published';
   LocalizedText meaning(String supportLocale) =>
@@ -125,6 +141,8 @@ class ContentExercise {
 class ContentLesson {
   ContentLesson._(Map<String, Object?> data)
     : id = _string(data, 'id'),
+      order = (data['order'] as int?) ?? 0,
+      topicId = data['topic_id'] as String?,
       status = _string(data, 'status'),
       conceptIds = List.unmodifiable(
         _stringList(data['concept_ids'], 'lesson concept_ids'),
@@ -135,6 +153,8 @@ class ContentLesson {
       _titles = _strings(_object(data['title'], 'lesson title'));
 
   final String id;
+  final int order;
+  final String? topicId;
   final String status;
   final List<String> conceptIds;
   final List<ContentExercise> steps;
@@ -248,12 +268,20 @@ class ContentRepository {
   ContentImage? getImage(String id) => _images[id];
 
   List<ContentConcept> search(String query, {String supportLocale = 'en'}) {
-    final needle = query.trim().toLowerCase();
+    final trimmed = query.trim();
+    if (trimmed.isEmpty) return List.unmodifiable(_concepts.values);
+    final rawNeedle = trimmed.toLowerCase();
+    final normalisedNeedle = stripAccents(normaliseItalian(trimmed));
     return List.unmodifiable(
       _concepts.values.where((concept) {
-        if (needle.isEmpty) return true;
-        return concept.lemmaIt.toLowerCase().contains(needle) ||
-            concept.meaning(supportLocale).text.toLowerCase().contains(needle);
+        final itLemma = stripAccents(normaliseItalian(concept.lemmaIt));
+        final itDisplay = stripAccents(normaliseItalian(concept.displayIt));
+        final support = concept.meaning(supportLocale).text.toLowerCase();
+        final english = concept.meaning('en').text.toLowerCase();
+        return itLemma.contains(normalisedNeedle) ||
+            itDisplay.contains(normalisedNeedle) ||
+            support.contains(rawNeedle) ||
+            english.contains(rawNeedle);
       }),
     );
   }
