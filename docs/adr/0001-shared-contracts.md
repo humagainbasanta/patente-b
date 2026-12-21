@@ -36,7 +36,7 @@ tools/content/            pack builder + validator (Claude)
 ```
 
 ## Approved dependencies (app)
-`flutter_riverpod` (state), `go_router` (navigation), `drift` + `drift_flutter` + `sqlite3_flutter_libs` (persistence), `path_provider`, `flutter_tts` (offline Android TextToSpeech), `uuid`, `flutter_localizations`/`intl`. Dev: `drift_dev`, `build_runner`, `flutter_lints`. Anything else needs an issue and integrator approval. No network, analytics, ads, accounts or LLM packages in M1. No INTERNET permission in the release manifest for M1.
+`flutter_riverpod` (state), `go_router` (navigation), `drift` + `drift_flutter` + `sqlite3_flutter_libs` (persistence), `path_provider`, `flutter_tts` (offline Android TextToSpeech), `uuid`, `flutter_localizations`/`intl`, `material_ui` (Material widgets; replaces the deprecated `package:flutter/material.dart` in Flutter ≥3.47 — owner-approved 2026-12-21, publisher flutter.dev). Dev: `drift_dev`, `build_runner`, `flutter_lints`. Anything else needs an issue and integrator approval. No network, analytics, ads, accounts or LLM packages in M1. No INTERNET permission in the release manifest for M1.
 
 ## Domain contract (`packages/learning`, Claude implements in LRN-004; others code against it)
 All times are UTC `DateTime`. IDs are strings.
