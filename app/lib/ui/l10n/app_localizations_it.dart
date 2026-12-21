@@ -1,0 +1,175 @@
+// ignore_for_file: deprecated_member_use
+
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Italian (`it`).
+class AppLocalizationsIt extends AppLocalizations {
+  AppLocalizationsIt([String locale = 'it']) : super(locale);
+
+  @override
+  String get appTitle => 'Patente Italiano';
+
+  @override
+  String get navLearn => 'Studia';
+
+  @override
+  String get navReview => 'Ripassa';
+
+  @override
+  String get navDictionary => 'Dizionario';
+
+  @override
+  String get navExam => 'Esame';
+
+  @override
+  String get navProgress => 'Progressi';
+
+  @override
+  String get navSettingsTooltip => 'Impostazioni';
+
+  @override
+  String navDueBadgeSemantics(int count) {
+    return '$count schede da ripassare';
+  }
+
+  @override
+  String get draftBadgeLabel => 'Bozza – non revisionata';
+
+  @override
+  String get draftDialogTitle => 'Contenuto di studio in bozza';
+
+  @override
+  String get draftDialogBody =>
+      'Questo contenuto è una bozza di studio e non è ancora stato verificato da un revisore linguistico e di teoria stradale. Verifica sempre le regole con fonti ufficiali.';
+
+  @override
+  String get draftDialogClose => 'Chiudi';
+
+  @override
+  String get fallbackEnglishChip => 'Inglese (traduzione in sospeso)';
+
+  @override
+  String get fallbackEnglishSemantics =>
+      'Mostrato in inglese perché la traduzione non è ancora disponibile';
+
+  @override
+  String get audioListenLabel => 'Ascolta';
+
+  @override
+  String get audioSlowLabel => 'Lento 0,75×';
+
+  @override
+  String get audioStopLabel => 'Ferma';
+
+  @override
+  String get audioListenSemantics =>
+      'Riproduci la pronuncia italiana a velocità normale';
+
+  @override
+  String get audioSlowSemantics =>
+      'Riproduci la pronuncia italiana a velocità lenta 0,75×';
+
+  @override
+  String get audioStopSemantics => 'Ferma la riproduzione audio';
+
+  @override
+  String get audioSpeakingAnnouncement => 'Riproduzione pronuncia italiana';
+
+  @override
+  String get audioUnavailableTitle => 'Voce italiana offline non disponibile';
+
+  @override
+  String get audioUnavailableSubtitle =>
+      'Puoi continuare a studiare con il testo oppure installare una voce italiana offline nelle Impostazioni Android.';
+
+  @override
+  String get audioInstallGuideButton => 'Come installare';
+
+  @override
+  String get audioInstallGuideTitle => 'Installa una voce italiana offline';
+
+  @override
+  String get audioInstallGuideSteps =>
+      '1. Apri le Impostazioni di Android.\n2. Vai su Sistema → Lingue → Sintesi vocale.\n3. Tocca l\'icona delle impostazioni accanto al motore vocale.\n4. Scegli Installa dati vocali → Italiano (Italia) e scarica una voce offline.\n5. Torna su Patente Italiano e tocca Ricontrolla.';
+
+  @override
+  String get audioRecheckButton => 'Ricontrolla voce';
+
+  @override
+  String get mediaPendingLabel => 'Diagramma visivo in preparazione';
+
+  @override
+  String get mediaErrorLabel => 'Immagine non disponibile';
+
+  @override
+  String get masteryNew => 'Nuovo';
+
+  @override
+  String get masteryLearning => 'In corso';
+
+  @override
+  String get masteryPractising => 'In pratica';
+
+  @override
+  String get masteryStrong => 'Solido';
+
+  @override
+  String get masteryNeedsReview => 'Da ripassare';
+
+  @override
+  String masterySemantics(String label) {
+    return 'Livello di padronanza: $label';
+  }
+
+  @override
+  String get feedbackCorrect => 'Corretto';
+
+  @override
+  String get feedbackCorrectWithWarning => 'Corretto — controlla i dettagli';
+
+  @override
+  String get feedbackIncorrect => 'Non esatto';
+
+  @override
+  String get feedbackSkipped => 'Risposta mostrata';
+
+  @override
+  String get confidencePrompt => 'Quanto bene lo conosci?';
+
+  @override
+  String get confidenceNeedToLearn => 'Devo impararlo bene';
+
+  @override
+  String get confidenceUnderstand => 'Lo capisco';
+
+  @override
+  String get confidenceKnowWell => 'Lo conosco bene';
+
+  @override
+  String get confidenceOverrideNotice =>
+      'Programmato di nuovo per il ripasso così potrai esercitarlo in autonomia.';
+
+  @override
+  String get actionContinue => 'Continua';
+
+  @override
+  String get actionUndo => 'Annulla';
+
+  @override
+  String get examTrueLabel => 'Vero';
+
+  @override
+  String get examFalseLabel => 'Falso';
+
+  @override
+  String get offlineIndicatorLabel => 'Pronto offline';
+
+  @override
+  String get placeholderTabComingSoon =>
+      'Questa sezione sarà collegata nella prossima tappa.';
+}
