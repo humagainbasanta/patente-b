@@ -214,7 +214,9 @@ abstract final class LearnerProgressQueries {
       generatedAtUtc: nowUtc,
       cardsById: Map.unmodifiable(cardsById),
       eventsByCard: Map.unmodifiable(
-        eventsByCard.map((k, v) => MapEntry(k, List.unmodifiable(v))),
+        eventsByCard.map(
+          (k, v) => MapEntry(k, List<ReviewEvent>.unmodifiable(v)),
+        ),
       ),
       allEvents: List.unmodifiable(allEvents),
       dueCards: List.unmodifiable(dueCards),

@@ -128,8 +128,8 @@ class FileAppSettingsStore implements AppSettingsStore {
   Future<AppSettings> load() async {
     try {
       final file = await _file();
-      if (!await file.exists()) return const AppSettings();
-      final raw = await file.readAsString();
+      if (!file.existsSync()) return const AppSettings();
+      final raw = file.readAsStringSync();
       final decoded = jsonDecode(raw);
       if (decoded is! Map) return const AppSettings();
       return AppSettings.fromJson(Map<String, Object?>.from(decoded));
@@ -141,10 +141,10 @@ class FileAppSettingsStore implements AppSettingsStore {
   @override
   Future<void> save(AppSettings settings) async {
     final file = await _file();
-    await file.parent.create(recursive: true);
+    file.parent.createSync(recursive: true);
     final tmp = File('${file.path}.tmp');
-    await tmp.writeAsString(jsonEncode(settings.toJson()), flush: true);
-    await tmp.rename(file.path);
+    tmp.writeAsStringSync(jsonEncode(settings.toJson()), flush: true);
+    tmp.renameSync(file.path);
   }
 }
 

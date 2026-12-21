@@ -422,4 +422,122 @@ class AppLocalizationsNe extends AppLocalizations {
   String reviewBookmarkedTitle(int count) {
     return 'बचत गरिएका शब्द ($count)';
   }
+
+  @override
+  String get dictSearchHint => 'इटालियन, अङ्ग्रेजी वा नेपालीमा खोज्नुहोस्...';
+
+  @override
+  String get dictFilterAll => 'सबै';
+
+  @override
+  String get dictFilterNeedsReview => 'पुनरावलोकन आवश्यक';
+
+  @override
+  String get dictFilterSaved => 'बचत गरिएका';
+
+  @override
+  String get dictEmptyResult => 'मिल्ने शब्द भेटिएन।';
+
+  @override
+  String get dictClearFilters => 'फिल्टर हटाउनुहोस्';
+
+  @override
+  String get dictBookmarkSemantics => 'शब्द बचत गर्नुहोस्';
+
+  @override
+  String get dictUnbookmarkSemantics => 'बचत हटाउनुहोस्';
+
+  @override
+  String dictPluralLabel(String plural) {
+    return 'बहुवचन: $plural';
+  }
+
+  @override
+  String get dictRelatedHeading => 'सम्बन्धित र झुक्किने शब्दहरू';
+
+  @override
+  String get dictPractiseWord => 'यो शब्द अभ्यास गर्नुहोस्';
+
+  @override
+  String get progressDueNow => 'अहिले दोहोर्‍याउनुपर्ने';
+
+  @override
+  String get progressActiveWeek => 'यो हप्ता सक्रिय';
+
+  @override
+  String get progressDelayedRecall => 'दीर्घकालीन सम्झना (≥24h)';
+
+  @override
+  String get progressNotEnoughData =>
+      'दीर्घकालीन सम्झना हेर्न अर्को दिन दोहोर्‍याउनुहोस्';
+
+  @override
+  String get progressMasteryHeading => 'शब्द दक्षता विवरण';
+
+  @override
+  String get progressErrorsHeading => 'दोहोरिएका गल्तीहरू';
+
+  @override
+  String get progressNoErrorsYet => 'अहिलेसम्म दोहोरिएको गल्ती छैन।';
+
+  @override
+  String get progressReadinessHeading => 'परीक्षा तयारी अनुमान';
+
+  @override
+  String get progressReadinessDisclaimer =>
+      'यो हालका समयबद्ध नमुना परीक्षा (≤३ गल्ती) मा आधारित अनुमान मात्र हो, आधिकारिक परीक्षा उत्तीर्ण हुने ग्यारेन्टी होइन।';
+
+  @override
+  String get examDraftPracticeBanner =>
+      'ड्राफ्ट अभ्यास पूर्वावलोकन — आधार प्याकमा अझै ३० प्रश्नको आधिकारिक Patente B प्रश्न बैंक समावेश छैन।';
+
+  @override
+  String get examRulesSummary =>
+      'आधिकारिक Patente B नियम: ३० Vero/Falso प्रश्न · २० मिनेट (रोक्न नमिल्ने) · ≤३ गल्तीमा उत्तीर्ण · परीक्षा अवधिभर इटालियन भाषा मात्र।';
+
+  @override
+  String get examStartPreview => 'ड्राफ्ट अभ्यास सुरु गर्नुहोस्';
+
+  @override
+  String examQuestionOf(int current, int total) {
+    return 'प्रश्न $current / $total';
+  }
+
+  @override
+  String get examOverviewButton => 'सूची';
+
+  @override
+  String get examFlagQuestion => 'चिह्न';
+
+  @override
+  String get examPrevious => 'अघिल्लो';
+
+  @override
+  String get examNext => 'अर्को';
+
+  @override
+  String get examFinish => 'समाप्त';
+
+  @override
+  String get examFinishDialogTitle => 'अभ्यास परीक्षा बुझाउने?';
+
+  @override
+  String examFinishDialogBody(int answered, int total, int unanswered) {
+    return 'उत्तर दिइएको: $answered / $total · उत्तर नदिइएको: $unanswered (गल्ती मानिन्छ)।';
+  }
+
+  @override
+  String get examSubmitConfirm => 'परीक्षा बुझाउनुहोस्';
+
+  @override
+  String get examPassed => 'उत्तीर्ण';
+
+  @override
+  String get examNotPassed => 'अनुत्तीर्ण';
+
+  @override
+  String get examReviewHeading => 'बुझाएपछि समीक्षा';
+
+  @override
+  String get examShowStudyExplanation => 'अनौपचारिक अध्ययन व्याख्या';
 }
