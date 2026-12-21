@@ -1,0 +1,152 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:learning/learning.dart';
+
+import '../core/content/content_repository.dart';
+import '../core/db/drift_learner_store.dart';
+import '../core/db/learner_database.dart';
+import '../core/speech/speech_service.dart';
+import '../ui/contracts/ui_speech_controller.dart';
+import 'app_settings.dart';
+import 'learner_progress_snapshot.dart';
+import 'speech_controller_adapter.dart';
+
+final clockProvider = Provider<Clock>((ref) => const SystemClock());
+
+final learnerDatabaseProvider = Provider<LearnerDatabase>((ref) {
+  final db = LearnerDatabase();
+  ref.onDispose(db.close);
+  return db;
+});
+
+final learnerStoreProvider = Provider<LearnerStore>(
+  (ref) => DriftLearnerStore(ref.watch(learnerDatabaseProvider)),
+);
+
+final learningServiceProvider = Provider<LearningService>(
+  (ref) => LearningService(
+    ref.watch(learnerStoreProvider),
+    ref.watch(clockProvider),
+  ),
+);
+
+final contentRepositoryProvider = FutureProvider<ContentRepository>(
+  (ref) => ContentRepository.load(),
+);
+
+final speechServiceProvider = Provider<SpeechService>(
+  (ref) => FlutterSpeechService(),
+);
+
+final uiSpeechControllerProvider = Provider<UiSpeechController>((ref) {
+  final adapter = SpeechServiceUiAdapter(ref.watch(speechServiceProvider));
+  ref.onDispose(adapter.dispose);
+  return adapter;
+});
+
+final appSettingsStoreProvider = Provider<AppSettingsStore>(
+  (ref) => FileAppSettingsStore(),
+);
+
+class AppSettingsNotifier extends AsyncNotifier<AppSettings> {
+  @override
+  Future<AppSettings> build() => ref.watch(appSettingsStoreProvider).load();
+
+  Future<void> _update(
+    AppSettings Function(AppSettings current) transform,
+  ) async {
+    final current = state.value ?? await future;
+    final next = transform(current);
+    state = AsyncData(next);
+    await ref.read(appSettingsStoreProvider).save(next);
+  }
+
+  Future<void> completeOnboarding({
+    required String supportLocaleCode,
+    required int dailyGoalMinutes,
+  }) => _update(
+    (s) => s.copyWith(
+      onboardingCompleted: true,
+      supportLocaleCode: supportLocaleCode,
+      dailyGoalMinutes: dailyGoalMinutes,
+    ),
+  );
+
+  Future<void> setSupportLocale(String code) =>
+      _update((s) => s.copyWith(supportLocaleCode: code));
+
+  Future<void> setDailyGoalMinutes(int minutes) =>
+      _update((s) => s.copyWith(dailyGoalMinutes: minutes));
+
+  Future<void> setDefaultSpeechRate(double rate) =>
+      _update((s) => s.copyWith(defaultSpeechRate: rate));
+
+  Future<void> setHighContrast(bool enabled) =>
+      _update((s) => s.copyWith(highContrast: enabled));
+
+  Future<void> setReduceMotion(bool enabled) =>
+      _update((s) => s.copyWith(reduceMotion: enabled));
+
+  Future<void> setAllowNewDespiteBacklog(bool enabled) =>
+      _update((s) => s.copyWith(allowNewDespiteBacklog: enabled));
+
+  Future<void> toggleBookmark(String conceptId) => _update((s) {
+    final next = {...s.bookmarkedConceptIds};
+    if (!next.add(conceptId)) next.remove(conceptId);
+    return s.copyWith(bookmarkedConceptIds: next);
+  });
+
+  Future<void> addIssueReport(Map<String, Object?> report) => _update(
+    (s) => s.copyWith(
+      issueReports: List.unmodifiable([...s.issueReports, report]),
+    ),
+  );
+
+  Future<void> recordExamResult(Map<String, Object?> summary) => _update(
+    (s) =>
+        s.copyWith(examHistory: List.unmodifiable([summary, ...s.examHistory])),
+  );
+
+  Future<void> resetAllProgressAndReports() async {
+    await LearnerProgressQueries.clearAllLearnerData(
+      ref.read(learnerStoreProvider),
+    );
+    await _update(
+      (s) => s.copyWith(bookmarkedConceptIds: const {}, examHistory: const []),
+    );
+    ref.read(progressRevisionProvider.notifier).bump();
+  }
+}
+
+final appSettingsProvider =
+    AsyncNotifierProvider<AppSettingsNotifier, AppSettings>(
+      AppSettingsNotifier.new,
+    );
+
+class ProgressRevisionNotifier extends Notifier<int> {
+  @override
+  int build() => 0;
+
+  void bump() => state++;
+}
+
+final progressRevisionProvider =
+    NotifierProvider<ProgressRevisionNotifier, int>(
+      ProgressRevisionNotifier.new,
+    );
+
+final learnerProgressProvider = FutureProvider<LearnerProgressSnapshot>((
+  ref,
+) async {
+  ref.watch(progressRevisionProvider);
+  final content = await ref.watch(contentRepositoryProvider.future);
+  final store = ref.watch(learnerStoreProvider);
+  final service = ref.watch(learningServiceProvider);
+  final clock = ref.watch(clockProvider);
+  return LearnerProgressQueries.load(
+    store: store,
+    content: content,
+    learningService: service,
+    nowUtc: clock.nowUtc(),
+    localOffset: DateTime.now().timeZoneOffset,
+  );
+});
