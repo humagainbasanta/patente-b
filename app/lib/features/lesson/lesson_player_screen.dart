@@ -522,65 +522,79 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                 constraints: const BoxConstraints(
                   maxWidth: AppBreakpoints.maxFocusedContentWidth,
                 ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    LinearProgressIndicator(
-                      value: (_currentIndex + 1) / _steps.length,
-                      minHeight: 5,
-                      backgroundColor: colors.surfaceContainerHigh,
-                    ),
-                    Expanded(
-                      child: SingleChildScrollView(
-                        padding: const EdgeInsets.all(AppSpacing.space4),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            Wrap(
-                              spacing: AppSpacing.space2,
-                              runSpacing: AppSpacing.space1,
+                child: LayoutBuilder(
+                  builder: (context, constraints) {
+                    final textScale =
+                        MediaQuery.textScalerOf(context).scale(16) / 16;
+                    final maxSheetHeight =
+                        constraints.maxHeight *
+                        (textScale >= 1.5 ? 0.78 : 0.72);
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        LinearProgressIndicator(
+                          value: (_currentIndex + 1) / _steps.length,
+                          minHeight: 5,
+                          backgroundColor: colors.surfaceContainerHigh,
+                        ),
+                        Expanded(
+                          child: SingleChildScrollView(
+                            padding: const EdgeInsets.all(AppSpacing.space4),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
                               children: [
-                                if (content.isDraft) const DraftBadge(),
-                                if (playable.isRepair)
-                                  Chip(
-                                    avatar: const Icon(
-                                      Icons.replay_rounded,
-                                      size: 16,
-                                    ),
-                                    label: Text(l10n.lessonRepairBadge),
-                                  ),
+                                Wrap(
+                                  spacing: AppSpacing.space2,
+                                  runSpacing: AppSpacing.space1,
+                                  children: [
+                                    if (content.isDraft) const DraftBadge(),
+                                    if (playable.isRepair)
+                                      Chip(
+                                        avatar: const Icon(
+                                          Icons.replay_rounded,
+                                          size: 16,
+                                        ),
+                                        label: Text(l10n.lessonRepairBadge),
+                                      ),
+                                  ],
+                                ),
+                                const SizedBox(height: AppSpacing.space3),
+                                _buildExerciseBody(
+                                  context,
+                                  l10n,
+                                  ex,
+                                  concept,
+                                  content,
+                                  speech,
+                                  settings,
+                                ),
                               ],
                             ),
-                            const SizedBox(height: AppSpacing.space3),
-                            _buildExerciseBody(
-                              context,
-                              l10n,
-                              ex,
-                              concept,
-                              content,
-                              speech,
-                              settings,
-                            ),
-                            if (_pendingFeedback != null) ...[
-                              const SizedBox(height: AppSpacing.space4),
-                              _buildFeedbackSection(
-                                context,
-                                l10n,
-                                ex,
-                                concept,
-                                content,
-                                speech,
-                                settings,
-                                _pendingFeedback!,
-                              ),
-                            ],
-                          ],
+                          ),
                         ),
-                      ),
-                    ),
-                    if (_pendingFeedback == null)
-                      _buildBottomActionBar(context, l10n, ex, content, speech),
-                  ],
+                        if (_pendingFeedback != null)
+                          _buildDockedFeedbackSheet(
+                            context,
+                            l10n,
+                            ex,
+                            concept,
+                            content,
+                            speech,
+                            settings,
+                            _pendingFeedback!,
+                            maxHeight: maxSheetHeight,
+                          )
+                        else
+                          _buildBottomActionBar(
+                            context,
+                            l10n,
+                            ex,
+                            content,
+                            speech,
+                          ),
+                      ],
+                    );
+                  },
                 ),
               ),
             ),
@@ -735,7 +749,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                     crossAxisCount: columns,
                     crossAxisSpacing: AppSpacing.space3,
                     mainAxisSpacing: AppSpacing.space3,
-                    childAspectRatio: 1.05,
+                    childAspectRatio: 1.25,
                   ),
                   itemBuilder: (context, i) {
                     final opt = ex.options[i];
@@ -982,7 +996,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     }
   }
 
-  Widget _buildFeedbackSection(
+  Widget _buildDockedFeedbackSheet(
     BuildContext context,
     AppLocalizations l10n,
     ContentExercise ex,
@@ -990,8 +1004,10 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     ContentRepository content,
     UiSpeechController speech,
     AppSettings settings,
-    _PendingFeedback pending,
-  ) {
+    _PendingFeedback pending, {
+    required double maxHeight,
+  }) {
+    final colors = Theme.of(context).colorScheme;
     final verdict = pending.revealedBeforeRecall
         ? FeedbackVerdict.skipped
         : pending.gradeResult.grade == Grade.correct
@@ -1006,63 +1022,121 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     );
     final feedbackStr = LessonStepHelpers.feedbackString(ex);
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        SemanticFeedbackBanner(
-          verdict: verdict,
-          wrongInput: verdict == FeedbackVerdict.incorrect
-              ? pending.userAnswerDisplay
-              : null,
-          acceptedAnswer: acceptedDisplay,
+    return ConstrainedBox(
+      constraints: BoxConstraints(maxHeight: maxHeight),
+      child: Material(
+        color: colors.surface,
+        shape: RoundedRectangleBorder(
+          borderRadius: AppRadii.sheetTopBorder,
+          side: BorderSide(color: colors.outlineVariant),
         ),
-        if (pending.gradeResult.errors.isNotEmpty) ...[
-          const SizedBox(height: AppSpacing.space2),
-          Wrap(
-            spacing: AppSpacing.space2,
-            runSpacing: AppSpacing.space1,
-            children: [
-              for (final err in pending.gradeResult.errors)
-                Chip(label: Text(LessonStepHelpers.errorCategoryLabel(err))),
-            ],
-          ),
-        ],
-        if (feedbackStr != null) ...[
-          const SizedBox(height: AppSpacing.space3),
-          LocalizedFallbackText(
-            content: feedbackStr,
-            style: context.appTypography.bodyLarge,
-          ),
-        ],
-        const SizedBox(height: AppSpacing.space3),
-        AudioControlBar(controller: speech, italianText: concept.displayIt),
-        const SizedBox(height: AppSpacing.space4),
-        ConfidenceRatingBar(
-          showSchedulerOverrideNotice: !pending.isIndependentCorrect,
-          onSelect: (confidence) =>
-              _commitAndAdvance(content, confidence: confidence),
-          onContinueWithoutRating: () => _commitAndAdvance(content),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Flexible(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(
+                  AppSpacing.space4,
+                  AppSpacing.space4,
+                  AppSpacing.space4,
+                  AppSpacing.space2,
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    SemanticFeedbackBanner(
+                      verdict: verdict,
+                      wrongInput: verdict == FeedbackVerdict.incorrect
+                          ? pending.userAnswerDisplay
+                          : null,
+                      acceptedAnswer: acceptedDisplay,
+                    ),
+                    if (pending.gradeResult.errors.isNotEmpty) ...[
+                      const SizedBox(height: AppSpacing.space2),
+                      Wrap(
+                        spacing: AppSpacing.space2,
+                        runSpacing: AppSpacing.space1,
+                        children: [
+                          for (final err in pending.gradeResult.errors)
+                            Chip(
+                              label: Text(
+                                LessonStepHelpers.errorCategoryLabel(err),
+                              ),
+                            ),
+                        ],
+                      ),
+                    ],
+                    if (feedbackStr != null) ...[
+                      const SizedBox(height: AppSpacing.space3),
+                      LocalizedFallbackText(
+                        content: feedbackStr,
+                        style: context.appTypography.bodyLarge,
+                      ),
+                    ],
+                    const SizedBox(height: AppSpacing.space3),
+                    AudioControlBar(
+                      controller: speech,
+                      italianText: concept.displayIt,
+                    ),
+                    const SizedBox(height: AppSpacing.space3),
+                    ConfidenceRatingBar(
+                      showSchedulerOverrideNotice:
+                          !pending.isIndependentCorrect,
+                      onSelect: (confidence) =>
+                          _commitAndAdvance(content, confidence: confidence),
+                    ),
+                    const SizedBox(height: AppSpacing.space1),
+                    Align(
+                      alignment: Alignment.centerRight,
+                      child: TextButton(
+                        onPressed: () async {
+                          await ref
+                              .read(appSettingsProvider.notifier)
+                              .addIssueReport({
+                                'exercise_id': ex.id,
+                                'concept_id': ex.conceptId,
+                                'at_utc': ref
+                                    .read(clockProvider)
+                                    .nowUtc()
+                                    .toIso8601String(),
+                              });
+                          if (context.mounted) {
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              SnackBar(content: Text(l10n.lessonReportSaved)),
+                            );
+                          }
+                        },
+                        child: Text(l10n.lessonReportIssue),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            DecoratedBox(
+              decoration: BoxDecoration(
+                color: colors.surface,
+                border: Border(top: BorderSide(color: colors.outlineVariant)),
+              ),
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(
+                  AppSpacing.space4,
+                  AppSpacing.space2,
+                  AppSpacing.space4,
+                  AppSpacing.space3,
+                ),
+                child: FilledButton(
+                  key: const Key('feedback_continue_button'),
+                  onPressed: () => _commitAndAdvance(content),
+                  child: Text(l10n.actionContinue),
+                ),
+              ),
+            ),
+          ],
         ),
-        const SizedBox(height: AppSpacing.space2),
-        Align(
-          alignment: Alignment.centerRight,
-          child: TextButton(
-            onPressed: () async {
-              await ref.read(appSettingsProvider.notifier).addIssueReport({
-                'exercise_id': ex.id,
-                'concept_id': ex.conceptId,
-                'at_utc': ref.read(clockProvider).nowUtc().toIso8601String(),
-              });
-              if (context.mounted) {
-                ScaffoldMessenger.of(
-                  context,
-                ).showSnackBar(SnackBar(content: Text(l10n.lessonReportSaved)));
-              }
-            },
-            child: Text(l10n.lessonReportIssue),
-          ),
-        ),
-      ],
+      ),
     );
   }
 
@@ -1073,13 +1147,25 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     ContentRepository content,
     UiSpeechController speech,
   ) {
+    final colors = Theme.of(context).colorScheme;
     if (ex.type == 'discover') {
-      return Padding(
-        padding: const EdgeInsets.all(AppSpacing.space4),
-        child: FilledButton(
-          key: const Key('lesson_discover_continue'),
-          onPressed: () => _submitDiscovery(content),
-          child: Text(l10n.actionContinue),
+      return DecoratedBox(
+        decoration: BoxDecoration(
+          color: colors.surface,
+          border: Border(top: BorderSide(color: colors.outlineVariant)),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(
+            AppSpacing.space4,
+            AppSpacing.space2,
+            AppSpacing.space4,
+            AppSpacing.space3,
+          ),
+          child: FilledButton(
+            key: const Key('lesson_discover_continue'),
+            onPressed: () => _submitDiscovery(content),
+            child: Text(l10n.actionContinue),
+          ),
         ),
       );
     }
@@ -1089,37 +1175,47 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
         (speech.status == UiSpeechStatus.noOfflineItalianVoice ||
             speech.status == UiSpeechStatus.unavailable);
 
-    return Padding(
-      padding: const EdgeInsets.all(AppSpacing.space4),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          FilledButton(
-            key: const Key('lesson_check_button'),
-            onPressed: _canCheckCurrent(ex) ? _evaluateCurrentStep : null,
-            child: Text(l10n.lessonCheckAnswer),
-          ),
-          const SizedBox(height: AppSpacing.space2),
-          Wrap(
-            spacing: AppSpacing.space2,
-            runSpacing: AppSpacing.space1,
-            alignment: WrapAlignment.center,
-            children: [
-              TextButton(
-                key: const Key('lesson_show_answer_button'),
-                onPressed: () => _evaluateCurrentStep(revealAnswer: true),
-                child: Text(l10n.lessonShowAnswer),
-              ),
-              if (voiceMissing)
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: colors.surface,
+        border: Border(top: BorderSide(color: colors.outlineVariant)),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(
+          AppSpacing.space4,
+          AppSpacing.space2,
+          AppSpacing.space4,
+          AppSpacing.space2,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            FilledButton(
+              key: const Key('lesson_check_button'),
+              onPressed: _canCheckCurrent(ex) ? _evaluateCurrentStep : null,
+              child: Text(l10n.lessonCheckAnswer),
+            ),
+            Wrap(
+              spacing: AppSpacing.space2,
+              runSpacing: 0,
+              alignment: WrapAlignment.center,
+              children: [
                 TextButton(
-                  key: const Key('lesson_skip_listening_button'),
+                  key: const Key('lesson_show_answer_button'),
                   onPressed: () => _evaluateCurrentStep(revealAnswer: true),
-                  child: Text(l10n.lessonSkipListening),
+                  child: Text(l10n.lessonShowAnswer),
                 ),
-            ],
-          ),
-        ],
+                if (voiceMissing)
+                  TextButton(
+                    key: const Key('lesson_skip_listening_button'),
+                    onPressed: () => _evaluateCurrentStep(revealAnswer: true),
+                    child: Text(l10n.lessonSkipListening),
+                  ),
+              ],
+            ),
+          ],
+        ),
       ),
     );
   }

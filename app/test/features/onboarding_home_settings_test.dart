@@ -112,7 +112,7 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    expect(find.text('1 cards due for review'), findsOneWidget);
+    expect(find.text('1 card due for review'), findsOneWidget);
     expect(find.text('Resume lesson'), findsOneWidget);
     expect(find.textContaining('Step 5 of 32'), findsOneWidget);
   });

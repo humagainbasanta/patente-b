@@ -317,12 +317,13 @@ class _WeeklyConsistencyRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final colors = Theme.of(context).colorScheme;
     final today = DateTime.utc(nowUtc.year, nowUtc.month, nowUtc.day);
     final days = List.generate(7, (i) => today.subtract(Duration(days: 6 - i)));
 
     return Semantics(
-      label: '${activeDays.length} of 7 days studied this week',
+      label: l10n.homeWeeklyDaysSemantics(activeDays.length),
       excludeSemantics: true,
       child: Wrap(
         spacing: AppSpacing.space2,

@@ -277,7 +277,8 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                       '${entry['correct']}/${(entry['correct'] as int? ?? 0) + (entry['wrong'] as int? ?? 0) + (entry['unanswered'] as int? ?? 0)}',
                     ),
                     subtitle: Text(
-                      'Errors: ${entry['errors']} · ${entry['policy_id']}',
+                      '${l10n.examErrorCount(entry['errors'] as int? ?? 0)} · '
+                      '${entry['policy_id']}',
                     ),
                   ),
                 ),
