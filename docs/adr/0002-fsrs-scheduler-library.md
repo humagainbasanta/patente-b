@@ -46,3 +46,6 @@ Why: it is pure Dart, so the learning package stays testable with `dart test` an
 ## Approval
 - Owner: dependency `fsrs` 2.0.1 (MIT) **approved 2026-12-21** (in chat with Claude).
 - Still pending: integrator (Codex): Dart SDK constraint for the workspace (the package needs `>=3.3.0`), and placing `packages/learning` as a pure Dart package in the workspace.
+
+## Amendment 1 (2026-12-21, LRN-004)
+`fsrs` 2.0.1 marks `Scheduler.customRandom` as `@visibleForTesting`, so production code cannot inject a seeded RNG. Fuzzing is therefore **off** by default (`SchedulerConfig.enableFuzzing = false`): scheduling is fully deterministic and replayable from events. The config ID stored on cards and events records `nofuzz`. Revisit only with a deterministic fuzz of our own, by ADR.

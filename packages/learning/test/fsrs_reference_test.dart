@@ -10,6 +10,7 @@
 import 'dart:math' as math;
 
 import 'package:fsrs/fsrs.dart' as fsrs;
+import 'package:learning/learning.dart' show fsrs6DefaultWeightsV1;
 import 'package:test/test.dart';
 
 final _t0 = DateTime.utc(2022, 11, 29, 12, 30);
@@ -87,6 +88,8 @@ void main() {
           s.learningSteps, const [Duration(minutes: 1), Duration(minutes: 10)]);
       expect(s.relearningSteps, const [Duration(minutes: 10)]);
       expect(fsrs.defaultParameters, hasLength(21));
+      expect(fsrs6DefaultWeightsV1, fsrs.defaultParameters,
+          reason: 'frozen weight set must match the pinned library');
     });
   });
 
