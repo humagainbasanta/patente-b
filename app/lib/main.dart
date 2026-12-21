@@ -1,18 +1,11 @@
 import 'package:flutter/widgets.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-void main() => runApp(const PatenteItalianoApp());
+import 'app/patente_app.dart';
 
-class PatenteItalianoApp extends StatelessWidget {
-  const PatenteItalianoApp({super.key});
+export 'app/patente_app.dart' show PatenteItalianoApp;
 
-  @override
-  Widget build(BuildContext context) {
-    return const ColoredBox(
-      color: Color(0xffffffff),
-      child: Directionality(
-        textDirection: TextDirection.ltr,
-        child: Center(child: Text('Patente Italiano')),
-      ),
-    );
-  }
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(const ProviderScope(child: PatenteItalianoApp()));
 }
