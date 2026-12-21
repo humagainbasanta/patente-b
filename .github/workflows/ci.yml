@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.3'
+          channel: stable
+      - name: Install Android SDK 36
+        run: |
+          sdkmanager_path=$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager -print -quit)
+          test -n "$sdkmanager_path"
+          "$sdkmanager_path" 'platforms;android-36' 'build-tools;36.1.0' 'platform-tools'
+      - name: Resolve workspace
+        run: flutter pub get
+      - name: Resolve content tools
+        run: dart pub get
+        working-directory: tools/content
+      - name: Check Dart formatting
+        run: dart format --output=none --set-exit-if-changed app/lib app/test packages/learning/lib packages/learning/test
+      - name: Analyze workspace
+        run: flutter analyze
+      - name: Test app
+        run: flutter test
+        working-directory: app
+      - name: Test learning package
+        run: dart test
+        working-directory: packages/learning
+      - name: Test content tools
+        run: dart test
+        working-directory: tools/content
+      - name: Build debug APK
+        run: flutter build apk --debug
+        working-directory: app
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: patente-italiano-debug-apk
+          path: app/build/app/outputs/flutter-apk/app-debug.apk
