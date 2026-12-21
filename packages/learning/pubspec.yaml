@@ -1,0 +1,16 @@
+name: learning
+description: Pure Dart learning domain for Patente Italiano (rating mapping, grading, FSRS scheduling adapter, queues, mastery).
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  # Pinned exactly per docs/adr/0002-fsrs-scheduler-library.md (owner-approved 2026-12-21).
+  fsrs: 2.0.1
+  meta: ^1.15.0
+
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.25.0
