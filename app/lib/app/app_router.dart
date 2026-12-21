@@ -2,6 +2,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../features/home/home_screen.dart';
+import '../features/onboarding/onboarding_screen.dart';
+import '../features/settings/settings_screen.dart';
 import '../ui/ui.dart';
 import 'providers.dart';
 
@@ -43,14 +46,11 @@ final appRouterProvider = Provider<GoRouter>((ref) {
     routes: [
       GoRoute(
         path: AppRoutes.onboarding,
-        builder: (context, state) => const _BootstrapOnboardingScreen(),
+        builder: (context, state) => const OnboardingScreen(),
       ),
       GoRoute(
         path: AppRoutes.settings,
-        builder: (context, state) => const _BootstrapPlaceholderScreen(
-          destination: null,
-          customTitle: 'Settings',
-        ),
+        builder: (context, state) => const SettingsScreen(),
       ),
       GoRoute(
         path: '/lesson/:lessonId',
@@ -74,9 +74,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.learn,
-                builder: (context, state) => const _BootstrapPlaceholderScreen(
-                  destination: AppDestination.learn,
-                ),
+                builder: (context, state) => const HomeScreen(),
               ),
             ],
           ),
@@ -164,45 +162,6 @@ class _AppShellScaffold extends ConsumerWidget {
   }
 }
 
-class _BootstrapOnboardingScreen extends ConsumerWidget {
-  const _BootstrapOnboardingScreen();
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final l10n = AppLocalizations.of(context);
-    return Scaffold(
-      appBar: AppBar(title: Text(l10n.appTitle)),
-      body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(AppSpacing.space4),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Text(l10n.appTitle, style: context.appTypography.headline),
-              const SizedBox(height: AppSpacing.space3),
-              Text(
-                l10n.offlineIndicatorLabel,
-                style: context.appTypography.bodyLarge,
-              ),
-              const Spacer(),
-              FilledButton(
-                key: const Key('bootstrap_onboarding_continue'),
-                onPressed: () => ref
-                    .read(appSettingsProvider.notifier)
-                    .completeOnboarding(
-                      supportLocaleCode: 'en',
-                      dailyGoalMinutes: 10,
-                    ),
-                child: Text(l10n.actionContinue),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
 class _BootstrapPlaceholderScreen extends ConsumerWidget {
   const _BootstrapPlaceholderScreen({
     required this.destination,
@@ -217,7 +176,9 @@ class _BootstrapPlaceholderScreen extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final contentAsync = ref.watch(contentRepositoryProvider);
     final body = contentAsync.when(
-      loading: () => const Center(child: CircularProgressIndicator()),
+      loading: () => Center(
+        child: Text(l10n.appTitle, style: context.appTypography.title),
+      ),
       error: (err, _) => Center(
         child: Padding(
           padding: const EdgeInsets.all(AppSpacing.space4),
