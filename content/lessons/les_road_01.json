@@ -484,6 +484,146 @@
       }
     },
     {
+      "id": "ex_voc_strada_image",
+      "type": "image_choice",
+      "concept_id": "voc_strada",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la strada",
+        "en": "Which picture shows this?"
+      },
+      "options": [
+        {
+          "id": "voc_carreggiata",
+          "image": "img_voc_carreggiata"
+        },
+        {
+          "id": "voc_strada",
+          "image": "img_voc_strada"
+        },
+        {
+          "id": "voc_corsia",
+          "image": "img_voc_corsia"
+        },
+        {
+          "id": "voc_marciapiede",
+          "image": "img_voc_marciapiede"
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_strada"
+      },
+      "feedback": {
+        "en": "‘La strada’ is the whole road: the carriageway plus the pavements."
+      }
+    },
+    {
+      "id": "ex_voc_carreggiata_image",
+      "type": "image_choice",
+      "concept_id": "voc_carreggiata",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la carreggiata",
+        "en": "Which picture shows this?"
+      },
+      "options": [
+        {
+          "id": "voc_strada",
+          "image": "img_voc_strada"
+        },
+        {
+          "id": "voc_corsia",
+          "image": "img_voc_corsia"
+        },
+        {
+          "id": "voc_carreggiata",
+          "image": "img_voc_carreggiata"
+        },
+        {
+          "id": "voc_marciapiede",
+          "image": "img_voc_marciapiede"
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_carreggiata"
+      },
+      "feedback": {
+        "en": "‘La carreggiata’ is only the part where vehicles drive — not the pavements."
+      }
+    },
+    {
+      "id": "ex_voc_corsia_image",
+      "type": "image_choice",
+      "concept_id": "voc_corsia",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la corsia",
+        "en": "Which picture shows this?"
+      },
+      "options": [
+        {
+          "id": "voc_strada",
+          "image": "img_voc_strada"
+        },
+        {
+          "id": "voc_carreggiata",
+          "image": "img_voc_carreggiata"
+        },
+        {
+          "id": "voc_marciapiede",
+          "image": "img_voc_marciapiede"
+        },
+        {
+          "id": "voc_corsia",
+          "image": "img_voc_corsia"
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_corsia"
+      },
+      "feedback": {
+        "en": "‘La corsia’ is one single lane of the carriageway."
+      }
+    },
+    {
+      "id": "ex_voc_marciapiede_image",
+      "type": "image_choice",
+      "concept_id": "voc_marciapiede",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il marciapiede",
+        "en": "Which picture shows this?"
+      },
+      "options": [
+        {
+          "id": "voc_marciapiede",
+          "image": "img_voc_marciapiede"
+        },
+        {
+          "id": "voc_strada",
+          "image": "img_voc_strada"
+        },
+        {
+          "id": "voc_carreggiata",
+          "image": "img_voc_carreggiata"
+        },
+        {
+          "id": "voc_corsia",
+          "image": "img_voc_corsia"
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_marciapiede"
+      },
+      "feedback": {
+        "en": "‘Il marciapiede’ is the raised pavement for pedestrians, beside the carriageway."
+      }
+    },
+    {
       "id": "ex_voc_strada_listen",
       "type": "listen_choice",
       "concept_id": "voc_strada",

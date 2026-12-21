@@ -27,6 +27,34 @@ void main() {
         isTrue);
   });
 
+  test('Lesson 1 images are present, hashed and used', () {
+    final images = (pack['images'] as List).cast<Map<String, Object?>>();
+    expect(images, hasLength(8));
+    final concepts = (pack['concepts'] as List).cast<Map<String, Object?>>();
+    expect(concepts.every((c) => c['image'] != null), isTrue);
+    final steps = ((pack['lessons'] as List).first['steps'] as List)
+        .cast<Map<String, Object?>>();
+    expect(steps.where((s) => s['type'] == 'image_choice'), hasLength(4));
+  });
+
+  test('a changed image file is caught by its checksum', () {
+    final tmp = Directory.systemTemp.createTempSync('pack');
+    addTearDown(() => tmp.deleteSync(recursive: true));
+    for (final e in Directory('$repo/content').listSync(recursive: true)) {
+      final rel = e.path.substring('$repo/content'.length);
+      if (e is Directory) {
+        Directory('${tmp.path}/content$rel').createSync(recursive: true);
+      }
+      if (e is File) {
+        File('${tmp.path}/content$rel')
+          ..createSync(recursive: true)
+          ..writeAsBytesSync(e.readAsBytesSync());
+      }
+    }
+    File('${tmp.path}/content/media/lesson1/strada.webp').writeAsBytesSync([0]);
+    expect(() => buildPack(tmp.path, version: 't'), throwsStateError);
+  });
+
   test('encoded pack is stable JSON', () {
     expect(encodePack(pack), encodePack(buildPack(repo, version: 'test')));
   });
@@ -69,6 +97,19 @@ void main() {
         ['La', 'strada', 'è', 'corta']
       ];
       expect(validatePack(p).errors.join(), contains('different tokens'));
+    });
+
+    test('image choice with an option missing its image', () {
+      final p = clone(pack);
+      ((step(p, 'ex_voc_corsia_image')['options'] as List)[1] as Map)
+          .remove('image');
+      expect(validatePack(p).errors.join(), contains('every option needs'));
+    });
+
+    test('image without alt text', () {
+      final p = clone(pack);
+      ((p['images'] as List).first as Map)['alt_text'] = {'en': 'x'};
+      expect(validatePack(p).errors.join(), contains('alt text'));
     });
 
     test('visual exercise without an image asset', () {

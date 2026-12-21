@@ -1,3 +1,188 @@
 {
-  "images": []
+  "images": [
+    {
+      "id": "img_voc_strada",
+      "concept_id": "voc_strada",
+      "kind": "illustration",
+      "file": "media/lesson1/strada.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "73b51fad97996b128006a9d4e45a00be8d5b42fd67775c958704862fb26fd8b4",
+      "alt_text": {
+        "it": "Una strada urbana: carreggiata al centro e marciapiedi ai lati, tutta evidenziata.",
+        "en": "An urban street with the carriageway and both pavements highlighted.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_carreggiata",
+      "concept_id": "voc_carreggiata",
+      "kind": "illustration",
+      "file": "media/lesson1/carreggiata.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "1d30773d108bf0a2ca1f75718e5674a1520c139aebced7fd6c5084169a857c84",
+      "alt_text": {
+        "it": "La stessa strada con evidenziata solo la carreggiata, dove passano i veicoli.",
+        "en": "The same street with only the carriageway, where vehicles drive, highlighted.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_corsia",
+      "concept_id": "voc_corsia",
+      "kind": "illustration",
+      "file": "media/lesson1/corsia.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "4b5b0e0e2bcc2dacd98ff3d65c9bdee5ee593315ebf00a8d7f5ae23446cb3dbc",
+      "alt_text": {
+        "it": "Due corsie nello stesso senso, separate da una linea tratteggiata; una corsia è evidenziata.",
+        "en": "Two lanes in the same direction, separated by a dashed line; one lane is highlighted.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_marciapiede",
+      "concept_id": "voc_marciapiede",
+      "kind": "illustration",
+      "file": "media/lesson1/marciapiede.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "f4695cd64f3a5ec6b12fc8e25822bf81aab57fb3fa2559f5f1938f0703e483d2",
+      "alt_text": {
+        "it": "La stessa strada con evidenziato un solo marciapiede rialzato.",
+        "en": "The same street with one raised pavement highlighted.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_pedone",
+      "concept_id": "voc_pedone",
+      "kind": "illustration",
+      "file": "media/lesson1/pedone.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "cf8d3a3ef819fc43c4fe21c78c909d0c0c962d1fef63d8ccca6c83bc4ee74ba0",
+      "alt_text": {
+        "it": "Un pedone visto da dietro che cammina sul marciapiede.",
+        "en": "A pedestrian seen from behind, walking on the pavement.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_incrocio",
+      "concept_id": "voc_incrocio",
+      "kind": "illustration",
+      "file": "media/lesson1/incrocio.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "2a0af5a37dba4467d16c4797ade90698f1523b20faea701831cbba841a93cb83",
+      "alt_text": {
+        "it": "Un incrocio a quattro vie visto dall'alto.",
+        "en": "A four-way crossroads seen from above.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_rotatoria",
+      "concept_id": "voc_rotatoria",
+      "kind": "illustration",
+      "file": "media/lesson1/rotatoria.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "c122cf435606b4b7373b58d7e46a76e3897bdc8bdca05d43ab2422ac403ee838",
+      "alt_text": {
+        "it": "Una rotatoria vista dall'alto con isola centrale verde e quattro ingressi.",
+        "en": "A roundabout seen from above with a green central island and four entries.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_voc_semaforo",
+      "concept_id": "voc_semaforo",
+      "kind": "illustration",
+      "file": "media/lesson1/semaforo.webp",
+      "mime": "image/webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "d8c193f18ee1fa2b43f7130a84b4bdc853a407c76680a5527c92f326864deb2d",
+      "alt_text": {
+        "it": "Un semaforo veicolare a tre luci con il rosso acceso.",
+        "en": "A three-light vehicle traffic light with the red light on.",
+        "ne": null
+      },
+      "origin": "ai_generated",
+      "generator": "OpenAI Codex built-in image generation (model id not exposed)",
+      "generated_at": "2026-12-21",
+      "brief": "patente-assets/IMAGE_TASK.md (outside repo)",
+      "license": "owner-approved for this repository (2026-12-21); generated original illustration, no third-party material",
+      "review_status": "draft",
+      "reviewer": null,
+      "notes": "Original diagram, not an official sign. Needs human review before approved."
+    }
+  ]
 }
