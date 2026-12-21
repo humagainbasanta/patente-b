@@ -342,4 +342,84 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get actionCancel => 'रद्द गर्नुहोस्';
+
+  @override
+  String get lessonCheckAnswer => 'जाँच्नुहोस्';
+
+  @override
+  String get lessonShowAnswer => 'उत्तर हेर्नुहोस्';
+
+  @override
+  String get lessonSkipListening => 'सुन्ने चरण छोड्नुहोस्';
+
+  @override
+  String get lessonRepairBadge => 'फेरि प्रयास गरौँ';
+
+  @override
+  String get lessonLeaveTitle => 'सत्र छोड्ने?';
+
+  @override
+  String get lessonLeaveBody =>
+      'तपाईँको प्रगति यस उपकरणमा सुरक्षित छ। पछि यहीँबाट निरन्तर गर्न सक्नुहुन्छ।';
+
+  @override
+  String get lessonKeepStudying => 'अध्ययन जारी राख्नुहोस्';
+
+  @override
+  String get lessonSaveAndExit => 'सुरक्षित गरी बाहिरिनुहोस्';
+
+  @override
+  String get lessonUndoneNotice => 'अन्तिम उत्तर पूर्ववत गरियो।';
+
+  @override
+  String get lessonTypeHint => 'इटालियनमा लेख्नुहोस्';
+
+  @override
+  String get lessonArticleOptionalHint =>
+      'आर्टिकल वैकल्पिक छ, तर लेख्ने प्रयास गर्नुहोस् (जस्तै la strada)।';
+
+  @override
+  String get lessonOrderClear => 'सफा गर्नुहोस्';
+
+  @override
+  String get lessonReportIssue => 'समस्या रिपोर्ट गर्नुहोस्';
+
+  @override
+  String get lessonReportSaved => 'रिपोर्ट स्थानीय रूपमा सुरक्षित गरियो।';
+
+  @override
+  String get lessonCompleteTitle => 'सत्र पूरा भयो';
+
+  @override
+  String lessonCompleteSummary(int steps, int correct) {
+    return '$steps चरण पूरा · $correct स्वतन्त्र सम्झना';
+  }
+
+  @override
+  String get lessonBackToHome => 'गृहपृष्ठमा फर्कनुहोस्';
+
+  @override
+  String get reviewStartSession => 'दोहोर्‍याउने सत्र सुरु गर्नुहोस्';
+
+  @override
+  String get reviewAllCaughtUp => 'अहिलेका लागि सबै पूरा भयो';
+
+  @override
+  String get reviewAllCaughtUpBody =>
+      'अर्को तालिका नआएसम्म पाठ १ पूरा गर्नुहोस् वा तल अतिरिक्त अभ्यास गर्नुहोस्।';
+
+  @override
+  String get reviewExtraPracticeTitle => 'स्वैच्छिक अतिरिक्त अभ्यास';
+
+  @override
+  String get reviewExtraPracticeDesc =>
+      'तपाईँको दोहोर्‍याउने तालिका नबदली पाठ १ का ८ शब्द अभ्यास गर्नुहोस्।';
+
+  @override
+  String get reviewStartExtraPractice => 'पाठ १ का शब्द अभ्यास गर्नुहोस्';
+
+  @override
+  String reviewBookmarkedTitle(int count) {
+    return 'बचत गरिएका शब्द ($count)';
+  }
 }

@@ -344,4 +344,84 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get actionCancel => 'Annulla';
+
+  @override
+  String get lessonCheckAnswer => 'Verifica';
+
+  @override
+  String get lessonShowAnswer => 'Mostra risposta';
+
+  @override
+  String get lessonSkipListening => 'Salta ascolto';
+
+  @override
+  String get lessonRepairBadge => 'Riproviamo';
+
+  @override
+  String get lessonLeaveTitle => 'Uscire dalla sessione?';
+
+  @override
+  String get lessonLeaveBody =>
+      'I tuoi progressi sono salvati sul dispositivo. Potrai riprendere più tardi.';
+
+  @override
+  String get lessonKeepStudying => 'Continua a studiare';
+
+  @override
+  String get lessonSaveAndExit => 'Salva ed esci';
+
+  @override
+  String get lessonUndoneNotice => 'Ultima risposta annullata.';
+
+  @override
+  String get lessonTypeHint => 'Scrivi in italiano';
+
+  @override
+  String get lessonArticleOptionalHint =>
+      'Articolo facoltativo, ma prova a includerlo (es. la strada).';
+
+  @override
+  String get lessonOrderClear => 'Cancella';
+
+  @override
+  String get lessonReportIssue => 'Segnala problema';
+
+  @override
+  String get lessonReportSaved => 'Segnalazione salvata in locale.';
+
+  @override
+  String get lessonCompleteTitle => 'Sessione completata';
+
+  @override
+  String lessonCompleteSummary(int steps, int correct) {
+    return '$steps passaggi completati · $correct richiami autonomi';
+  }
+
+  @override
+  String get lessonBackToHome => 'Torna alla Home';
+
+  @override
+  String get reviewStartSession => 'Inizia sessione di ripasso';
+
+  @override
+  String get reviewAllCaughtUp => 'Tutto aggiornato per ora';
+
+  @override
+  String get reviewAllCaughtUpBody =>
+      'Completa la Lezione 1 oppure fai pratica volontaria qui sotto in attesa dei prossimi ripassi.';
+
+  @override
+  String get reviewExtraPracticeTitle => 'Pratica extra volontaria';
+
+  @override
+  String get reviewExtraPracticeDesc =>
+      'Esercita le 8 parole della Lezione 1 senza alterare il calendario dei ripassi.';
+
+  @override
+  String get reviewStartExtraPractice => 'Esercita parole Lezione 1';
+
+  @override
+  String reviewBookmarkedTitle(int count) {
+    return 'Parole salvate ($count)';
+  }
 }

@@ -702,6 +702,150 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Cancel'**
   String get actionCancel;
+
+  /// No description provided for @lessonCheckAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Check'**
+  String get lessonCheckAnswer;
+
+  /// No description provided for @lessonShowAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Show answer'**
+  String get lessonShowAnswer;
+
+  /// No description provided for @lessonSkipListening.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip listening step'**
+  String get lessonSkipListening;
+
+  /// No description provided for @lessonRepairBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Let\'s try again'**
+  String get lessonRepairBadge;
+
+  /// No description provided for @lessonLeaveTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave session?'**
+  String get lessonLeaveTitle;
+
+  /// No description provided for @lessonLeaveBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your progress is saved on this device. You can resume later.'**
+  String get lessonLeaveBody;
+
+  /// No description provided for @lessonKeepStudying.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep studying'**
+  String get lessonKeepStudying;
+
+  /// No description provided for @lessonSaveAndExit.
+  ///
+  /// In en, this message translates to:
+  /// **'Save & exit'**
+  String get lessonSaveAndExit;
+
+  /// No description provided for @lessonUndoneNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Last answer undone.'**
+  String get lessonUndoneNotice;
+
+  /// No description provided for @lessonTypeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Type in Italian'**
+  String get lessonTypeHint;
+
+  /// No description provided for @lessonArticleOptionalHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Article optional, but try including it (e.g. la strada).'**
+  String get lessonArticleOptionalHint;
+
+  /// No description provided for @lessonOrderClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear'**
+  String get lessonOrderClear;
+
+  /// No description provided for @lessonReportIssue.
+  ///
+  /// In en, this message translates to:
+  /// **'Report issue'**
+  String get lessonReportIssue;
+
+  /// No description provided for @lessonReportSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Issue saved locally for review.'**
+  String get lessonReportSaved;
+
+  /// No description provided for @lessonCompleteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Session complete'**
+  String get lessonCompleteTitle;
+
+  /// No description provided for @lessonCompleteSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed {steps} steps · {correct} independent recalls'**
+  String lessonCompleteSummary(int steps, int correct);
+
+  /// No description provided for @lessonBackToHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to Home'**
+  String get lessonBackToHome;
+
+  /// No description provided for @reviewStartSession.
+  ///
+  /// In en, this message translates to:
+  /// **'Start review session'**
+  String get reviewStartSession;
+
+  /// No description provided for @reviewAllCaughtUp.
+  ///
+  /// In en, this message translates to:
+  /// **'All caught up for now'**
+  String get reviewAllCaughtUp;
+
+  /// No description provided for @reviewAllCaughtUpBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete Lesson 1 or practise voluntarily below while you wait for your next scheduled reviews.'**
+  String get reviewAllCaughtUpBody;
+
+  /// No description provided for @reviewExtraPracticeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Voluntary extra practice'**
+  String get reviewExtraPracticeTitle;
+
+  /// No description provided for @reviewExtraPracticeDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise all 8 Lesson 1 words without changing your review schedule.'**
+  String get reviewExtraPracticeDesc;
+
+  /// No description provided for @reviewStartExtraPractice.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise Lesson 1 words'**
+  String get reviewStartExtraPractice;
+
+  /// No description provided for @reviewBookmarkedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved words ({count})'**
+  String reviewBookmarkedTitle(int count);
 }
 
 class _AppLocalizationsDelegate

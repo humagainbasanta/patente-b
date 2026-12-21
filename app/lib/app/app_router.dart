@@ -3,7 +3,9 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../features/home/home_screen.dart';
+import '../features/lesson/lesson_player_screen.dart';
 import '../features/onboarding/onboarding_screen.dart';
+import '../features/review/review_screen.dart';
 import '../features/settings/settings_screen.dart';
 import '../ui/ui.dart';
 import 'providers.dart';
@@ -54,16 +56,15 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: '/lesson/:lessonId',
-        builder: (context, state) => _BootstrapPlaceholderScreen(
-          destination: null,
-          customTitle: 'Lesson ${state.pathParameters['lessonId'] ?? ''}',
-        ),
+        builder: (context, state) =>
+            LessonPlayerScreen(lessonId: state.pathParameters['lessonId']),
       ),
       GoRoute(
         path: AppRoutes.reviewSession,
-        builder: (context, state) => const _BootstrapPlaceholderScreen(
-          destination: null,
-          customTitle: 'Review session',
+        builder: (context, state) => LessonPlayerScreen(
+          reviewMode: true,
+          voluntaryExtraPractice: state.uri.queryParameters['extra'] == 'true',
+          conceptFilterId: state.uri.queryParameters['concept'],
         ),
       ),
       StatefulShellRoute.indexedStack(
@@ -82,9 +83,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.review,
-                builder: (context, state) => const _BootstrapPlaceholderScreen(
-                  destination: AppDestination.review,
-                ),
+                builder: (context, state) => const ReviewScreen(),
               ),
             ],
           ),

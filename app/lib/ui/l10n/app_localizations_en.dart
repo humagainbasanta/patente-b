@@ -345,4 +345,84 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get actionCancel => 'Cancel';
+
+  @override
+  String get lessonCheckAnswer => 'Check';
+
+  @override
+  String get lessonShowAnswer => 'Show answer';
+
+  @override
+  String get lessonSkipListening => 'Skip listening step';
+
+  @override
+  String get lessonRepairBadge => 'Let\'s try again';
+
+  @override
+  String get lessonLeaveTitle => 'Leave session?';
+
+  @override
+  String get lessonLeaveBody =>
+      'Your progress is saved on this device. You can resume later.';
+
+  @override
+  String get lessonKeepStudying => 'Keep studying';
+
+  @override
+  String get lessonSaveAndExit => 'Save & exit';
+
+  @override
+  String get lessonUndoneNotice => 'Last answer undone.';
+
+  @override
+  String get lessonTypeHint => 'Type in Italian';
+
+  @override
+  String get lessonArticleOptionalHint =>
+      'Article optional, but try including it (e.g. la strada).';
+
+  @override
+  String get lessonOrderClear => 'Clear';
+
+  @override
+  String get lessonReportIssue => 'Report issue';
+
+  @override
+  String get lessonReportSaved => 'Issue saved locally for review.';
+
+  @override
+  String get lessonCompleteTitle => 'Session complete';
+
+  @override
+  String lessonCompleteSummary(int steps, int correct) {
+    return 'Completed $steps steps · $correct independent recalls';
+  }
+
+  @override
+  String get lessonBackToHome => 'Back to Home';
+
+  @override
+  String get reviewStartSession => 'Start review session';
+
+  @override
+  String get reviewAllCaughtUp => 'All caught up for now';
+
+  @override
+  String get reviewAllCaughtUpBody =>
+      'Complete Lesson 1 or practise voluntarily below while you wait for your next scheduled reviews.';
+
+  @override
+  String get reviewExtraPracticeTitle => 'Voluntary extra practice';
+
+  @override
+  String get reviewExtraPracticeDesc =>
+      'Practise all 8 Lesson 1 words without changing your review schedule.';
+
+  @override
+  String get reviewStartExtraPractice => 'Practise Lesson 1 words';
+
+  @override
+  String reviewBookmarkedTitle(int count) {
+    return 'Saved words ($count)';
+  }
 }
