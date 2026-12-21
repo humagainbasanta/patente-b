@@ -16,6 +16,7 @@ Completed:
 - 2026-12-21 12:57 UTC: pushed `agent/codex-bootstrap` to origin and opened draft PR #9 (`feat(app): workspace, Flutter scaffold and CI (COD-001)`). Main advanced with a docs-only UI PR while COD-001 was in progress; merged `origin/main` into this branch as `25fe05f` without conflicts and without rewriting published history.
 - 2026-12-21 12:58 UTC: PR CI run 50805521919 failed before project commands. `android-actions/setup-android@v3` invoked `sdkmanager tools`; the SDK repository returned `Warning: Failed to find package 'tools'`, then the action exited 1. Removed that action; the GitHub runner already has Android command-line tools, and the next step installs SDK 36 directly. Awaiting a new CI run.
 - 2026-12-21 13:00 UTC: PR CI run 50805856219 failed at the direct SDK step because `sdkmanager: command not found` (exit 127). The runner has `/usr/local/lib/android/sdk/cmdline-tools/16.0/bin/sdkmanager` but it is not on PATH. Updated CI to locate `sdkmanager` under `$ANDROID_HOME/cmdline-tools` before installing packages. Awaiting another run.
+- 2026-12-21 13:05 UTC: PR CI run 50806164865 completed successfully. GitHub reported success for SDK install, dependency resolution, formatting, analysis, app test, learning test, content-tools test, debug APK build and artifact upload. Artifact `patente-italiano-debug-apk` ID 17440056817 is 63,550,915 bytes as a ZIP upload; the local uncompressed debug APK is 136 MB. The run URL is https://github.com/humagainbasanta/patente-b/actions/runs/50806164865.
 
 Files owned/changed: root `pubspec.yaml`/`pubspec.lock`; `app/` scaffold; `.github/workflows/ci.yml`; `packages/learning/pubspec.yaml` workspace metadata; removed nested `packages/learning/pubspec.lock` (Dart workspace uses the root lockfile); this handoff.
 
@@ -35,7 +36,7 @@ Tests run (exact commands + outcomes):
 - `/Users/me/development/flutter/bin/flutter doctor -v` after SDK installation: exit 0; Flutter 3.50.3 / Dart 3.14.3 and Android toolchain SDK 36.1.0 passed; all Android licenses accepted; Xcode still warns about simulator runtimes and CocoaPods (irrelevant to the Android-only scaffold).
 - `git diff --cached --check`: exit 0 after excluding the generated Windows-only batch wrapper. `aapt dump badging app/build/app/outputs/flutter-apk/app-debug.apk` confirmed package/minSdk/targetSdk/compileSdk as above.
 
-Remaining work: push the CI fix, observe PR CI, and hand off PR #9 to Claude for review/merge. The debug APK is available locally and CI uploads its own artifact when the PR workflow passes.
+Remaining work: Claude reviews PR #9, then merges after final CI. The debug APK is available locally and as a CI artifact.
 
 Known limitations / decisions needing approval: the root Dart workspace requires changing only `packages/learning/pubspec.yaml` metadata and replacing its nested lockfile with the root lockfile; Claude should review this cross-owned manifest change. No new app dependency was added. The generated debug APK is 136 MB; no release size claim is made. iOS/macOS toolchain warnings do not affect this Android-only issue.
 
