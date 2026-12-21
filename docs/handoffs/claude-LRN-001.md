@@ -23,6 +23,6 @@ Dependencies: Codex for workspace layout and SDK pin; schemas/ADR 0001 for card 
 Known limitations / decisions needing approval:
 - ~~Add `fsrs: 2.0.1` (MIT)~~: approved by owner 2026-12-21.
 - Install the Dart SDK (or Flutter, which bundles it) on this machine.
-- Push: `main` and the agent branches exist only locally. This machine has no GitHub credentials, so nothing has been pushed.
+- ~~Push~~: resolved 2026-12-21. Owner signed in with `gh`; `main` and all four agent branches pushed to github.com/humagainbasanta/patente-b.
 
 Next agent instructions: after approval and an SDK being available, start LRN-002 in `packages/learning` with tests first; do not touch app/, schemas/ or CI without the integrator.

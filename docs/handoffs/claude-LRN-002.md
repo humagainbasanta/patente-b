@@ -26,6 +26,6 @@ Remaining work:
 - `Scheduler` domain wrapper (`review`, `predictRecall`) waits for ADR 0001 card-state / review-event shapes so it does not fork persistence contracts.
 - LRN-003 grader, LRN-004 recordAttempt with fakes, LRN-005 due queue, LRN-006 mastery and exam scoring (see claude-LRN-001.md).
 
-Known limitations: nothing pushed (no GitHub credentials on this machine). No CI yet (Codex).
+Known limitations: no CI yet (Codex). (Push resolved 2026-12-21: see LRN-003.)
 
 Next agent instructions: run the four commands above in packages/learning before changing anything. Start LRN-003 (deterministic grader) test-first; it has no dependency on ADR 0001.

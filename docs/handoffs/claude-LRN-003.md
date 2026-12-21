@@ -24,3 +24,7 @@ Tests run (packages/learning, dart = ~/.local/dart-sdk/bin/dart 3.14.4):
 - `dart test` -> +69: All tests passed
 
 Remaining: LRN-004 recordAttempt with fakes (needs ADR 0001 shapes, or a proposal from Claude), LRN-005 due queue, LRN-006 mastery and exam scoring. Article detection only looks at the first word (no articulated prepositions such as "della").
+
+## Repository and visibility (2026-12-21)
+- `main` (0bf853b) and the four agent branches are pushed to github.com/humagainbasanta/patente-b. `gh` 2.108.0 is the Git credential helper on this machine (expiring token, refreshed by gh).
+- Owner decision: the repository stays **public**. This overrides "private repository" in README.md and docs/DELIVERY.md (M0); those shared docs are unchanged pending integrator/owner edit. Consequence for all agents: never commit secrets, learner data, unlicensed media or unreviewed official question-bank text, because every push is published.
