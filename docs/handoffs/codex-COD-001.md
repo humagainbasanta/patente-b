@@ -1,7 +1,7 @@
 # COD-001 / Codex / 2026-12-21 12:40 UTC
 
 Base SHA: `7f89dd32f1d6524794f43869d9ebc931011c1fa7` (`origin/main` after fetch)
-Branch / latest code commit: `agent/codex-bootstrap` / `299450f`
+Branch / latest integration commit: `agent/codex-bootstrap` / `25fe05f` (COD-001 code: `299450f`)
 Status: review
 
 Completed:
@@ -13,6 +13,7 @@ Completed:
 - 2026-12-21 12:53 UTC: Android platform 36 and build-tools 36.1.0 became available. The APK build reached Gradle `assembleDebug`, downloaded Gradle 9.5.0, installed NDK 28.2.13676358 and Android Build-Tools 36.0.0, and is still compiling. The earlier failed APK attempt is superseded by this ongoing run; no success has been claimed.
 - 2026-12-21 12:56 UTC: debug APK build passed. `aapt dump badging` confirmed package `com.patenteitaliano.app`, minSdk 26, targetSdk/compileSdk 36. APK size is 136 MB (debug). The INTERNET permission in the APK comes from the generated debug manifest; the main/release manifest has no INTERNET permission.
 - Committed the scaffold, workspace and CI as `299450f` (`feat(app): scaffold workspace and Android CI (COD-001)`).
+- 2026-12-21 12:57 UTC: pushed `agent/codex-bootstrap` to origin and opened draft PR #9 (`feat(app): workspace, Flutter scaffold and CI (COD-001)`). Main advanced with a docs-only UI PR while COD-001 was in progress; merged `origin/main` into this branch as `25fe05f` without conflicts and without rewriting published history.
 
 Files owned/changed: root `pubspec.yaml`/`pubspec.lock`; `app/` scaffold; `.github/workflows/ci.yml`; `packages/learning/pubspec.yaml` workspace metadata; removed nested `packages/learning/pubspec.lock` (Dart workspace uses the root lockfile); this handoff.
 
@@ -32,7 +33,7 @@ Tests run (exact commands + outcomes):
 - `/Users/me/development/flutter/bin/flutter doctor -v` after SDK installation: exit 0; Flutter 3.50.3 / Dart 3.14.3 and Android toolchain SDK 36.1.0 passed; all Android licenses accepted; Xcode still warns about simulator runtimes and CocoaPods (irrelevant to the Android-only scaffold).
 - `git diff --cached --check`: exit 0 after excluding the generated Windows-only batch wrapper. `aapt dump badging app/build/app/outputs/flutter-apk/app-debug.apk` confirmed package/minSdk/targetSdk/compileSdk as above.
 
-Remaining work: commit this handoff, push branch, open PR to `main`, and observe PR CI. The debug APK is available locally and CI uploads it as an artifact when the PR workflow runs.
+Remaining work: push this integration update, observe PR CI, and hand off PR #9 to Claude for review/merge. The debug APK is available locally and CI uploads its own artifact when the PR workflow runs.
 
 Known limitations / decisions needing approval: the root Dart workspace requires changing only `packages/learning/pubspec.yaml` metadata and replacing its nested lockfile with the root lockfile; Claude should review this cross-owned manifest change. No new app dependency was added. The generated debug APK is 136 MB; no release size claim is made. iOS/macOS toolchain warnings do not affect this Android-only issue.
 
