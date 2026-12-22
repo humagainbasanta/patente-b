@@ -7,9 +7,10 @@ import '../tokens/app_spacing.dart';
 import '../tokens/app_typography.dart';
 
 /// Offline Italian pronunciation controls (`1.0x` normal and `0.75x` slow)
-/// with an honest fallback and install guide when no offline Italian voice is
-/// installed (`docs/adr/0001-shared-contracts.md`, `docs/ui/DESIGN.md` §3.2).
-class AudioControlBar extends StatelessWidget {
+/// with optional one-shot auto-play (`AG-011D`) and an honest fallback and
+/// install guide when no offline Italian voice is installed
+/// (`docs/adr/0001-shared-contracts.md`, `docs/ui/DESIGN.md` §3.2).
+class AudioControlBar extends StatefulWidget {
   const AudioControlBar({
     super.key,
     required this.controller,
@@ -17,6 +18,9 @@ class AudioControlBar extends StatelessWidget {
     this.ipaHint,
     this.normalRate = 1.0,
     this.slowRate = 0.75,
+    this.autoPlay = false,
+    this.autoPlayKey,
+    this.playedKeys,
   });
 
   final UiSpeechController controller;
@@ -24,6 +28,65 @@ class AudioControlBar extends StatelessWidget {
   final String? ipaHint;
   final double normalRate;
   final double slowRate;
+
+  /// When true, automatically plays [italianText] once when this card appears
+  /// for the first time (per [autoPlayKey], or [italianText] if omitted), then
+  /// labels the primary button "Listen again". Never replays on rebuilds or
+  /// when returning to an already-played key in [playedKeys].
+  final bool autoPlay;
+  final String? autoPlayKey;
+  final Set<String>? playedKeys;
+
+  @override
+  State<AudioControlBar> createState() => _AudioControlBarState();
+}
+
+class _AudioControlBarState extends State<AudioControlBar> {
+  final Set<String> _localPlayedKeys = {};
+
+  String get _effectiveKey => widget.autoPlayKey ?? widget.italianText;
+
+  bool get _hasAutoPlayed =>
+      _localPlayedKeys.contains(_effectiveKey) ||
+      (widget.playedKeys?.contains(_effectiveKey) ?? false);
+
+  @override
+  void initState() {
+    super.initState();
+    _maybeScheduleAutoPlay();
+  }
+
+  @override
+  void didUpdateWidget(covariant AudioControlBar oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.autoPlayKey != widget.autoPlayKey ||
+        oldWidget.italianText != widget.italianText ||
+        (!oldWidget.autoPlay && widget.autoPlay)) {
+      _maybeScheduleAutoPlay();
+    }
+  }
+
+  void _maybeScheduleAutoPlay() {
+    if (!widget.autoPlay) return;
+    final status = widget.controller.status;
+    if (status == UiSpeechStatus.noOfflineItalianVoice ||
+        status == UiSpeechStatus.unavailable) {
+      return;
+    }
+    final key = _effectiveKey;
+    if (_localPlayedKeys.contains(key) ||
+        (widget.playedKeys?.contains(key) ?? false)) {
+      return;
+    }
+    _localPlayedKeys.add(key);
+    widget.playedKeys?.add(key);
+    final text = widget.italianText;
+    final rate = widget.normalRate;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      widget.controller.speak(text, rate: rate);
+    });
+  }
 
   Future<void> _showInstallGuide(BuildContext context) {
     final l10n = AppLocalizations.of(context);
@@ -61,7 +124,7 @@ class AudioControlBar extends StatelessWidget {
                 children: [
                   FilledButton(
                     onPressed: () async {
-                      await controller.refreshStatus();
+                      await widget.controller.refreshStatus();
                       if (sheetContext.mounted) {
                         Navigator.of(sheetContext).pop();
                       }
@@ -84,30 +147,35 @@ class AudioControlBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListenableBuilder(
-      listenable: controller,
+      listenable: widget.controller,
       builder: (context, _) {
         final l10n = AppLocalizations.of(context);
-        final status = controller.status;
+        final status = widget.controller.status;
         final isUnavailable =
             status == UiSpeechStatus.noOfflineItalianVoice ||
             status == UiSpeechStatus.unavailable;
 
         if (isUnavailable) {
           return _UnavailableVoiceCard(
-            italianText: italianText,
-            ipaHint: ipaHint,
+            italianText: widget.italianText,
+            ipaHint: widget.ipaHint,
             onOpenGuide: () => _showInstallGuide(context),
-            onRecheck: controller.refreshStatus,
+            onRecheck: widget.controller.refreshStatus,
           );
         }
 
         final isSpeakingThis =
             status == UiSpeechStatus.speaking &&
-            controller.activeText == italianText;
+            widget.controller.activeText == widget.italianText;
         final speakingNormal =
-            isSpeakingThis && controller.activeRate == normalRate;
+            isSpeakingThis && widget.controller.activeRate == widget.normalRate;
         final speakingSlow =
-            isSpeakingThis && controller.activeRate == slowRate;
+            isSpeakingThis && widget.controller.activeRate == widget.slowRate;
+        final primaryLabel = speakingNormal
+            ? l10n.audioStopLabel
+            : (_hasAutoPlayed
+                  ? l10n.audioListenAgainLabel
+                  : l10n.audioListenLabel);
 
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -126,18 +194,19 @@ class AudioControlBar extends StatelessWidget {
                   child: FilledButton.tonal(
                     onPressed: () {
                       if (speakingNormal) {
-                        controller.stop();
+                        widget.controller.stop();
                       } else {
-                        controller.speak(italianText, rate: normalRate);
+                        widget.controller.speak(
+                          widget.italianText,
+                          rate: widget.normalRate,
+                        );
                       }
                     },
                     child: _AdaptiveButtonContent(
                       icon: speakingNormal
                           ? Icons.stop_rounded
                           : Icons.volume_up_rounded,
-                      label: speakingNormal
-                          ? l10n.audioStopLabel
-                          : l10n.audioListenLabel,
+                      label: primaryLabel,
                     ),
                   ),
                 ),
@@ -149,9 +218,12 @@ class AudioControlBar extends StatelessWidget {
                   child: OutlinedButton(
                     onPressed: () {
                       if (speakingSlow) {
-                        controller.stop();
+                        widget.controller.stop();
                       } else {
-                        controller.speak(italianText, rate: slowRate);
+                        widget.controller.speak(
+                          widget.italianText,
+                          rate: widget.slowRate,
+                        );
                       }
                     },
                     child: _AdaptiveButtonContent(

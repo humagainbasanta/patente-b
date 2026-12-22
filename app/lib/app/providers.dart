@@ -157,6 +157,9 @@ class AppSettingsNotifier extends AsyncNotifier<AppSettings> {
   Future<void> setDefaultSpeechRate(double rate) =>
       _update((s) => s.copyWith(defaultSpeechRate: rate));
 
+  Future<void> setAutoPlayAudio(bool enabled) =>
+      _update((s) => s.copyWith(autoPlayAudio: enabled));
+
   Future<void> setHighContrast(bool enabled) =>
       _update((s) => s.copyWith(highContrast: enabled));
 

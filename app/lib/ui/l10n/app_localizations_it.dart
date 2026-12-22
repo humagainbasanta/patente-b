@@ -974,4 +974,10 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get examAboutThisSign => 'Scopri questo segnale';
+
+  @override
+  String get audioListenAgainLabel => 'Ascolta di nuovo';
+
+  @override
+  String get settingsAutoPlayWords => 'Riproduci automaticamente le parole';
 }

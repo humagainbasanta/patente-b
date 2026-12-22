@@ -247,7 +247,19 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                             ),
                           ],
                         ),
-                        const SizedBox(height: AppSpacing.space3),
+                        const SizedBox(height: AppSpacing.space2),
+                        SwitchListTile(
+                          key: const Key('settings_auto_play_switch'),
+                          contentPadding: EdgeInsets.zero,
+                          title: Text(
+                            l10n.settingsAutoPlayWords,
+                            textHeightBehavior:
+                                AppTypography.devanagariTextHeightBehavior,
+                          ),
+                          value: settings.autoPlayAudio,
+                          onChanged: notifier.setAutoPlayAudio,
+                        ),
+                        const SizedBox(height: AppSpacing.space2),
                         AudioControlBar(
                           controller: speech,
                           italianText: 'La strada è lunga.',

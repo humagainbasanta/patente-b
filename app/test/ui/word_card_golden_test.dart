@@ -64,6 +64,7 @@ void main() {
         tester.view.resetDevicePixelRatio();
       });
 
+      final speech = FakeUiSpeechController();
       await tester.pumpWidget(
         ProviderScope(
           overrides: [
@@ -74,9 +75,7 @@ void main() {
                 const AppSettings(onboardingCompleted: true),
               ),
             ),
-            uiSpeechControllerProvider.overrideWithValue(
-              FakeUiSpeechController(),
-            ),
+            uiSpeechControllerProvider.overrideWithValue(speech),
           ],
           child: MaterialApp(
             debugShowCheckedModeBanner: false,
@@ -88,6 +87,9 @@ void main() {
           ),
         ),
       );
+      await tester.pumpAndSettle();
+      // Finish the automatic one-shot pronunciation so the button settles to "Listen again".
+      await speech.stop();
       await tester.pumpAndSettle();
 
       // Precache the approved FLUX.2 word picture (JPEG) so it paints in the golden.

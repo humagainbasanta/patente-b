@@ -12,6 +12,7 @@ class AppSettings {
     this.supportLocaleCode = 'en',
     this.dailyGoalMinutes = 10,
     this.defaultSpeechRate = 1.0,
+    this.autoPlayAudio = true,
     this.highContrast = false,
     this.reduceMotion = false,
     this.allowNewDespiteBacklog = false,
@@ -24,6 +25,7 @@ class AppSettings {
   final String supportLocaleCode;
   final int dailyGoalMinutes;
   final double defaultSpeechRate;
+  final bool autoPlayAudio;
   final bool highContrast;
   final bool reduceMotion;
   final bool allowNewDespiteBacklog;
@@ -36,6 +38,7 @@ class AppSettings {
     String? supportLocaleCode,
     int? dailyGoalMinutes,
     double? defaultSpeechRate,
+    bool? autoPlayAudio,
     bool? highContrast,
     bool? reduceMotion,
     bool? allowNewDespiteBacklog,
@@ -47,6 +50,7 @@ class AppSettings {
     supportLocaleCode: supportLocaleCode ?? this.supportLocaleCode,
     dailyGoalMinutes: dailyGoalMinutes ?? this.dailyGoalMinutes,
     defaultSpeechRate: defaultSpeechRate ?? this.defaultSpeechRate,
+    autoPlayAudio: autoPlayAudio ?? this.autoPlayAudio,
     highContrast: highContrast ?? this.highContrast,
     reduceMotion: reduceMotion ?? this.reduceMotion,
     allowNewDespiteBacklog:
@@ -62,6 +66,7 @@ class AppSettings {
     'support_locale': supportLocaleCode,
     'daily_goal_minutes': dailyGoalMinutes,
     'default_speech_rate': defaultSpeechRate,
+    'auto_play_audio': autoPlayAudio,
     'high_contrast': highContrast,
     'reduce_motion': reduceMotion,
     'allow_new_despite_backlog': allowNewDespiteBacklog,
@@ -96,6 +101,9 @@ class AppSettings {
       defaultSpeechRate: rate is num && rate > 0 && rate <= 2
           ? rate.toDouble()
           : 1.0,
+      autoPlayAudio: json['auto_play_audio'] is bool
+          ? json['auto_play_audio']! as bool
+          : true,
       highContrast: json['high_contrast'] == true,
       reduceMotion: json['reduce_motion'] == true,
       allowNewDespiteBacklog: json['allow_new_despite_backlog'] == true,

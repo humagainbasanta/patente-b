@@ -241,5 +241,7 @@
   "examHistoryDurationLabel": "अवधि: {duration}",
   "examChapterSessionsTrend": "{count, plural, =1{1 सत्र} other{{count} सत्रहरू}}: {trend}",
   "examWhyHeading": "किन?",
-  "examAboutThisSign": "यस सङ्केतको बारेमा"
+  "examAboutThisSign": "यस सङ्केतको बारेमा",
+  "audioListenAgainLabel": "फेरि सुन्नुहोस्",
+  "settingsAutoPlayWords": "शब्दहरू स्वतः सुनाउनुहोस्"
 }

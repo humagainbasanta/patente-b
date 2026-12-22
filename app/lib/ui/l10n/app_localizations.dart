@@ -1553,6 +1553,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'About this sign'**
   String get examAboutThisSign;
+
+  /// No description provided for @audioListenAgainLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen again'**
+  String get audioListenAgainLabel;
+
+  /// No description provided for @settingsAutoPlayWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Play words automatically'**
+  String get settingsAutoPlayWords;
 }
 
 class _AppLocalizationsDelegate
