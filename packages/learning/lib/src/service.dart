@@ -4,6 +4,7 @@ import 'model.dart';
 import 'rating.dart';
 import 'scheduler.dart';
 import 'store.dart';
+import 'struggle.dart';
 
 /// Records attempts atomically and idempotently (docs/LEARNING_ENGINE.md,
 /// "State model and transaction").
@@ -32,7 +33,7 @@ class LearningService {
 
       final now = clock.nowUtc();
       final gradeResult = c.response.grade();
-      final decision = mapRating(RetrievalAttempt(
+      final rawDecision = mapRating(RetrievalAttempt(
         mode: c.mode,
         grade: gradeResult.grade,
         gradeSource: c.response is SelfReportResponse
@@ -42,6 +43,17 @@ class LearningService {
         revealedBeforeRecall: c.revealedBeforeRecall,
         confidence: c.confidence,
       ));
+      // Owner rule: a struggling card cannot jump to Easy on one answer.
+      final struggle = rawDecision.scheduled
+          ? struggleStatus(await store.eventsForCard(c.cardId))
+          : StruggleStatus.none;
+      final decision = RatingDecision(
+        rating: capRatingForStruggle(rawDecision.rating, struggle),
+        independentCorrect: rawDecision.independentCorrect,
+        assistedSuccess: rawDecision.assistedSuccess,
+        highConfidenceError: rawDecision.highConfidenceError,
+        recordedConfidence: rawDecision.recordedConfidence,
+      );
 
       final before = await store.card(c.cardId) ??
           CardState.newCard(c.cardId, schedulerConfig: scheduler.config.id);
