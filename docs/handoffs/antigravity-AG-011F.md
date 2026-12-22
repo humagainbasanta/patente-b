@@ -39,3 +39,36 @@ Status: review
 
 ## Remaining work
 - None! All parts A–F of `docs/handoffs/AG-011-learning-upgrade.md` are complete and open as PRs.
+
+---
+
+# AG-011F (278-sign rebuild after merging main) / antigravity / 2026-12-22T23:43:59Z
+Base SHA: 6d45b3b (`origin/main`, includes PR #49 curated 278-sign set and PR #51 AG-011E)
+Branch / latest commit: agent/antigravity-ag-011f (merge commit `79c1aaa`, fix commit pending)
+Status: review
+
+## Completed
+- Merged `origin/main` cleanly into `agent/antigravity-ag-011f` (no rebase, no force push, zero merge conflicts).
+- Re-ran `tools/content/bin/build_sign_lessons.dart` against the curated 278-sign `content/signs/signs.json`, regenerating `content/signs/sign_lessons.json` and `app/assets/signs/sign_lessons.json` (**9 road-sign lessons, 367 total steps**, all target & distractor `option_sign_ids` drawn strictly from the 278 bundled signs; 0 unknown `sign_id` errors).
+- Updated `validateSignLessonsData` minimum signs-per-lesson bound in `tools/content/lib/sign_lessons_builder.dart` from `8..12` to `4..12` (and `app/test/features/ag011f_road_signs_chapter_test.dart` to `7..12`) because the curated `lights` (`Semafori`) group now has 7 signs (all 7 included in `sign_les_09_semafori`; lessons 1–8 have 8–10 signs).
+- Re-ran `build_pack.dart` and verified `app/assets/content/pack.json` is byte-identical.
+
+## Files owned/changed
+- `content/signs/sign_lessons.json`
+- `app/assets/signs/sign_lessons.json`
+- `tools/content/lib/sign_lessons_builder.dart`
+- `app/test/features/ag011f_road_signs_chapter_test.dart`
+- `docs/handoffs/antigravity-AG-011F.md`
+
+## Tests run (exact commands + outcomes)
+- `cd tools/content && dart run bin/build_sign_lessons.dart && dart run bin/build_pack.dart && dart run bin/build_pack.dart --check && dart run bin/build_pack.dart --out /tmp/pack_ci.json && cmp /tmp/pack_ci.json ../../app/assets/content/pack.json && rm -f /tmp/pack_ci.json` -> exit 0 (`Generated 9 road-sign lessons (367 total steps)`, `150 concepts, 15 lessons, 0 errors, 497 warnings`, byte-identical `pack.json`)
+- `dart format --output=none --set-exit-if-changed app/lib app/test packages/learning/lib packages/learning/test tools/content/lib tools/content/bin tools/content/test` -> exit 0 (`Formatted 143 files (0 changed)`)
+- `(cd tools/content && dart analyze && dart test)` -> exit 0 (`No issues found!`, `+40: All tests passed!`)
+- `(cd packages/learning && dart analyze && dart test)` -> exit 0 (`No issues found!`, `+135: All tests passed!`)
+- `(cd app && flutter analyze)` -> exit 0 (`No issues found!`, 1.5s)
+- `(cd app && flutter test --timeout 60s --exclude-tags golden)` -> exit 0 (`+131: All tests passed!`)
+- `(cd app && flutter test --timeout 60s --tags golden)` -> exit 0 (`+10: All tests passed!`)
+- `(cd app && flutter build apk --debug)` -> exit 0 (`✓ Built build/app/outputs/flutter-apk/app-debug.apk`, 10.7s)
+
+## Remaining work
+- None; ready for PR #52 merge.

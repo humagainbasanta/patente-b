@@ -23,7 +23,7 @@
         "sig_doppio_senso_di_circolazione",
         "sig_passaggio_a_livello_con_barriere",
         "sig_passaggio_a_livello_senza_barriere",
-        "sig_segnale_di_preavviso_di_intersezione_extraurbana_2",
+        "sig_segnale_di_preavviso_di_intersezione_extraurbana",
         "sig_segnale_di_preavviso_di_intersezione_per_diramaz",
         "sig_semaforo_orizzontale",
         "sig_semaforo_verticale"
@@ -65,10 +65,10 @@
           "type": "pick_name",
           "sign_id": "sig_animali_selvatici_vaganti",
           "option_sign_ids": [
-            "sig_strettoia_simmetrica",
+            "sig_segnale_di_preavviso_di_intersezione_urbana_con_",
             "sig_animali_selvatici_vaganti",
             "sig_strettoia_asimmetrica_a_destra",
-            "sig_strettoia_asimmetrica_a_sinistra"
+            "sig_strettoia_simmetrica"
           ]
         },
         {
@@ -76,9 +76,9 @@
           "type": "pick_name",
           "sign_id": "sig_bambini",
           "option_sign_ids": [
-            "sig_preavviso_ztl_destra",
             "sig_preavviso_ztl_dritto",
             "sig_preavviso_ztl_sinistro",
+            "sig_strada_sdrucciolevole",
             "sig_bambini"
           ]
         },
@@ -87,10 +87,10 @@
           "type": "pick_name",
           "sign_id": "sig_doppio_senso_di_circolazione",
           "option_sign_ids": [
-            "sig_curva_pericolosa_a_destra",
+            "sig_pannello_distanziometrico_50",
             "sig_doppio_senso_di_circolazione",
-            "sig_strada_deformata",
-            "sig_croce_di_s_andrea"
+            "sig_croce_di_s_andrea",
+            "sig_curva_pericolosa_a_destra"
           ]
         },
         {
@@ -99,9 +99,9 @@
           "sign_id": "sig_animali_domestici_vaganti",
           "option_sign_ids": [
             "sig_animali_domestici_vaganti",
-            "sig_confluenza_dx",
-            "sig_salita_ripida",
-            "sig_banchina_pericolosa"
+            "sig_animali_selvatici_vaganti",
+            "sig_bambini",
+            "sig_doppio_senso_di_circolazione"
           ]
         },
         {
@@ -109,10 +109,10 @@
           "type": "pick_sign",
           "sign_id": "sig_animali_selvatici_vaganti",
           "option_sign_ids": [
-            "sig_croce_di_sant_andrea_verticale",
-            "sig_doppia_croce_di_sant_andrea",
+            "sig_semaforo_orizzontale",
+            "sig_semaforo_verticale",
             "sig_animali_selvatici_vaganti",
-            "sig_attraversamento_pericoloso"
+            "sig_segnale_di_preavviso_di_intersezione_per_diramaz"
           ]
         },
         {
@@ -121,9 +121,9 @@
           "sign_id": "sig_bambini",
           "option_sign_ids": [
             "sig_bambini",
-            "sig_intersezione_a_t_con_diritto_di_precedenza_dx",
-            "sig_intersezione_a_t_con_diritto_di_precedenza_sx",
-            "sig_intersezione_con_precedenza_a_destra"
+            "sig_dosso",
+            "sig_delineatore_di_curva_a_t",
+            "sig_delineatore_di_curva_d"
           ]
         },
         {
@@ -131,10 +131,10 @@
           "type": "pick_sign",
           "sign_id": "sig_doppio_senso_di_circolazione",
           "option_sign_ids": [
-            "sig_segnale_di_preavviso_di_intersezione_urbana",
-            "sig_segnale_di_preavviso_di_intersezioni_ravvicinate",
+            "sig_delineatore_per_intersezione_a_t",
+            "sig_delineatori_modulari_di_curva",
             "sig_doppio_senso_di_circolazione",
-            "sig_segnale_di_preavviso_di_intersezione_extraurbana"
+            "sig_delineatore_modulare_di_curva_provvisoria_2"
           ]
         },
         {
@@ -142,10 +142,10 @@
           "type": "listen_pick",
           "sign_id": "sig_animali_domestici_vaganti",
           "option_sign_ids": [
-            "sig_semaforo_orizzontale",
-            "sig_semaforo_verticale",
+            "sig_ponte_mobile",
+            "sig_strada_deformata",
             "sig_animali_domestici_vaganti",
-            "sig_segnale_di_preavviso_di_intersezione_per_diramaz"
+            "sig_cunetta"
           ]
         },
         {
@@ -154,9 +154,9 @@
           "sign_id": "sig_animali_selvatici_vaganti",
           "option_sign_ids": [
             "sig_animali_selvatici_vaganti",
-            "sig_dosso",
-            "sig_delineatore_di_curva_a_t",
-            "sig_delineatore_di_curva_d"
+            "sig_altri_pericoli",
+            "sig_attraversamento_tramviario",
+            "sig_discesa_pericolosa"
           ]
         },
         {
@@ -164,10 +164,10 @@
           "type": "listen_pick",
           "sign_id": "sig_bambini",
           "option_sign_ids": [
-            "sig_delineatore_per_intersezione_a_t",
-            "sig_delineatori_modulari_di_curva",
+            "sig_confluenza_dx",
+            "sig_salita_ripida",
             "sig_bambini",
-            "sig_delineatore_modulare_di_curva_provvisoria_2"
+            "sig_andamento_strada_principale"
           ]
         },
         {
@@ -176,9 +176,9 @@
           "sign_id": "sig_doppio_senso_di_circolazione",
           "option_sign_ids": [
             "sig_doppio_senso_di_circolazione",
-            "sig_segnale_di_preavviso_di_intersezione_urbana_con_",
-            "sig_forte_vento_laterale",
-            "sig_attraversamento_ciclabile"
+            "sig_animali_selvatici_vaganti",
+            "sig_bambini",
+            "sig_passaggio_a_livello_con_barriere"
           ]
         },
         {
@@ -194,7 +194,7 @@
         {
           "id": "sign_les_01_pericolo_s19_discover",
           "type": "discover",
-          "sign_id": "sig_segnale_di_preavviso_di_intersezione_extraurbana_2"
+          "sign_id": "sig_segnale_di_preavviso_di_intersezione_extraurbana"
         },
         {
           "id": "sign_les_01_pericolo_s20_discover",
@@ -206,9 +206,9 @@
           "type": "pick_name",
           "sign_id": "sig_passaggio_a_livello_con_barriere",
           "option_sign_ids": [
-            "sig_pericolo_di_incendio",
-            "sig_piena_improvvisa",
-            "sig_sbocco_su_molo",
+            "sig_delineatore_modulare_di_curva",
+            "sig_delineatore_modulare_di_curva_2",
+            "sig_delineatore_modulare_di_curva_provvisoria",
             "sig_passaggio_a_livello_con_barriere"
           ]
         },
@@ -217,21 +217,21 @@
           "type": "pick_name",
           "sign_id": "sig_passaggio_a_livello_senza_barriere",
           "option_sign_ids": [
-            "sig_animali_domestici_vaganti",
+            "sig_segnale_di_preavviso_di_intersezione_urbana_con_",
             "sig_passaggio_a_livello_senza_barriere",
-            "sig_segnale_di_preavviso_di_intersezioni_ravvicinate_2",
-            "sig_segnali_di_corsia_con_funzione_di_preavviso"
+            "sig_strettoia_asimmetrica_a_destra",
+            "sig_strettoia_simmetrica"
           ]
         },
         {
           "id": "sign_les_01_pericolo_s23_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_segnale_di_preavviso_di_intersezione_extraurbana_2",
+          "sign_id": "sig_segnale_di_preavviso_di_intersezione_extraurbana",
           "option_sign_ids": [
-            "sig_passaggio_a_livello_con_barriere",
-            "sig_passaggio_a_livello_senza_barriere",
-            "sig_segnale_di_preavviso_di_intersezione_per_diramaz",
-            "sig_segnale_di_preavviso_di_intersezione_extraurbana_2"
+            "sig_preavviso_ztl_dritto",
+            "sig_preavviso_ztl_sinistro",
+            "sig_strada_sdrucciolevole",
+            "sig_segnale_di_preavviso_di_intersezione_extraurbana"
           ]
         },
         {
@@ -239,10 +239,10 @@
           "type": "pick_name",
           "sign_id": "sig_segnale_di_preavviso_di_intersezione_per_diramaz",
           "option_sign_ids": [
-            "sig_segnale_di_preavviso_di_intersezione_urbana_rota",
+            "sig_pannello_distanziometrico_50",
             "sig_segnale_di_preavviso_di_intersezione_per_diramaz",
-            "sig_circolazione_rotatoria",
-            "sig_delineatore_di_curva"
+            "sig_croce_di_s_andrea",
+            "sig_curva_pericolosa_a_destra"
           ]
         },
         {
@@ -251,9 +251,9 @@
           "sign_id": "sig_passaggio_a_livello_con_barriere",
           "option_sign_ids": [
             "sig_passaggio_a_livello_con_barriere",
-            "sig_segnale_di_preavviso_di_intersezione_urbana_con_",
-            "sig_forte_vento_laterale",
-            "sig_attraversamento_ciclabile"
+            "sig_animali_selvatici_vaganti",
+            "sig_bambini",
+            "sig_doppio_senso_di_circolazione"
           ]
         },
         {
@@ -261,21 +261,21 @@
           "type": "pick_sign",
           "sign_id": "sig_passaggio_a_livello_senza_barriere",
           "option_sign_ids": [
-            "sig_cunetta",
-            "sig_ponte_mobile",
+            "sig_semaforo_orizzontale",
+            "sig_semaforo_verticale",
             "sig_passaggio_a_livello_senza_barriere",
-            "sig_strada_sdrucciolevole"
+            "sig_segnale_di_preavviso_di_intersezione_per_diramaz"
           ]
         },
         {
           "id": "sign_les_01_pericolo_s27_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_segnale_di_preavviso_di_intersezione_extraurbana_2",
+          "sign_id": "sig_segnale_di_preavviso_di_intersezione_extraurbana",
           "option_sign_ids": [
-            "sig_segnale_di_preavviso_di_intersezione_extraurbana_2",
-            "sig_pannello_distanziometrico_100",
-            "sig_pannello_distanziometrico_150",
-            "sig_pannello_distanziometrico_50"
+            "sig_segnale_di_preavviso_di_intersezione_extraurbana",
+            "sig_dosso",
+            "sig_delineatore_di_curva_a_t",
+            "sig_delineatore_di_curva_d"
           ]
         },
         {
@@ -283,10 +283,10 @@
           "type": "pick_sign",
           "sign_id": "sig_segnale_di_preavviso_di_intersezione_per_diramaz",
           "option_sign_ids": [
-            "sig_caduta_massi_da_destra",
-            "sig_caduta_massi_da_sinistra",
+            "sig_delineatore_per_intersezione_a_t",
+            "sig_delineatori_modulari_di_curva",
             "sig_segnale_di_preavviso_di_intersezione_per_diramaz",
-            "sig_discesa_pericolosa"
+            "sig_delineatore_modulare_di_curva_provvisoria_2"
           ]
         },
         {
@@ -294,10 +294,10 @@
           "type": "listen_pick",
           "sign_id": "sig_passaggio_a_livello_con_barriere",
           "option_sign_ids": [
-            "sig_croce_di_sant_andrea_verticale",
-            "sig_doppia_croce_di_sant_andrea",
+            "sig_ponte_mobile",
+            "sig_strada_deformata",
             "sig_passaggio_a_livello_con_barriere",
-            "sig_attraversamento_pericoloso"
+            "sig_cunetta"
           ]
         },
         {
@@ -306,20 +306,20 @@
           "sign_id": "sig_passaggio_a_livello_senza_barriere",
           "option_sign_ids": [
             "sig_passaggio_a_livello_senza_barriere",
-            "sig_intersezione_a_t_con_diritto_di_precedenza_dx",
-            "sig_intersezione_a_t_con_diritto_di_precedenza_sx",
-            "sig_intersezione_con_precedenza_a_destra"
+            "sig_altri_pericoli",
+            "sig_attraversamento_tramviario",
+            "sig_discesa_pericolosa"
           ]
         },
         {
           "id": "sign_les_01_pericolo_s31_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_segnale_di_preavviso_di_intersezione_extraurbana_2",
+          "sign_id": "sig_segnale_di_preavviso_di_intersezione_extraurbana",
           "option_sign_ids": [
-            "sig_segnale_di_preavviso_di_intersezione_urbana",
-            "sig_segnale_di_preavviso_di_intersezioni_ravvicinate",
-            "sig_segnale_di_preavviso_di_intersezione_extraurbana_2",
-            "sig_segnale_di_preavviso_di_intersezione_extraurbana"
+            "sig_confluenza_dx",
+            "sig_salita_ripida",
+            "sig_segnale_di_preavviso_di_intersezione_extraurbana",
+            "sig_andamento_strada_principale"
           ]
         },
         {
@@ -348,10 +348,10 @@
           "type": "pick_name",
           "sign_id": "sig_semaforo_orizzontale",
           "option_sign_ids": [
-            "sig_curva_pericolosa_a_destra",
+            "sig_segnale_di_preavviso_di_intersezione_urbana_rota",
             "sig_semaforo_orizzontale",
-            "sig_strada_deformata",
-            "sig_croce_di_s_andrea"
+            "sig_circolazione_rotatoria",
+            "sig_delineatore_di_curva"
           ]
         },
         {
@@ -359,9 +359,9 @@
           "type": "pick_name",
           "sign_id": "sig_semaforo_verticale",
           "option_sign_ids": [
-            "sig_altri_pericoli",
-            "sig_attraversamento_tramviario",
-            "sig_curva_pericolosa_a_sinistra",
+            "sig_delineatore_modulare_di_curva",
+            "sig_delineatore_modulare_di_curva_2",
+            "sig_delineatore_modulare_di_curva_provvisoria",
             "sig_semaforo_verticale"
           ]
         },
@@ -371,9 +371,9 @@
           "sign_id": "sig_semaforo_orizzontale",
           "option_sign_ids": [
             "sig_semaforo_orizzontale",
-            "sig_intersezione_a_t_con_diritto_di_precedenza_dx",
-            "sig_intersezione_a_t_con_diritto_di_precedenza_sx",
-            "sig_intersezione_con_precedenza_a_destra"
+            "sig_altri_pericoli",
+            "sig_attraversamento_tramviario",
+            "sig_discesa_pericolosa"
           ]
         },
         {
@@ -381,10 +381,10 @@
           "type": "pick_sign",
           "sign_id": "sig_semaforo_verticale",
           "option_sign_ids": [
-            "sig_segnale_di_preavviso_di_intersezione_urbana",
-            "sig_segnale_di_preavviso_di_intersezioni_ravvicinate",
+            "sig_confluenza_dx",
+            "sig_salita_ripida",
             "sig_semaforo_verticale",
-            "sig_segnale_di_preavviso_di_intersezione_extraurbana"
+            "sig_andamento_strada_principale"
           ]
         },
         {
@@ -786,13 +786,13 @@
         "sig_divieto_di_transito_ai_veicoli_da_trasporto",
         "sig_divieto_di_transito_ai_veicoli_da_trasporto_7_5t",
         "sig_divieto_di_transito_alle_macchine_agricole",
-        "sig_fine_limite_di_velocita_100",
-        "sig_fine_limite_di_velocita_110",
-        "sig_fine_limite_di_velocita_20",
-        "sig_fine_limite_di_velocita_30",
-        "sig_fine_limite_di_velocita_40",
         "sig_fine_limite_di_velocita_50",
-        "sig_fine_limite_di_velocita_60"
+        "sig_limite_di_velocita_50",
+        "sig_parcheggio_riservato_ai_disabili_ad_personam_new",
+        "sig_parcheggio_riservato_pronto_soccorso",
+        "sig_divieto_di_sosta",
+        "sig_divieto_di_transito_alla_trazione_animale",
+        "sig_divieto_di_transito_ai_veicoli_a_motore_con_rimo"
       ],
       "steps": [
         {
@@ -813,16 +813,16 @@
         {
           "id": "sign_les_03_divieto_s4_discover",
           "type": "discover",
-          "sign_id": "sig_fine_limite_di_velocita_100"
+          "sign_id": "sig_fine_limite_di_velocita_50"
         },
         {
           "id": "sign_les_03_divieto_s5_pick_name",
           "type": "pick_name",
           "sign_id": "sig_divieto_di_transito_ai_veicoli_da_trasporto",
           "option_sign_ids": [
-            "sig_limite_di_velocita_120",
-            "sig_limite_di_velocita_130",
-            "sig_limite_di_velocita_150",
+            "sig_divieto_di_transito_agli_inquinanti_idrici",
+            "sig_passo_carrabile",
+            "sig_passo_carrabile_2",
             "sig_divieto_di_transito_ai_veicoli_da_trasporto"
           ]
         },
@@ -831,10 +831,10 @@
           "type": "pick_name",
           "sign_id": "sig_divieto_di_transito_ai_veicoli_da_trasporto_7_5t",
           "option_sign_ids": [
-            "sig_limite_di_velocita_70",
+            "sig_divieto_di_transito_motocicli_b",
             "sig_divieto_di_transito_ai_veicoli_da_trasporto_7_5t",
-            "sig_limite_di_velocita_50",
-            "sig_limite_di_velocita_60"
+            "sig_divieto_di_transito_motocarrozzette",
+            "sig_divieto_di_transito_motocicli"
           ]
         },
         {
@@ -842,21 +842,21 @@
           "type": "pick_name",
           "sign_id": "sig_divieto_di_transito_alle_macchine_agricole",
           "option_sign_ids": [
-            "sig_parcheggio_riservato_pronto_soccorso",
-            "sig_divieto_di_sosta",
-            "sig_divieto_di_transito_alla_trazione_animale",
+            "sig_fine_del_divieto_di_sorpasso_per_veicoli_oltre_3",
+            "sig_fine_zona_a_traffico_limitato",
+            "sig_zona_a_traffico_limitato",
             "sig_divieto_di_transito_alle_macchine_agricole"
           ]
         },
         {
           "id": "sign_les_03_divieto_s8_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_fine_limite_di_velocita_100",
+          "sign_id": "sig_fine_limite_di_velocita_50",
           "option_sign_ids": [
-            "sig_divieto_di_transito_a_veicoli_a_braccia",
-            "sig_fine_limite_di_velocita_100",
-            "sig_divieto_di_transito_a_trasporti_pericolosi",
-            "sig_divieto_di_transito_a_tutti_gli_autoveicoli"
+            "sig_fine_area_pedonale",
+            "sig_fine_limite_di_velocita_50",
+            "sig_area_pedonale_urbana",
+            "sig_divieto_di_fermata"
           ]
         },
         {
@@ -865,9 +865,9 @@
           "sign_id": "sig_divieto_di_transito_ai_veicoli_da_trasporto",
           "option_sign_ids": [
             "sig_divieto_di_transito_ai_veicoli_da_trasporto",
-            "sig_fine_del_divieto_di_sorpasso",
-            "sig_fine_del_divieto_di_sorpasso_per_veicoli_oltre_3",
-            "sig_fine_zona_a_traffico_limitato"
+            "sig_divieto_di_transito_alla_trazione_animale",
+            "sig_divieto_di_transito_ai_veicoli_a_motore_con_rimo",
+            "sig_divieto_di_transito_ai_veicoli_con_esplosivi_od_"
           ]
         },
         {
@@ -875,10 +875,10 @@
           "type": "pick_sign",
           "sign_id": "sig_divieto_di_transito_ai_veicoli_da_trasporto_7_5t",
           "option_sign_ids": [
-            "sig_fine_velocita_consigliata_20",
-            "sig_fine_velocita_consigliata_30",
+            "sig_divieto_di_transito_ai_veicoli_lunghi",
+            "sig_divieto_di_transito_agli_inquinanti_idrici",
             "sig_divieto_di_transito_ai_veicoli_da_trasporto_7_5t",
-            "sig_via_libera_2"
+            "sig_divieto_di_transito_a_veicoli_a_braccia"
           ]
         },
         {
@@ -887,20 +887,20 @@
           "sign_id": "sig_divieto_di_transito_alle_macchine_agricole",
           "option_sign_ids": [
             "sig_divieto_di_transito_alle_macchine_agricole",
-            "sig_fine_velocita_consigliata_70",
-            "sig_velocita_consigliata_20",
-            "sig_velocita_consigliata_30"
+            "sig_divieto_di_transito",
+            "sig_divieto_di_transito_a_3_categorie",
+            "sig_divieto_di_transito_motocarrozzette"
           ]
         },
         {
           "id": "sign_les_03_divieto_s12_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_fine_limite_di_velocita_100",
+          "sign_id": "sig_fine_limite_di_velocita_50",
           "option_sign_ids": [
-            "sig_area_pedonale",
-            "sig_area_pedonale_urbana",
-            "sig_fine_limite_di_velocita_100",
-            "sig_velocita_consigliata_70"
+            "sig_fine_del_divieto_di_sorpasso",
+            "sig_fine_del_divieto_di_sorpasso_per_veicoli_oltre_3",
+            "sig_fine_limite_di_velocita_50",
+            "sig_divieto_di_sorpasso"
           ]
         },
         {
@@ -908,10 +908,10 @@
           "type": "listen_pick",
           "sign_id": "sig_divieto_di_transito_ai_veicoli_da_trasporto",
           "option_sign_ids": [
-            "sig_passo_carrabile_bilingue_sloveno",
-            "sig_passo_carrabile_bilingue_tedesco",
+            "sig_transito_vietato_ai_veicoli_aventi_larghezza_sup",
+            "sig_transito_vietato_ai_veicoli_aventi_massa_per_ass",
             "sig_divieto_di_transito_ai_veicoli_da_trasporto",
-            "sig_passo_carrabile_bilingue_francese"
+            "sig_divieto_di_segnalazioni_acustiche"
           ]
         },
         {
@@ -920,9 +920,9 @@
           "sign_id": "sig_divieto_di_transito_ai_veicoli_da_trasporto_7_5t",
           "option_sign_ids": [
             "sig_divieto_di_transito_ai_veicoli_da_trasporto_7_5t",
-            "sig_transito_vietato_ai_pedoni",
-            "sig_transito_vietato_ai_veicoli_aventi_una_massa_sup",
-            "sig_transito_vietato_ai_veicoli_di_massa_a_pieno_car"
+            "sig_fine_limite_di_velocita_50",
+            "sig_limite_di_velocita_50",
+            "sig_parcheggio_riservato_ai_disabili_ad_personam_new"
           ]
         },
         {
@@ -930,249 +930,249 @@
           "type": "listen_pick",
           "sign_id": "sig_divieto_di_transito_alle_macchine_agricole",
           "option_sign_ids": [
-            "sig_fine_limite_di_velocita_100",
-            "sig_fine_limite_di_velocita_110",
+            "sig_divieto_di_transito_ai_veicoli_con_esplosivi_od_",
+            "sig_divieto_di_transito_agli_autobus",
             "sig_divieto_di_transito_alle_macchine_agricole",
-            "sig_divieto_di_transito_ai_veicoli_da_trasporto_7_5t"
+            "sig_divieto_di_transito_ai_veicoli_a_motore_con_rimo"
           ]
         },
         {
           "id": "sign_les_03_divieto_s16_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_fine_limite_di_velocita_100",
+          "sign_id": "sig_fine_limite_di_velocita_50",
           "option_sign_ids": [
-            "sig_fine_limite_di_velocita_100",
-            "sig_fine_limite_di_velocita_40",
             "sig_fine_limite_di_velocita_50",
-            "sig_fine_limite_di_velocita_60"
+            "sig_divieto_di_transito_ai_veicoli_lunghi",
+            "sig_divieto_di_transito_agli_inquinanti_idrici",
+            "sig_passo_carrabile"
           ]
         },
         {
           "id": "sign_les_03_divieto_s17_discover",
           "type": "discover",
-          "sign_id": "sig_fine_limite_di_velocita_110"
+          "sign_id": "sig_limite_di_velocita_50"
         },
         {
           "id": "sign_les_03_divieto_s18_discover",
           "type": "discover",
-          "sign_id": "sig_fine_limite_di_velocita_20"
+          "sign_id": "sig_parcheggio_riservato_ai_disabili_ad_personam_new"
         },
         {
           "id": "sign_les_03_divieto_s19_discover",
           "type": "discover",
-          "sign_id": "sig_fine_limite_di_velocita_30"
+          "sign_id": "sig_parcheggio_riservato_pronto_soccorso"
         },
         {
           "id": "sign_les_03_divieto_s20_discover",
           "type": "discover",
-          "sign_id": "sig_fine_limite_di_velocita_40"
+          "sign_id": "sig_divieto_di_sosta"
         },
         {
           "id": "sign_les_03_divieto_s21_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_fine_limite_di_velocita_110",
+          "sign_id": "sig_limite_di_velocita_50",
           "option_sign_ids": [
-            "sig_velocita_consigliata_40",
-            "sig_velocita_consigliata_50",
-            "sig_velocita_consigliata_60",
-            "sig_fine_limite_di_velocita_110"
+            "sig_divieto_di_transito_motocicli",
+            "sig_divieto_di_transito_motocicli_b",
+            "sig_distanziamento_minimo_obbligatorio",
+            "sig_limite_di_velocita_50"
           ]
         },
         {
           "id": "sign_les_03_divieto_s22_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_fine_limite_di_velocita_20",
+          "sign_id": "sig_parcheggio_riservato_ai_disabili_ad_personam_new",
           "option_sign_ids": [
-            "sig_fine_area_pedonale",
-            "sig_fine_limite_di_velocita_20",
-            "sig_area_pedonale_urbana",
-            "sig_divieto_di_fermata"
+            "sig_fine_velocita_consigliata_50",
+            "sig_parcheggio_riservato_ai_disabili_ad_personam_new",
+            "sig_fine_zona_a_traffico_limitato",
+            "sig_zona_a_traffico_limitato"
           ]
         },
         {
           "id": "sign_les_03_divieto_s23_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_fine_limite_di_velocita_30",
+          "sign_id": "sig_parcheggio_riservato_pronto_soccorso",
           "option_sign_ids": [
-            "sig_senso_vietato_3",
-            "sig_transito_vietato_ai_veicoli_aventi_larghezza_sup",
-            "sig_transito_vietato_ai_veicoli_aventi_massa_per_ass",
-            "sig_fine_limite_di_velocita_30"
+            "sig_divieto_di_fermata",
+            "sig_fine_area_pedonale",
+            "sig_transito_vietato_ai_veicoli_aventi_altezza_super",
+            "sig_parcheggio_riservato_pronto_soccorso"
           ]
         },
         {
           "id": "sign_les_03_divieto_s24_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_fine_limite_di_velocita_40",
+          "sign_id": "sig_divieto_di_sosta",
           "option_sign_ids": [
-            "sig_transito_vietato_ai_pedoni",
-            "sig_fine_limite_di_velocita_40",
-            "sig_regolazione_flessibile_della_sosta_in_centro_abi",
-            "sig_sosta_consentita_a_particolari_categorie_2"
+            "sig_divieto_di_transito_alle_macchine_agricole",
+            "sig_divieto_di_sosta",
+            "sig_divieto_di_transito_ai_veicoli_da_trasporto",
+            "sig_divieto_di_transito_ai_veicoli_da_trasporto_7_5t"
           ]
         },
         {
           "id": "sign_les_03_divieto_s25_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_fine_limite_di_velocita_110",
+          "sign_id": "sig_limite_di_velocita_50",
           "option_sign_ids": [
-            "sig_fine_limite_di_velocita_110",
-            "sig_fine_limite_di_velocita_40",
-            "sig_fine_limite_di_velocita_50",
-            "sig_fine_limite_di_velocita_60"
+            "sig_limite_di_velocita_50",
+            "sig_divieto_di_transito_ai_veicoli_lunghi",
+            "sig_divieto_di_transito_agli_inquinanti_idrici",
+            "sig_passo_carrabile"
           ]
         },
         {
           "id": "sign_les_03_divieto_s26_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_fine_limite_di_velocita_20",
+          "sign_id": "sig_parcheggio_riservato_ai_disabili_ad_personam_new",
           "option_sign_ids": [
-            "sig_limite_di_velocita_100",
-            "sig_limite_di_velocita_110",
-            "sig_fine_limite_di_velocita_20",
-            "sig_limite_di_velocita_10"
+            "sig_divieto_di_transito_motocarrozzette",
+            "sig_divieto_di_transito_motocicli",
+            "sig_parcheggio_riservato_ai_disabili_ad_personam_new",
+            "sig_divieto_di_transito_a_3_categorie"
           ]
         },
         {
           "id": "sign_les_03_divieto_s27_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_fine_limite_di_velocita_30",
+          "sign_id": "sig_parcheggio_riservato_pronto_soccorso",
           "option_sign_ids": [
-            "sig_fine_limite_di_velocita_30",
-            "sig_limite_di_velocita_20",
-            "sig_limite_di_velocita_30",
-            "sig_limite_di_velocita_40"
+            "sig_parcheggio_riservato_pronto_soccorso",
+            "sig_fine_del_divieto_di_sorpasso",
+            "sig_fine_del_divieto_di_sorpasso_per_veicoli_oltre_3",
+            "sig_fine_zona_a_traffico_limitato"
           ]
         },
         {
           "id": "sign_les_03_divieto_s28_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_fine_limite_di_velocita_40",
+          "sign_id": "sig_divieto_di_sosta",
           "option_sign_ids": [
-            "sig_limite_di_velocita_90",
-            "sig_parcheggio_riservato_ai_disabili_ad_personam_new",
-            "sig_fine_limite_di_velocita_40",
-            "sig_limite_di_velocita_80"
+            "sig_area_pedonale_urbana",
+            "sig_divieto_di_fermata",
+            "sig_divieto_di_sosta",
+            "sig_area_pedonale"
           ]
         },
         {
           "id": "sign_les_03_divieto_s29_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_fine_limite_di_velocita_110",
+          "sign_id": "sig_limite_di_velocita_50",
           "option_sign_ids": [
-            "sig_divieto_di_transito_agli_inquinanti_idrici",
-            "sig_passo_carrabile",
-            "sig_fine_limite_di_velocita_110",
-            "sig_divieto_di_transito_ai_veicoli_lunghi"
+            "sig_parcheggio_riservato_pronto_soccorso",
+            "sig_divieto_di_sosta",
+            "sig_limite_di_velocita_50",
+            "sig_parcheggio_riservato_ai_disabili_ad_personam_new"
           ]
         },
         {
           "id": "sign_les_03_divieto_s30_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_fine_limite_di_velocita_20",
+          "sign_id": "sig_parcheggio_riservato_ai_disabili_ad_personam_new",
           "option_sign_ids": [
-            "sig_fine_limite_di_velocita_20",
-            "sig_divieto_di_transito_a_3_categorie",
-            "sig_divieto_di_transito_motocarrozzette",
-            "sig_divieto_di_transito_motocicli"
+            "sig_parcheggio_riservato_ai_disabili_ad_personam_new",
+            "sig_divieto_di_transito_ai_veicoli_con_esplosivi_od_",
+            "sig_divieto_di_transito_agli_autobus",
+            "sig_divieto_di_transito_a_trasporti_pericolosi"
           ]
         },
         {
           "id": "sign_les_03_divieto_s31_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_fine_limite_di_velocita_30",
+          "sign_id": "sig_parcheggio_riservato_pronto_soccorso",
           "option_sign_ids": [
-            "sig_fine_del_divieto_di_sorpasso_per_veicoli_oltre_3",
-            "sig_fine_zona_a_traffico_limitato",
-            "sig_fine_limite_di_velocita_30",
-            "sig_fine_del_divieto_di_sorpasso"
+            "sig_passo_carrabile",
+            "sig_passo_carrabile_2",
+            "sig_parcheggio_riservato_pronto_soccorso",
+            "sig_divieto_di_transito_agli_inquinanti_idrici"
           ]
         },
         {
           "id": "sign_les_03_divieto_s32_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_fine_limite_di_velocita_40",
+          "sign_id": "sig_divieto_di_sosta",
           "option_sign_ids": [
-            "sig_fine_limite_di_velocita_40",
-            "sig_via_libera_2",
-            "sig_fine_velocita_consigliata_20",
-            "sig_fine_velocita_consigliata_30"
+            "sig_divieto_di_sosta",
+            "sig_divieto_di_transito_motocarrozzette",
+            "sig_divieto_di_transito_motocicli",
+            "sig_divieto_di_transito_motocicli_b"
           ]
         },
         {
           "id": "sign_les_03_divieto_s33_discover",
           "type": "discover",
-          "sign_id": "sig_fine_limite_di_velocita_50"
+          "sign_id": "sig_divieto_di_transito_alla_trazione_animale"
         },
         {
           "id": "sign_les_03_divieto_s34_discover",
           "type": "discover",
-          "sign_id": "sig_fine_limite_di_velocita_60"
+          "sign_id": "sig_divieto_di_transito_ai_veicoli_a_motore_con_rimo"
         },
         {
           "id": "sign_les_03_divieto_s35_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_fine_limite_di_velocita_50",
+          "sign_id": "sig_divieto_di_transito_alla_trazione_animale",
           "option_sign_ids": [
-            "sig_limite_di_velocita_150",
-            "sig_fine_limite_di_velocita_50",
-            "sig_limite_di_velocita_120",
-            "sig_limite_di_velocita_130"
+            "sig_divieto_di_sorpasso",
+            "sig_divieto_di_transito_alla_trazione_animale",
+            "sig_divieto_di_transito_motocicli_b",
+            "sig_distanziamento_minimo_obbligatorio"
           ]
         },
         {
           "id": "sign_les_03_divieto_s36_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_fine_limite_di_velocita_60",
+          "sign_id": "sig_divieto_di_transito_ai_veicoli_a_motore_con_rimo",
           "option_sign_ids": [
-            "sig_limite_di_velocita_50",
-            "sig_limite_di_velocita_60",
-            "sig_limite_di_velocita_70",
-            "sig_fine_limite_di_velocita_60"
+            "sig_zona_a_traffico_limitato",
+            "sig_fine_velocita_consigliata_50",
+            "sig_velocita_consigliata_50",
+            "sig_divieto_di_transito_ai_veicoli_a_motore_con_rimo"
           ]
         },
         {
           "id": "sign_les_03_divieto_s37_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_fine_limite_di_velocita_50",
+          "sign_id": "sig_divieto_di_transito_alla_trazione_animale",
           "option_sign_ids": [
-            "sig_fine_limite_di_velocita_50",
-            "sig_divieto_di_transito_a_3_categorie",
-            "sig_divieto_di_transito_motocarrozzette",
-            "sig_divieto_di_transito_motocicli"
+            "sig_divieto_di_transito_alla_trazione_animale",
+            "sig_divieto_di_transito_ai_veicoli_con_esplosivi_od_",
+            "sig_divieto_di_transito_agli_autobus",
+            "sig_divieto_di_transito_a_trasporti_pericolosi"
           ]
         },
         {
           "id": "sign_les_03_divieto_s38_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_fine_limite_di_velocita_60",
+          "sign_id": "sig_divieto_di_transito_ai_veicoli_a_motore_con_rimo",
           "option_sign_ids": [
-            "sig_fine_del_divieto_di_sorpasso_per_veicoli_oltre_3",
-            "sig_fine_zona_a_traffico_limitato",
-            "sig_fine_limite_di_velocita_60",
-            "sig_fine_del_divieto_di_sorpasso"
+            "sig_passo_carrabile",
+            "sig_passo_carrabile_2",
+            "sig_divieto_di_transito_ai_veicoli_a_motore_con_rimo",
+            "sig_divieto_di_transito_agli_inquinanti_idrici"
           ]
         },
         {
           "id": "sign_les_03_divieto_s39_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_fine_limite_di_velocita_50",
+          "sign_id": "sig_divieto_di_transito_alla_trazione_animale",
           "option_sign_ids": [
-            "sig_fine_limite_di_velocita_50",
-            "sig_velocita_consigliata_70",
-            "sig_area_pedonale",
-            "sig_area_pedonale_urbana"
+            "sig_divieto_di_transito_alla_trazione_animale",
+            "sig_area_pedonale_urbana",
+            "sig_divieto_di_fermata",
+            "sig_fine_area_pedonale"
           ]
         },
         {
           "id": "sign_les_03_divieto_s40_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_fine_limite_di_velocita_60",
+          "sign_id": "sig_divieto_di_transito_ai_veicoli_a_motore_con_rimo",
           "option_sign_ids": [
-            "sig_transito_vietato_ai_veicoli_aventi_altezza_super",
-            "sig_divieto_di_segnalazioni_acustiche",
-            "sig_fine_limite_di_velocita_60",
-            "sig_fine_area_pedonale_2"
+            "sig_divieto_di_transito_ai_veicoli_da_trasporto",
+            "sig_divieto_di_transito_ai_veicoli_da_trasporto_7_5t",
+            "sig_divieto_di_transito_ai_veicoli_a_motore_con_rimo",
+            "sig_transito_vietato_ai_veicoli_aventi_massa_per_ass"
           ]
         },
         {
@@ -1190,7 +1190,7 @@
         {
           "id": "sign_les_03_divieto_s43_tf_18851",
           "type": "official_tf",
-          "sign_id": "sig_fine_limite_di_velocita_100",
+          "sign_id": "sig_fine_limite_di_velocita_50",
           "question_id": 18851
         }
       ]
@@ -1242,9 +1242,9 @@
           "type": "pick_name",
           "sign_id": "sig_direzione_obbligatoria_dritto",
           "option_sign_ids": [
-            "sig_passaggio_obbligatorio_a_sinistra",
-            "sig_percorso_pedonale",
-            "sig_posto_di_blocco",
+            "sig_direzioni_consentite_a_destra_ed_a_sinistra",
+            "sig_catene_da_neve_obbligatorie",
+            "sig_passaggi_consentiti",
             "sig_direzione_obbligatoria_dritto"
           ]
         },
@@ -1253,10 +1253,10 @@
           "type": "pick_name",
           "sign_id": "sig_fine_limite_minimo_di_velocita_30",
           "option_sign_ids": [
-            "sig_confine_di_stato_tra_paesi_della_comunita_europe",
+            "sig_percorso_pedonale_e_ciclabile",
             "sig_fine_limite_minimo_di_velocita_30",
-            "sig_direzioni_consentite_a_dritto_ed_a_destra",
-            "sig_dogana"
+            "sig_limite_minimo_di_velocita",
+            "sig_fine_percorso_pedonale_e_ciclabile"
           ]
         },
         {
@@ -1264,9 +1264,9 @@
           "type": "pick_name",
           "sign_id": "sig_limite_minimo_di_velocita",
           "option_sign_ids": [
-            "sig_fine_percorso_monopattini_elettrici",
-            "sig_fine_percorso_monowheel",
-            "sig_fine_percorso_riservato_ai_quadrupedi",
+            "sig_fine_pista_ciclabile",
+            "sig_pista_ciclabile",
+            "sig_passaggio_obbligatorio_a_destra",
             "sig_limite_minimo_di_velocita"
           ]
         },
@@ -1275,10 +1275,10 @@
           "type": "pick_name",
           "sign_id": "sig_fine_percorso_pedonale_e_ciclabile",
           "option_sign_ids": [
-            "sig_inizio_percorso_monowheel",
+            "sig_posto_di_blocco",
             "sig_fine_percorso_pedonale_e_ciclabile",
-            "sig_inizio_percorso_hoverboard_2",
-            "sig_inizio_percorso_monopattini_elettrici"
+            "sig_fine_percorso_pedonale",
+            "sig_percorso_pedonale"
           ]
         },
         {
@@ -1287,9 +1287,9 @@
           "sign_id": "sig_direzione_obbligatoria_dritto",
           "option_sign_ids": [
             "sig_direzione_obbligatoria_dritto",
-            "sig_rotatoria",
-            "sig_stazione",
-            "sig_fine_pista_ciclabile"
+            "sig_fine_pista_ciclabile",
+            "sig_pista_ciclabile",
+            "sig_passaggio_obbligatorio_a_destra"
           ]
         },
         {
@@ -1297,10 +1297,10 @@
           "type": "pick_sign",
           "sign_id": "sig_fine_limite_minimo_di_velocita_30",
           "option_sign_ids": [
-            "sig_direzione_obbligatoria_a_sinistra",
-            "sig_preavviso_di_direzione_obbligatoria_a_destra",
+            "sig_percorso_pedonale",
+            "sig_posto_di_blocco",
             "sig_fine_limite_minimo_di_velocita_30",
-            "sig_direzione_obbligatoria_a_destra"
+            "sig_fine_percorso_pedonale"
           ]
         },
         {
@@ -1309,9 +1309,9 @@
           "sign_id": "sig_limite_minimo_di_velocita",
           "option_sign_ids": [
             "sig_limite_minimo_di_velocita",
-            "sig_percorso_pedonale",
-            "sig_posto_di_blocco",
-            "sig_direzioni_consentite_a_destra_ed_a_sinistra"
+            "sig_direzioni_consentite_a_dritto_ed_a_destra",
+            "sig_dogana",
+            "sig_direzione_obbligatoria_dritto"
           ]
         },
         {
@@ -1319,10 +1319,10 @@
           "type": "pick_sign",
           "sign_id": "sig_fine_percorso_pedonale_e_ciclabile",
           "option_sign_ids": [
-            "sig_confine_di_stato_tra_paesi_della_comunita_europe",
-            "sig_direzioni_consentite_a_dritto_ed_a_sinistra",
+            "sig_rotatoria",
+            "sig_stazione",
             "sig_fine_percorso_pedonale_e_ciclabile",
-            "sig_dogana"
+            "sig_percorso_pedonale_e_ciclabile"
           ]
         },
         {
@@ -1330,10 +1330,10 @@
           "type": "listen_pick",
           "sign_id": "sig_direzione_obbligatoria_dritto",
           "option_sign_ids": [
-            "sig_inizio_percorso_monowheel",
-            "sig_inizio_percorso_segway",
+            "sig_catene_da_neve_obbligatorie",
+            "sig_passaggi_consentiti",
             "sig_direzione_obbligatoria_dritto",
-            "sig_inizio_percorso_monopattini_elettrici"
+            "sig_direzioni_consentite_a_destra_ed_a_sinistra"
           ]
         },
         {
@@ -1342,9 +1342,9 @@
           "sign_id": "sig_fine_limite_minimo_di_velocita_30",
           "option_sign_ids": [
             "sig_fine_limite_minimo_di_velocita_30",
-            "sig_preavviso_di_confine_di_stato_tra_paesi_della_co_2",
-            "sig_preavviso_di_confine_di_stato_tra_paesi_della_co_3",
-            "sig_preavviso_di_confine_di_stato_tra_paesi_della_co_4"
+            "sig_limite_minimo_di_velocita",
+            "sig_fine_percorso_pedonale_e_ciclabile",
+            "sig_percorso_pedonale_e_ciclabile"
           ]
         },
         {
@@ -1352,10 +1352,10 @@
           "type": "listen_pick",
           "sign_id": "sig_limite_minimo_di_velocita",
           "option_sign_ids": [
-            "sig_percorso_pedonale_e_ciclabile",
-            "sig_rotatoria",
+            "sig_pista_ciclabile",
+            "sig_passaggio_obbligatorio_a_destra",
             "sig_limite_minimo_di_velocita",
-            "sig_fine_percorso_pedonale_e_ciclabile"
+            "sig_fine_pista_ciclabile"
           ]
         },
         {
@@ -1364,9 +1364,9 @@
           "sign_id": "sig_fine_percorso_pedonale_e_ciclabile",
           "option_sign_ids": [
             "sig_fine_percorso_pedonale_e_ciclabile",
-            "sig_passaggio_obbligatorio_a_destra",
-            "sig_corsia_riservata_agli_autobus",
-            "sig_direzione_obbligatoria_a_destra"
+            "sig_fine_percorso_pedonale",
+            "sig_percorso_pedonale",
+            "sig_posto_di_blocco"
           ]
         },
         {
@@ -1394,9 +1394,9 @@
           "type": "pick_name",
           "sign_id": "sig_percorso_pedonale_e_ciclabile",
           "option_sign_ids": [
-            "sig_catene_da_neve_obbligatorie",
-            "sig_passaggi_consentiti",
-            "sig_direzioni_consentite_a_dritto_ed_a_destra",
+            "sig_fine_limite_minimo_di_velocita_30",
+            "sig_limite_minimo_di_velocita",
+            "sig_fine_percorso_pedonale_e_ciclabile",
             "sig_percorso_pedonale_e_ciclabile"
           ]
         },
@@ -1405,10 +1405,10 @@
           "type": "pick_name",
           "sign_id": "sig_rotatoria",
           "option_sign_ids": [
-            "sig_fine_percorso_monowheel",
+            "sig_passaggio_obbligatorio_a_destra",
             "sig_rotatoria",
-            "sig_fine_percorso_hoverboard",
-            "sig_fine_percorso_monopattini_elettrici"
+            "sig_fine_pista_ciclabile",
+            "sig_pista_ciclabile"
           ]
         },
         {
@@ -1416,9 +1416,9 @@
           "type": "pick_name",
           "sign_id": "sig_stazione",
           "option_sign_ids": [
-            "sig_fine_pista_ciclabile_contigua_al_marciapiede",
-            "sig_inizio_percorso_hoverboard",
-            "sig_inizio_percorso_monopattini_elettrici",
+            "sig_fine_percorso_pedonale",
+            "sig_percorso_pedonale",
+            "sig_posto_di_blocco",
             "sig_stazione"
           ]
         },
@@ -1427,10 +1427,10 @@
           "type": "pick_name",
           "sign_id": "sig_fine_pista_ciclabile",
           "option_sign_ids": [
-            "sig_preavviso_di_confine_di_stato_tra_paesi_della_co",
+            "sig_direzione_obbligatoria_dritto",
             "sig_fine_pista_ciclabile",
-            "sig_percorso_riservato_ai_quadrupedi",
-            "sig_pista_ciclabile_contigua_al_marciapiede"
+            "sig_direzioni_consentite_a_dritto_ed_a_destra",
+            "sig_dogana"
           ]
         },
         {
@@ -1439,9 +1439,9 @@
           "sign_id": "sig_percorso_pedonale_e_ciclabile",
           "option_sign_ids": [
             "sig_percorso_pedonale_e_ciclabile",
-            "sig_passaggio_obbligatorio_a_destra",
-            "sig_corsia_riservata_agli_autobus",
-            "sig_direzione_obbligatoria_a_destra"
+            "sig_fine_percorso_pedonale",
+            "sig_percorso_pedonale",
+            "sig_posto_di_blocco"
           ]
         },
         {
@@ -1449,10 +1449,10 @@
           "type": "pick_sign",
           "sign_id": "sig_rotatoria",
           "option_sign_ids": [
-            "sig_passaggio_obbligatorio_a_sinistra",
-            "sig_percorso_pedonale",
+            "sig_dogana",
+            "sig_direzione_obbligatoria_dritto",
             "sig_rotatoria",
-            "sig_fine_percorso_pedonale"
+            "sig_direzioni_consentite_a_dritto_ed_a_destra"
           ]
         },
         {
@@ -1461,9 +1461,9 @@
           "sign_id": "sig_stazione",
           "option_sign_ids": [
             "sig_stazione",
-            "sig_passaggi_consentiti",
-            "sig_direzioni_consentite_a_dritto_ed_a_destra",
-            "sig_dogana"
+            "sig_percorso_pedonale_e_ciclabile",
+            "sig_rotatoria",
+            "sig_fine_pista_ciclabile"
           ]
         },
         {
@@ -1471,10 +1471,10 @@
           "type": "pick_sign",
           "sign_id": "sig_fine_pista_ciclabile",
           "option_sign_ids": [
-            "sig_fine_percorso_monopattini_elettrici",
-            "sig_fine_percorso_monowheel",
+            "sig_direzione_obbligatoria_a_destra",
+            "sig_preavviso_di_direzione_obbligatoria_a_destra",
             "sig_fine_pista_ciclabile",
-            "sig_fine_percorso_hoverboard_2"
+            "sig_corsia_riservata_agli_autobus"
           ]
         },
         {
@@ -1482,10 +1482,10 @@
           "type": "listen_pick",
           "sign_id": "sig_percorso_pedonale_e_ciclabile",
           "option_sign_ids": [
-            "sig_preavviso_di_confine_di_stato_tra_paesi_della_co",
-            "sig_preavviso_di_confine_di_stato_tra_paesi_della_co_2",
+            "sig_limite_minimo_di_velocita",
+            "sig_fine_percorso_pedonale_e_ciclabile",
             "sig_percorso_pedonale_e_ciclabile",
-            "sig_pista_ciclabile_contigua_al_marciapiede"
+            "sig_fine_limite_minimo_di_velocita_30"
           ]
         },
         {
@@ -1494,9 +1494,9 @@
           "sign_id": "sig_rotatoria",
           "option_sign_ids": [
             "sig_rotatoria",
-            "sig_fine_limite_minimo_di_velocita_30",
-            "sig_limite_minimo_di_velocita",
-            "sig_fine_percorso_pedonale_e_ciclabile"
+            "sig_fine_pista_ciclabile",
+            "sig_pista_ciclabile",
+            "sig_passaggio_obbligatorio_a_destra"
           ]
         },
         {
@@ -1504,10 +1504,10 @@
           "type": "listen_pick",
           "sign_id": "sig_stazione",
           "option_sign_ids": [
-            "sig_pista_ciclabile",
-            "sig_passaggio_obbligatorio_a_destra",
+            "sig_percorso_pedonale",
+            "sig_posto_di_blocco",
             "sig_stazione",
-            "sig_fine_pista_ciclabile"
+            "sig_fine_percorso_pedonale"
           ]
         },
         {
@@ -1516,9 +1516,9 @@
           "sign_id": "sig_fine_pista_ciclabile",
           "option_sign_ids": [
             "sig_fine_pista_ciclabile",
-            "sig_preavviso_di_direzione_obbligatoria_a_destra",
-            "sig_preavviso_di_direzione_obbligatoria_a_sinistra",
-            "sig_fine_percorso_pedonale"
+            "sig_direzioni_consentite_a_dritto_ed_a_destra",
+            "sig_dogana",
+            "sig_direzione_obbligatoria_dritto"
           ]
         },
         {
@@ -1536,10 +1536,10 @@
           "type": "pick_name",
           "sign_id": "sig_pista_ciclabile",
           "option_sign_ids": [
-            "sig_catene_da_neve_obbligatorie",
+            "sig_fine_percorso_pedonale_e_ciclabile",
             "sig_pista_ciclabile",
-            "sig_posto_di_blocco",
-            "sig_direzioni_consentite_a_destra_ed_a_sinistra"
+            "sig_fine_limite_minimo_di_velocita_30",
+            "sig_limite_minimo_di_velocita"
           ]
         },
         {
@@ -1547,9 +1547,9 @@
           "type": "pick_name",
           "sign_id": "sig_passaggio_obbligatorio_a_destra",
           "option_sign_ids": [
-            "sig_confine_di_stato_tra_paesi_della_comunita_europe",
-            "sig_direzioni_consentite_a_dritto_ed_a_sinistra",
-            "sig_fine_percorso_hoverboard",
+            "sig_fine_pista_ciclabile",
+            "sig_pista_ciclabile",
+            "sig_corsia_riservata_agli_autobus",
             "sig_passaggio_obbligatorio_a_destra"
           ]
         },
@@ -1559,9 +1559,9 @@
           "sign_id": "sig_pista_ciclabile",
           "option_sign_ids": [
             "sig_pista_ciclabile",
-            "sig_fine_limite_minimo_di_velocita_30",
-            "sig_limite_minimo_di_velocita",
-            "sig_fine_percorso_pedonale_e_ciclabile"
+            "sig_fine_pista_ciclabile",
+            "sig_passaggio_obbligatorio_a_destra",
+            "sig_corsia_riservata_agli_autobus"
           ]
         },
         {
@@ -1569,10 +1569,10 @@
           "type": "pick_sign",
           "sign_id": "sig_passaggio_obbligatorio_a_destra",
           "option_sign_ids": [
-            "sig_pista_ciclabile",
-            "sig_corsia_riservata_agli_autobus",
+            "sig_percorso_pedonale",
+            "sig_posto_di_blocco",
             "sig_passaggio_obbligatorio_a_destra",
-            "sig_fine_pista_ciclabile"
+            "sig_fine_percorso_pedonale"
           ]
         },
         {
@@ -1581,9 +1581,9 @@
           "sign_id": "sig_pista_ciclabile",
           "option_sign_ids": [
             "sig_pista_ciclabile",
-            "sig_direzioni_consentite_a_dritto_ed_a_sinistra",
-            "sig_fine_percorso_hoverboard",
-            "sig_fine_percorso_monopattini_elettrici"
+            "sig_corsia_riservata_agli_autobus",
+            "sig_direzione_obbligatoria_a_destra",
+            "sig_preavviso_di_direzione_obbligatoria_a_destra"
           ]
         },
         {
@@ -1591,10 +1591,10 @@
           "type": "listen_pick",
           "sign_id": "sig_passaggio_obbligatorio_a_destra",
           "option_sign_ids": [
-            "sig_fine_pista_ciclabile_contigua_al_marciapiede",
-            "sig_inizio_percorso_hoverboard",
+            "sig_catene_da_neve_obbligatorie",
+            "sig_passaggi_consentiti",
             "sig_passaggio_obbligatorio_a_destra",
-            "sig_fine_percorso_segway"
+            "sig_direzioni_consentite_a_destra_ed_a_sinistra"
           ]
         },
         {
@@ -1634,9 +1634,9 @@
         "sig_fine_centro_abitato",
         "sig_inizio_autostrada",
         "sig_inizio_centro_abitato",
-        "sig_inizio_centro_abitato_frazione",
         "sig_inizio_territorio_comunale",
-        "sig_inversione_di_marcia"
+        "sig_inversione_di_marcia",
+        "sig_inversione_di_marcia_autostradale"
       ],
       "steps": [
         {
@@ -1664,9 +1664,9 @@
           "type": "pick_name",
           "sign_id": "sig_area_con_scarico_liquami",
           "option_sign_ids": [
-            "sig_parcheggio_di_scambio_con_metro",
             "sig_parcheggio_di_scambio_con_tram",
             "sig_parcheggio_escursionismo",
+            "sig_piazzola_autostradale",
             "sig_area_con_scarico_liquami"
           ]
         },
@@ -1675,10 +1675,10 @@
           "type": "pick_name",
           "sign_id": "sig_attraversamento_pedonale",
           "option_sign_ids": [
-            "sig_preavviso_di_inizio_autostrada",
+            "sig_preavviso_di_parcheggio",
             "sig_attraversamento_pedonale",
-            "sig_polizia_di_stato",
-            "sig_polizia_stradale"
+            "sig_polizia_stradale",
+            "sig_preavviso_di_inizio_autostrada"
           ]
         },
         {
@@ -1686,9 +1686,9 @@
           "type": "pick_name",
           "sign_id": "sig_autostrada",
           "option_sign_ids": [
-            "sig_progressiva_distanziometrica_autostradale",
-            "sig_progressiva_km_autostradale",
-            "sig_segnale_di_conferma_autostradale",
+            "sig_segnali_di_direzione",
+            "sig_senso_unico_a_destra",
+            "sig_senso_unico_frontale",
             "sig_autostrada"
           ]
         },
@@ -1697,10 +1697,10 @@
           "type": "pick_name",
           "sign_id": "sig_fine_autostrada",
           "option_sign_ids": [
-            "sig_strada_riservata_ai_veicoli_a_motore",
+            "sig_fermata_autobus",
             "sig_fine_autostrada",
-            "sig_senso_unico_a_sinistra",
-            "sig_senso_unico_frontale"
+            "sig_taxi",
+            "sig_uso_corsie_corsia_ciclabile_per_doppio_senso_cic"
           ]
         },
         {
@@ -1709,9 +1709,9 @@
           "sign_id": "sig_area_con_scarico_liquami",
           "option_sign_ids": [
             "sig_area_con_scarico_liquami",
-            "sig_localizzazione_pronto_soccorso",
-            "sig_ospedale",
-            "sig_pronto_soccorso"
+            "sig_auto_su_nave",
+            "sig_fine_strada_extraurbana_principale",
+            "sig_inizio_strada_extraurbana_principale"
           ]
         },
         {
@@ -1719,10 +1719,10 @@
           "type": "pick_sign",
           "sign_id": "sig_attraversamento_pedonale",
           "option_sign_ids": [
-            "sig_scuolabus",
-            "sig_auto_su_nave",
+            "sig_preavviso_di_strada_senza_uscita_odx",
+            "sig_strada_senza_uscita",
             "sig_attraversamento_pedonale",
-            "sig_attraversamento_ciclabile_2"
+            "sig_preavviso_di_strada_senza_uscita_dx"
           ]
         },
         {
@@ -1731,9 +1731,9 @@
           "sign_id": "sig_autostrada",
           "option_sign_ids": [
             "sig_autostrada",
-            "sig_strada_extraurbana_principale",
-            "sig_via_libera",
-            "sig_preavviso_di_strada_senza_uscita_dx"
+            "sig_rifornimento",
+            "sig_rifornimento_gpl",
+            "sig_rifornimento_metano"
           ]
         },
         {
@@ -1741,10 +1741,10 @@
           "type": "pick_sign",
           "sign_id": "sig_fine_autostrada",
           "option_sign_ids": [
-            "sig_telefono",
-            "sig_campeggio",
+            "sig_auto_su_treno",
+            "sig_bar",
             "sig_fine_autostrada",
-            "sig_strada_senza_uscita"
+            "sig_auto_al_seguito"
           ]
         },
         {
@@ -1752,10 +1752,10 @@
           "type": "listen_pick",
           "sign_id": "sig_area_con_scarico_liquami",
           "option_sign_ids": [
-            "sig_auto_su_treno",
-            "sig_bar",
+            "sig_localizzazione_polizia",
+            "sig_localizzazione_polizia_municipale",
             "sig_area_con_scarico_liquami",
-            "sig_auto_al_seguito"
+            "sig_inversione_di_marcia_autostradale"
           ]
         },
         {
@@ -1764,9 +1764,9 @@
           "sign_id": "sig_attraversamento_pedonale",
           "option_sign_ids": [
             "sig_attraversamento_pedonale",
-            "sig_fine_zona_residenziale",
-            "sig_informazioni_alberghere",
-            "sig_preavviso_alberghero"
+            "sig_parcheggio_di_scambio_con_metro",
+            "sig_parcheggio_di_scambio_con_tram",
+            "sig_parcheggio_escursionismo"
           ]
         },
         {
@@ -1774,10 +1774,10 @@
           "type": "listen_pick",
           "sign_id": "sig_autostrada",
           "option_sign_ids": [
-            "sig_zona_residenziale",
-            "sig_avvio_zona_industriale",
+            "sig_polizia_stradale",
+            "sig_preavviso_di_inizio_autostrada",
             "sig_autostrada",
-            "sig_transitabilita"
+            "sig_polizia_di_stato"
           ]
         },
         {
@@ -1786,9 +1786,9 @@
           "sign_id": "sig_fine_autostrada",
           "option_sign_ids": [
             "sig_fine_autostrada",
-            "sig_direzione_giallo",
-            "sig_direzione_marrone",
-            "sig_direzione_per_le_industrie"
+            "sig_segnale_di_conferma_autostradale",
+            "sig_segnali_di_direzione",
+            "sig_senso_unico_a_destra"
           ]
         },
         {
@@ -1809,16 +1809,16 @@
         {
           "id": "sign_les_05_indicazione_s20_discover",
           "type": "discover",
-          "sign_id": "sig_inizio_centro_abitato_frazione"
+          "sign_id": "sig_inizio_territorio_comunale"
         },
         {
           "id": "sign_les_05_indicazione_s21_pick_name",
           "type": "pick_name",
           "sign_id": "sig_fine_centro_abitato",
           "option_sign_ids": [
-            "sig_preavviso_di_strada_senza_uscita_odx",
-            "sig_preavviso_di_strada_senza_uscita_osx",
-            "sig_preavviso_di_strada_senza_uscita_sx",
+            "sig_sos",
+            "sig_area_di_servizio",
+            "sig_carabinieri",
             "sig_fine_centro_abitato"
           ]
         },
@@ -1827,10 +1827,10 @@
           "type": "pick_name",
           "sign_id": "sig_inizio_autostrada",
           "option_sign_ids": [
-            "sig_rifornimento_gpl",
+            "sig_autostrada",
             "sig_inizio_autostrada",
-            "sig_informazioni",
-            "sig_rifornimento"
+            "sig_area_con_scarico_liquami",
+            "sig_attraversamento_pedonale"
           ]
         },
         {
@@ -1838,21 +1838,21 @@
           "type": "pick_name",
           "sign_id": "sig_inizio_centro_abitato",
           "option_sign_ids": [
-            "sig_direzione_destra_bianco_aeroporto",
-            "sig_direzione_sinistra_bianco_aeroporto",
-            "sig_carabinieri",
+            "sig_inizio_territorio_comunale",
+            "sig_inversione_di_marcia",
+            "sig_inversione_di_marcia_autostradale",
             "sig_inizio_centro_abitato"
           ]
         },
         {
           "id": "sign_les_05_indicazione_s24_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_inizio_centro_abitato_frazione",
+          "sign_id": "sig_inizio_territorio_comunale",
           "option_sign_ids": [
-            "sig_fermata_tram",
-            "sig_inizio_centro_abitato_frazione",
-            "sig_albergo",
-            "sig_direzione_alberghiera"
+            "sig_parcheggio_di_scambio_con_autobus",
+            "sig_inizio_territorio_comunale",
+            "sig_parcheggio",
+            "sig_parcheggio_autostradale"
           ]
         },
         {
@@ -1861,9 +1861,9 @@
           "sign_id": "sig_fine_centro_abitato",
           "option_sign_ids": [
             "sig_fine_centro_abitato",
-            "sig_direzione_giallo",
-            "sig_direzione_marrone",
-            "sig_direzione_per_le_industrie"
+            "sig_segnale_di_conferma_autostradale",
+            "sig_segnali_di_direzione",
+            "sig_senso_unico_a_destra"
           ]
         },
         {
@@ -1871,10 +1871,10 @@
           "type": "pick_sign",
           "sign_id": "sig_inizio_autostrada",
           "option_sign_ids": [
-            "sig_guardia_di_finanza",
-            "sig_limiti_di_velocita_generali",
+            "sig_taxi",
+            "sig_uso_corsie_corsia_ciclabile_per_doppio_senso_cic",
             "sig_inizio_autostrada",
-            "sig_fine_zona_a_velocita_limitata"
+            "sig_svolta_a_sx_semidiretta"
           ]
         },
         {
@@ -1883,20 +1883,20 @@
           "sign_id": "sig_inizio_centro_abitato",
           "option_sign_ids": [
             "sig_inizio_centro_abitato",
-            "sig_localizzazione_informazioni",
-            "sig_ostello_per_la_gioventu",
-            "sig_piazzola_su_viabilita_ordinaria"
+            "sig_localizzazione_stazione",
+            "sig_ponte",
+            "sig_localizzazione_ospedale"
           ]
         },
         {
           "id": "sign_les_05_indicazione_s28_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_inizio_centro_abitato_frazione",
+          "sign_id": "sig_inizio_territorio_comunale",
           "option_sign_ids": [
-            "sig_progressiva_distanziometrica_per_strada_comunale",
-            "sig_progressiva_distanziometrica_per_strada_provinci",
-            "sig_inizio_centro_abitato_frazione",
-            "sig_progressiva_distanziometrica_integrata_con_segna"
+            "sig_galleria",
+            "sig_attraversamento_ciclabile_2",
+            "sig_inizio_territorio_comunale",
+            "sig_area_pic_nic"
           ]
         },
         {
@@ -1904,10 +1904,10 @@
           "type": "listen_pick",
           "sign_id": "sig_fine_centro_abitato",
           "option_sign_ids": [
-            "sig_segnale_di_inizio_e_fine_provincia",
-            "sig_segnale_di_inizio_e_fine_regione",
+            "sig_telefono",
+            "sig_campeggio",
             "sig_fine_centro_abitato",
-            "sig_segnale_di_direzione_urbano"
+            "sig_strada_senza_uscita"
           ]
         },
         {
@@ -1916,9 +1916,9 @@
           "sign_id": "sig_inizio_autostrada",
           "option_sign_ids": [
             "sig_inizio_autostrada",
-            "sig_segnale_di_preselezione_urbano",
-            "sig_segnale_di_preselezione_urbano_posto_sopra_la_ca",
-            "sig_segnale_di_progressiva_chilometrica"
+            "sig_rifornimento_metano",
+            "sig_sos",
+            "sig_area_di_servizio"
           ]
         },
         {
@@ -1926,97 +1926,97 @@
           "type": "listen_pick",
           "sign_id": "sig_inizio_centro_abitato",
           "option_sign_ids": [
-            "sig_segnali_di_corsia_con_funzione_di_direzione",
-            "sig_segnali_di_corsia_con_funzione_di_direzione_con_",
+            "sig_area_con_scarico_liquami",
+            "sig_attraversamento_pedonale",
             "sig_inizio_centro_abitato",
-            "sig_segnale_identificazione_itinerario_internazional"
+            "sig_bar"
           ]
         },
         {
           "id": "sign_les_05_indicazione_s32_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_inizio_centro_abitato_frazione",
+          "sign_id": "sig_inizio_territorio_comunale",
           "option_sign_ids": [
-            "sig_inizio_centro_abitato_frazione",
-            "sig_segnali_turistici_e_di_territorio_2",
-            "sig_segnali_turistici_e_di_territorio_fuori_centro_a",
-            "sig_sovrappassaggio_pedonale"
+            "sig_inizio_territorio_comunale",
+            "sig_inizio_autostrada",
+            "sig_inizio_centro_abitato",
+            "sig_inversione_di_marcia"
           ]
         },
         {
           "id": "sign_les_05_indicazione_s33_discover",
           "type": "discover",
-          "sign_id": "sig_inizio_territorio_comunale"
+          "sign_id": "sig_inversione_di_marcia"
         },
         {
           "id": "sign_les_05_indicazione_s34_discover",
           "type": "discover",
-          "sign_id": "sig_inversione_di_marcia"
+          "sign_id": "sig_inversione_di_marcia_autostradale"
         },
         {
           "id": "sign_les_05_indicazione_s35_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_inizio_territorio_comunale",
+          "sign_id": "sig_inversione_di_marcia",
           "option_sign_ids": [
-            "sig_localizzazione_comune",
-            "sig_inizio_territorio_comunale",
-            "sig_limiti_strada_extraurbana_principale",
-            "sig_localizzazione_carabinieri"
+            "sig_direzione_sinistra_bianco_stazione",
+            "sig_inversione_di_marcia",
+            "sig_fermata_autobus",
+            "sig_direzione_destra_bianco_stazione"
           ]
         },
         {
           "id": "sign_les_05_indicazione_s36_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_inversione_di_marcia",
+          "sign_id": "sig_inversione_di_marcia_autostradale",
           "option_sign_ids": [
-            "sig_ponte_bianco",
-            "sig_ponte_blu",
-            "sig_preavviso_di_inizio_strada_extraurbana_principal",
-            "sig_inversione_di_marcia"
+            "sig_localizzazione_pronto_soccorso",
+            "sig_ospedale",
+            "sig_pronto_soccorso",
+            "sig_inversione_di_marcia_autostradale"
           ]
         },
         {
           "id": "sign_les_05_indicazione_s37_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_inizio_territorio_comunale",
+          "sign_id": "sig_inversione_di_marcia",
           "option_sign_ids": [
-            "sig_inizio_territorio_comunale",
-            "sig_segnale_di_preselezione_urbano",
-            "sig_segnale_di_preselezione_urbano_posto_sopra_la_ca",
-            "sig_segnale_di_progressiva_chilometrica"
+            "sig_inversione_di_marcia",
+            "sig_rifornimento_metano",
+            "sig_sos",
+            "sig_area_di_servizio"
           ]
         },
         {
           "id": "sign_les_05_indicazione_s38_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_inversione_di_marcia",
+          "sign_id": "sig_inversione_di_marcia_autostradale",
           "option_sign_ids": [
-            "sig_segnali_di_corsia_con_funzione_di_direzione",
-            "sig_segnali_di_corsia_con_funzione_di_direzione_con_",
-            "sig_inversione_di_marcia",
-            "sig_segnale_identificazione_itinerario_internazional"
+            "sig_area_con_scarico_liquami",
+            "sig_attraversamento_pedonale",
+            "sig_inversione_di_marcia_autostradale",
+            "sig_bar"
           ]
         },
         {
           "id": "sign_les_05_indicazione_s39_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_inizio_territorio_comunale",
+          "sign_id": "sig_inversione_di_marcia",
           "option_sign_ids": [
-            "sig_inizio_territorio_comunale",
-            "sig_tratto_terminale_della_strada_o_passo_chiuso_2",
-            "sig_uso_corsie",
-            "sig_uso_corsie_pista_ciclabile"
+            "sig_inversione_di_marcia",
+            "sig_parcheggio_escursionismo",
+            "sig_piazzola_autostradale",
+            "sig_piazzola_autostradale_sos"
           ]
         },
         {
           "id": "sign_les_05_indicazione_s40_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_inversione_di_marcia",
+          "sign_id": "sig_inversione_di_marcia_autostradale",
           "option_sign_ids": [
-            "sig_via_libera_con_catene_o_pneumatici_da_neve_racco",
-            "sig_via_libera_con_obbligo_di_catene_o_pneumatici_da",
-            "sig_inversione_di_marcia",
-            "sig_variazione_corsie_disponibili"
+            "sig_preavviso_di_parcheggio",
+            "sig_progressiva_distanziometrica_autostradale",
+            "sig_inversione_di_marcia_autostradale",
+            "sig_preavviso_di_inizio_autostrada"
           ]
         },
         {
@@ -2055,10 +2055,10 @@
         "sig_delineatori_di_margine_senso_unico",
         "sig_delineatori_per_gallerie",
         "sig_distanza",
-        "sig_distanza_2",
-        "sig_distanza_3",
         "sig_divieto_di_transito_autocarri",
-        "sig_incidente"
+        "sig_incidente",
+        "sig_segnale_complementare_di_delineatore_di_galleria",
+        "sig_validita"
       ],
       "steps": [
         {
@@ -2086,9 +2086,9 @@
           "type": "pick_name",
           "sign_id": "sig_continua_orizzontale",
           "option_sign_ids": [
-            "sig_inizio_orizzontale",
-            "sig_divieto_di_sosta_temporaneo",
-            "sig_fine_orizzontale",
+            "sig_pulizia_meccanica_della_strada",
+            "sig_corsie_a_larghezza_ridotta",
+            "sig_limitazione_od_eccezione",
             "sig_continua_orizzontale"
           ]
         },
@@ -2097,10 +2097,10 @@
           "type": "pick_name",
           "sign_id": "sig_continua_verticale",
           "option_sign_ids": [
-            "sig_limitazione_od_eccezione",
+            "sig_strada_sdrucciolevole_per_ghiaccio",
             "sig_continua_verticale",
-            "sig_pulizia_meccanica_della_strada",
-            "sig_corsie_a_larghezza_ridotta"
+            "sig_segni_orizzontali_in_rifacimento",
+            "sig_coda"
           ]
         },
         {
@@ -2108,9 +2108,9 @@
           "type": "pick_name",
           "sign_id": "sig_delineatori_di_margine_doppio_senso",
           "option_sign_ids": [
-            "sig_segnale_di_corsia",
-            "sig_limitazione",
-            "sig_segni_orizzontali_in_rifacimento",
+            "sig_preavviso_deviazione_obbligatoria_autocarri",
+            "sig_tornante",
+            "sig_estesa",
             "sig_delineatori_di_margine_doppio_senso"
           ]
         },
@@ -2119,10 +2119,10 @@
           "type": "pick_name",
           "sign_id": "sig_delineatori_di_margine_senso_unico",
           "option_sign_ids": [
-            "sig_preavviso_deviazione_obbligatoria_autocarri",
+            "sig_uscita_obbligatoria",
             "sig_delineatori_di_margine_senso_unico",
-            "sig_autocarri_in_rallentamento",
-            "sig_numero_del_tornante"
+            "sig_sgombraneve_in_azione",
+            "sig_attraversamento_binari"
           ]
         },
         {
@@ -2131,9 +2131,9 @@
           "sign_id": "sig_continua_orizzontale",
           "option_sign_ids": [
             "sig_continua_orizzontale",
-            "sig_continua_verticale",
-            "sig_delineatori_di_margine_doppio_senso",
-            "sig_delineatori_di_margine_senso_unico"
+            "sig_divieto_di_sosta_temporaneo",
+            "sig_fine_orizzontale",
+            "sig_inizio_verticale"
           ]
         },
         {
@@ -2141,10 +2141,10 @@
           "type": "pick_sign",
           "sign_id": "sig_continua_verticale",
           "option_sign_ids": [
-            "sig_divieto_di_transito_autocarri",
-            "sig_incidente",
+            "sig_limitazione_od_eccezione",
+            "sig_mezzi_di_lavoro_in_azione",
             "sig_continua_verticale",
-            "sig_distanza_3"
+            "sig_corsie_a_larghezza_ridotta"
           ]
         },
         {
@@ -2153,9 +2153,9 @@
           "sign_id": "sig_delineatori_di_margine_doppio_senso",
           "option_sign_ids": [
             "sig_delineatori_di_margine_doppio_senso",
-            "sig_validita_3",
-            "sig_inizio_orizzontale",
-            "sig_divieto_di_sosta_temporaneo"
+            "sig_coda",
+            "sig_strada_sdrucciolevole_per_ghiaccio",
+            "sig_strada_sdrucciolevole_per_pioggia"
           ]
         },
         {
@@ -2163,10 +2163,10 @@
           "type": "pick_sign",
           "sign_id": "sig_delineatori_di_margine_senso_unico",
           "option_sign_ids": [
-            "sig_fine_verticale",
-            "sig_preavviso",
+            "sig_estesa",
+            "sig_eccezione",
             "sig_delineatori_di_margine_senso_unico",
-            "sig_inizio_verticale"
+            "sig_tornante"
           ]
         },
         {
@@ -2174,10 +2174,10 @@
           "type": "listen_pick",
           "sign_id": "sig_continua_orizzontale",
           "option_sign_ids": [
-            "sig_strada_sdrucciolevole_per_ghiaccio",
-            "sig_strada_sdrucciolevole_per_pioggia",
+            "sig_delineatori_per_gallerie",
+            "sig_distanza",
             "sig_continua_orizzontale",
-            "sig_coda"
+            "sig_delineatori_di_margine_senso_unico"
           ]
         },
         {
@@ -2186,9 +2186,9 @@
           "sign_id": "sig_continua_verticale",
           "option_sign_ids": [
             "sig_continua_verticale",
-            "sig_tornante",
-            "sig_estesa",
-            "sig_eccezione"
+            "sig_validita",
+            "sig_inizio_orizzontale",
+            "sig_divieto_di_sosta_temporaneo"
           ]
         },
         {
@@ -2196,10 +2196,10 @@
           "type": "listen_pick",
           "sign_id": "sig_delineatori_di_margine_doppio_senso",
           "option_sign_ids": [
-            "sig_sgombraneve_in_azione",
-            "sig_attraversamento_binari",
+            "sig_pulizia_meccanica_della_strada",
+            "sig_corsie_a_larghezza_ridotta",
             "sig_delineatori_di_margine_doppio_senso",
-            "sig_itinerario_obbligatorio_merci_pericolose"
+            "sig_preavviso"
           ]
         },
         {
@@ -2208,9 +2208,9 @@
           "sign_id": "sig_delineatori_di_margine_senso_unico",
           "option_sign_ids": [
             "sig_delineatori_di_margine_senso_unico",
-            "sig_continua_verticale",
-            "sig_delineatori_di_margine_doppio_senso",
-            "sig_delineatori_per_gallerie"
+            "sig_limitazione",
+            "sig_segni_orizzontali_in_rifacimento",
+            "sig_coda"
           ]
         },
         {
@@ -2226,21 +2226,21 @@
         {
           "id": "sign_les_06_pannelli_s19_discover",
           "type": "discover",
-          "sign_id": "sig_distanza_2"
+          "sign_id": "sig_divieto_di_transito_autocarri"
         },
         {
           "id": "sign_les_06_pannelli_s20_discover",
           "type": "discover",
-          "sign_id": "sig_distanza_3"
+          "sign_id": "sig_incidente"
         },
         {
           "id": "sign_les_06_pannelli_s21_pick_name",
           "type": "pick_name",
           "sign_id": "sig_delineatori_per_gallerie",
           "option_sign_ids": [
-            "sig_inizio_orizzontale",
-            "sig_divieto_di_sosta_temporaneo",
-            "sig_fine_orizzontale",
+            "sig_autocarri_in_rallentamento",
+            "sig_numero_del_tornante",
+            "sig_preavviso_deviazione_obbligatoria_autocarri",
             "sig_delineatori_per_gallerie"
           ]
         },
@@ -2249,32 +2249,32 @@
           "type": "pick_name",
           "sign_id": "sig_distanza",
           "option_sign_ids": [
-            "sig_limitazione_od_eccezione",
+            "sig_sgombraneve_in_azione",
             "sig_distanza",
-            "sig_pulizia_meccanica_della_strada",
-            "sig_corsie_a_larghezza_ridotta"
+            "sig_rimozione_forzata",
+            "sig_itinerario_obbligatorio_merci_pericolose"
           ]
         },
         {
           "id": "sign_les_06_pannelli_s23_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_distanza_2",
+          "sign_id": "sig_divieto_di_transito_autocarri",
           "option_sign_ids": [
-            "sig_segnale_di_corsia",
-            "sig_limitazione",
-            "sig_segni_orizzontali_in_rifacimento",
-            "sig_distanza_2"
+            "sig_continua_orizzontale",
+            "sig_continua_verticale",
+            "sig_delineatori_di_margine_doppio_senso",
+            "sig_divieto_di_transito_autocarri"
           ]
         },
         {
           "id": "sign_les_06_pannelli_s24_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_distanza_3",
+          "sign_id": "sig_incidente",
           "option_sign_ids": [
-            "sig_preavviso_deviazione_obbligatoria_autocarri",
-            "sig_distanza_3",
-            "sig_autocarri_in_rallentamento",
-            "sig_numero_del_tornante"
+            "sig_validita",
+            "sig_incidente",
+            "sig_divieto_di_transito_autocarri",
+            "sig_segnale_complementare_di_delineatore_di_galleria"
           ]
         },
         {
@@ -2283,9 +2283,9 @@
           "sign_id": "sig_delineatori_per_gallerie",
           "option_sign_ids": [
             "sig_delineatori_per_gallerie",
-            "sig_continua_verticale",
-            "sig_delineatori_di_margine_doppio_senso",
-            "sig_delineatori_di_margine_senso_unico"
+            "sig_limitazione",
+            "sig_segni_orizzontali_in_rifacimento",
+            "sig_coda"
           ]
         },
         {
@@ -2293,32 +2293,32 @@
           "type": "pick_sign",
           "sign_id": "sig_distanza",
           "option_sign_ids": [
-            "sig_incidente",
-            "sig_segnale_complementare_di_delineatore_di_galleria",
+            "sig_preavviso_deviazione_obbligatoria_autocarri",
+            "sig_tornante",
             "sig_distanza",
-            "sig_divieto_di_transito_autocarri"
+            "sig_numero_del_tornante"
           ]
         },
         {
           "id": "sign_les_06_pannelli_s27_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_distanza_2",
+          "sign_id": "sig_divieto_di_transito_autocarri",
           "option_sign_ids": [
-            "sig_distanza_2",
-            "sig_validita_3",
-            "sig_inizio_orizzontale",
-            "sig_divieto_di_sosta_temporaneo"
+            "sig_divieto_di_transito_autocarri",
+            "sig_itinerario_obbligatorio_merci_pericolose",
+            "sig_sgombraneve_in_azione",
+            "sig_attraversamento_binari"
           ]
         },
         {
           "id": "sign_les_06_pannelli_s28_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_distanza_3",
+          "sign_id": "sig_incidente",
           "option_sign_ids": [
-            "sig_fine_verticale",
-            "sig_preavviso",
-            "sig_distanza_3",
-            "sig_inizio_verticale"
+            "sig_delineatori_di_margine_doppio_senso",
+            "sig_delineatori_di_margine_senso_unico",
+            "sig_incidente",
+            "sig_continua_verticale"
           ]
         },
         {
@@ -2326,10 +2326,10 @@
           "type": "listen_pick",
           "sign_id": "sig_delineatori_per_gallerie",
           "option_sign_ids": [
-            "sig_strada_sdrucciolevole_per_ghiaccio",
-            "sig_strada_sdrucciolevole_per_pioggia",
+            "sig_fine_verticale",
+            "sig_preavviso",
             "sig_delineatori_per_gallerie",
-            "sig_coda"
+            "sig_inizio_verticale"
           ]
         },
         {
@@ -2338,107 +2338,107 @@
           "sign_id": "sig_distanza",
           "option_sign_ids": [
             "sig_distanza",
-            "sig_tornante",
-            "sig_estesa",
-            "sig_eccezione"
+            "sig_mezzi_di_lavoro_in_azione",
+            "sig_segnale_di_corsia",
+            "sig_limitazione"
           ]
         },
         {
           "id": "sign_les_06_pannelli_s31_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_distanza_2",
+          "sign_id": "sig_divieto_di_transito_autocarri",
           "option_sign_ids": [
-            "sig_sgombraneve_in_azione",
-            "sig_attraversamento_binari",
-            "sig_distanza_2",
-            "sig_itinerario_obbligatorio_merci_pericolose"
+            "sig_autocarri_in_rallentamento",
+            "sig_numero_del_tornante",
+            "sig_divieto_di_transito_autocarri",
+            "sig_strada_sdrucciolevole_per_pioggia"
           ]
         },
         {
           "id": "sign_les_06_pannelli_s32_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_distanza_3",
+          "sign_id": "sig_incidente",
           "option_sign_ids": [
-            "sig_distanza_3",
-            "sig_continua_verticale",
-            "sig_delineatori_di_margine_doppio_senso",
-            "sig_delineatori_di_margine_senso_unico"
+            "sig_incidente",
+            "sig_eccezione",
+            "sig_rimozione_forzata",
+            "sig_itinerario_obbligatorio_merci_pericolose"
           ]
         },
         {
           "id": "sign_les_06_pannelli_s33_discover",
           "type": "discover",
-          "sign_id": "sig_divieto_di_transito_autocarri"
+          "sign_id": "sig_segnale_complementare_di_delineatore_di_galleria"
         },
         {
           "id": "sign_les_06_pannelli_s34_discover",
           "type": "discover",
-          "sign_id": "sig_incidente"
+          "sign_id": "sig_validita"
         },
         {
           "id": "sign_les_06_pannelli_s35_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_divieto_di_transito_autocarri",
+          "sign_id": "sig_segnale_complementare_di_delineatore_di_galleria",
           "option_sign_ids": [
-            "sig_inizio_orizzontale",
-            "sig_divieto_di_transito_autocarri",
+            "sig_rimozione_forzata",
             "sig_segnale_complementare_di_delineatore_di_galleria",
-            "sig_validita"
-          ]
-        },
-        {
-          "id": "sign_les_06_pannelli_s36_pick_name",
-          "type": "pick_name",
-          "sign_id": "sig_incidente",
-          "option_sign_ids": [
-            "sig_inizio_orizzontale",
-            "sig_divieto_di_sosta_temporaneo",
-            "sig_fine_orizzontale",
-            "sig_incidente"
-          ]
-        },
-        {
-          "id": "sign_les_06_pannelli_s37_pick_sign",
-          "type": "pick_sign",
-          "sign_id": "sig_divieto_di_transito_autocarri",
-          "option_sign_ids": [
-            "sig_divieto_di_transito_autocarri",
-            "sig_tornante",
             "sig_estesa",
             "sig_eccezione"
           ]
         },
         {
+          "id": "sign_les_06_pannelli_s36_pick_name",
+          "type": "pick_name",
+          "sign_id": "sig_validita",
+          "option_sign_ids": [
+            "sig_uscita_obbligatoria",
+            "sig_zona_soggetta_ad_allagamento",
+            "sig_continua_orizzontale",
+            "sig_validita"
+          ]
+        },
+        {
+          "id": "sign_les_06_pannelli_s37_pick_sign",
+          "type": "pick_sign",
+          "sign_id": "sig_segnale_complementare_di_delineatore_di_galleria",
+          "option_sign_ids": [
+            "sig_segnale_complementare_di_delineatore_di_galleria",
+            "sig_mezzi_di_lavoro_in_azione",
+            "sig_segnale_di_corsia",
+            "sig_limitazione"
+          ]
+        },
+        {
           "id": "sign_les_06_pannelli_s38_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_incidente",
+          "sign_id": "sig_validita",
           "option_sign_ids": [
-            "sig_sgombraneve_in_azione",
-            "sig_attraversamento_binari",
-            "sig_incidente",
-            "sig_itinerario_obbligatorio_merci_pericolose"
+            "sig_autocarri_in_rallentamento",
+            "sig_numero_del_tornante",
+            "sig_validita",
+            "sig_strada_sdrucciolevole_per_pioggia"
           ]
         },
         {
           "id": "sign_les_06_pannelli_s39_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_divieto_di_transito_autocarri",
+          "sign_id": "sig_segnale_complementare_di_delineatore_di_galleria",
           "option_sign_ids": [
+            "sig_segnale_complementare_di_delineatore_di_galleria",
+            "sig_distanza",
             "sig_divieto_di_transito_autocarri",
-            "sig_validita_3",
-            "sig_inizio_orizzontale",
-            "sig_divieto_di_sosta_temporaneo"
+            "sig_incidente"
           ]
         },
         {
           "id": "sign_les_06_pannelli_s40_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_incidente",
+          "sign_id": "sig_validita",
           "option_sign_ids": [
-            "sig_fine_verticale",
-            "sig_preavviso",
-            "sig_incidente",
-            "sig_inizio_verticale"
+            "sig_fine_orizzontale",
+            "sig_inizio_verticale",
+            "sig_validita",
+            "sig_divieto_di_sosta_temporaneo"
           ]
         },
         {
@@ -2476,11 +2476,11 @@
         "sig_lavori",
         "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest",
         "sig_semaforo_verticale_provvisorio",
-        "sig_lavori_icon",
-        "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_sini",
         "sig_strettoia_asimmetrica_a_destra_provvisorio",
         "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
-        "sig_strettoia_simmetrica_provvisorio"
+        "sig_strettoia_simmetrica_provvisorio",
+        "sig_strada_dissestata_provvisorio",
+        "sig_deviazione_autocarri_consigliata"
       ],
       "steps": [
         {
@@ -2508,9 +2508,9 @@
           "type": "pick_name",
           "sign_id": "sig_barriere_normali",
           "option_sign_ids": [
-            "sig_preavviso_di_deviazione_2",
-            "sig_segnale_di_carreggiata_chiusa",
-            "sig_altri_pericoli_provvisorio",
+            "sig_passaggio_obbligatorio_per_veicoli_operativi",
+            "sig_doppio_senso_provvisorio",
+            "sig_lavori",
             "sig_barriere_normali"
           ]
         },
@@ -2519,10 +2519,10 @@
           "type": "pick_name",
           "sign_id": "sig_doppio_senso_provvisorio",
           "option_sign_ids": [
-            "sig_passaggio_obbligatorio_per_veicoli_operativi",
+            "sig_strettoia_simmetrica_provvisorio",
             "sig_doppio_senso_provvisorio",
-            "sig_altri_pericoli_provvisorio",
-            "sig_materiale_instabile_provvisorio"
+            "sig_strettoia_asimmetrica_a_destra_provvisorio",
+            "sig_strettoia_asimmetrica_a_sinistra_provvisorio"
           ]
         },
         {
@@ -2530,9 +2530,9 @@
           "type": "pick_name",
           "sign_id": "sig_lavori",
           "option_sign_ids": [
-            "sig_direzione_autocarri_obbligatoria",
-            "sig_paletta_per_transito_alternato_da_movieri",
-            "sig_presegnale_di_cantiere_mobile",
+            "sig_preavviso_deviazione_autocarri_obbligatoria",
+            "sig_preavviso_di_deviazione",
+            "sig_segnale_di_carreggiata_chiusa",
             "sig_lavori"
           ]
         },
@@ -2541,10 +2541,10 @@
           "type": "pick_name",
           "sign_id": "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest",
           "option_sign_ids": [
-            "sig_segnale_di_carreggiata_chiusa_fig_ii_413b",
+            "sig_lavori",
             "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest",
-            "sig_rientro_in_carreggiata",
-            "sig_segnale_di_carreggiata_chiusa_fig_ii_413a"
+            "sig_barriere_normali",
+            "sig_doppio_senso_provvisorio"
           ]
         },
         {
@@ -2553,9 +2553,9 @@
           "sign_id": "sig_barriere_normali",
           "option_sign_ids": [
             "sig_barriere_normali",
-            "sig_mezzi_di_lavoro_in_azione_3",
-            "sig_strada_dissestata_provvisorio",
-            "sig_deviazione_autocarri_consigliata"
+            "sig_materiale_instabile_provvisorio",
+            "sig_passaggio_obbligatorio_per_veicoli_operativi",
+            "sig_doppio_senso_provvisorio"
           ]
         },
         {
@@ -2563,10 +2563,10 @@
           "type": "pick_sign",
           "sign_id": "sig_doppio_senso_provvisorio",
           "option_sign_ids": [
-            "sig_segnale_di_carreggiata_chiusa",
-            "sig_altri_pericoli_provvisorio",
+            "sig_strettoia_asimmetrica_a_destra_provvisorio",
+            "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
             "sig_doppio_senso_provvisorio",
-            "sig_preavviso_di_deviazione_2"
+            "sig_semaforo_verticale_provvisorio"
           ]
         },
         {
@@ -2575,9 +2575,9 @@
           "sign_id": "sig_lavori",
           "option_sign_ids": [
             "sig_lavori",
-            "sig_altri_pericoli_provvisorio",
-            "sig_materiale_instabile_provvisorio",
-            "sig_passaggio_obbligatorio_per_veicoli_operativi"
+            "sig_preavviso_deviazione_autocarri_consigliata",
+            "sig_preavviso_deviazione_autocarri_obbligatoria",
+            "sig_preavviso_di_deviazione"
           ]
         },
         {
@@ -2585,10 +2585,10 @@
           "type": "pick_sign",
           "sign_id": "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest",
           "option_sign_ids": [
-            "sig_paletta_per_transito_alternato_da_movieri",
-            "sig_presegnale_di_cantiere_mobile",
+            "sig_barriere_normali",
+            "sig_doppio_senso_provvisorio",
             "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest",
-            "sig_direzione_autocarri_obbligatoria"
+            "sig_passaggio_obbligatorio_per_veicoli_operativi"
           ]
         },
         {
@@ -2596,10 +2596,10 @@
           "type": "listen_pick",
           "sign_id": "sig_barriere_normali",
           "option_sign_ids": [
-            "sig_lavori",
-            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest",
+            "sig_preavviso_di_deviazione",
+            "sig_segnale_di_carreggiata_chiusa",
             "sig_barriere_normali",
-            "sig_doppio_senso_provvisorio"
+            "sig_preavviso_deviazione_autocarri_obbligatoria"
           ]
         },
         {
@@ -2608,9 +2608,9 @@
           "sign_id": "sig_doppio_senso_provvisorio",
           "option_sign_ids": [
             "sig_doppio_senso_provvisorio",
-            "sig_strettoia_asimmetrica_a_destra_provvisorio",
-            "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
-            "sig_strettoia_simmetrica_provvisorio"
+            "sig_barriere_normali",
+            "sig_lavori",
+            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest"
           ]
         },
         {
@@ -2618,10 +2618,10 @@
           "type": "listen_pick",
           "sign_id": "sig_lavori",
           "option_sign_ids": [
-            "sig_preavviso_deviazione_autocarri_obbligatoria",
-            "sig_preavviso_di_deviazione",
+            "sig_strettoia_simmetrica_provvisorio",
+            "sig_strada_dissestata_provvisorio",
             "sig_lavori",
-            "sig_preavviso_deviazione_autocarri_consigliata"
+            "sig_strettoia_asimmetrica_a_sinistra_provvisorio"
           ]
         },
         {
@@ -2630,7 +2630,7 @@
           "sign_id": "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest",
           "option_sign_ids": [
             "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest",
-            "sig_preavviso_di_deviazione_5",
+            "sig_preavviso_di_deviazione",
             "sig_segnale_di_carreggiata_chiusa",
             "sig_altri_pericoli_provvisorio"
           ]
@@ -2643,60 +2643,60 @@
         {
           "id": "sign_les_07_lavori_s18_discover",
           "type": "discover",
-          "sign_id": "sig_lavori_icon"
+          "sign_id": "sig_strettoia_asimmetrica_a_destra_provvisorio"
         },
         {
           "id": "sign_les_07_lavori_s19_discover",
           "type": "discover",
-          "sign_id": "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_sini"
+          "sign_id": "sig_strettoia_asimmetrica_a_sinistra_provvisorio"
         },
         {
           "id": "sign_les_07_lavori_s20_discover",
           "type": "discover",
-          "sign_id": "sig_strettoia_asimmetrica_a_destra_provvisorio"
+          "sign_id": "sig_strettoia_simmetrica_provvisorio"
         },
         {
           "id": "sign_les_07_lavori_s21_pick_name",
           "type": "pick_name",
           "sign_id": "sig_semaforo_verticale_provvisorio",
           "option_sign_ids": [
-            "sig_corsie_chiuse",
-            "sig_direzione_autocarri_consigliata_provvisorio",
-            "sig_direzione_autocarri_obbligatoria",
+            "sig_segnale_di_carreggiata_chiusa",
+            "sig_altri_pericoli_provvisorio",
+            "sig_materiale_instabile_provvisorio",
             "sig_semaforo_verticale_provvisorio"
           ]
         },
         {
           "id": "sign_les_07_lavori_s22_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_lavori_icon",
+          "sign_id": "sig_strettoia_asimmetrica_a_destra_provvisorio",
           "option_sign_ids": [
-            "sig_segnale_di_carreggiata_chiusa_fig_ii_413a",
-            "sig_lavori_icon",
-            "sig_presegnale_di_cantiere_mobile_2",
-            "sig_rientro_in_carreggiata"
+            "sig_semaforo_verticale_provvisorio",
+            "sig_strettoia_asimmetrica_a_destra_provvisorio",
+            "sig_lavori",
+            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest"
           ]
         },
         {
           "id": "sign_les_07_lavori_s23_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_sini",
+          "sign_id": "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
           "option_sign_ids": [
-            "sig_segnale_di_rientro_in_carreggiata_fig_ii_413c",
-            "sig_uso_corsie_disponibili",
-            "sig_barriere_normali",
-            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_sini"
+            "sig_strada_dissestata_provvisorio",
+            "sig_deviazione_autocarri_consigliata",
+            "sig_preavviso_deviazione_autocarri_consigliata",
+            "sig_strettoia_asimmetrica_a_sinistra_provvisorio"
           ]
         },
         {
           "id": "sign_les_07_lavori_s24_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_strettoia_asimmetrica_a_destra_provvisorio",
+          "sign_id": "sig_strettoia_simmetrica_provvisorio",
           "option_sign_ids": [
-            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_sini",
-            "sig_strettoia_asimmetrica_a_destra_provvisorio",
-            "sig_semaforo_verticale_provvisorio",
-            "sig_lavori_icon"
+            "sig_passaggio_obbligatorio_per_veicoli_operativi",
+            "sig_strettoia_simmetrica_provvisorio",
+            "sig_altri_pericoli_provvisorio",
+            "sig_materiale_instabile_provvisorio"
           ]
         },
         {
@@ -2705,7 +2705,7 @@
           "sign_id": "sig_semaforo_verticale_provvisorio",
           "option_sign_ids": [
             "sig_semaforo_verticale_provvisorio",
-            "sig_preavviso_di_deviazione_5",
+            "sig_preavviso_di_deviazione",
             "sig_segnale_di_carreggiata_chiusa",
             "sig_altri_pericoli_provvisorio"
           ]
@@ -2713,34 +2713,34 @@
         {
           "id": "sign_les_07_lavori_s26_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_lavori_icon",
+          "sign_id": "sig_strettoia_asimmetrica_a_destra_provvisorio",
           "option_sign_ids": [
-            "sig_direzione_autocarri_consigliata_provvisorio",
-            "sig_direzione_autocarri_obbligatoria",
-            "sig_lavori_icon",
-            "sig_corsie_chiuse"
+            "sig_lavori",
+            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest",
+            "sig_strettoia_asimmetrica_a_destra_provvisorio",
+            "sig_doppio_senso_provvisorio"
           ]
         },
         {
           "id": "sign_les_07_lavori_s27_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_sini",
+          "sign_id": "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
           "option_sign_ids": [
-            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_sini",
-            "sig_presegnale_di_cantiere_mobile_2",
-            "sig_rientro_in_carreggiata",
-            "sig_segnale_di_carreggiata_chiusa_fig_ii_413a"
+            "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
+            "sig_strettoia_simmetrica_provvisorio",
+            "sig_strada_dissestata_provvisorio",
+            "sig_deviazione_autocarri_consigliata"
           ]
         },
         {
           "id": "sign_les_07_lavori_s28_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_strettoia_asimmetrica_a_destra_provvisorio",
+          "sign_id": "sig_strettoia_simmetrica_provvisorio",
           "option_sign_ids": [
-            "sig_uso_corsie_disponibili",
-            "sig_barriere_normali",
-            "sig_strettoia_asimmetrica_a_destra_provvisorio",
-            "sig_segnale_di_rientro_in_carreggiata_fig_ii_413c"
+            "sig_altri_pericoli_provvisorio",
+            "sig_materiale_instabile_provvisorio",
+            "sig_strettoia_simmetrica_provvisorio",
+            "sig_segnale_di_carreggiata_chiusa"
           ]
         },
         {
@@ -2748,119 +2748,119 @@
           "type": "listen_pick",
           "sign_id": "sig_semaforo_verticale_provvisorio",
           "option_sign_ids": [
-            "sig_strada_dissestata_provvisorio",
             "sig_deviazione_autocarri_consigliata",
+            "sig_preavviso_deviazione_autocarri_consigliata",
             "sig_semaforo_verticale_provvisorio",
-            "sig_mezzi_di_lavoro_in_azione_3"
+            "sig_strada_dissestata_provvisorio"
           ]
         },
         {
           "id": "sign_les_07_lavori_s30_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_lavori_icon",
+          "sign_id": "sig_strettoia_asimmetrica_a_destra_provvisorio",
           "option_sign_ids": [
-            "sig_lavori_icon",
-            "sig_preavviso_di_deviazione_2",
-            "sig_segnale_di_carreggiata_chiusa",
-            "sig_altri_pericoli_provvisorio"
+            "sig_strettoia_asimmetrica_a_destra_provvisorio",
+            "sig_altri_pericoli_provvisorio",
+            "sig_materiale_instabile_provvisorio",
+            "sig_passaggio_obbligatorio_per_veicoli_operativi"
           ]
         },
         {
           "id": "sign_les_07_lavori_s31_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_sini",
+          "sign_id": "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
           "option_sign_ids": [
-            "sig_materiale_instabile_provvisorio",
-            "sig_passaggio_obbligatorio_per_veicoli_operativi",
-            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_sini",
-            "sig_altri_pericoli_provvisorio"
+            "sig_semaforo_verticale_provvisorio",
+            "sig_strettoia_asimmetrica_a_destra_provvisorio",
+            "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
+            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest"
           ]
         },
         {
           "id": "sign_les_07_lavori_s32_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_strettoia_asimmetrica_a_destra_provvisorio",
+          "sign_id": "sig_strettoia_simmetrica_provvisorio",
           "option_sign_ids": [
-            "sig_strettoia_asimmetrica_a_destra_provvisorio",
-            "sig_direzione_autocarri_obbligatoria",
-            "sig_paletta_per_transito_alternato_da_movieri",
-            "sig_presegnale_di_cantiere_mobile"
+            "sig_strettoia_simmetrica_provvisorio",
+            "sig_deviazione_autocarri_consigliata",
+            "sig_preavviso_deviazione_autocarri_consigliata",
+            "sig_preavviso_deviazione_autocarri_obbligatoria"
           ]
         },
         {
           "id": "sign_les_07_lavori_s33_discover",
           "type": "discover",
-          "sign_id": "sig_strettoia_asimmetrica_a_sinistra_provvisorio"
+          "sign_id": "sig_strada_dissestata_provvisorio"
         },
         {
           "id": "sign_les_07_lavori_s34_discover",
           "type": "discover",
-          "sign_id": "sig_strettoia_simmetrica_provvisorio"
+          "sign_id": "sig_deviazione_autocarri_consigliata"
         },
         {
           "id": "sign_les_07_lavori_s35_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
+          "sign_id": "sig_strada_dissestata_provvisorio",
           "option_sign_ids": [
-            "sig_presegnale_di_cantiere_mobile",
             "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
-            "sig_direzione_autocarri_obbligatoria",
-            "sig_paletta_per_transito_alternato_da_movieri"
+            "sig_strada_dissestata_provvisorio",
+            "sig_semaforo_verticale_provvisorio",
+            "sig_strettoia_asimmetrica_a_destra_provvisorio"
           ]
         },
         {
           "id": "sign_les_07_lavori_s36_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_strettoia_simmetrica_provvisorio",
+          "sign_id": "sig_deviazione_autocarri_consigliata",
           "option_sign_ids": [
-            "sig_rientro_in_carreggiata",
-            "sig_segnale_di_carreggiata_chiusa_fig_ii_413a",
-            "sig_segnale_di_carreggiata_chiusa_fig_ii_413b",
-            "sig_strettoia_simmetrica_provvisorio"
+            "sig_preavviso_deviazione_autocarri_consigliata",
+            "sig_preavviso_deviazione_autocarri_obbligatoria",
+            "sig_preavviso_di_deviazione",
+            "sig_deviazione_autocarri_consigliata"
           ]
         },
         {
           "id": "sign_les_07_lavori_s37_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
+          "sign_id": "sig_strada_dissestata_provvisorio",
           "option_sign_ids": [
-            "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
-            "sig_preavviso_di_deviazione_2",
-            "sig_segnale_di_carreggiata_chiusa",
-            "sig_altri_pericoli_provvisorio"
+            "sig_strada_dissestata_provvisorio",
+            "sig_altri_pericoli_provvisorio",
+            "sig_materiale_instabile_provvisorio",
+            "sig_passaggio_obbligatorio_per_veicoli_operativi"
           ]
         },
         {
           "id": "sign_les_07_lavori_s38_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_strettoia_simmetrica_provvisorio",
+          "sign_id": "sig_deviazione_autocarri_consigliata",
           "option_sign_ids": [
-            "sig_materiale_instabile_provvisorio",
-            "sig_passaggio_obbligatorio_per_veicoli_operativi",
-            "sig_strettoia_simmetrica_provvisorio",
-            "sig_altri_pericoli_provvisorio"
+            "sig_semaforo_verticale_provvisorio",
+            "sig_strettoia_asimmetrica_a_destra_provvisorio",
+            "sig_deviazione_autocarri_consigliata",
+            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest"
           ]
         },
         {
           "id": "sign_les_07_lavori_s39_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
+          "sign_id": "sig_strada_dissestata_provvisorio",
           "option_sign_ids": [
-            "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
-            "sig_doppio_senso_provvisorio",
-            "sig_lavori",
-            "sig_segnale_di_corsia_chiusa_chiusura_corsia_di_dest"
+            "sig_strada_dissestata_provvisorio",
+            "sig_semaforo_verticale_provvisorio",
+            "sig_strettoia_asimmetrica_a_destra_provvisorio",
+            "sig_strettoia_asimmetrica_a_sinistra_provvisorio"
           ]
         },
         {
           "id": "sign_les_07_lavori_s40_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_strettoia_simmetrica_provvisorio",
+          "sign_id": "sig_deviazione_autocarri_consigliata",
           "option_sign_ids": [
-            "sig_strettoia_asimmetrica_a_sinistra_provvisorio",
-            "sig_mezzi_di_lavoro_in_azione_3",
-            "sig_strettoia_simmetrica_provvisorio",
-            "sig_strettoia_asimmetrica_a_destra_provvisorio"
+            "sig_preavviso_deviazione_autocarri_obbligatoria",
+            "sig_preavviso_di_deviazione",
+            "sig_deviazione_autocarri_consigliata",
+            "sig_preavviso_deviazione_autocarri_consigliata"
           ]
         },
         {
@@ -2941,10 +2941,10 @@
           "type": "pick_name",
           "sign_id": "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli",
           "option_sign_ids": [
-            "sig_attraversamento_ciclabile_diagonale",
+            "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli_2",
             "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli",
-            "sig_attraversamenti_ciclabili",
-            "sig_attraversamenti_ciclabili_figura_ii_437_02"
+            "sig_attraversamenti_ciclabili_figura_ii_437_02",
+            "sig_aree_di_sosta"
           ]
         },
         {
@@ -2952,9 +2952,9 @@
           "type": "pick_name",
           "sign_id": "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli_2",
           "option_sign_ids": [
-            "sig_attraversamento_pedonale_diretto",
-            "sig_casa_avanzata_segnaletica_orizzontale",
-            "sig_delimitazione_degli_stalli_di_sosta",
+            "sig_corsia_ciclabile_segnaletica_orizzontale",
+            "sig_iscrizione_di_corsia_riservata_su_strade_tipo_a_",
+            "sig_iscrizione_di_corsia_riservata_su_strade_tipo_d_",
             "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli_2"
           ]
         },
@@ -2963,10 +2963,10 @@
           "type": "pick_name",
           "sign_id": "sig_simbolo_di_passaggio_a_livello_sulla_pavimentazi",
           "option_sign_ids": [
-            "sig_iscrizione_di_velocita_consigliata_su_strade_tip",
+            "sig_freccia_direzionale_piccola_destra",
             "sig_simbolo_di_passaggio_a_livello_sulla_pavimentazi",
-            "sig_iscrizione_di_stop_su_strade_tipo_a_b_c_d",
-            "sig_iscrizione_di_stop_su_strade_tipo_d_e_f"
+            "sig_freccia_direzionale_grande_dritto_e_destra",
+            "sig_freccia_direzionale_grande_intersezioni_ravvicin"
           ]
         },
         {
@@ -3007,10 +3007,10 @@
           "type": "pick_sign",
           "sign_id": "sig_simbolo_di_passaggio_a_livello_sulla_pavimentazi",
           "option_sign_ids": [
-            "sig_attraversamenti_ciclabili",
             "sig_attraversamenti_ciclabili_figura_ii_437_02",
+            "sig_aree_di_sosta",
             "sig_simbolo_di_passaggio_a_livello_sulla_pavimentazi",
-            "sig_passaggio_pedonale"
+            "sig_attraversamenti_ciclabili"
           ]
         },
         {
@@ -3018,10 +3018,10 @@
           "type": "listen_pick",
           "sign_id": "sig_aree_di_sosta",
           "option_sign_ids": [
-            "sig_iscrizione_di_stop_su_strade_tipo_a_b_c_d",
-            "sig_iscrizione_di_stop_su_strade_tipo_d_e_f",
+            "sig_freccia_direzionale_grande_dritto_e_destra",
+            "sig_freccia_direzionale_grande_intersezioni_ravvicin",
             "sig_aree_di_sosta",
-            "sig_freccia_di_rientro_2"
+            "sig_freccia_direzionale_grande_dritto"
           ]
         },
         {
@@ -3030,9 +3030,9 @@
           "sign_id": "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli",
           "option_sign_ids": [
             "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli",
-            "sig_simboli_sulla_pavimentazione_2",
-            "sig_strisce_che_delimitano_corsie_riservate",
-            "sig_strisce_che_delimitano_piste_ciclabili"
+            "sig_freccia_direzionale_piccola_intersezioni_ravvici",
+            "sig_attraversamenti_ciclabili_diretti",
+            "sig_attraversamenti_ciclabili_obliqui"
           ]
         },
         {
@@ -3043,7 +3043,7 @@
             "sig_aree_di_sosta",
             "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli",
             "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli_2",
-            "sig_striscia_trasversale_di_dare_precedenza"
+            "sig_attraversamenti_ciclabili_figura_ii_437_02"
           ]
         },
         {
@@ -3093,10 +3093,10 @@
           "type": "pick_name",
           "sign_id": "sig_corsia_ciclabile_segnaletica_orizzontale",
           "option_sign_ids": [
-            "sig_attraversamento_pedonale_arretrato",
+            "sig_simbolo_di_passaggio_a_livello_sulla_pavimentazi",
             "sig_corsia_ciclabile_segnaletica_orizzontale",
-            "sig_attraversamento_ciclabile_diagonale",
-            "sig_attraversamento_ciclabile_diretto"
+            "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli",
+            "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli_2"
           ]
         },
         {
@@ -3104,9 +3104,9 @@
           "type": "pick_name",
           "sign_id": "sig_iscrizione_di_corsia_riservata_su_strade_tipo_a_",
           "option_sign_ids": [
-            "sig_delimitazione_degli_stalli_di_sosta",
-            "sig_delimitazione_della_fermata_dei_veicoli_di_trasp",
-            "sig_freccia_di_rientro",
+            "sig_iscrizione_di_corsia_riservata_su_strade_tipo_d_",
+            "sig_attraversamenti_pedonali",
+            "sig_freccia_direzionale_grande_destra",
             "sig_iscrizione_di_corsia_riservata_su_strade_tipo_a_"
           ]
         },
@@ -3115,10 +3115,10 @@
           "type": "pick_name",
           "sign_id": "sig_iscrizione_di_corsia_riservata_su_strade_tipo_d_",
           "option_sign_ids": [
-            "sig_simboli_sulla_pavimentazione",
+            "sig_freccia_direzionale_piccola_dritto_e_destra",
             "sig_iscrizione_di_corsia_riservata_su_strade_tipo_d_",
-            "sig_iscrizione_di_velocita_consigliata_su_strade_tip",
-            "sig_iscrizione_di_velocita_consigliata_su_strade_tip_2"
+            "sig_freccia_direzionale_piccola_destra",
+            "sig_freccia_direzionale_piccola_dritto"
           ]
         },
         {
@@ -3159,10 +3159,10 @@
           "type": "pick_sign",
           "sign_id": "sig_iscrizione_di_corsia_riservata_su_strade_tipo_d_",
           "option_sign_ids": [
-            "sig_attraversamento_ciclabile_diagonale",
-            "sig_attraversamento_ciclabile_diretto",
+            "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli",
+            "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli_2",
             "sig_iscrizione_di_corsia_riservata_su_strade_tipo_d_",
-            "sig_attraversamenti_ciclabili_figura_ii_437_02"
+            "sig_aree_di_sosta"
           ]
         },
         {
@@ -3170,10 +3170,10 @@
           "type": "listen_pick",
           "sign_id": "sig_corsia_ciclabile_delimitata_da_linea_continua",
           "option_sign_ids": [
-            "sig_iscrizione_di_velocita_consigliata_su_strade_tip",
-            "sig_iscrizione_di_velocita_consigliata_su_strade_tip_2",
+            "sig_freccia_direzionale_piccola_destra",
+            "sig_freccia_direzionale_piccola_dritto",
             "sig_corsia_ciclabile_delimitata_da_linea_continua",
-            "sig_iscrizione_di_stop_su_strade_tipo_d_e_f"
+            "sig_freccia_direzionale_grande_intersezioni_ravvicin"
           ]
         },
         {
@@ -3182,9 +3182,9 @@
           "sign_id": "sig_corsia_ciclabile_segnaletica_orizzontale",
           "option_sign_ids": [
             "sig_corsia_ciclabile_segnaletica_orizzontale",
-            "sig_strisce_che_delimitano_piste_ciclabili",
-            "sig_strisce_di_guida_sulle_intersezioni",
-            "sig_strisce_longitudinali"
+            "sig_attraversamenti_ciclabili_obliqui",
+            "sig_striscia_trasversale_di_arresto",
+            "sig_passaggio_pedonale"
           ]
         },
         {
@@ -3235,9 +3235,9 @@
           "type": "pick_name",
           "sign_id": "sig_freccia_direzionale_grande_destra",
           "option_sign_ids": [
-            "sig_striscia_trasversale_di_arresto_2",
             "sig_passaggio_pedonale",
             "sig_attraversamenti_ciclabili",
+            "sig_attraversamenti_ciclabili_figura_ii_437_02",
             "sig_freccia_direzionale_grande_destra"
           ]
         },
@@ -3247,9 +3247,9 @@
           "sign_id": "sig_attraversamenti_pedonali",
           "option_sign_ids": [
             "sig_attraversamenti_pedonali",
-            "sig_strisce_che_delimitano_piste_ciclabili",
-            "sig_strisce_di_guida_sulle_intersezioni",
-            "sig_strisce_longitudinali"
+            "sig_attraversamenti_ciclabili_obliqui",
+            "sig_striscia_trasversale_di_arresto",
+            "sig_passaggio_pedonale"
           ]
         },
         {
@@ -3279,10 +3279,10 @@
           "type": "listen_pick",
           "sign_id": "sig_freccia_direzionale_grande_destra",
           "option_sign_ids": [
-            "sig_attraversamento_pedonale_arretrato",
-            "sig_attraversamento_pedonale_diagonale",
+            "sig_simbolo_di_passaggio_a_livello_sulla_pavimentazi",
+            "sig_corsia_ciclabile_delimitata_da_linea_continua",
             "sig_freccia_direzionale_grande_destra",
-            "sig_attraversamento_ciclabile_diretto"
+            "sig_corsia_ciclabile_per_doppio_senso_ciclabile_deli_2"
           ]
         },
         {
@@ -3317,13 +3317,11 @@
       "sign_ids": [
         "sig_countdown_tipo_a",
         "sig_countdown_tipo_b1",
-        "sig_countdown_tipo_b2",
         "sig_semaforo_veicolare_di_corsia",
         "sig_lanterne_semaforiche_gialle_lampeggianti",
         "sig_lanterne_semaforiche_per_corsie_reversibili",
         "sig_lanterne_semaforiche_speciali",
-        "sig_lanterna_semaforica_veicolare_normale",
-        "sig_lanterne_semaforiche_veicolari_di_corsia"
+        "sig_lanterna_semaforica_veicolare_normale"
       ],
       "steps": [
         {
@@ -3339,21 +3337,21 @@
         {
           "id": "sign_les_09_semafori_s3_discover",
           "type": "discover",
-          "sign_id": "sig_countdown_tipo_b2"
+          "sign_id": "sig_semaforo_veicolare_di_corsia"
         },
         {
           "id": "sign_les_09_semafori_s4_discover",
           "type": "discover",
-          "sign_id": "sig_semaforo_veicolare_di_corsia"
+          "sign_id": "sig_lanterne_semaforiche_gialle_lampeggianti"
         },
         {
           "id": "sign_les_09_semafori_s5_pick_name",
           "type": "pick_name",
           "sign_id": "sig_countdown_tipo_a",
           "option_sign_ids": [
-            "sig_lanterna_semaforica_veicolare_normale",
-            "sig_lanterne_semaforiche_veicolari_di_corsia",
-            "sig_countdown_tipo_b1",
+            "sig_semaforo_veicolare_di_corsia",
+            "sig_lanterne_semaforiche_gialle_lampeggianti",
+            "sig_lanterne_semaforiche_per_corsie_reversibili",
             "sig_countdown_tipo_a"
           ]
         },
@@ -3362,32 +3360,32 @@
           "type": "pick_name",
           "sign_id": "sig_countdown_tipo_b1",
           "option_sign_ids": [
-            "sig_lanterne_semaforiche_speciali",
+            "sig_lanterne_semaforiche_per_corsie_reversibili",
             "sig_countdown_tipo_b1",
-            "sig_lanterne_semaforiche_gialle_lampeggianti",
-            "sig_lanterne_semaforiche_per_corsie_reversibili"
+            "sig_semaforo_veicolare_di_corsia",
+            "sig_lanterne_semaforiche_gialle_lampeggianti"
           ]
         },
         {
           "id": "sign_les_09_semafori_s7_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_countdown_tipo_b2",
+          "sign_id": "sig_semaforo_veicolare_di_corsia",
           "option_sign_ids": [
+            "sig_countdown_tipo_a",
             "sig_countdown_tipo_b1",
-            "sig_semaforo_veicolare_di_corsia",
             "sig_lanterne_semaforiche_gialle_lampeggianti",
-            "sig_countdown_tipo_b2"
+            "sig_semaforo_veicolare_di_corsia"
           ]
         },
         {
           "id": "sign_les_09_semafori_s8_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_semaforo_veicolare_di_corsia",
+          "sign_id": "sig_lanterne_semaforiche_gialle_lampeggianti",
           "option_sign_ids": [
-            "sig_countdown_tipo_a",
-            "sig_semaforo_veicolare_di_corsia",
+            "sig_countdown_tipo_b1",
+            "sig_lanterne_semaforiche_gialle_lampeggianti",
             "sig_lanterna_semaforica_veicolare_normale",
-            "sig_lanterne_semaforiche_veicolari_di_corsia"
+            "sig_countdown_tipo_a"
           ]
         },
         {
@@ -3396,9 +3394,9 @@
           "sign_id": "sig_countdown_tipo_a",
           "option_sign_ids": [
             "sig_countdown_tipo_a",
-            "sig_lanterne_semaforiche_gialle_lampeggianti",
-            "sig_lanterne_semaforiche_per_corsie_reversibili",
-            "sig_lanterne_semaforiche_speciali"
+            "sig_countdown_tipo_b1",
+            "sig_semaforo_veicolare_di_corsia",
+            "sig_lanterne_semaforiche_gialle_lampeggianti"
           ]
         },
         {
@@ -3406,32 +3404,32 @@
           "type": "pick_sign",
           "sign_id": "sig_countdown_tipo_b1",
           "option_sign_ids": [
+            "sig_countdown_tipo_a",
             "sig_semaforo_veicolare_di_corsia",
-            "sig_lanterne_semaforiche_gialle_lampeggianti",
             "sig_countdown_tipo_b1",
-            "sig_countdown_tipo_b2"
+            "sig_lanterna_semaforica_veicolare_normale"
           ]
         },
         {
           "id": "sign_les_09_semafori_s11_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_countdown_tipo_b2",
+          "sign_id": "sig_semaforo_veicolare_di_corsia",
           "option_sign_ids": [
-            "sig_countdown_tipo_b2",
+            "sig_semaforo_veicolare_di_corsia",
+            "sig_lanterne_semaforiche_speciali",
             "sig_lanterna_semaforica_veicolare_normale",
-            "sig_lanterne_semaforiche_veicolari_di_corsia",
             "sig_countdown_tipo_a"
           ]
         },
         {
           "id": "sign_les_09_semafori_s12_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_semaforo_veicolare_di_corsia",
+          "sign_id": "sig_lanterne_semaforiche_gialle_lampeggianti",
           "option_sign_ids": [
-            "sig_lanterne_semaforiche_per_corsie_reversibili",
             "sig_lanterne_semaforiche_speciali",
-            "sig_semaforo_veicolare_di_corsia",
-            "sig_lanterne_semaforiche_gialle_lampeggianti"
+            "sig_lanterna_semaforica_veicolare_normale",
+            "sig_lanterne_semaforiche_gialle_lampeggianti",
+            "sig_lanterne_semaforiche_per_corsie_reversibili"
           ]
         },
         {
@@ -3439,10 +3437,10 @@
           "type": "listen_pick",
           "sign_id": "sig_countdown_tipo_a",
           "option_sign_ids": [
-            "sig_lanterne_semaforiche_veicolari_di_corsia",
-            "sig_countdown_tipo_b1",
+            "sig_lanterne_semaforiche_gialle_lampeggianti",
+            "sig_lanterne_semaforiche_per_corsie_reversibili",
             "sig_countdown_tipo_a",
-            "sig_lanterna_semaforica_veicolare_normale"
+            "sig_semaforo_veicolare_di_corsia"
           ]
         },
         {
@@ -3451,237 +3449,161 @@
           "sign_id": "sig_countdown_tipo_b1",
           "option_sign_ids": [
             "sig_countdown_tipo_b1",
+            "sig_semaforo_veicolare_di_corsia",
             "sig_lanterne_semaforiche_gialle_lampeggianti",
-            "sig_lanterne_semaforiche_per_corsie_reversibili",
-            "sig_lanterne_semaforiche_speciali"
+            "sig_lanterne_semaforiche_per_corsie_reversibili"
           ]
         },
         {
           "id": "sign_les_09_semafori_s15_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_countdown_tipo_b2",
+          "sign_id": "sig_semaforo_veicolare_di_corsia",
           "option_sign_ids": [
-            "sig_semaforo_veicolare_di_corsia",
+            "sig_countdown_tipo_b1",
             "sig_lanterne_semaforiche_gialle_lampeggianti",
-            "sig_countdown_tipo_b2",
-            "sig_countdown_tipo_b1"
+            "sig_semaforo_veicolare_di_corsia",
+            "sig_countdown_tipo_a"
           ]
         },
         {
           "id": "sign_les_09_semafori_s16_listen_pick",
           "type": "listen_pick",
-          "sign_id": "sig_semaforo_veicolare_di_corsia",
+          "sign_id": "sig_lanterne_semaforiche_gialle_lampeggianti",
           "option_sign_ids": [
-            "sig_semaforo_veicolare_di_corsia",
+            "sig_lanterne_semaforiche_gialle_lampeggianti",
             "sig_lanterna_semaforica_veicolare_normale",
-            "sig_lanterne_semaforiche_veicolari_di_corsia",
-            "sig_countdown_tipo_a"
+            "sig_countdown_tipo_a",
+            "sig_countdown_tipo_b1"
           ]
         },
         {
           "id": "sign_les_09_semafori_s17_discover",
           "type": "discover",
-          "sign_id": "sig_lanterne_semaforiche_gialle_lampeggianti"
+          "sign_id": "sig_lanterne_semaforiche_per_corsie_reversibili"
         },
         {
           "id": "sign_les_09_semafori_s18_discover",
           "type": "discover",
-          "sign_id": "sig_lanterne_semaforiche_per_corsie_reversibili"
+          "sign_id": "sig_lanterne_semaforiche_speciali"
         },
         {
           "id": "sign_les_09_semafori_s19_discover",
           "type": "discover",
-          "sign_id": "sig_lanterne_semaforiche_speciali"
+          "sign_id": "sig_lanterna_semaforica_veicolare_normale"
         },
         {
-          "id": "sign_les_09_semafori_s20_discover",
-          "type": "discover",
-          "sign_id": "sig_lanterna_semaforica_veicolare_normale"
+          "id": "sign_les_09_semafori_s20_pick_name",
+          "type": "pick_name",
+          "sign_id": "sig_lanterne_semaforiche_per_corsie_reversibili",
+          "option_sign_ids": [
+            "sig_lanterne_semaforiche_per_corsie_reversibili",
+            "sig_lanterne_semaforiche_speciali",
+            "sig_lanterna_semaforica_veicolare_normale",
+            "sig_countdown_tipo_a"
+          ]
         },
         {
           "id": "sign_les_09_semafori_s21_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_lanterne_semaforiche_gialle_lampeggianti",
+          "sign_id": "sig_lanterne_semaforiche_speciali",
           "option_sign_ids": [
-            "sig_countdown_tipo_b1",
-            "sig_countdown_tipo_b2",
-            "sig_semaforo_veicolare_di_corsia",
-            "sig_lanterne_semaforiche_gialle_lampeggianti"
+            "sig_lanterna_semaforica_veicolare_normale",
+            "sig_countdown_tipo_a",
+            "sig_lanterne_semaforiche_speciali",
+            "sig_lanterne_semaforiche_per_corsie_reversibili"
           ]
         },
         {
           "id": "sign_les_09_semafori_s22_pick_name",
           "type": "pick_name",
-          "sign_id": "sig_lanterne_semaforiche_per_corsie_reversibili",
+          "sign_id": "sig_lanterna_semaforica_veicolare_normale",
           "option_sign_ids": [
-            "sig_countdown_tipo_a",
-            "sig_lanterne_semaforiche_per_corsie_reversibili",
             "sig_lanterna_semaforica_veicolare_normale",
-            "sig_lanterne_semaforiche_veicolari_di_corsia"
-          ]
-        },
-        {
-          "id": "sign_les_09_semafori_s23_pick_name",
-          "type": "pick_name",
-          "sign_id": "sig_lanterne_semaforiche_speciali",
-          "option_sign_ids": [
             "sig_lanterne_semaforiche_gialle_lampeggianti",
             "sig_lanterne_semaforiche_per_corsie_reversibili",
-            "sig_lanterna_semaforica_veicolare_normale",
             "sig_lanterne_semaforiche_speciali"
           ]
         },
         {
-          "id": "sign_les_09_semafori_s24_pick_name",
-          "type": "pick_name",
-          "sign_id": "sig_lanterna_semaforica_veicolare_normale",
+          "id": "sign_les_09_semafori_s23_pick_sign",
+          "type": "pick_sign",
+          "sign_id": "sig_lanterne_semaforiche_per_corsie_reversibili",
           "option_sign_ids": [
-            "sig_semaforo_veicolare_di_corsia",
-            "sig_lanterna_semaforica_veicolare_normale",
             "sig_countdown_tipo_b1",
-            "sig_countdown_tipo_b2"
+            "sig_semaforo_veicolare_di_corsia",
+            "sig_lanterne_semaforiche_per_corsie_reversibili",
+            "sig_countdown_tipo_a"
+          ]
+        },
+        {
+          "id": "sign_les_09_semafori_s24_pick_sign",
+          "type": "pick_sign",
+          "sign_id": "sig_lanterne_semaforiche_speciali",
+          "option_sign_ids": [
+            "sig_lanterne_semaforiche_speciali",
+            "sig_lanterna_semaforica_veicolare_normale",
+            "sig_countdown_tipo_a",
+            "sig_countdown_tipo_b1"
           ]
         },
         {
           "id": "sign_les_09_semafori_s25_pick_sign",
           "type": "pick_sign",
-          "sign_id": "sig_lanterne_semaforiche_gialle_lampeggianti",
-          "option_sign_ids": [
-            "sig_lanterne_semaforiche_gialle_lampeggianti",
-            "sig_lanterna_semaforica_veicolare_normale",
-            "sig_lanterne_semaforiche_veicolari_di_corsia",
-            "sig_countdown_tipo_a"
-          ]
-        },
-        {
-          "id": "sign_les_09_semafori_s26_pick_sign",
-          "type": "pick_sign",
-          "sign_id": "sig_lanterne_semaforiche_per_corsie_reversibili",
-          "option_sign_ids": [
-            "sig_lanterne_semaforiche_speciali",
-            "sig_lanterna_semaforica_veicolare_normale",
-            "sig_lanterne_semaforiche_per_corsie_reversibili",
-            "sig_lanterne_semaforiche_gialle_lampeggianti"
-          ]
-        },
-        {
-          "id": "sign_les_09_semafori_s27_pick_sign",
-          "type": "pick_sign",
-          "sign_id": "sig_lanterne_semaforiche_speciali",
-          "option_sign_ids": [
-            "sig_lanterne_semaforiche_speciali",
-            "sig_countdown_tipo_b1",
-            "sig_countdown_tipo_b2",
-            "sig_semaforo_veicolare_di_corsia"
-          ]
-        },
-        {
-          "id": "sign_les_09_semafori_s28_pick_sign",
-          "type": "pick_sign",
           "sign_id": "sig_lanterna_semaforica_veicolare_normale",
           "option_sign_ids": [
             "sig_countdown_tipo_a",
             "sig_countdown_tipo_b1",
             "sig_lanterna_semaforica_veicolare_normale",
-            "sig_lanterne_semaforiche_veicolari_di_corsia"
+            "sig_lanterne_semaforiche_speciali"
           ]
         },
         {
-          "id": "sign_les_09_semafori_s29_listen_pick",
-          "type": "listen_pick",
-          "sign_id": "sig_lanterne_semaforiche_gialle_lampeggianti",
-          "option_sign_ids": [
-            "sig_countdown_tipo_b2",
-            "sig_semaforo_veicolare_di_corsia",
-            "sig_lanterne_semaforiche_gialle_lampeggianti",
-            "sig_countdown_tipo_b1"
-          ]
-        },
-        {
-          "id": "sign_les_09_semafori_s30_listen_pick",
+          "id": "sign_les_09_semafori_s26_listen_pick",
           "type": "listen_pick",
           "sign_id": "sig_lanterne_semaforiche_per_corsie_reversibili",
           "option_sign_ids": [
+            "sig_countdown_tipo_b1",
             "sig_lanterne_semaforiche_per_corsie_reversibili",
             "sig_lanterna_semaforica_veicolare_normale",
-            "sig_lanterne_semaforiche_veicolari_di_corsia",
             "sig_countdown_tipo_a"
           ]
         },
         {
-          "id": "sign_les_09_semafori_s31_listen_pick",
+          "id": "sign_les_09_semafori_s27_listen_pick",
           "type": "listen_pick",
           "sign_id": "sig_lanterne_semaforiche_speciali",
           "option_sign_ids": [
-            "sig_lanterne_semaforiche_per_corsie_reversibili",
             "sig_lanterna_semaforica_veicolare_normale",
-            "sig_lanterne_semaforiche_speciali",
-            "sig_lanterne_semaforiche_gialle_lampeggianti"
+            "sig_countdown_tipo_a",
+            "sig_countdown_tipo_b1",
+            "sig_lanterne_semaforiche_speciali"
           ]
         },
         {
-          "id": "sign_les_09_semafori_s32_listen_pick",
+          "id": "sign_les_09_semafori_s28_listen_pick",
           "type": "listen_pick",
           "sign_id": "sig_lanterna_semaforica_veicolare_normale",
           "option_sign_ids": [
+            "sig_countdown_tipo_a",
             "sig_lanterna_semaforica_veicolare_normale",
-            "sig_countdown_tipo_b1",
-            "sig_countdown_tipo_b2",
-            "sig_semaforo_veicolare_di_corsia"
-          ]
-        },
-        {
-          "id": "sign_les_09_semafori_s33_discover",
-          "type": "discover",
-          "sign_id": "sig_lanterne_semaforiche_veicolari_di_corsia"
-        },
-        {
-          "id": "sign_les_09_semafori_s34_pick_name",
-          "type": "pick_name",
-          "sign_id": "sig_lanterne_semaforiche_veicolari_di_corsia",
-          "option_sign_ids": [
             "sig_lanterne_semaforiche_per_corsie_reversibili",
-            "sig_lanterne_semaforiche_speciali",
-            "sig_lanterne_semaforiche_veicolari_di_corsia",
-            "sig_lanterne_semaforiche_gialle_lampeggianti"
+            "sig_lanterne_semaforiche_speciali"
           ]
         },
         {
-          "id": "sign_les_09_semafori_s35_pick_sign",
-          "type": "pick_sign",
-          "sign_id": "sig_lanterne_semaforiche_veicolari_di_corsia",
-          "option_sign_ids": [
-            "sig_countdown_tipo_b2",
-            "sig_semaforo_veicolare_di_corsia",
-            "sig_lanterne_semaforiche_veicolari_di_corsia",
-            "sig_countdown_tipo_b1"
-          ]
-        },
-        {
-          "id": "sign_les_09_semafori_s36_listen_pick",
-          "type": "listen_pick",
-          "sign_id": "sig_lanterne_semaforiche_veicolari_di_corsia",
-          "option_sign_ids": [
-            "sig_lanterne_semaforiche_gialle_lampeggianti",
-            "sig_lanterne_semaforiche_per_corsie_reversibili",
-            "sig_lanterne_semaforiche_speciali",
-            "sig_lanterne_semaforiche_veicolari_di_corsia"
-          ]
-        },
-        {
-          "id": "sign_les_09_semafori_s37_tf_20972",
+          "id": "sign_les_09_semafori_s29_tf_20972",
           "type": "official_tf",
           "sign_id": "sig_countdown_tipo_a",
           "question_id": 20972
         },
         {
-          "id": "sign_les_09_semafori_s38_tf_18420",
+          "id": "sign_les_09_semafori_s30_tf_18420",
           "type": "official_tf",
           "sign_id": "sig_lanterne_semaforiche_gialle_lampeggianti",
           "question_id": 18420
         },
         {
-          "id": "sign_les_09_semafori_s39_tf_19509",
+          "id": "sign_les_09_semafori_s31_tf_19509",
           "type": "official_tf",
           "sign_id": "sig_lanterne_semaforiche_per_corsie_reversibili",
           "question_id": 19509

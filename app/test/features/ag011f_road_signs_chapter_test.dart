@@ -29,7 +29,7 @@ void main() {
     officialQuiz = await OfficialQuizRepository.load();
   });
 
-  test('AG-011F bundled sign_lessons.json has all 9 ordered road-sign lessons with 8-10 signs, all 5 step types, and 3 official Vero/Falso questions each', () {
+  test('AG-011F bundled sign_lessons.json has all 9 ordered road-sign lessons with 7-10 signs, all 5 step types, and 3 official Vero/Falso questions each', () {
     expect(signLessons.lessons, hasLength(9));
     expect(signLessons.lessons.map((l) => l.kind).toList(), [
       'warning',
@@ -43,7 +43,7 @@ void main() {
       'lights',
     ]);
     for (final lesson in signLessons.lessons) {
-      expect(lesson.signIds.length, inInclusiveRange(8, 12));
+      expect(lesson.signIds.length, inInclusiveRange(7, 12));
       expect(
         lesson.steps.map((s) => s.type).toSet(),
         containsAll({

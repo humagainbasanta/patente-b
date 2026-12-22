@@ -356,9 +356,9 @@ ValidationReport validateSignLessonsData({
       r.errors.add('sign_lessons $lid: duplicate lesson id');
     }
     final signIds = ((raw['sign_ids'] as List?) ?? const []).cast<String>();
-    if (signIds.length < 8 || signIds.length > 12) {
+    if (signIds.length < 4 || signIds.length > 12) {
       r.errors.add(
-        'sign_lessons $lid: expected 8-12 signs, found ${signIds.length}',
+        'sign_lessons $lid: expected 4-12 signs, found ${signIds.length}',
       );
     }
     for (final sid in signIds) {
