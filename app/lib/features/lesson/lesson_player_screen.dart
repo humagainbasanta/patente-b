@@ -15,13 +15,15 @@ import 'lesson_step_helpers.dart';
 class _PlayableStep {
   const _PlayableStep({
     required this.exercise,
-    required this.cardKey,
+    required this.cardId,
     this.isRepair = false,
+    this.queueReason,
   });
 
   final ContentExercise exercise;
-  final CardKey cardKey;
+  final String cardId;
   final bool isRepair;
+  final QueueReason? queueReason;
 }
 
 class _PendingFeedback {
@@ -101,11 +103,17 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     final clock = ref.read(clockProvider);
     final settings = ref.read(appSettingsProvider).value ?? const AppSettings();
 
+    final sortedLessons = content.lessons.toList()
+      ..sort((a, b) {
+        final byOrder = a.order.compareTo(b.order);
+        return byOrder != 0 ? byOrder : a.id.compareTo(b.id);
+      });
+
     if (widget.reviewMode) {
       _sessionId = 'review:${_uuid.v4()}';
       final dueCards = await store.dueCards(clock.nowUtc());
       final allSteps = [
-        for (final lesson in content.lessons)
+        for (final lesson in sortedLessons)
           for (final step in lesson.steps)
             if (step.type != 'discover') step,
       ];
@@ -116,33 +124,63 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
       final stepByConceptId = <String, ContentExercise>{
         for (final step in allSteps) step.conceptId: step,
       };
+      final conceptToTopic = <String, String>{};
+      for (final lesson in sortedLessons) {
+        final topic = lesson.topicId ?? lesson.id;
+        for (final cid in lesson.conceptIds) {
+          conceptToTopic.putIfAbsent(cid, () => topic);
+        }
+        for (final step in lesson.steps) {
+          conceptToTopic.putIfAbsent(step.conceptId, () => topic);
+        }
+      }
 
       List<_PlayableStep> built = [];
       if (widget.voluntaryExtraPractice) {
-        final filtered = widget.conceptFilterId != null
-            ? allSteps
-                  .where((s) => s.conceptId == widget.conceptFilterId)
-                  .toList()
-            : content.lessons.first.steps
-                  .where((s) => s.type != 'discover')
-                  .take(8)
-                  .toList();
+        final List<ContentExercise> filtered;
+        if (widget.conceptFilterId != null) {
+          filtered = allSteps
+              .where((s) => s.conceptId == widget.conceptFilterId)
+              .toList();
+        } else {
+          final perLesson = [
+            for (final lesson in sortedLessons)
+              lesson.steps.where((s) => s.type != 'discover').toList(),
+          ];
+          final sampled = <ContentExercise>[];
+          for (var idx = 0; sampled.length < 8; idx++) {
+            var addedAny = false;
+            for (final steps in perLesson) {
+              if (idx < steps.length) {
+                sampled.add(steps[idx]);
+                addedAny = true;
+                if (sampled.length >= 8) break;
+              }
+            }
+            if (!addedAny) break;
+          }
+          filtered = sampled;
+        }
         built = [
           for (final s in filtered)
             _PlayableStep(
               exercise: s,
-              cardKey: LearnerProgressQueries.cardKeyForExercise(s),
+              cardId: LearnerProgressQueries.cardKeyForExercise(s).id,
             ),
         ];
       } else {
         final dueCandidates = <DueCandidate>[];
         for (final c in dueCards) {
           final conceptId = c.cardId.split('|').first;
+          final events = await store.eventsForCard(c.cardId);
           dueCandidates.add(
             DueCandidate(
               state: c,
               conceptId: conceptId,
-              topicId: 'top_road_parts',
+              topicId: conceptToTopic[conceptId] ?? 'general',
+              unresolvedHighConfidenceError: _hasUnresolvedHighConfidenceError(
+                events,
+              ),
             ),
           );
         }
@@ -151,6 +189,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
             nowUtc: clock.nowUtc(),
             due: dueCandidates,
             fresh: const [],
+            size: dueCandidates.length.clamp(20, 200),
             allowNewDespiteBacklog: settings.allowNewDespiteBacklog,
           ),
           service.scheduler,
@@ -162,11 +201,8 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
             built.add(
               _PlayableStep(
                 exercise: ex,
-                cardKey: CardKey(
-                  conceptId: item.conceptId,
-                  skill: Skill.values.byName(ex.skill),
-                  direction: Direction.values.byName(ex.direction),
-                ),
+                cardId: item.cardId,
+                queueReason: item.reason,
               ),
             );
           }
@@ -185,8 +221,10 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
 
     // Guided lesson mode
     final lesson =
-        content.getLesson(widget.lessonId ?? 'les_road_01') ??
-        content.lessons.first;
+        (widget.lessonId != null
+            ? content.getLesson(widget.lessonId!)
+            : null) ??
+        sortedLessons.first;
     final canonicalSessionId = LearnerProgressQueries.sessionIdForLesson(
       lesson.id,
     );
@@ -207,13 +245,53 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
         for (final step in lesson.steps)
           _PlayableStep(
             exercise: step,
-            cardKey: LearnerProgressQueries.cardKeyForExercise(step),
+            cardId: LearnerProgressQueries.cardKeyForExercise(step).id,
           ),
       ];
       _currentIndex = startIndex;
       _completed = startIndex >= _steps.length;
       _prepareStepState();
     });
+  }
+
+  static bool _hasUnresolvedHighConfidenceError(List<ReviewEvent> events) {
+    if (events.isEmpty) return false;
+    final undoneIds = {
+      for (final e in events)
+        if (e.kind == EventKind.undo && e.compensatesEventId != null)
+          e.compensatesEventId!,
+    };
+    var unresolved = false;
+    for (final e in events) {
+      if (e.kind != EventKind.scored || undoneIds.contains(e.eventId)) continue;
+      if (e.independentCorrect) {
+        unresolved = false;
+      } else if (e.highConfidenceError) {
+        unresolved = true;
+      }
+    }
+    return unresolved;
+  }
+
+  Widget? _buildQueueReasonChip(AppLocalizations l10n, QueueReason? reason) {
+    return switch (reason) {
+      QueueReason.misconception => Chip(
+        key: const Key('review_reason_chip'),
+        avatar: const Icon(Icons.priority_high_rounded, size: 16),
+        label: Text(l10n.reviewReasonMisconception),
+      ),
+      QueueReason.learningStep => Chip(
+        key: const Key('review_reason_chip'),
+        avatar: const Icon(Icons.school_outlined, size: 16),
+        label: Text(l10n.reviewReasonLearning),
+      ),
+      QueueReason.review => Chip(
+        key: const Key('review_reason_chip'),
+        avatar: const Icon(Icons.schedule_rounded, size: 16),
+        label: Text(l10n.reviewReasonScheduled),
+      ),
+      _ => null,
+    };
   }
 
   void _prepareStepState() {
@@ -242,7 +320,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           AttemptCommand(
             attemptId: _currentAttemptId,
             sessionId: _sessionId,
-            cardId: playable.cardKey.id,
+            cardId: playable.cardId,
             mode: AttemptMode.discovery,
             response: const NoResponse(),
             contentVersion: content.version,
@@ -314,7 +392,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           AttemptCommand(
             attemptId: _currentAttemptId,
             sessionId: _sessionId,
-            cardId: playable.cardKey.id,
+            cardId: playable.cardId,
             mode: AttemptMode.retrieval,
             response: pending.response,
             contentVersion: content.version,
@@ -338,7 +416,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
         final queueProxy = [
           for (var i = 0; i < _steps.length; i++)
             QueueItem(
-              _steps[i].cardKey.id,
+              _steps[i].cardId,
               _steps[i].exercise.conceptId,
               QueueReason.review,
             ),
@@ -347,7 +425,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           queueProxy,
           _currentIndex,
           QueueItem(
-            playable.cardKey.id,
+            playable.cardId,
             playable.exercise.conceptId,
             QueueReason.learningStep,
           ),
@@ -360,7 +438,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           ..._steps.take(insertAt),
           _PlayableStep(
             exercise: playable.exercise,
-            cardKey: playable.cardKey,
+            cardId: playable.cardId,
             isRepair: true,
           ),
           ..._steps.skip(insertAt),
@@ -556,6 +634,10 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                                         ),
                                         label: Text(l10n.lessonRepairBadge),
                                       ),
+                                    ?_buildQueueReasonChip(
+                                      l10n,
+                                      playable.queueReason,
+                                    ),
                                   ],
                                 ),
                                 const SizedBox(height: AppSpacing.space3),

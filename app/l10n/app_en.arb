@@ -137,6 +137,32 @@
     }
   },
   "homePathHeading": "Module 01 · Road vocabulary",
+  "homePathCountHeading": "{count, plural, =1{Learning path · 1 lesson} other{Learning path · {count} lessons}}",
+  "@homePathCountHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeLessonNumber": "Lesson {number}",
+  "@homeLessonNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "homeLessonLocked": "Locked",
+  "homeLessonCompletedBadge": "Completed",
+  "homeLessonPrerequisiteHint": "Complete “{lessonTitle}” to unlock",
+  "@homeLessonPrerequisiteHint": {
+    "placeholders": {
+      "lessonTitle": {
+        "type": "String"
+      }
+    }
+  },
   "homeConceptsPractised": "{count} of {total, plural, =1{1 word} other{{total} words}} practised",
   "@homeConceptsPractised": {
     "placeholders": {
@@ -216,10 +242,21 @@
   "lessonBackToHome": "Back to Home",
   "reviewStartSession": "Start review session",
   "reviewAllCaughtUp": "All caught up for now",
-  "reviewAllCaughtUpBody": "Complete Lesson 1 or practise voluntarily below while you wait for your next scheduled reviews.",
+  "reviewAllCaughtUpBody": "Complete a lesson or practise voluntarily below while you wait for your next scheduled reviews.",
   "reviewExtraPracticeTitle": "Voluntary extra practice",
-  "reviewExtraPracticeDesc": "Practise all 8 Lesson 1 words without changing your review schedule.",
-  "reviewStartExtraPractice": "Practise Lesson 1 words",
+  "reviewExtraPracticeDesc": "Practise vocabulary across your lessons without changing your review schedule.",
+  "reviewStartExtraPractice": "Practise vocabulary",
+  "reviewQueueBreakdown": "{count, plural, =1{1 card ready across your lessons} other{{count} cards ready across your lessons}}",
+  "@reviewQueueBreakdown": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewReasonLearning": "Learning step",
+  "reviewReasonMisconception": "Priority review",
+  "reviewReasonScheduled": "Scheduled review",
   "reviewBookmarkedTitle": "{count, plural, =1{1 saved word} other{{count} saved words}}",
   "@reviewBookmarkedTitle": {
     "placeholders": {

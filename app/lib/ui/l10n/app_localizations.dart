@@ -553,6 +553,36 @@ abstract class AppLocalizations {
   /// **'Module 01 · Road vocabulary'**
   String get homePathHeading;
 
+  /// No description provided for @homePathCountHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Learning path · 1 lesson} other{Learning path · {count} lessons}}'**
+  String homePathCountHeading(int count);
+
+  /// No description provided for @homeLessonNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Lesson {number}'**
+  String homeLessonNumber(int number);
+
+  /// No description provided for @homeLessonLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Locked'**
+  String get homeLessonLocked;
+
+  /// No description provided for @homeLessonCompletedBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed'**
+  String get homeLessonCompletedBadge;
+
+  /// No description provided for @homeLessonPrerequisiteHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete “{lessonTitle}” to unlock'**
+  String homeLessonPrerequisiteHint(String lessonTitle);
+
   /// No description provided for @homeConceptsPractised.
   ///
   /// In en, this message translates to:
@@ -826,7 +856,7 @@ abstract class AppLocalizations {
   /// No description provided for @reviewAllCaughtUpBody.
   ///
   /// In en, this message translates to:
-  /// **'Complete Lesson 1 or practise voluntarily below while you wait for your next scheduled reviews.'**
+  /// **'Complete a lesson or practise voluntarily below while you wait for your next scheduled reviews.'**
   String get reviewAllCaughtUpBody;
 
   /// No description provided for @reviewExtraPracticeTitle.
@@ -838,14 +868,38 @@ abstract class AppLocalizations {
   /// No description provided for @reviewExtraPracticeDesc.
   ///
   /// In en, this message translates to:
-  /// **'Practise all 8 Lesson 1 words without changing your review schedule.'**
+  /// **'Practise vocabulary across your lessons without changing your review schedule.'**
   String get reviewExtraPracticeDesc;
 
   /// No description provided for @reviewStartExtraPractice.
   ///
   /// In en, this message translates to:
-  /// **'Practise Lesson 1 words'**
+  /// **'Practise vocabulary'**
   String get reviewStartExtraPractice;
+
+  /// No description provided for @reviewQueueBreakdown.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 card ready across your lessons} other{{count} cards ready across your lessons}}'**
+  String reviewQueueBreakdown(int count);
+
+  /// No description provided for @reviewReasonLearning.
+  ///
+  /// In en, this message translates to:
+  /// **'Learning step'**
+  String get reviewReasonLearning;
+
+  /// No description provided for @reviewReasonMisconception.
+  ///
+  /// In en, this message translates to:
+  /// **'Priority review'**
+  String get reviewReasonMisconception;
+
+  /// No description provided for @reviewReasonScheduled.
+  ///
+  /// In en, this message translates to:
+  /// **'Scheduled review'**
+  String get reviewReasonScheduled;
 
   /// No description provided for @reviewBookmarkedTitle.
   ///

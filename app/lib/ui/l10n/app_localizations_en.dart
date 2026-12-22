@@ -282,6 +282,33 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homePathHeading => 'Module 01 · Road vocabulary';
 
   @override
+  String homePathCountHeading(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Learning path · $count lessons',
+      one: 'Learning path · 1 lesson',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String homeLessonNumber(int number) {
+    return 'Lesson $number';
+  }
+
+  @override
+  String get homeLessonLocked => 'Locked';
+
+  @override
+  String get homeLessonCompletedBadge => 'Completed';
+
+  @override
+  String homeLessonPrerequisiteHint(String lessonTitle) {
+    return 'Complete “$lessonTitle” to unlock';
+  }
+
+  @override
   String homeConceptsPractised(int count, int total) {
     String _temp0 = intl.Intl.pluralLogic(
       total,
@@ -456,17 +483,37 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reviewAllCaughtUpBody =>
-      'Complete Lesson 1 or practise voluntarily below while you wait for your next scheduled reviews.';
+      'Complete a lesson or practise voluntarily below while you wait for your next scheduled reviews.';
 
   @override
   String get reviewExtraPracticeTitle => 'Voluntary extra practice';
 
   @override
   String get reviewExtraPracticeDesc =>
-      'Practise all 8 Lesson 1 words without changing your review schedule.';
+      'Practise vocabulary across your lessons without changing your review schedule.';
 
   @override
-  String get reviewStartExtraPractice => 'Practise Lesson 1 words';
+  String get reviewStartExtraPractice => 'Practise vocabulary';
+
+  @override
+  String reviewQueueBreakdown(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count cards ready across your lessons',
+      one: '1 card ready across your lessons',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reviewReasonLearning => 'Learning step';
+
+  @override
+  String get reviewReasonMisconception => 'Priority review';
+
+  @override
+  String get reviewReasonScheduled => 'Scheduled review';
 
   @override
   String reviewBookmarkedTitle(int count) {
