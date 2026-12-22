@@ -139,6 +139,7 @@ class RoadSign {
     required this.author,
     required this.source,
     required this.quizIds,
+    this.officialRef,
     this.assetPathOverride,
   });
 
@@ -154,6 +155,7 @@ class RoadSign {
   final String author;
   final String source;
   final List<int> quizIds;
+  final String? officialRef;
   final String? assetPathOverride;
 
   String get assetPath => assetPathOverride ?? 'assets/signs/$file';
@@ -237,6 +239,7 @@ class SignsRepository {
         quizIds: List.unmodifiable(
           ((entry['quiz_ids'] as List?) ?? const []).cast<int>(),
         ),
+        officialRef: (entry['official_ref'] as String?)?.trim(),
         assetPathOverride: entry['asset_path_override'] as String?,
       );
       byId[id] = sign;

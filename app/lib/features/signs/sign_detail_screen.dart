@@ -210,6 +210,15 @@ class _SignDetailScreenState extends ConsumerState<SignDetailScreen> {
                             '${l10n.signsSourceLabel}: ${sign.source}',
                             style: context.appTypography.caption,
                           ),
+                          if (sign.officialRef != null &&
+                              sign.officialRef!.isNotEmpty) ...[
+                            const SizedBox(height: 2),
+                            Text(
+                              '${l10n.signsOfficialRefLabel}: ${sign.officialRef}',
+                              key: const Key('sign_official_ref'),
+                              style: context.appTypography.caption,
+                            ),
+                          ],
                         ],
                       ),
                     ),

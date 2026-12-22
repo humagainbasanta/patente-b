@@ -477,5 +477,6 @@
   "signsLicenseLabel": "Licence",
   "signsAuthorLabel": "Author",
   "signsSourceLabel": "Source",
+  "signsOfficialRefLabel": "Official reference (DPR 495/1992)",
   "signsReviewPrompt": "What does this road sign mean?"
 }

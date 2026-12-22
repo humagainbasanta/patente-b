@@ -39,6 +39,7 @@ SignsRepository _buildSignsFixture(OfficialQuizRepository official) {
           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0/',
           'author': 'Gigillo83',
           'source': 'https://commons.wikimedia.org/wiki/File:Italian_traffic_signs_-_curva_a_destra.svg',
+          'official_ref': 'Fig. II.35, Art. 84',
           'quiz_ids': [sampleQ1.id, sampleQ2.id],
         },
         {
@@ -155,6 +156,21 @@ void main() {
       expect(find.text('Curva a destra'), findsOneWidget);
       expect(find.text('Right bend ahead'), findsOneWidget);
       expect(find.text('अगाडि दायाँ मोड'), findsOneWidget);
+      final officialRefText = find.byKey(const Key('sign_official_ref'));
+      await tester.scrollUntilVisible(
+        officialRefText,
+        200,
+        scrollable: find.byType(Scrollable).last,
+      );
+      expect(
+        find.text('Official reference (DPR 495/1992): Fig. II.35, Art. 84'),
+        findsOneWidget,
+      );
+      await tester.scrollUntilVisible(
+        find.text('Listen'),
+        -200,
+        scrollable: find.byType(Scrollable).last,
+      );
 
       // Trigger Italian TTS.
       await tester.tap(find.text('Listen'));
@@ -341,4 +357,15 @@ void main() {
       expect(tester.takeException(), isNull);
     },
   );
+
+  test('SIG-002 bundled signs include DPR 495/1992 official_ref entries and enhanced quiz_ids links', () async {
+    final realSigns = await SignsRepository.load();
+    expect(realSigns.signs.length, 558);
+    final withRef = realSigns.signs
+        .where((s) => s.officialRef != null && s.officialRef!.isNotEmpty)
+        .length;
+    final withQuiz = realSigns.signs.where((s) => s.quizIds.isNotEmpty).length;
+    expect(withRef, greaterThanOrEqualTo(250));
+    expect(withQuiz, greaterThanOrEqualTo(350));
+  });
 }

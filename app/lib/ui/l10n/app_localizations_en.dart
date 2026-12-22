@@ -863,5 +863,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get signsSourceLabel => 'Source';
 
   @override
+  String get signsOfficialRefLabel => 'Official reference (DPR 495/1992)';
+
+  @override
   String get signsReviewPrompt => 'What does this road sign mean?';
 }
