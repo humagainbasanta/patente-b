@@ -778,4 +778,14 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get examHistoryHeading => 'हालका परीक्षा नतिजाहरू';
+
+  @override
+  String homeChapterLabel(int number) {
+    return 'अध्याय $number';
+  }
+
+  @override
+  String homeChapterProgress(int done, int total) {
+    return '$done/$total पूरा';
+  }
 }

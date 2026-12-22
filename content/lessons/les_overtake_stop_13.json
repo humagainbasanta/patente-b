@@ -1,0 +1,1172 @@
+{
+  "id": "les_overtake_stop_13",
+  "order": 13,
+  "topic_id": "top_overtake_stop",
+  "title": {
+    "it": "Sorpasso, fermata e sosta",
+    "en": "Overtaking, stopping and parking",
+    "ne": "ओभरटेकिङ, रोकाइ र पार्किङ"
+  },
+  "concept_ids": [
+    "voc_sorpasso",
+    "voc_sosta",
+    "voc_fermata",
+    "voc_manovra",
+    "voc_marcia",
+    "voc_margine",
+    "voc_arresto",
+    "voc_inversione"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex13_voc_sorpasso_discover",
+      "type": "discover",
+      "concept_id": "voc_sorpasso",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il sorpasso"
+      }
+    },
+    {
+      "id": "ex13_voc_sosta_discover",
+      "type": "discover",
+      "concept_id": "voc_sosta",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la sosta"
+      }
+    },
+    {
+      "id": "ex13_voc_fermata_discover",
+      "type": "discover",
+      "concept_id": "voc_fermata",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la fermata"
+      }
+    },
+    {
+      "id": "ex13_voc_manovra_discover",
+      "type": "discover",
+      "concept_id": "voc_manovra",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la manovra"
+      }
+    },
+    {
+      "id": "ex13_voc_marcia_discover",
+      "type": "discover",
+      "concept_id": "voc_marcia",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la marcia"
+      }
+    },
+    {
+      "id": "ex13_voc_margine_discover",
+      "type": "discover",
+      "concept_id": "voc_margine",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il margine"
+      }
+    },
+    {
+      "id": "ex13_voc_arresto_discover",
+      "type": "discover",
+      "concept_id": "voc_arresto",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "l'arresto"
+      }
+    },
+    {
+      "id": "ex13_voc_inversione_discover",
+      "type": "discover",
+      "concept_id": "voc_inversione",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "l'inversione"
+      }
+    },
+    {
+      "id": "ex13_voc_sorpasso_meaning",
+      "type": "choice",
+      "concept_id": "voc_sorpasso",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il sorpasso",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_sorpasso",
+          "text": {
+            "en": "overtaking",
+            "ne": "ओभरटेकिङ"
+          }
+        },
+        {
+          "id": "voc_sosta",
+          "text": {
+            "en": "parking (extended stop)",
+            "ne": "पार्किङ (लामो रोकाइ)"
+          }
+        },
+        {
+          "id": "voc_manovra",
+          "text": {
+            "en": "manoeuvre",
+            "ne": "सवारी चलाउने चाल"
+          }
+        },
+        {
+          "id": "voc_margine",
+          "text": {
+            "en": "edge (of the road)",
+            "ne": "सडकको किनारा"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sorpasso"
+      },
+      "feedback": {
+        "en": "Il sorpasso means overtaking (noun from sorpassare).",
+        "ne": "Il sorpasso भनेको अर्को सवारी उछिन्ने (ओभरटेकिङ) हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_sosta_meaning",
+      "type": "choice",
+      "concept_id": "voc_sosta",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la sosta",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_fermata",
+          "text": {
+            "en": "brief stop",
+            "ne": "छोटो रोकाइ"
+          }
+        },
+        {
+          "id": "voc_sosta",
+          "text": {
+            "en": "parking (extended stop)",
+            "ne": "पार्किङ (लामो रोकाइ)"
+          }
+        },
+        {
+          "id": "voc_marcia",
+          "text": {
+            "en": "travel / gear",
+            "ne": "सवारीको चाल / गियर"
+          }
+        },
+        {
+          "id": "voc_arresto",
+          "text": {
+            "en": "traffic halt / full stop",
+            "ne": "पूर्ण रोकाइ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sosta"
+      },
+      "feedback": {
+        "en": "La sosta means extended parking where the driver may leave the vehicle.",
+        "ne": "La sosta भनेको चालक टाढा जान सक्ने लामो पार्किङ हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_fermata_meaning",
+      "type": "choice",
+      "concept_id": "voc_fermata",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la fermata",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_manovra",
+          "text": {
+            "en": "manoeuvre",
+            "ne": "सवारी चलाउने चाल"
+          }
+        },
+        {
+          "id": "voc_margine",
+          "text": {
+            "en": "edge (of the road)",
+            "ne": "सडकको किनारा"
+          }
+        },
+        {
+          "id": "voc_fermata",
+          "text": {
+            "en": "brief stop",
+            "ne": "छोटो रोकाइ"
+          }
+        },
+        {
+          "id": "voc_inversione",
+          "text": {
+            "en": "U-turn / reversal",
+            "ne": "यु-टर्न"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_fermata"
+      },
+      "feedback": {
+        "en": "La fermata is a brief stop (unlike sosta, the driver stays ready to move).",
+        "ne": "La fermata भनेको यात्रु चढाउन वा ओराल्न गरिने छोटो रोकाइ हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_manovra_meaning",
+      "type": "choice",
+      "concept_id": "voc_manovra",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la manovra",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_marcia",
+          "text": {
+            "en": "travel / gear",
+            "ne": "सवारीको चाल / गियर"
+          }
+        },
+        {
+          "id": "voc_arresto",
+          "text": {
+            "en": "traffic halt / full stop",
+            "ne": "पूर्ण रोकाइ"
+          }
+        },
+        {
+          "id": "voc_sorpasso",
+          "text": {
+            "en": "overtaking",
+            "ne": "ओभरटेकिङ"
+          }
+        },
+        {
+          "id": "voc_manovra",
+          "text": {
+            "en": "manoeuvre",
+            "ne": "सवारी चलाउने चाल"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_manovra"
+      },
+      "feedback": {
+        "en": "La manovra means a driving manoeuvre.",
+        "ne": "La manovra भनेको मोडिने, ओभरटेक गर्ने वा पार्किङ गर्ने चाल हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_marcia_meaning",
+      "type": "choice",
+      "concept_id": "voc_marcia",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la marcia",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_marcia",
+          "text": {
+            "en": "travel / gear",
+            "ne": "सवारीको चाल / गियर"
+          }
+        },
+        {
+          "id": "voc_margine",
+          "text": {
+            "en": "edge (of the road)",
+            "ne": "सडकको किनारा"
+          }
+        },
+        {
+          "id": "voc_inversione",
+          "text": {
+            "en": "U-turn / reversal",
+            "ne": "यु-टर्न"
+          }
+        },
+        {
+          "id": "voc_sosta",
+          "text": {
+            "en": "parking (extended stop)",
+            "ne": "पार्किङ (लामो रोकाइ)"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_marcia"
+      },
+      "feedback": {
+        "en": "La marcia means forward motion/travel (senso di marcia) or a gear.",
+        "ne": "La marcia भनेको सवारीको चाल वा गियर हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_margine_meaning",
+      "type": "choice",
+      "concept_id": "voc_margine",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il margine",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_arresto",
+          "text": {
+            "en": "traffic halt / full stop",
+            "ne": "पूर्ण रोकाइ"
+          }
+        },
+        {
+          "id": "voc_margine",
+          "text": {
+            "en": "edge (of the road)",
+            "ne": "सडकको किनारा"
+          }
+        },
+        {
+          "id": "voc_sorpasso",
+          "text": {
+            "en": "overtaking",
+            "ne": "ओभरटेकिङ"
+          }
+        },
+        {
+          "id": "voc_fermata",
+          "text": {
+            "en": "brief stop",
+            "ne": "छोटो रोकाइ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_margine"
+      },
+      "feedback": {
+        "en": "Il margine means edge (margine destro = right edge of the carriageway).",
+        "ne": "Il margine भनेको सडकको किनारा हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_arresto_meaning",
+      "type": "choice",
+      "concept_id": "voc_arresto",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "l'arresto",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_inversione",
+          "text": {
+            "en": "U-turn / reversal",
+            "ne": "यु-टर्न"
+          }
+        },
+        {
+          "id": "voc_sosta",
+          "text": {
+            "en": "parking (extended stop)",
+            "ne": "पार्किङ (लामो रोकाइ)"
+          }
+        },
+        {
+          "id": "voc_arresto",
+          "text": {
+            "en": "traffic halt / full stop",
+            "ne": "पूर्ण रोकाइ"
+          }
+        },
+        {
+          "id": "voc_manovra",
+          "text": {
+            "en": "manoeuvre",
+            "ne": "सवारी चलाउने चाल"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_arresto"
+      },
+      "feedback": {
+        "en": "L'arresto is a stop forced by traffic conditions or signals (distinct from voluntary fermata/sosta).",
+        "ne": "L'arresto भनेको ट्राफिक वा रातो बत्तीले गर्दा हुने पूर्ण रोकाइ हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_inversione_meaning",
+      "type": "choice",
+      "concept_id": "voc_inversione",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "l'inversione",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_sorpasso",
+          "text": {
+            "en": "overtaking",
+            "ne": "ओभरटेकिङ"
+          }
+        },
+        {
+          "id": "voc_fermata",
+          "text": {
+            "en": "brief stop",
+            "ne": "छोटो रोकाइ"
+          }
+        },
+        {
+          "id": "voc_marcia",
+          "text": {
+            "en": "travel / gear",
+            "ne": "सवारीको चाल / गियर"
+          }
+        },
+        {
+          "id": "voc_inversione",
+          "text": {
+            "en": "U-turn / reversal",
+            "ne": "यु-टर्न"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_inversione"
+      },
+      "feedback": {
+        "en": "L'inversione (di marcia) means a U-turn.",
+        "ne": "L'inversione भनेको विपरीत दिशामा फर्कने यु-टर्न हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_sorpasso_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_sorpasso",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il sorpasso",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_fermata",
+          "text": {
+            "it": "la fermata"
+          }
+        },
+        {
+          "id": "voc_marcia",
+          "text": {
+            "it": "la marcia"
+          }
+        },
+        {
+          "id": "voc_sorpasso",
+          "text": {
+            "it": "il sorpasso"
+          }
+        },
+        {
+          "id": "voc_arresto",
+          "text": {
+            "it": "l'arresto"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sorpasso"
+      },
+      "feedback": {
+        "en": "Il sorpasso means overtaking (noun from sorpassare).",
+        "ne": "Il sorpasso भनेको अर्को सवारी उछिन्ने (ओभरटेकिङ) हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_sosta_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_sosta",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la sosta",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_manovra",
+          "text": {
+            "it": "la manovra"
+          }
+        },
+        {
+          "id": "voc_margine",
+          "text": {
+            "it": "il margine"
+          }
+        },
+        {
+          "id": "voc_inversione",
+          "text": {
+            "it": "l'inversione"
+          }
+        },
+        {
+          "id": "voc_sosta",
+          "text": {
+            "it": "la sosta"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sosta"
+      },
+      "feedback": {
+        "en": "La sosta means extended parking where the driver may leave the vehicle.",
+        "ne": "La sosta भनेको चालक टाढा जान सक्ने लामो पार्किङ हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_fermata_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_fermata",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la fermata",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_fermata",
+          "text": {
+            "it": "la fermata"
+          }
+        },
+        {
+          "id": "voc_marcia",
+          "text": {
+            "it": "la marcia"
+          }
+        },
+        {
+          "id": "voc_arresto",
+          "text": {
+            "it": "l'arresto"
+          }
+        },
+        {
+          "id": "voc_sorpasso",
+          "text": {
+            "it": "il sorpasso"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_fermata"
+      },
+      "feedback": {
+        "en": "La fermata is a brief stop (unlike sosta, the driver stays ready to move).",
+        "ne": "La fermata भनेको यात्रु चढाउन वा ओराल्न गरिने छोटो रोकाइ हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_manovra_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_manovra",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la manovra",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_margine",
+          "text": {
+            "it": "il margine"
+          }
+        },
+        {
+          "id": "voc_manovra",
+          "text": {
+            "it": "la manovra"
+          }
+        },
+        {
+          "id": "voc_inversione",
+          "text": {
+            "it": "l'inversione"
+          }
+        },
+        {
+          "id": "voc_sosta",
+          "text": {
+            "it": "la sosta"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_manovra"
+      },
+      "feedback": {
+        "en": "La manovra means a driving manoeuvre.",
+        "ne": "La manovra भनेको मोडिने, ओभरटेक गर्ने वा पार्किङ गर्ने चाल हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_marcia_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_marcia",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la marcia",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_arresto",
+          "text": {
+            "it": "l'arresto"
+          }
+        },
+        {
+          "id": "voc_sorpasso",
+          "text": {
+            "it": "il sorpasso"
+          }
+        },
+        {
+          "id": "voc_marcia",
+          "text": {
+            "it": "la marcia"
+          }
+        },
+        {
+          "id": "voc_fermata",
+          "text": {
+            "it": "la fermata"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_marcia"
+      },
+      "feedback": {
+        "en": "La marcia means forward motion/travel (senso di marcia) or a gear.",
+        "ne": "La marcia भनेको सवारीको चाल वा गियर हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_margine_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_margine",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il margine",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_inversione",
+          "text": {
+            "it": "l'inversione"
+          }
+        },
+        {
+          "id": "voc_sosta",
+          "text": {
+            "it": "la sosta"
+          }
+        },
+        {
+          "id": "voc_manovra",
+          "text": {
+            "it": "la manovra"
+          }
+        },
+        {
+          "id": "voc_margine",
+          "text": {
+            "it": "il margine"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_margine"
+      },
+      "feedback": {
+        "en": "Il margine means edge (margine destro = right edge of the carriageway).",
+        "ne": "Il margine भनेको सडकको किनारा हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_arresto_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_arresto",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "l'arresto",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_arresto",
+          "text": {
+            "it": "l'arresto"
+          }
+        },
+        {
+          "id": "voc_sorpasso",
+          "text": {
+            "it": "il sorpasso"
+          }
+        },
+        {
+          "id": "voc_fermata",
+          "text": {
+            "it": "la fermata"
+          }
+        },
+        {
+          "id": "voc_marcia",
+          "text": {
+            "it": "la marcia"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_arresto"
+      },
+      "feedback": {
+        "en": "L'arresto is a stop forced by traffic conditions or signals (distinct from voluntary fermata/sosta).",
+        "ne": "L'arresto भनेको ट्राफिक वा रातो बत्तीले गर्दा हुने पूर्ण रोकाइ हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_inversione_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_inversione",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "l'inversione",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_sosta",
+          "text": {
+            "it": "la sosta"
+          }
+        },
+        {
+          "id": "voc_inversione",
+          "text": {
+            "it": "l'inversione"
+          }
+        },
+        {
+          "id": "voc_manovra",
+          "text": {
+            "it": "la manovra"
+          }
+        },
+        {
+          "id": "voc_margine",
+          "text": {
+            "it": "il margine"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_inversione"
+      },
+      "feedback": {
+        "en": "L'inversione (di marcia) means a U-turn.",
+        "ne": "L'inversione भनेको विपरीत दिशामा फर्कने यु-टर्न हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_sorpasso_typed",
+      "type": "typed",
+      "concept_id": "voc_sorpasso",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “overtaking”.",
+        "ne": "“ओभरटेकिङ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il sorpasso"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il sorpasso means overtaking (noun from sorpassare).",
+        "ne": "Il sorpasso भनेको अर्को सवारी उछिन्ने (ओभरटेकिङ) हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_sosta_typed",
+      "type": "typed",
+      "concept_id": "voc_sosta",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “parking (extended stop)”.",
+        "ne": "“पार्किङ (लामो रोकाइ)” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la sosta"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La sosta means extended parking where the driver may leave the vehicle.",
+        "ne": "La sosta भनेको चालक टाढा जान सक्ने लामो पार्किङ हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_fermata_typed",
+      "type": "typed",
+      "concept_id": "voc_fermata",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “brief stop”.",
+        "ne": "“छोटो रोकाइ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la fermata"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La fermata is a brief stop (unlike sosta, the driver stays ready to move).",
+        "ne": "La fermata भनेको यात्रु चढाउन वा ओराल्न गरिने छोटो रोकाइ हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_manovra_typed",
+      "type": "typed",
+      "concept_id": "voc_manovra",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “manoeuvre”.",
+        "ne": "“सवारी चलाउने चाल” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la manovra"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La manovra means a driving manoeuvre.",
+        "ne": "La manovra भनेको मोडिने, ओभरटेक गर्ने वा पार्किङ गर्ने चाल हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_marcia_typed",
+      "type": "typed",
+      "concept_id": "voc_marcia",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “travel / gear”.",
+        "ne": "“सवारीको चाल / गियर” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la marcia"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La marcia means forward motion/travel (senso di marcia) or a gear.",
+        "ne": "La marcia भनेको सवारीको चाल वा गियर हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_margine_typed",
+      "type": "typed",
+      "concept_id": "voc_margine",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “edge (of the road)”.",
+        "ne": "“सडकको किनारा” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il margine"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il margine means edge (margine destro = right edge of the carriageway).",
+        "ne": "Il margine भनेको सडकको किनारा हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_arresto_typed",
+      "type": "typed",
+      "concept_id": "voc_arresto",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “traffic halt / full stop”.",
+        "ne": "“पूर्ण रोकाइ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "l'arresto"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "L'arresto is a stop forced by traffic conditions or signals (distinct from voluntary fermata/sosta).",
+        "ne": "L'arresto भनेको ट्राफिक वा रातो बत्तीले गर्दा हुने पूर्ण रोकाइ हो।"
+      }
+    },
+    {
+      "id": "ex13_voc_inversione_typed",
+      "type": "typed",
+      "concept_id": "voc_inversione",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “U-turn / reversal”.",
+        "ne": "“यु-टर्न” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "l'inversione"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "L'inversione (di marcia) means a U-turn.",
+        "ne": "L'inversione भनेको विपरीत दिशामा फर्कने यु-टर्न हो।"
+      }
+    },
+    {
+      "id": "ex13_tf_fermata_vs_sosta",
+      "type": "true_false",
+      "concept_id": "voc_fermata",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Durante una breve fermata il conducente deve restare pronto a riprendere la marcia.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: during a fermata the driver stays by the vehicle ready to move if needed.",
+        "ne": "सही: छोटो रोकाइ (fermata) मा चालक आवश्यक परे तुरुन्त सवारी चलाउन तयार रहनु पर्छ।"
+      }
+    },
+    {
+      "id": "ex13_tf_inversione_autostrada",
+      "type": "true_false",
+      "concept_id": "voc_inversione",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "In autostrada è consentito fare l'inversione di marcia.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "False: making a U-turn on a motorway is strictly forbidden.",
+        "ne": "गलत: राजमार्गमा यु-टर्न गर्नु सख्त निषेध छ।"
+      }
+    },
+    {
+      "id": "ex13_tf_margine_destro",
+      "type": "true_false",
+      "concept_id": "voc_margine",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Fuori dai centri abitati si sosta vicino al margine destro della carreggiata.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: parking is carried out as close as possible to the right edge of the road.",
+        "ne": "सही: पार्किङ गर्दा सडकको दायाँ किनारा नजिक राख्नु पर्छ।"
+      }
+    },
+    {
+      "id": "ex13_order_segnala_manovra",
+      "type": "order",
+      "concept_id": "voc_manovra",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “Signal every manoeuvre in advance.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “हरेक चाल पहिले नै सङ्केत गर्नुहोस्।”"
+      },
+      "tokens": [
+        "Segnala",
+        "ogni",
+        "manovra",
+        "in",
+        "anticipo"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Segnala",
+            "ogni",
+            "manovra",
+            "in",
+            "anticipo"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Segnala ogni manovra in anticipo.",
+        "ne": "Segnala ogni manovra in anticipo — हरेक चाल पहिले नै सङ्केत गर्नुहोस्।"
+      }
+    },
+    {
+      "id": "ex13_order_sosta_margine",
+      "type": "order",
+      "concept_id": "voc_sosta",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “Parking is near the right edge.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “पार्किङ दायाँ किनारा नजिक हुन्छ।”"
+      },
+      "tokens": [
+        "La",
+        "sosta",
+        "è",
+        "al",
+        "margine",
+        "destro"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "La",
+            "sosta",
+            "è",
+            "al",
+            "margine",
+            "destro"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "La sosta è al margine destro.",
+        "ne": "La sosta è al margine destro — पार्किङ दायाँ किनारामा हुन्छ।"
+      }
+    }
+  ]
+}

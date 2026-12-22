@@ -8,6 +8,7 @@ import '../../app/app_settings.dart';
 import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
 import '../../ui/ui.dart';
+import 'learning_units.dart';
 
 /// Home & Multi-Lesson Learn Path screen (`docs/ui/DESIGN.md` S2, AG-006):
 /// renders every lesson in the pack sorted by `order`, tracks prerequisites
@@ -43,6 +44,7 @@ class HomeScreen extends ConsumerWidget {
             final byOrder = a.order.compareTo(b.order);
             return byOrder != 0 ? byOrder : a.id.compareTo(b.id);
           });
+        final unitGroups = LearningUnitsCatalog.groupLessons(lessons);
         final supportCode = settings.supportLocaleCode;
 
         return Align(
@@ -52,11 +54,14 @@ class HomeScreen extends ConsumerWidget {
               maxWidth: AppBreakpoints.maxExamContentWidth,
             ),
             child: ListView(
-              padding: const EdgeInsets.all(AppSpacing.space4),
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.space4,
+                vertical: AppSpacing.space3,
+              ),
               children: [
                 Card(
                   child: Padding(
-                    padding: const EdgeInsets.all(AppSpacing.space4),
+                    padding: const EdgeInsets.all(AppSpacing.space3),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
@@ -78,7 +83,7 @@ class HomeScreen extends ConsumerWidget {
                           textHeightBehavior:
                               AppTypography.devanagariTextHeightBehavior,
                         ),
-                        const SizedBox(height: AppSpacing.space3),
+                        const SizedBox(height: AppSpacing.space2),
                         _WeeklyConsistencyRow(
                           activeDays: progress?.activeDaysLast7 ?? const {},
                           nowUtc:
@@ -96,72 +101,111 @@ class HomeScreen extends ConsumerWidget {
                     onReviewNow: () => context.push(AppRoutes.reviewSession),
                   ),
                 ],
-                const SizedBox(height: AppSpacing.space3),
+                const SizedBox(height: AppSpacing.space2),
                 Text(
                   l10n.homePathCountHeading(lessons.length),
                   style: context.appTypography.title,
                   textHeightBehavior:
                       AppTypography.devanagariTextHeightBehavior,
                 ),
-                const SizedBox(height: AppSpacing.space2),
-                for (var i = 0; i < lessons.length; i++) ...[
+                const SizedBox(height: AppSpacing.space1),
+                for (var g = 0; g < unitGroups.length; g++) ...[
                   Builder(
                     builder: (context) {
-                      final lesson = lessons[i];
-                      final session = progress?.lessonSessions[lesson.id];
-                      final cursor = (session?.cursor ?? 0).clamp(
-                        0,
-                        lesson.steps.length,
-                      );
-                      final isCompleted =
-                          lesson.steps.isNotEmpty &&
-                          cursor >= lesson.steps.length;
-                      final isInProgress = cursor > 0 && !isCompleted;
-
-                      ContentLesson? prerequisite;
-                      var isUnlocked = true;
-                      if (i > 0) {
-                        prerequisite = lessons[i - 1];
-                        final prevCursor =
-                            (progress
-                                        ?.lessonSessions[prerequisite.id]
-                                        ?.cursor ??
+                      final group = unitGroups[g];
+                      final doneInUnit = group.lessons.where((item) {
+                        final cur =
+                            (progress?.lessonSessions[item.lesson.id]?.cursor ??
                                     0)
-                                .clamp(0, prerequisite.steps.length);
-                        final prevDone =
-                            prerequisite.steps.isNotEmpty &&
-                            prevCursor >= prerequisite.steps.length;
-                        isUnlocked = prevDone || cursor > 0;
-                      }
-
-                      final practicedConcepts = lesson.conceptIds.where((id) {
-                        final label =
-                            progress?.masteryByConcept[id] ??
-                            MasteryLabel.newItem;
-                        return label != MasteryLabel.newItem;
+                                .clamp(0, item.lesson.steps.length);
+                        return item.lesson.steps.isNotEmpty &&
+                            cur >= item.lesson.steps.length;
                       }).length;
 
-                      return _LessonCard(
-                        lessonNumber: i + 1,
-                        lesson: lesson,
-                        content: content,
-                        supportLocaleCode: supportCode,
-                        cursor: cursor,
-                        isUnlocked: isUnlocked,
-                        prerequisiteTitle: prerequisite?.title('it').text,
-                        isInProgress: isInProgress,
-                        isCompleted: isCompleted,
-                        practicedConcepts: practicedConcepts,
-                        masteryByConcept:
-                            progress?.masteryByConcept ?? const {},
-                        onStartOrResume: isUnlocked
-                            ? () => context.push(AppRoutes.lesson(lesson.id))
-                            : null,
+                      return Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          _UnitSectionHeader(
+                            unit: group.unit,
+                            chapterNumber: group.chapterNumber,
+                            supportLocaleCode: supportCode,
+                            completedLessons: doneInUnit,
+                            totalLessons: group.lessons.length,
+                          ),
+                          const SizedBox(height: AppSpacing.space1),
+                          for (var i = 0; i < group.lessons.length; i++) ...[
+                            Builder(
+                              builder: (context) {
+                                final item = group.lessons[i];
+                                final lesson = item.lesson;
+                                final session =
+                                    progress?.lessonSessions[lesson.id];
+                                final cursor = (session?.cursor ?? 0).clamp(
+                                  0,
+                                  lesson.steps.length,
+                                );
+                                final isCompleted =
+                                    lesson.steps.isNotEmpty &&
+                                    cursor >= lesson.steps.length;
+                                final isInProgress = cursor > 0 && !isCompleted;
+
+                                final prerequisite = item.prerequisite;
+                                var isUnlocked = true;
+                                if (prerequisite != null) {
+                                  final prevCursor =
+                                      (progress
+                                                  ?.lessonSessions[prerequisite
+                                                      .id]
+                                                  ?.cursor ??
+                                              0)
+                                          .clamp(0, prerequisite.steps.length);
+                                  final prevDone =
+                                      prerequisite.steps.isNotEmpty &&
+                                      prevCursor >= prerequisite.steps.length;
+                                  isUnlocked = prevDone || cursor > 0;
+                                }
+
+                                final practicedConcepts = lesson.conceptIds
+                                    .where((id) {
+                                      final label =
+                                          progress?.masteryByConcept[id] ??
+                                          MasteryLabel.newItem;
+                                      return label != MasteryLabel.newItem;
+                                    })
+                                    .length;
+
+                                return _LessonCard(
+                                  lessonNumber: item.lessonNumber,
+                                  lesson: lesson,
+                                  content: content,
+                                  supportLocaleCode: supportCode,
+                                  cursor: cursor,
+                                  isUnlocked: isUnlocked,
+                                  prerequisiteTitle: prerequisite
+                                      ?.title('it')
+                                      .text,
+                                  isInProgress: isInProgress,
+                                  isCompleted: isCompleted,
+                                  practicedConcepts: practicedConcepts,
+                                  masteryByConcept:
+                                      progress?.masteryByConcept ?? const {},
+                                  onStartOrResume: isUnlocked
+                                      ? () => context.push(
+                                          AppRoutes.lesson(lesson.id),
+                                        )
+                                      : null,
+                                );
+                              },
+                            ),
+                            if (i + 1 < group.lessons.length)
+                              const SizedBox(height: AppSpacing.space3),
+                          ],
+                        ],
                       );
                     },
                   ),
-                  if (i + 1 < lessons.length)
-                    const SizedBox(height: AppSpacing.space3),
+                  if (g + 1 < unitGroups.length)
+                    const SizedBox(height: AppSpacing.space4),
                 ],
               ],
             ),
@@ -273,7 +317,10 @@ class _LessonCard extends StatelessWidget {
       key: Key('home_lesson_card_${lesson.id}'),
       color: isUnlocked ? colors.surfaceContainerLow : colors.surfaceContainer,
       child: Padding(
-        padding: const EdgeInsets.all(AppSpacing.space4),
+        padding: const EdgeInsets.symmetric(
+          horizontal: AppSpacing.space4,
+          vertical: AppSpacing.space3,
+        ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -372,7 +419,7 @@ class _LessonCard extends StatelessWidget {
                     ),
               ],
             ),
-            const SizedBox(height: AppSpacing.space3),
+            const SizedBox(height: AppSpacing.space2),
             SizedBox(
               width: double.infinity,
               child: FilledButton(
@@ -526,6 +573,65 @@ class _WeeklyConsistencyRow extends StatelessWidget {
                     : colors.onSurfaceVariant,
               ),
             ),
+        ],
+      ),
+    );
+  }
+}
+
+class _UnitSectionHeader extends StatelessWidget {
+  const _UnitSectionHeader({
+    required this.unit,
+    required this.chapterNumber,
+    required this.supportLocaleCode,
+    required this.completedLessons,
+    required this.totalLessons,
+  });
+
+  final LearningUnit unit;
+  final int chapterNumber;
+  final String supportLocaleCode;
+  final int completedLessons;
+  final int totalLessons;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final colors = Theme.of(context).colorScheme;
+    final subtitle = unit.subtitle(supportLocaleCode);
+
+    return Padding(
+      key: Key('home_unit_${unit.id}'),
+      padding: EdgeInsets.zero,
+      child: Wrap(
+        spacing: AppSpacing.space2,
+        runSpacing: 2,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        children: [
+          Icon(unit.icon, size: 18, color: colors.primary),
+          Text(
+            '${l10n.homeChapterLabel(chapterNumber)} · ${unit.titleIt}',
+            style: context.appTypography.labelLarge.copyWith(
+              color: colors.primary,
+            ),
+            textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
+          ),
+          if (subtitle != unit.titleIt)
+            Text(
+              subtitle,
+              style: AppTypography.forText(
+                context.appTypography.caption.copyWith(
+                  color: colors.onSurfaceVariant,
+                ),
+                subtitle,
+              ),
+              textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
+            ),
+          Text(
+            '(${l10n.homeChapterProgress(completedLessons, totalLessons)})',
+            style: AppTypography.tabular(context.appTypography.caption),
+            textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
+          ),
         ],
       ),
     );

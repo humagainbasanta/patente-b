@@ -1,0 +1,1170 @@
+{
+  "id": "les_docs_env_15",
+  "order": 15,
+  "topic_id": "top_docs_environment",
+  "title": {
+    "it": "Patente, documenti e ambiente",
+    "en": "Licence, documents and environment",
+    "ne": "लाइसेन्स, कागजात र वातावरण"
+  },
+  "concept_ids": [
+    "voc_patente",
+    "voc_categoria",
+    "voc_motore",
+    "voc_carico",
+    "voc_massa",
+    "voc_sospensione",
+    "voc_responsabilita",
+    "voc_inquinamento"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex15_voc_patente_discover",
+      "type": "discover",
+      "concept_id": "voc_patente",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la patente"
+      }
+    },
+    {
+      "id": "ex15_voc_categoria_discover",
+      "type": "discover",
+      "concept_id": "voc_categoria",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la categoria"
+      }
+    },
+    {
+      "id": "ex15_voc_motore_discover",
+      "type": "discover",
+      "concept_id": "voc_motore",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il motore"
+      }
+    },
+    {
+      "id": "ex15_voc_carico_discover",
+      "type": "discover",
+      "concept_id": "voc_carico",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il carico"
+      }
+    },
+    {
+      "id": "ex15_voc_massa_discover",
+      "type": "discover",
+      "concept_id": "voc_massa",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la massa"
+      }
+    },
+    {
+      "id": "ex15_voc_sospensione_discover",
+      "type": "discover",
+      "concept_id": "voc_sospensione",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la sospensione"
+      }
+    },
+    {
+      "id": "ex15_voc_responsabilita_discover",
+      "type": "discover",
+      "concept_id": "voc_responsabilita",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la responsabilità"
+      }
+    },
+    {
+      "id": "ex15_voc_inquinamento_discover",
+      "type": "discover",
+      "concept_id": "voc_inquinamento",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "l'inquinamento"
+      }
+    },
+    {
+      "id": "ex15_voc_patente_meaning",
+      "type": "choice",
+      "concept_id": "voc_patente",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la patente",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_patente",
+          "text": {
+            "en": "driving licence",
+            "ne": "सवारी चालक अनुमतिपत्र"
+          }
+        },
+        {
+          "id": "voc_categoria",
+          "text": {
+            "en": "category / class",
+            "ne": "वर्ग"
+          }
+        },
+        {
+          "id": "voc_carico",
+          "text": {
+            "en": "load / cargo",
+            "ne": "भार / सामान"
+          }
+        },
+        {
+          "id": "voc_sospensione",
+          "text": {
+            "en": "suspension (of licence)",
+            "ne": "निलम्बन"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_patente"
+      },
+      "feedback": {
+        "en": "La patente means driving licence (patente B = standard car licence).",
+        "ne": "La patente भनेको सवारी चालक अनुमतिपत्र (लाइसेन्स) हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_categoria_meaning",
+      "type": "choice",
+      "concept_id": "voc_categoria",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la categoria",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_motore",
+          "text": {
+            "en": "engine / motor",
+            "ne": "इन्जिन"
+          }
+        },
+        {
+          "id": "voc_categoria",
+          "text": {
+            "en": "category / class",
+            "ne": "वर्ग"
+          }
+        },
+        {
+          "id": "voc_massa",
+          "text": {
+            "en": "mass / total weight",
+            "ne": "कुल तौल"
+          }
+        },
+        {
+          "id": "voc_responsabilita",
+          "text": {
+            "en": "liability / responsibility",
+            "ne": "जिम्मेवारी"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_categoria"
+      },
+      "feedback": {
+        "en": "La categoria means licence or vehicle category.",
+        "ne": "La categoria भनेको लाइसेन्स वा सवारीको वर्ग हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_motore_meaning",
+      "type": "choice",
+      "concept_id": "voc_motore",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il motore",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_carico",
+          "text": {
+            "en": "load / cargo",
+            "ne": "भार / सामान"
+          }
+        },
+        {
+          "id": "voc_sospensione",
+          "text": {
+            "en": "suspension (of licence)",
+            "ne": "निलम्बन"
+          }
+        },
+        {
+          "id": "voc_motore",
+          "text": {
+            "en": "engine / motor",
+            "ne": "इन्जिन"
+          }
+        },
+        {
+          "id": "voc_inquinamento",
+          "text": {
+            "en": "pollution",
+            "ne": "प्रदूषण"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_motore"
+      },
+      "feedback": {
+        "en": "Il motore means engine or motor.",
+        "ne": "Il motore भनेको सवारीको इन्जिन हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_carico_meaning",
+      "type": "choice",
+      "concept_id": "voc_carico",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il carico",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_massa",
+          "text": {
+            "en": "mass / total weight",
+            "ne": "कुल तौल"
+          }
+        },
+        {
+          "id": "voc_responsabilita",
+          "text": {
+            "en": "liability / responsibility",
+            "ne": "जिम्मेवारी"
+          }
+        },
+        {
+          "id": "voc_patente",
+          "text": {
+            "en": "driving licence",
+            "ne": "सवारी चालक अनुमतिपत्र"
+          }
+        },
+        {
+          "id": "voc_carico",
+          "text": {
+            "en": "load / cargo",
+            "ne": "भार / सामान"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_carico"
+      },
+      "feedback": {
+        "en": "Il carico means load or cargo.",
+        "ne": "Il carico भनेको सवारीमा राखिएको सामान वा भार हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_massa_meaning",
+      "type": "choice",
+      "concept_id": "voc_massa",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la massa",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_massa",
+          "text": {
+            "en": "mass / total weight",
+            "ne": "कुल तौल"
+          }
+        },
+        {
+          "id": "voc_sospensione",
+          "text": {
+            "en": "suspension (of licence)",
+            "ne": "निलम्बन"
+          }
+        },
+        {
+          "id": "voc_inquinamento",
+          "text": {
+            "en": "pollution",
+            "ne": "प्रदूषण"
+          }
+        },
+        {
+          "id": "voc_categoria",
+          "text": {
+            "en": "category / class",
+            "ne": "वर्ग"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_massa"
+      },
+      "feedback": {
+        "en": "La massa means vehicle mass or total weight.",
+        "ne": "La massa भनेको सवारीको कुल तौल हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_sospensione_meaning",
+      "type": "choice",
+      "concept_id": "voc_sospensione",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la sospensione",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_responsabilita",
+          "text": {
+            "en": "liability / responsibility",
+            "ne": "जिम्मेवारी"
+          }
+        },
+        {
+          "id": "voc_sospensione",
+          "text": {
+            "en": "suspension (of licence)",
+            "ne": "निलम्बन"
+          }
+        },
+        {
+          "id": "voc_patente",
+          "text": {
+            "en": "driving licence",
+            "ne": "सवारी चालक अनुमतिपत्र"
+          }
+        },
+        {
+          "id": "voc_motore",
+          "text": {
+            "en": "engine / motor",
+            "ne": "इन्जिन"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sospensione"
+      },
+      "feedback": {
+        "en": "La sospensione means temporary suspension of a driving licence (or vehicle suspension).",
+        "ne": "La sospensione भनेको लाइसेन्सको अस्थायी निलम्बन हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_responsabilita_meaning",
+      "type": "choice",
+      "concept_id": "voc_responsabilita",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la responsabilità",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_inquinamento",
+          "text": {
+            "en": "pollution",
+            "ne": "प्रदूषण"
+          }
+        },
+        {
+          "id": "voc_categoria",
+          "text": {
+            "en": "category / class",
+            "ne": "वर्ग"
+          }
+        },
+        {
+          "id": "voc_responsabilita",
+          "text": {
+            "en": "liability / responsibility",
+            "ne": "जिम्मेवारी"
+          }
+        },
+        {
+          "id": "voc_carico",
+          "text": {
+            "en": "load / cargo",
+            "ne": "भार / सामान"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_responsabilita"
+      },
+      "feedback": {
+        "en": "La responsabilità means liability or responsibility (invariable plural).",
+        "ne": "La responsabilità भनेको कानुनी जिम्मेवारी हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_inquinamento_meaning",
+      "type": "choice",
+      "concept_id": "voc_inquinamento",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "l'inquinamento",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_patente",
+          "text": {
+            "en": "driving licence",
+            "ne": "सवारी चालक अनुमतिपत्र"
+          }
+        },
+        {
+          "id": "voc_motore",
+          "text": {
+            "en": "engine / motor",
+            "ne": "इन्जिन"
+          }
+        },
+        {
+          "id": "voc_massa",
+          "text": {
+            "en": "mass / total weight",
+            "ne": "कुल तौल"
+          }
+        },
+        {
+          "id": "voc_inquinamento",
+          "text": {
+            "en": "pollution",
+            "ne": "प्रदूषण"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_inquinamento"
+      },
+      "feedback": {
+        "en": "L'inquinamento means pollution (environmental or noise pollution).",
+        "ne": "L'inquinamento भनेको प्रदूषण हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_patente_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_patente",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la patente",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_motore",
+          "text": {
+            "it": "il motore"
+          }
+        },
+        {
+          "id": "voc_massa",
+          "text": {
+            "it": "la massa"
+          }
+        },
+        {
+          "id": "voc_patente",
+          "text": {
+            "it": "la patente"
+          }
+        },
+        {
+          "id": "voc_responsabilita",
+          "text": {
+            "it": "la responsabilità"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_patente"
+      },
+      "feedback": {
+        "en": "La patente means driving licence (patente B = standard car licence).",
+        "ne": "La patente भनेको सवारी चालक अनुमतिपत्र (लाइसेन्स) हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_categoria_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_categoria",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la categoria",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_carico",
+          "text": {
+            "it": "il carico"
+          }
+        },
+        {
+          "id": "voc_sospensione",
+          "text": {
+            "it": "la sospensione"
+          }
+        },
+        {
+          "id": "voc_inquinamento",
+          "text": {
+            "it": "l'inquinamento"
+          }
+        },
+        {
+          "id": "voc_categoria",
+          "text": {
+            "it": "la categoria"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_categoria"
+      },
+      "feedback": {
+        "en": "La categoria means licence or vehicle category.",
+        "ne": "La categoria भनेको लाइसेन्स वा सवारीको वर्ग हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_motore_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_motore",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il motore",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_motore",
+          "text": {
+            "it": "il motore"
+          }
+        },
+        {
+          "id": "voc_massa",
+          "text": {
+            "it": "la massa"
+          }
+        },
+        {
+          "id": "voc_responsabilita",
+          "text": {
+            "it": "la responsabilità"
+          }
+        },
+        {
+          "id": "voc_patente",
+          "text": {
+            "it": "la patente"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_motore"
+      },
+      "feedback": {
+        "en": "Il motore means engine or motor.",
+        "ne": "Il motore भनेको सवारीको इन्जिन हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_carico_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_carico",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il carico",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_sospensione",
+          "text": {
+            "it": "la sospensione"
+          }
+        },
+        {
+          "id": "voc_carico",
+          "text": {
+            "it": "il carico"
+          }
+        },
+        {
+          "id": "voc_inquinamento",
+          "text": {
+            "it": "l'inquinamento"
+          }
+        },
+        {
+          "id": "voc_categoria",
+          "text": {
+            "it": "la categoria"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_carico"
+      },
+      "feedback": {
+        "en": "Il carico means load or cargo.",
+        "ne": "Il carico भनेको सवारीमा राखिएको सामान वा भार हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_massa_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_massa",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la massa",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_responsabilita",
+          "text": {
+            "it": "la responsabilità"
+          }
+        },
+        {
+          "id": "voc_patente",
+          "text": {
+            "it": "la patente"
+          }
+        },
+        {
+          "id": "voc_massa",
+          "text": {
+            "it": "la massa"
+          }
+        },
+        {
+          "id": "voc_motore",
+          "text": {
+            "it": "il motore"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_massa"
+      },
+      "feedback": {
+        "en": "La massa means vehicle mass or total weight.",
+        "ne": "La massa भनेको सवारीको कुल तौल हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_sospensione_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_sospensione",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la sospensione",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_inquinamento",
+          "text": {
+            "it": "l'inquinamento"
+          }
+        },
+        {
+          "id": "voc_categoria",
+          "text": {
+            "it": "la categoria"
+          }
+        },
+        {
+          "id": "voc_carico",
+          "text": {
+            "it": "il carico"
+          }
+        },
+        {
+          "id": "voc_sospensione",
+          "text": {
+            "it": "la sospensione"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sospensione"
+      },
+      "feedback": {
+        "en": "La sospensione means temporary suspension of a driving licence (or vehicle suspension).",
+        "ne": "La sospensione भनेको लाइसेन्सको अस्थायी निलम्बन हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_responsabilita_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_responsabilita",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la responsabilità",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_responsabilita",
+          "text": {
+            "it": "la responsabilità"
+          }
+        },
+        {
+          "id": "voc_patente",
+          "text": {
+            "it": "la patente"
+          }
+        },
+        {
+          "id": "voc_motore",
+          "text": {
+            "it": "il motore"
+          }
+        },
+        {
+          "id": "voc_massa",
+          "text": {
+            "it": "la massa"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_responsabilita"
+      },
+      "feedback": {
+        "en": "La responsabilità means liability or responsibility (invariable plural).",
+        "ne": "La responsabilità भनेको कानुनी जिम्मेवारी हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_inquinamento_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_inquinamento",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "l'inquinamento",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_categoria",
+          "text": {
+            "it": "la categoria"
+          }
+        },
+        {
+          "id": "voc_inquinamento",
+          "text": {
+            "it": "l'inquinamento"
+          }
+        },
+        {
+          "id": "voc_carico",
+          "text": {
+            "it": "il carico"
+          }
+        },
+        {
+          "id": "voc_sospensione",
+          "text": {
+            "it": "la sospensione"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_inquinamento"
+      },
+      "feedback": {
+        "en": "L'inquinamento means pollution (environmental or noise pollution).",
+        "ne": "L'inquinamento भनेको प्रदूषण हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_patente_typed",
+      "type": "typed",
+      "concept_id": "voc_patente",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “driving licence”.",
+        "ne": "“सवारी चालक अनुमतिपत्र” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la patente"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La patente means driving licence (patente B = standard car licence).",
+        "ne": "La patente भनेको सवारी चालक अनुमतिपत्र (लाइसेन्स) हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_categoria_typed",
+      "type": "typed",
+      "concept_id": "voc_categoria",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “category / class”.",
+        "ne": "“वर्ग” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la categoria"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La categoria means licence or vehicle category.",
+        "ne": "La categoria भनेको लाइसेन्स वा सवारीको वर्ग हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_motore_typed",
+      "type": "typed",
+      "concept_id": "voc_motore",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “engine / motor”.",
+        "ne": "“इन्जिन” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il motore"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il motore means engine or motor.",
+        "ne": "Il motore भनेको सवारीको इन्जिन हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_carico_typed",
+      "type": "typed",
+      "concept_id": "voc_carico",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “load / cargo”.",
+        "ne": "“भार / सामान” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il carico"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il carico means load or cargo.",
+        "ne": "Il carico भनेको सवारीमा राखिएको सामान वा भार हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_massa_typed",
+      "type": "typed",
+      "concept_id": "voc_massa",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “mass / total weight”.",
+        "ne": "“कुल तौल” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la massa"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La massa means vehicle mass or total weight.",
+        "ne": "La massa भनेको सवारीको कुल तौल हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_sospensione_typed",
+      "type": "typed",
+      "concept_id": "voc_sospensione",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “suspension (of licence)”.",
+        "ne": "“निलम्बन” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la sospensione"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La sospensione means temporary suspension of a driving licence (or vehicle suspension).",
+        "ne": "La sospensione भनेको लाइसेन्सको अस्थायी निलम्बन हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_responsabilita_typed",
+      "type": "typed",
+      "concept_id": "voc_responsabilita",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “liability / responsibility”.",
+        "ne": "“जिम्मेवारी” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la responsabilità"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La responsabilità means liability or responsibility (invariable plural).",
+        "ne": "La responsabilità भनेको कानुनी जिम्मेवारी हो।"
+      }
+    },
+    {
+      "id": "ex15_voc_inquinamento_typed",
+      "type": "typed",
+      "concept_id": "voc_inquinamento",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “pollution”.",
+        "ne": "“प्रदूषण” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "l'inquinamento"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "L'inquinamento means pollution (environmental or noise pollution).",
+        "ne": "L'inquinamento भनेको प्रदूषण हो।"
+      }
+    },
+    {
+      "id": "ex15_tf_carico_fissato",
+      "type": "true_false",
+      "concept_id": "voc_carico",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Il carico trasportato sul veicolo deve essere fissato in modo da non cadere.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: any carried load must be safely secured and must not obstruct visibility.",
+        "ne": "सही: सवारीमा बोकेको सामान खस्न नदिने गरी बलियोसँग बाँध्नु पर्छ।"
+      }
+    },
+    {
+      "id": "ex15_tf_motore_inquinamento",
+      "type": "true_false",
+      "concept_id": "voc_inquinamento",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Accelerare bruscamente nel traffico riduce l'inquinamento dell'aria.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "False: harsh acceleration burns more fuel and increases air pollution.",
+        "ne": "गलत: अचानक गति बढाउँदा इन्धन खपत र प्रदूषण बढ्छ, घट्दैन।"
+      }
+    },
+    {
+      "id": "ex15_tf_patente_con_se",
+      "type": "true_false",
+      "concept_id": "voc_patente",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Quando si guida bisogna avere con sé la patente valida.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: drivers must carry a valid driving licence whenever driving.",
+        "ne": "सही: सवारी चलाउँदा मान्य लाइसेन्स साथमा राख्नु पर्छ।"
+      }
+    },
+    {
+      "id": "ex15_order_spegni_motore",
+      "type": "order",
+      "concept_id": "voc_motore",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “Switch off the engine during a long stop.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “लामो रोकाइमा इन्जिन बन्द गर्नुहोस्।”"
+      },
+      "tokens": [
+        "Spegni",
+        "il",
+        "motore",
+        "in",
+        "sosta"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Spegni",
+            "il",
+            "motore",
+            "in",
+            "sosta"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Spegni il motore in sosta.",
+        "ne": "Spegni il motore in sosta — पार्किङमा इन्जिन बन्द गर्नुहोस्।"
+      }
+    },
+    {
+      "id": "ex15_order_riduci_inquinamento",
+      "type": "order",
+      "concept_id": "voc_inquinamento",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “Calm driving reduces pollution.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “शान्त ड्राइभिङले प्रदूषण घटाउँछ।”"
+      },
+      "tokens": [
+        "Una",
+        "guida",
+        "calma",
+        "riduce",
+        "l'inquinamento"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Una",
+            "guida",
+            "calma",
+            "riduce",
+            "l'inquinamento"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Una guida calma riduce l'inquinamento.",
+        "ne": "Una guida calma riduce l'inquinamento — शान्त ड्राइभिङले प्रदूषण घटाउँछ।"
+      }
+    }
+  ]
+}

@@ -1125,5 +1125,809 @@
       "draft_general_language"
     ],
     "status": "draft"
+  },
+  {
+    "id": "voc_segnale",
+    "lemma_it": "segnale",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i segnali",
+    "meaning_en": "traffic sign",
+    "meaning_ne": "ट्राफिक सङ्केत",
+    "definition_it": "Cartello o simbolo che informa, avvisa o regola il traffico sulla strada.",
+    "example_it": "Il segnale sulla destra indica una curva vicina.",
+    "example_en": "The traffic sign on the right indicates a nearby curve.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_figura",
+    "lemma_it": "figura",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le figure",
+    "meaning_en": "figure / illustration",
+    "meaning_ne": "चित्र",
+    "definition_it": "Immagine che accompagna una domanda d'esame per mostrare un segnale o un incrocio.",
+    "example_it": "Guarda bene la figura prima di scegliere Vero o Falso.",
+    "example_en": "Look carefully at the figure before choosing True or False.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_raffigurato",
+    "lemma_it": "raffigurato",
+    "pos": "adjective",
+    "meaning_en": "shown / depicted",
+    "meaning_ne": "चित्रमा देखाइएको",
+    "definition_it": "Mostrato in un disegno o in una fotografia allegata al testo.",
+    "example_it": "Il segnale raffigurato avvisa di un pericolo davanti a noi.",
+    "example_en": "The sign shown warns of a danger ahead of us.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_pannello",
+    "lemma_it": "pannello",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i pannelli",
+    "meaning_en": "supplementary panel",
+    "meaning_ne": "थप सूचना पाटी",
+    "definition_it": "Targa rettangolare posta sotto un segnale per aggiungere dettagli utili.",
+    "example_it": "Il pannello sotto il cartello mostra la distanza in metri.",
+    "example_en": "The panel under the sign shows the distance in metres.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_striscia",
+    "lemma_it": "striscia",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le strisce",
+    "meaning_en": "road marking line",
+    "meaning_ne": "सडकको रेखा",
+    "definition_it": "Linea dipinta sull'asfalto per separare le corsie o indicare un passaggio.",
+    "example_it": "La striscia bianca continua divide i due sensi di marcia.",
+    "example_en": "The solid white line separates the two directions of travel.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_pericolo",
+    "lemma_it": "pericolo",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i pericoli",
+    "meaning_en": "danger / hazard",
+    "meaning_ne": "खतरा",
+    "definition_it": "Situazione sulla strada che richiede maggiore attenzione e prudenza.",
+    "example_it": "Un segnale triangolare avvisa di un pericolo lungo la strada.",
+    "example_en": "A triangular sign warns of a danger along the road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_obbligo",
+    "lemma_it": "obbligo",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "gli obblighi",
+    "meaning_en": "obligation / mandatory rule",
+    "meaning_ne": "अनिवार्य नियम",
+    "definition_it": "Regola che il conducente deve rispettare senza eccezioni.",
+    "example_it": "Il cartello blu rotondo indica un obbligo per i veicoli.",
+    "example_en": "The round blue sign indicates an obligation for vehicles.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_divieto",
+    "lemma_it": "divieto",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i divieti",
+    "meaning_en": "prohibition / ban",
+    "meaning_ne": "निषेध",
+    "definition_it": "Regola che impedisce una manovra o l'accesso a certi veicoli.",
+    "example_it": "Il divieto con il bordo rosso vieta l'ingresso in questa via.",
+    "example_en": "The prohibition sign with a red border bans entry into this street.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_precedenza",
+    "lemma_it": "precedenza",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le precedenze",
+    "meaning_en": "right of way / priority",
+    "meaning_ne": "प्राथमिकता",
+    "definition_it": "Diritto di passare prima di un altro veicolo a un incrocio.",
+    "example_it": "Senza segnali, la precedenza spetta a chi arriva da destra.",
+    "example_en": "Without signs, right of way belongs to those coming from the right.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_destra",
+    "lemma_it": "destra",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le destre",
+    "meaning_en": "right side / right",
+    "meaning_ne": "दायाँ",
+    "definition_it": "Lato opposto alla sinistra, dove si tiene di norma il veicolo in Italia.",
+    "example_it": "In Italia i veicoli tengono la destra sulla carreggiata.",
+    "example_en": "In Italy vehicles keep to the right on the carriageway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_sinistra",
+    "lemma_it": "sinistra",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le sinistre",
+    "meaning_en": "left side / left",
+    "meaning_ne": "बायाँ",
+    "definition_it": "Lato opposto alla destra, usato di solito per sorpassare.",
+    "example_it": "Prima di svoltare a sinistra, controlla lo specchietto.",
+    "example_en": "Before turning left, check the mirror.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_senso",
+    "lemma_it": "senso",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i sensi",
+    "meaning_en": "direction of travel",
+    "meaning_ne": "यात्राको दिशा",
+    "definition_it": "Verso in cui scorrono i veicoli lungo una carreggiata o corsia.",
+    "example_it": "Questa strada ha un solo senso di circolazione.",
+    "example_en": "This road has a single direction of travel.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_transito",
+    "lemma_it": "transito",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i transiti",
+    "meaning_en": "passage / transit",
+    "meaning_ne": "आवागमन",
+    "definition_it": "Passaggio di veicoli o pedoni lungo un tratto di strada.",
+    "example_it": "Il transito dei camion è vietato nel centro storico.",
+    "example_en": "Truck passage is forbidden in the historic centre.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_direzione",
+    "lemma_it": "direzione",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le direzioni",
+    "meaning_en": "direction",
+    "meaning_ne": "दिशा",
+    "definition_it": "Percorso verso cui un veicolo sta andando o deve andare.",
+    "example_it": "Segui la direzione indicata dalla freccia bianca.",
+    "example_en": "Follow the direction indicated by the white arrow.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_passare",
+    "lemma_it": "passare",
+    "pos": "verb",
+    "meaning_en": "to pass / go through",
+    "meaning_ne": "पार गर्नु",
+    "definition_it": "Attraversare un punto o procedere davanti a un altro utente.",
+    "example_it": "Il veicolo con la destra libera può passare per primo.",
+    "example_en": "The vehicle with the right side clear may pass first.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_attendere",
+    "lemma_it": "attendere",
+    "pos": "verb",
+    "meaning_en": "to wait",
+    "meaning_ne": "पर्खनु",
+    "definition_it": "Restare fermi finché un altro veicolo o un pedone ha liberato il passaggio.",
+    "example_it": "Bisogna attendere il passaggio del tram prima di partire.",
+    "example_en": "You must wait for the tram to pass before moving off.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_velocita",
+    "lemma_it": "velocità",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le velocità",
+    "meaning_en": "speed",
+    "meaning_ne": "गति",
+    "definition_it": "Rapidità con cui un veicolo si muove sulla strada, misurata in km/h.",
+    "example_it": "Con la pioggia è prudente moderare la velocità.",
+    "example_en": "In the rain it is wise to moderate your speed.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_distanza",
+    "lemma_it": "distanza",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le distanze",
+    "meaning_en": "distance",
+    "meaning_ne": "दूरी",
+    "definition_it": "Spazio che separa il proprio veicolo da quello che precede.",
+    "example_it": "Mantieni sempre una distanza sicura dal veicolo davanti.",
+    "example_en": "Always keep a safe distance from the vehicle ahead.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_limite",
+    "lemma_it": "limite",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i limiti",
+    "meaning_en": "limit",
+    "meaning_ne": "सीमा",
+    "definition_it": "Valore massimo o minimo stabilito dalla legge per la velocità o il peso.",
+    "example_it": "In città il limite normale è di cinquanta chilometri orari.",
+    "example_en": "In town the normal limit is fifty kilometres per hour.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_chilometro",
+    "lemma_it": "chilometro",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i chilometri",
+    "meaning_en": "kilometre",
+    "meaning_ne": "किलोमिटर",
+    "definition_it": "Unità di misura della lunghezza pari a mille metri.",
+    "example_it": "La prossima uscita si trova tra due chilometri.",
+    "example_en": "The next exit is two kilometres away.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_spazio",
+    "lemma_it": "spazio",
+    "pos": "noun",
+    "article_it": "lo",
+    "plural_it": "gli spazi",
+    "meaning_en": "space / stopping distance",
+    "meaning_ne": "खाली ठाउँ / रोकिने दूरी",
+    "definition_it": "Estensione libera sulla carreggiata o tratto percorso prima di fermarsi.",
+    "example_it": "Sul bagnato lo spazio necessario per fermarsi diventa più lungo.",
+    "example_en": "On wet roads the space needed to stop becomes longer.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_frenatura",
+    "lemma_it": "frenatura",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le frenature",
+    "meaning_en": "braking",
+    "meaning_ne": "ब्रेक लगाउने प्रक्रिया",
+    "definition_it": "Azione dei freni per rallentare o arrestare il veicolo.",
+    "example_it": "Pneumatici consumati peggiorano la frenatura sul bagnato.",
+    "example_en": "Worn tyres worsen braking on wet roads.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_ridurre",
+    "lemma_it": "ridurre",
+    "pos": "verb",
+    "meaning_en": "to reduce / lower",
+    "meaning_ne": "घटाउनु",
+    "definition_it": "Diminuire la velocità o un rischio durante la guida.",
+    "example_it": "Vicino a una scuola bisogna ridurre la velocità.",
+    "example_en": "Near a school you must reduce your speed.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_aumentare",
+    "lemma_it": "aumentare",
+    "pos": "verb",
+    "meaning_en": "to increase",
+    "meaning_ne": "बढाउनु",
+    "definition_it": "Rendere più grande una misura come la velocità o la distanza.",
+    "example_it": "Con la nebbia conviene aumentare la distanza di sicurezza.",
+    "example_en": "In fog it is advisable to increase your safe distance.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_sorpasso",
+    "lemma_it": "sorpasso",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i sorpassi",
+    "meaning_en": "overtaking",
+    "meaning_ne": "ओभरटेकिङ",
+    "definition_it": "Manovra con cui un veicolo supera un altro veicolo in movimento.",
+    "example_it": "Il sorpasso in curva senza visibilità è molto pericoloso.",
+    "example_en": "Overtaking on a blind curve is very dangerous.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_sosta",
+    "lemma_it": "sosta",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le soste",
+    "meaning_en": "parking (extended stop)",
+    "meaning_ne": "पार्किङ (लामो रोकाइ)",
+    "definition_it": "Sospensione prolungata della marcia con possibilità per il conducente di allontanarsi.",
+    "example_it": "La sosta davanti a un passo carrabile non è consentita.",
+    "example_en": "Parking in front of a driveway entrance is not permitted.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_fermata",
+    "lemma_it": "fermata",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le fermate",
+    "meaning_en": "brief stop",
+    "meaning_ne": "छोटो रोकाइ",
+    "definition_it": "Temporanea sospensione della marcia per far salire o scendere persone.",
+    "example_it": "Una breve fermata permette a un passeggero di scendere in sicurezza.",
+    "example_en": "A brief stop lets a passenger get out safely.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_manovra",
+    "lemma_it": "manovra",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le manovre",
+    "meaning_en": "manoeuvre",
+    "meaning_ne": "सवारी चलाउने चाल",
+    "definition_it": "Movimento specifico del veicolo come svolta, sorpasso o parcheggio.",
+    "example_it": "Ogni manovra va segnalata in anticipo agli altri utenti.",
+    "example_en": "Every manoeuvre should be signalled in advance to other road users.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_marcia",
+    "lemma_it": "marcia",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le marce",
+    "meaning_en": "travel / gear",
+    "meaning_ne": "सवारीको चाल / गियर",
+    "definition_it": "Avanzamento del veicolo sulla strada oppure rapporto del cambio.",
+    "example_it": "In discesa ripida conviene inserire una marcia bassa.",
+    "example_en": "On a steep downhill it is wise to engage a low gear.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_margine",
+    "lemma_it": "margine",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i margini",
+    "meaning_en": "edge (of the road)",
+    "meaning_ne": "सडकको किनारा",
+    "definition_it": "Bordo laterale della carreggiata, vicino alla banchina o al marciapiede.",
+    "example_it": "Durante la sosta bisogna accostare vicino al margine destro.",
+    "example_en": "When parking you should pull up close to the right edge.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_arresto",
+    "lemma_it": "arresto",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "gli arresti",
+    "meaning_en": "traffic halt / full stop",
+    "meaning_ne": "पूर्ण रोकाइ",
+    "definition_it": "Interruzione della marcia dovuta al traffico, a un semaforo rosso o a un ostacolo.",
+    "example_it": "Il semaforo rosso impone l'arresto prima della linea bianca.",
+    "example_en": "The red traffic light requires a full stop before the white line.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_inversione",
+    "lemma_it": "inversione",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "le inversioni",
+    "meaning_en": "U-turn / reversal",
+    "meaning_ne": "यु-टर्न",
+    "definition_it": "Manovra per cambiare del tutto direzione e tornare nel senso opposto.",
+    "example_it": "L'inversione di marcia in autostrada è sempre vietata.",
+    "example_en": "Making a U-turn on a motorway is always forbidden.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_luce",
+    "lemma_it": "luce",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le luci",
+    "meaning_en": "light",
+    "meaning_ne": "बत्ती",
+    "definition_it": "Dispositivo luminoso del veicolo o del semaforo per vedere ed essere visti.",
+    "example_it": "In galleria si accende subito la luce anabbagliante.",
+    "example_en": "In a tunnel you immediately turn on the dipped-beam light.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_spia",
+    "lemma_it": "spia",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le spie",
+    "meaning_en": "dashboard warning light",
+    "meaning_ne": "चेतावनी बत्ती",
+    "definition_it": "Piccola luce sul cruscotto che segnala lo stato o un guasto del veicolo.",
+    "example_it": "Se si accende una spia rossa, conviene fermarsi e controllare.",
+    "example_en": "If a red warning light comes on, you should stop and check.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_indicatore",
+    "lemma_it": "indicatore",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "gli indicatori",
+    "meaning_en": "turn signal / indicator",
+    "meaning_ne": "सङ्केत बत्ती (इन्डिकेटर)",
+    "definition_it": "Luce lampeggiante che avvisa gli altri utenti di una svolta o cambio corsia.",
+    "example_it": "Usa l'indicatore di direzione prima di cambiare corsia.",
+    "example_en": "Use the turn indicator before changing lanes.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_accendere",
+    "lemma_it": "accendere",
+    "pos": "verb",
+    "meaning_en": "to switch on / turn on",
+    "meaning_ne": "बाल्नु",
+    "definition_it": "Attivare le luci del veicolo o il motore.",
+    "example_it": "Al tramonto bisogna accendere le luci del veicolo.",
+    "example_en": "At sunset you must switch on the vehicle's lights.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_sicurezza",
+    "lemma_it": "sicurezza",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le sicurezze",
+    "meaning_en": "safety",
+    "meaning_ne": "सुरक्षा",
+    "definition_it": "Condizione in cui la circolazione avviene senza rischi per le persone.",
+    "example_it": "La cintura protegge la sicurezza di chi viaggia in auto.",
+    "example_en": "The seat belt protects the safety of people travelling by car.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_incidente",
+    "lemma_it": "incidente",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "gli incidenti",
+    "meaning_en": "accident / crash",
+    "meaning_ne": "दुर्घटना",
+    "definition_it": "Evento imprevisto sulla strada che provoca danni a veicoli o persone.",
+    "example_it": "Dopo un incidente, proteggi la zona e chiama i soccorsi.",
+    "example_en": "After an accident, protect the area and call emergency services.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_prudenza",
+    "lemma_it": "prudenza",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le prudenze",
+    "meaning_en": "caution / prudence",
+    "meaning_ne": "सावधानी",
+    "definition_it": "Comportamento attento e calmo per prevenire situazioni di pericolo.",
+    "example_it": "Guidare con prudenza aiuta a evitare molti errori.",
+    "example_en": "Driving with caution helps avoid many mistakes.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_emergenza",
+    "lemma_it": "emergenza",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "le emergenze",
+    "meaning_en": "emergency",
+    "meaning_ne": "आपतकालीन अवस्था",
+    "definition_it": "Situazione urgente e grave che richiede una risposta immediata.",
+    "example_it": "In caso di guasto improvviso, usa la corsia di emergenza.",
+    "example_en": "In case of a sudden breakdown, use the emergency lane.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_patente",
+    "lemma_it": "patente",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le patenti",
+    "meaning_en": "driving licence",
+    "meaning_ne": "सवारी चालक अनुमतिपत्र",
+    "definition_it": "Documento ufficiale che autorizza una persona a guidare determinati veicoli.",
+    "example_it": "Il conducente porta sempre con sé la patente di guida.",
+    "example_en": "The driver always carries the driving licence with them.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_categoria",
+    "lemma_it": "categoria",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le categorie",
+    "meaning_en": "category / class",
+    "meaning_ne": "वर्ग",
+    "definition_it": "Gruppo di veicoli che una patente permette di guidare, come A o B.",
+    "example_it": "La patente di categoria B abilita alla guida delle autovetture.",
+    "example_en": "A category B licence qualifies you to drive passenger cars.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_motore",
+    "lemma_it": "motore",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i motori",
+    "meaning_en": "engine / motor",
+    "meaning_ne": "इन्जिन",
+    "definition_it": "Macchina interna del veicolo che fornisce la forza per muoversi.",
+    "example_it": "Durante una sosta lunga è meglio spegnere il motore.",
+    "example_en": "During a long stop it is better to switch off the engine.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_carico",
+    "lemma_it": "carico",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i carichi",
+    "meaning_en": "load / cargo",
+    "meaning_ne": "भार / सामान",
+    "definition_it": "Oggetti o merci trasportati da un veicolo in modo sicuro.",
+    "example_it": "Il carico deve essere fissato bene per non cadere in strada.",
+    "example_en": "The load must be well secured so it does not fall onto the road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_massa",
+    "lemma_it": "massa",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le masse",
+    "meaning_en": "mass / total weight",
+    "meaning_ne": "कुल तौल",
+    "definition_it": "Peso complessivo del veicolo, spesso espresso in tonnellate nei segnali.",
+    "example_it": "La patente B riguarda veicoli con massa fino a tre tonnellate e mezzo.",
+    "example_en": "A category B licence covers vehicles with a mass up to 3.5 tonnes.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_sospensione",
+    "lemma_it": "sospensione",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le sospensioni",
+    "meaning_en": "suspension (of licence)",
+    "meaning_ne": "निलम्बन",
+    "definition_it": "Provvedimento temporaneo che vieta di guidare dopo una violazione grave.",
+    "example_it": "Una violazione grave può comportare la sospensione della patente.",
+    "example_en": "A serious violation can lead to suspension of the licence.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_responsabilita",
+    "lemma_it": "responsabilità",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le responsabilità",
+    "meaning_en": "liability / responsibility",
+    "meaning_ne": "जिम्मेवारी",
+    "definition_it": "Obbligo di rispondere legalmente dei danni causati durante la guida.",
+    "example_it": "Chi provoca un danno risponde per la propria responsabilità civile.",
+    "example_en": "Anyone who causes damage answers for their civil liability.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_inquinamento",
+    "lemma_it": "inquinamento",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "gli inquinamenti",
+    "meaning_en": "pollution",
+    "meaning_ne": "प्रदूषण",
+    "definition_it": "Danno all'aria o all'ambiente causato da fumi, gas di scarico o rumore.",
+    "example_it": "Una guida regolare aiuta a ridurre l'inquinamento dell'aria.",
+    "example_en": "Smooth driving helps reduce air pollution.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
   }
 ]
