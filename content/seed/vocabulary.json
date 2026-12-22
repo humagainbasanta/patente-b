@@ -389,5 +389,141 @@
       "draft_general_language"
     ],
     "status": "draft"
+  },
+  {
+    "id": "voc_freno",
+    "lemma_it": "freno",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i freni",
+    "meaning_en": "brake",
+    "meaning_ne": "ब्रेक",
+    "definition_it": "Dispositivo che riduce la velocità del veicolo o lo ferma.",
+    "example_it": "Il conducente preme il freno prima del semaforo.",
+    "example_en": "The driver presses the brake before the traffic light.",
+    "image_brief": "Car brake pedal inside the driver footwell",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_volante",
+    "lemma_it": "volante",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i volanti",
+    "meaning_en": "steering wheel",
+    "meaning_ne": "स्टियरिङ ह्वील",
+    "definition_it": "Comando circolare usato dal conducente per dirigere il veicolo.",
+    "example_it": "Il conducente tiene le mani sul volante.",
+    "example_en": "The driver keeps their hands on the steering wheel.",
+    "image_brief": "Car steering wheel held with both hands",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_specchietto_retrovisore",
+    "lemma_it": "specchietto retrovisore",
+    "pos": "noun",
+    "article_it": "lo",
+    "plural_it": "gli specchietti retrovisori",
+    "meaning_en": "rear-view mirror",
+    "meaning_ne": "पछाडि हेर्ने ऐना",
+    "definition_it": "Specchio che permette al conducente di osservare la strada dietro il veicolo.",
+    "example_it": "Il conducente controlla lo specchietto retrovisore prima di cambiare corsia.",
+    "example_en": "The driver checks the rear-view mirror before changing lane.",
+    "image_brief": "Car rear-view mirror reflecting the road behind",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_pneumatico",
+    "lemma_it": "pneumatico",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i pneumatici",
+    "meaning_en": "tyre",
+    "meaning_ne": "टायर",
+    "definition_it": "Parte in gomma della ruota che resta a contatto con la strada.",
+    "example_it": "Il pneumatico sgonfio riduce la sicurezza del veicolo.",
+    "example_en": "A deflated tyre reduces the safety of the vehicle.",
+    "image_brief": "Car wheel tyre with visible tread grooves on tarmac",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_proiettore",
+    "lemma_it": "proiettore",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i proiettori",
+    "meaning_en": "headlight",
+    "meaning_ne": "हेडलाइट",
+    "definition_it": "Dispositivo luminoso anteriore che illumina la strada davanti al veicolo.",
+    "example_it": "Di notte il conducente accende il proiettore anabbagliante.",
+    "example_en": "At night the driver turns on the dipped headlight.",
+    "image_brief": "Front headlight of a car glowing clearly at dusk",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_cintura_di_sicurezza",
+    "lemma_it": "cintura di sicurezza",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le cinture di sicurezza",
+    "meaning_en": "seat belt",
+    "meaning_ne": "सिट बेल्ट",
+    "definition_it": "Dispositivo che trattiene il corpo al sedile in caso di frenata o urto.",
+    "example_it": "Il conducente e il passeggero allacciano la cintura di sicurezza.",
+    "example_en": "The driver and the passenger fasten the seat belt.",
+    "image_brief": "Fastened three-point car seat belt across a seat",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_clacson",
+    "lemma_it": "clacson",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i clacson",
+    "meaning_en": "horn",
+    "meaning_ne": "हर्न",
+    "definition_it": "Dispositivo acustico usato per avvisare di un pericolo.",
+    "example_it": "In città il clacson si usa solo in caso di pericolo.",
+    "example_en": "In the city the horn is used only in case of danger.",
+    "image_brief": "Horn symbol in the centre of a steering wheel",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_targa",
+    "lemma_it": "targa",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le targhe",
+    "meaning_en": "number plate",
+    "meaning_ne": "नम्बर प्लेट",
+    "definition_it": "Piastra con lettere e numeri che identifica il veicolo.",
+    "example_it": "La targa deve essere sempre pulita e leggibile.",
+    "example_en": "The number plate must always be clean and readable.",
+    "image_brief": "Clean vehicle number plate mounted on the rear of a car",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
   }
 ]

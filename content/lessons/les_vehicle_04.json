@@ -1,0 +1,1177 @@
+{
+  "id": "les_vehicle_04",
+  "order": 4,
+  "topic_id": "top_vehicle_parts",
+  "title": {
+    "it": "Le parti del veicolo",
+    "en": "Parts of the vehicle",
+    "ne": "सवारी साधनका भागहरू"
+  },
+  "concept_ids": [
+    "voc_freno",
+    "voc_volante",
+    "voc_specchietto_retrovisore",
+    "voc_pneumatico",
+    "voc_proiettore",
+    "voc_cintura_di_sicurezza",
+    "voc_clacson",
+    "voc_targa"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex_l4_voc_freno_discover",
+      "type": "discover",
+      "concept_id": "voc_freno",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il freno"
+      }
+    },
+    {
+      "id": "ex_l4_voc_volante_discover",
+      "type": "discover",
+      "concept_id": "voc_volante",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il volante"
+      }
+    },
+    {
+      "id": "ex_l4_voc_specchietto_retrovisore_discover",
+      "type": "discover",
+      "concept_id": "voc_specchietto_retrovisore",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "lo specchietto retrovisore"
+      }
+    },
+    {
+      "id": "ex_l4_voc_pneumatico_discover",
+      "type": "discover",
+      "concept_id": "voc_pneumatico",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il pneumatico"
+      }
+    },
+    {
+      "id": "ex_l4_voc_proiettore_discover",
+      "type": "discover",
+      "concept_id": "voc_proiettore",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il proiettore"
+      }
+    },
+    {
+      "id": "ex_l4_voc_cintura_di_sicurezza_discover",
+      "type": "discover",
+      "concept_id": "voc_cintura_di_sicurezza",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la cintura di sicurezza"
+      }
+    },
+    {
+      "id": "ex_l4_voc_clacson_discover",
+      "type": "discover",
+      "concept_id": "voc_clacson",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il clacson"
+      }
+    },
+    {
+      "id": "ex_l4_voc_targa_discover",
+      "type": "discover",
+      "concept_id": "voc_targa",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la targa"
+      }
+    },
+    {
+      "id": "ex_l4_voc_freno_meaning",
+      "type": "choice",
+      "concept_id": "voc_freno",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il freno",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_freno",
+          "text": {
+            "en": "brake",
+            "ne": "ब्रेक"
+          }
+        },
+        {
+          "id": "voc_volante",
+          "text": {
+            "en": "steering wheel",
+            "ne": "स्टियरिङ ह्वील"
+          }
+        },
+        {
+          "id": "voc_pneumatico",
+          "text": {
+            "en": "tyre",
+            "ne": "टायर"
+          }
+        },
+        {
+          "id": "voc_cintura_di_sicurezza",
+          "text": {
+            "en": "seat belt",
+            "ne": "सिट बेल्ट"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_freno"
+      },
+      "feedback": {
+        "en": "‘Il freno’ slows down or stops the vehicle.",
+        "ne": "‘Il freno’ ले सवारी साधनको गति कम गर्छ वा रोक्छ।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_volante_meaning",
+      "type": "choice",
+      "concept_id": "voc_volante",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il volante",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_specchietto_retrovisore",
+          "text": {
+            "en": "rear-view mirror",
+            "ne": "पछाडि हेर्ने ऐना"
+          }
+        },
+        {
+          "id": "voc_volante",
+          "text": {
+            "en": "steering wheel",
+            "ne": "स्टियरिङ ह्वील"
+          }
+        },
+        {
+          "id": "voc_proiettore",
+          "text": {
+            "en": "headlight",
+            "ne": "हेडलाइट"
+          }
+        },
+        {
+          "id": "voc_clacson",
+          "text": {
+            "en": "horn",
+            "ne": "हर्न"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_volante"
+      },
+      "feedback": {
+        "en": "‘Il volante’ is the steering wheel used to steer the vehicle.",
+        "ne": "‘Il volante’ सवारी साधनलाई दिशा दिन प्रयोग हुने स्टियरिङ ह्वील हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_specchietto_retrovisore_meaning",
+      "type": "choice",
+      "concept_id": "voc_specchietto_retrovisore",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "lo specchietto retrovisore",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_pneumatico",
+          "text": {
+            "en": "tyre",
+            "ne": "टायर"
+          }
+        },
+        {
+          "id": "voc_cintura_di_sicurezza",
+          "text": {
+            "en": "seat belt",
+            "ne": "सिट बेल्ट"
+          }
+        },
+        {
+          "id": "voc_specchietto_retrovisore",
+          "text": {
+            "en": "rear-view mirror",
+            "ne": "पछाडि हेर्ने ऐना"
+          }
+        },
+        {
+          "id": "voc_targa",
+          "text": {
+            "en": "number plate",
+            "ne": "नम्बर प्लेट"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_specchietto_retrovisore"
+      },
+      "feedback": {
+        "en": "‘Lo specchietto retrovisore’ lets you see traffic behind you; it uses ‘lo’ before s + consonant.",
+        "ne": "‘Lo specchietto retrovisore’ पछाडिको सडक र सवारी हेर्ने ऐना हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_pneumatico_meaning",
+      "type": "choice",
+      "concept_id": "voc_pneumatico",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il pneumatico",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_proiettore",
+          "text": {
+            "en": "headlight",
+            "ne": "हेडलाइट"
+          }
+        },
+        {
+          "id": "voc_clacson",
+          "text": {
+            "en": "horn",
+            "ne": "हर्न"
+          }
+        },
+        {
+          "id": "voc_freno",
+          "text": {
+            "en": "brake",
+            "ne": "ब्रेक"
+          }
+        },
+        {
+          "id": "voc_pneumatico",
+          "text": {
+            "en": "tyre",
+            "ne": "टायर"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_pneumatico"
+      },
+      "feedback": {
+        "en": "‘Il pneumatico’ (plural: ‘i pneumatici’) is the rubber tyre touching the road.",
+        "ne": "‘Il pneumatico’ सडकसँग सम्पर्कमा रहने पाङ्ग्राको रबर टायर हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_proiettore_meaning",
+      "type": "choice",
+      "concept_id": "voc_proiettore",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il proiettore",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_proiettore",
+          "text": {
+            "en": "headlight",
+            "ne": "हेडलाइट"
+          }
+        },
+        {
+          "id": "voc_cintura_di_sicurezza",
+          "text": {
+            "en": "seat belt",
+            "ne": "सिट बेल्ट"
+          }
+        },
+        {
+          "id": "voc_targa",
+          "text": {
+            "en": "number plate",
+            "ne": "नम्बर प्लेट"
+          }
+        },
+        {
+          "id": "voc_volante",
+          "text": {
+            "en": "steering wheel",
+            "ne": "स्टियरिङ ह्वील"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_proiettore"
+      },
+      "feedback": {
+        "en": "‘Il proiettore’ is the official exam word for a vehicle’s front headlight.",
+        "ne": "‘Il proiettore’ सवारी साधनको अगाडिको हेडलाइटका लागि परीक्षामा प्रयोग हुने शब्द हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_cintura_di_sicurezza_meaning",
+      "type": "choice",
+      "concept_id": "voc_cintura_di_sicurezza",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la cintura di sicurezza",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_clacson",
+          "text": {
+            "en": "horn",
+            "ne": "हर्न"
+          }
+        },
+        {
+          "id": "voc_cintura_di_sicurezza",
+          "text": {
+            "en": "seat belt",
+            "ne": "सिट बेल्ट"
+          }
+        },
+        {
+          "id": "voc_freno",
+          "text": {
+            "en": "brake",
+            "ne": "ब्रेक"
+          }
+        },
+        {
+          "id": "voc_specchietto_retrovisore",
+          "text": {
+            "en": "rear-view mirror",
+            "ne": "पछाडि हेर्ने ऐना"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_cintura_di_sicurezza"
+      },
+      "feedback": {
+        "en": "‘La cintura di sicurezza’ holds driver and passengers safely in their seats.",
+        "ne": "‘La cintura di sicurezza’ ब्रेक वा ठक्करमा शरीरलाई सुरक्षित राख्ने सिट बेल्ट हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_clacson_meaning",
+      "type": "choice",
+      "concept_id": "voc_clacson",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il clacson",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_targa",
+          "text": {
+            "en": "number plate",
+            "ne": "नम्बर प्लेट"
+          }
+        },
+        {
+          "id": "voc_volante",
+          "text": {
+            "en": "steering wheel",
+            "ne": "स्टियरिङ ह्वील"
+          }
+        },
+        {
+          "id": "voc_clacson",
+          "text": {
+            "en": "horn",
+            "ne": "हर्न"
+          }
+        },
+        {
+          "id": "voc_pneumatico",
+          "text": {
+            "en": "tyre",
+            "ne": "टायर"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_clacson"
+      },
+      "feedback": {
+        "en": "‘Il clacson’ (invariable plural: ‘i clacson’) is the acoustic warning horn.",
+        "ne": "‘Il clacson’ खतराको सङ्केत दिन बजाइने हर्न हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_targa_meaning",
+      "type": "choice",
+      "concept_id": "voc_targa",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la targa",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_freno",
+          "text": {
+            "en": "brake",
+            "ne": "ब्रेक"
+          }
+        },
+        {
+          "id": "voc_specchietto_retrovisore",
+          "text": {
+            "en": "rear-view mirror",
+            "ne": "पछाडि हेर्ने ऐना"
+          }
+        },
+        {
+          "id": "voc_proiettore",
+          "text": {
+            "en": "headlight",
+            "ne": "हेडलाइट"
+          }
+        },
+        {
+          "id": "voc_targa",
+          "text": {
+            "en": "number plate",
+            "ne": "नम्बर प्लेट"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_targa"
+      },
+      "feedback": {
+        "en": "‘La targa’ identifies the vehicle and must stay clean and legible.",
+        "ne": "‘La targa’ सवारी साधन चिनाउने नम्बर प्लेट हो र सधैँ सफा देखिनुपर्छ।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_freno_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_freno",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il freno",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_specchietto_retrovisore",
+          "text": {
+            "it": "lo specchietto retrovisore"
+          }
+        },
+        {
+          "id": "voc_proiettore",
+          "text": {
+            "it": "il proiettore"
+          }
+        },
+        {
+          "id": "voc_freno",
+          "text": {
+            "it": "il freno"
+          }
+        },
+        {
+          "id": "voc_clacson",
+          "text": {
+            "it": "il clacson"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_freno"
+      },
+      "feedback": {
+        "en": "‘Il freno’ slows down or stops the vehicle.",
+        "ne": "‘Il freno’ ले सवारी साधनको गति कम गर्छ वा रोक्छ।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_volante_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_volante",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il volante",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_pneumatico",
+          "text": {
+            "it": "il pneumatico"
+          }
+        },
+        {
+          "id": "voc_cintura_di_sicurezza",
+          "text": {
+            "it": "la cintura di sicurezza"
+          }
+        },
+        {
+          "id": "voc_targa",
+          "text": {
+            "it": "la targa"
+          }
+        },
+        {
+          "id": "voc_volante",
+          "text": {
+            "it": "il volante"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_volante"
+      },
+      "feedback": {
+        "en": "‘Il volante’ is the steering wheel used to steer the vehicle.",
+        "ne": "‘Il volante’ सवारी साधनलाई दिशा दिन प्रयोग हुने स्टियरिङ ह्वील हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_specchietto_retrovisore_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_specchietto_retrovisore",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "lo specchietto retrovisore",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_specchietto_retrovisore",
+          "text": {
+            "it": "lo specchietto retrovisore"
+          }
+        },
+        {
+          "id": "voc_proiettore",
+          "text": {
+            "it": "il proiettore"
+          }
+        },
+        {
+          "id": "voc_clacson",
+          "text": {
+            "it": "il clacson"
+          }
+        },
+        {
+          "id": "voc_freno",
+          "text": {
+            "it": "il freno"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_specchietto_retrovisore"
+      },
+      "feedback": {
+        "en": "‘Lo specchietto retrovisore’ lets you see traffic behind you; it uses ‘lo’ before s + consonant.",
+        "ne": "‘Lo specchietto retrovisore’ पछाडिको सडक र सवारी हेर्ने ऐना हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_pneumatico_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_pneumatico",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il pneumatico",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_cintura_di_sicurezza",
+          "text": {
+            "it": "la cintura di sicurezza"
+          }
+        },
+        {
+          "id": "voc_pneumatico",
+          "text": {
+            "it": "il pneumatico"
+          }
+        },
+        {
+          "id": "voc_targa",
+          "text": {
+            "it": "la targa"
+          }
+        },
+        {
+          "id": "voc_volante",
+          "text": {
+            "it": "il volante"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_pneumatico"
+      },
+      "feedback": {
+        "en": "‘Il pneumatico’ (plural: ‘i pneumatici’) is the rubber tyre touching the road.",
+        "ne": "‘Il pneumatico’ सडकसँग सम्पर्कमा रहने पाङ्ग्राको रबर टायर हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_proiettore_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_proiettore",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il proiettore",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_clacson",
+          "text": {
+            "it": "il clacson"
+          }
+        },
+        {
+          "id": "voc_freno",
+          "text": {
+            "it": "il freno"
+          }
+        },
+        {
+          "id": "voc_proiettore",
+          "text": {
+            "it": "il proiettore"
+          }
+        },
+        {
+          "id": "voc_specchietto_retrovisore",
+          "text": {
+            "it": "lo specchietto retrovisore"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_proiettore"
+      },
+      "feedback": {
+        "en": "‘Il proiettore’ is the official exam word for a vehicle’s front headlight.",
+        "ne": "‘Il proiettore’ सवारी साधनको अगाडिको हेडलाइटका लागि परीक्षामा प्रयोग हुने शब्द हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_cintura_di_sicurezza_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_cintura_di_sicurezza",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la cintura di sicurezza",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_targa",
+          "text": {
+            "it": "la targa"
+          }
+        },
+        {
+          "id": "voc_volante",
+          "text": {
+            "it": "il volante"
+          }
+        },
+        {
+          "id": "voc_pneumatico",
+          "text": {
+            "it": "il pneumatico"
+          }
+        },
+        {
+          "id": "voc_cintura_di_sicurezza",
+          "text": {
+            "it": "la cintura di sicurezza"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_cintura_di_sicurezza"
+      },
+      "feedback": {
+        "en": "‘La cintura di sicurezza’ holds driver and passengers safely in their seats.",
+        "ne": "‘La cintura di sicurezza’ ब्रेक वा ठक्करमा शरीरलाई सुरक्षित राख्ने सिट बेल्ट हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_clacson_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_clacson",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il clacson",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_clacson",
+          "text": {
+            "it": "il clacson"
+          }
+        },
+        {
+          "id": "voc_freno",
+          "text": {
+            "it": "il freno"
+          }
+        },
+        {
+          "id": "voc_specchietto_retrovisore",
+          "text": {
+            "it": "lo specchietto retrovisore"
+          }
+        },
+        {
+          "id": "voc_proiettore",
+          "text": {
+            "it": "il proiettore"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_clacson"
+      },
+      "feedback": {
+        "en": "‘Il clacson’ (invariable plural: ‘i clacson’) is the acoustic warning horn.",
+        "ne": "‘Il clacson’ खतराको सङ्केत दिन बजाइने हर्न हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_targa_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_targa",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la targa",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_volante",
+          "text": {
+            "it": "il volante"
+          }
+        },
+        {
+          "id": "voc_targa",
+          "text": {
+            "it": "la targa"
+          }
+        },
+        {
+          "id": "voc_pneumatico",
+          "text": {
+            "it": "il pneumatico"
+          }
+        },
+        {
+          "id": "voc_cintura_di_sicurezza",
+          "text": {
+            "it": "la cintura di sicurezza"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_targa"
+      },
+      "feedback": {
+        "en": "‘La targa’ identifies the vehicle and must stay clean and legible.",
+        "ne": "‘La targa’ सवारी साधन चिनाउने नम्बर प्लेट हो र सधैँ सफा देखिनुपर्छ।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_freno_typed",
+      "type": "typed",
+      "concept_id": "voc_freno",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “brake”.",
+        "ne": "“ब्रेक” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il freno"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Il freno’ slows down or stops the vehicle.",
+        "ne": "‘Il freno’ ले सवारी साधनको गति कम गर्छ वा रोक्छ।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_volante_typed",
+      "type": "typed",
+      "concept_id": "voc_volante",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “steering wheel”.",
+        "ne": "“स्टियरिङ ह्वील” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il volante"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Il volante’ is the steering wheel used to steer the vehicle.",
+        "ne": "‘Il volante’ सवारी साधनलाई दिशा दिन प्रयोग हुने स्टियरिङ ह्वील हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_specchietto_retrovisore_typed",
+      "type": "typed",
+      "concept_id": "voc_specchietto_retrovisore",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “rear-view mirror”.",
+        "ne": "“पछाडि हेर्ने ऐना” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "lo specchietto retrovisore"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Lo specchietto retrovisore’ lets you see traffic behind you; it uses ‘lo’ before s + consonant.",
+        "ne": "‘Lo specchietto retrovisore’ पछाडिको सडक र सवारी हेर्ने ऐना हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_pneumatico_typed",
+      "type": "typed",
+      "concept_id": "voc_pneumatico",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “tyre”.",
+        "ne": "“टायर” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il pneumatico",
+          "lo pneumatico"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Il pneumatico’ (plural: ‘i pneumatici’) is the rubber tyre touching the road.",
+        "ne": "‘Il pneumatico’ सडकसँग सम्पर्कमा रहने पाङ्ग्राको रबर टायर हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_proiettore_typed",
+      "type": "typed",
+      "concept_id": "voc_proiettore",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “headlight”.",
+        "ne": "“हेडलाइट” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il proiettore"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Il proiettore’ is the official exam word for a vehicle’s front headlight.",
+        "ne": "‘Il proiettore’ सवारी साधनको अगाडिको हेडलाइटका लागि परीक्षामा प्रयोग हुने शब्द हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_cintura_di_sicurezza_typed",
+      "type": "typed",
+      "concept_id": "voc_cintura_di_sicurezza",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “seat belt”.",
+        "ne": "“सिट बेल्ट” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la cintura di sicurezza"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘La cintura di sicurezza’ holds driver and passengers safely in their seats.",
+        "ne": "‘La cintura di sicurezza’ ब्रेक वा ठक्करमा शरीरलाई सुरक्षित राख्ने सिट बेल्ट हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_clacson_typed",
+      "type": "typed",
+      "concept_id": "voc_clacson",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “horn”.",
+        "ne": "“हर्न” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il clacson"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Il clacson’ (invariable plural: ‘i clacson’) is the acoustic warning horn.",
+        "ne": "‘Il clacson’ खतराको सङ्केत दिन बजाइने हर्न हो।"
+      }
+    },
+    {
+      "id": "ex_l4_voc_targa_typed",
+      "type": "typed",
+      "concept_id": "voc_targa",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “number plate”.",
+        "ne": "“नम्बर प्लेट” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la targa"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘La targa’ identifies the vehicle and must stay clean and legible.",
+        "ne": "‘La targa’ सवारी साधन चिनाउने नम्बर प्लेट हो र सधैँ सफा देखिनुपर्छ।"
+      }
+    },
+    {
+      "id": "ex_l4_tf_cintura",
+      "type": "true_false",
+      "concept_id": "voc_cintura_di_sicurezza",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "La cintura di sicurezza protegge solo il conducente.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "Falso: seat belts protect both the driver and passengers.",
+        "ne": "गलत (Falso): सिट बेल्टले चालक र यात्रु दुवैलाई सुरक्षित राख्छ।"
+      }
+    },
+    {
+      "id": "ex_l4_tf_specchietto",
+      "type": "true_false",
+      "concept_id": "voc_specchietto_retrovisore",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Lo specchietto retrovisore permette di vedere la strada dietro il veicolo.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: ‘lo specchietto retrovisore’ shows the road behind the vehicle.",
+        "ne": "सही (Vero): ‘lo specchietto retrovisore’ ले सवारीपछाडिको सडक देखाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l4_tf_targa",
+      "type": "true_false",
+      "concept_id": "voc_targa",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "La targa del veicolo deve essere sempre pulita e leggibile.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: the number plate must always remain clean and readable.",
+        "ne": "सही (Vero): सवारीको नम्बर प्लेट सधैँ सफा र पढ्न सकिने हुनुपर्छ।"
+      }
+    },
+    {
+      "id": "ex_l4_order_targa",
+      "type": "order",
+      "concept_id": "voc_targa",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The number plate must always be readable.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “नम्बर प्लेट सधैँ पढ्न सकिने हुनुपर्छ।”"
+      },
+      "tokens": [
+        "La",
+        "targa",
+        "deve",
+        "essere",
+        "sempre",
+        "leggibile"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "La",
+            "targa",
+            "deve",
+            "essere",
+            "sempre",
+            "leggibile"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "La targa deve essere sempre leggibile. — subject, ‘deve essere’ (must be), ‘sempre’ (always).",
+        "ne": "La targa deve essere sempre leggibile. — कर्ता, ‘deve essere’ (हुनुपर्छ), ‘sempre’ (सधैँ)।"
+      }
+    },
+    {
+      "id": "ex_l4_order_volante",
+      "type": "order",
+      "concept_id": "voc_volante",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The driver keeps their hands on the steering wheel.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “चालकले हातहरू स्टियरिङ ह्वीलमा राख्छ।”"
+      },
+      "tokens": [
+        "Il",
+        "conducente",
+        "tiene",
+        "le",
+        "mani",
+        "sul",
+        "volante"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Il",
+            "conducente",
+            "tiene",
+            "le",
+            "mani",
+            "sul",
+            "volante"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Il conducente tiene le mani sul volante. — ‘sul’ means ‘on the’.",
+        "ne": "Il conducente tiene le mani sul volante. — ‘sul’ को अर्थ ‘मा’ हुन्छ।"
+      }
+    }
+  ]
+}
