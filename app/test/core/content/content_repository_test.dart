@@ -16,7 +16,7 @@ void main() {
       expect(repository.isDraft, isTrue);
       expect(repository.concepts.length, greaterThanOrEqualTo(15));
       expect(repository.lessons.length, greaterThanOrEqualTo(2));
-      expect(repository.images, hasLength(8));
+      expect(repository.images.length, greaterThanOrEqualTo(8));
 
       final lesson = repository.getLesson('les_road_01')!;
       expect(lesson.isDraft, isTrue);
@@ -46,13 +46,20 @@ void main() {
         contains('voc_semaforo'),
       );
 
-      final image = repository.getImage(concept.imageId!)!;
-      expect(image.isDraft, isTrue);
-      expect(image.assetPath, 'assets/media/lesson1/strada.webp');
-      expect(image.license, isNotEmpty);
-      expect(image.altText('ne').usedEnglishFallback, isTrue);
+      final conceptImage = repository.getImage(concept.imageId!)!;
+      expect(conceptImage.license, isNotEmpty);
       expect(
-        (await rootBundle.load(image.assetPath)).lengthInBytes,
+        (await rootBundle.load(conceptImage.assetPath)).lengthInBytes,
+        greaterThan(0),
+      );
+
+      final lesson1Image = repository.getImage('img_voc_strada')!;
+      expect(lesson1Image.isDraft, isTrue);
+      expect(lesson1Image.assetPath, 'assets/media/lesson1/strada.webp');
+      expect(lesson1Image.license, isNotEmpty);
+      expect(lesson1Image.altText('ne').usedEnglishFallback, isTrue);
+      expect(
+        (await rootBundle.load(lesson1Image.assetPath)).lengthInBytes,
         greaterThan(0),
       );
 

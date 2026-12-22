@@ -267,7 +267,7 @@ Map<String, Object?> buildPack(String repoRoot, {required String version}) {
         {
           ...v,
           'article_it': (v['article_it'] as String?)?.trim(),
-          'image': imageByConcept[v['id']]?['id'],
+          'image': v['image'] ?? imageByConcept[v['id']]?['id'],
         }
     ],
     'lessons': lessons,

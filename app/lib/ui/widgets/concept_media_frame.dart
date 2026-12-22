@@ -15,12 +15,14 @@ class ConceptMediaFrame extends StatelessWidget {
     this.imageAssetPath,
     this.altText,
     this.aspectRatio = 16 / 9,
+    this.fit = BoxFit.cover,
   });
 
   final String italianTerm;
   final String? imageAssetPath;
   final LocalizedString? altText;
   final double aspectRatio;
+  final BoxFit fit;
 
   @override
   Widget build(BuildContext context) {
@@ -41,7 +43,7 @@ class ConceptMediaFrame extends StatelessWidget {
     } else {
       content = Image.asset(
         imageAssetPath!,
-        fit: BoxFit.cover,
+        fit: fit,
         semanticLabel: semanticAlt,
         errorBuilder: (context, error, stackTrace) => _MediaPlaceholder(
           italianTerm: italianTerm,

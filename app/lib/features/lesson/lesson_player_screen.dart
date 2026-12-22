@@ -1064,6 +1064,24 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                 content: instruction,
                 style: context.appTypography.title,
               ),
+            if (conceptImage != null) ...[
+              const SizedBox(height: AppSpacing.space2),
+              ConstrainedBox(
+                constraints: const BoxConstraints(maxHeight: 156),
+                child: ConceptMediaFrame(
+                  key: Key('lesson_concept_image_${concept.id}'),
+                  italianTerm: concept.displayIt,
+                  imageAssetPath: conceptImage.assetPath,
+                  fit: BoxFit.contain,
+                  altText: LocalizedString(
+                    en: conceptImage.altText('en').text,
+                    ne: conceptImage.altText('ne').usedEnglishFallback
+                        ? null
+                        : conceptImage.altText('ne').text,
+                  ),
+                ),
+              ),
+            ],
             const SizedBox(height: AppSpacing.space2),
             Text(promptIt, style: context.appTypography.italianPrompt),
             const SizedBox(height: AppSpacing.space2),
@@ -1178,6 +1196,24 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                 content: instruction,
                 style: context.appTypography.headline,
               ),
+            if (conceptImage != null) ...[
+              const SizedBox(height: AppSpacing.space2),
+              ConstrainedBox(
+                constraints: const BoxConstraints(maxHeight: 156),
+                child: ConceptMediaFrame(
+                  key: Key('lesson_concept_image_${concept.id}'),
+                  italianTerm: concept.displayIt,
+                  imageAssetPath: conceptImage.assetPath,
+                  fit: BoxFit.contain,
+                  altText: LocalizedString(
+                    en: conceptImage.altText('en').text,
+                    ne: conceptImage.altText('ne').usedEnglishFallback
+                        ? null
+                        : conceptImage.altText('ne').text,
+                  ),
+                ),
+              ),
+            ],
             if (forgiveArticles) ...[
               const SizedBox(height: AppSpacing.space2),
               Text(
