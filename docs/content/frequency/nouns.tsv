@@ -1,0 +1,1608 @@
+rank	lemma	questions	freq	forms	chapters
+1	segnale	2710	2889	segnale, segnali	Segnali di pericolo; Segnali di indicazione
+2	veicolo	1886	2209	veicolo, veicoli	Esempi di precedenza (ordine di preceden; Norme sulla circol. dei veicoli; pos. de
+3	strada	1062	1081	strada, strade	Segnali di pericolo; Definizioni stradali e di traffico; defi
+4	figura	1012	1014	figura	Esempi di precedenza (ordine di preceden; Segnaletica orizzontale; segni sugli ost
+5	conducente	610	620	conducente, conducenti	Ingombro della carreggiata; segnalazione; Definizioni stradali e di traffico; defi
+6	incrocio	601	634	incrocio	Esempi di precedenza (ordine di preceden; Norme sulla circol. dei veicoli; pos. de
+7	velocità	494	496	velocità	Limiti di velocità; pericolo e intralcio; Segnali di pericolo
+8	presenza	473	475	presenza	Segnali di pericolo; Segnali di divieto
+9	precedenza	431	446	precedenza, precedenze	Esempi di precedenza (ordine di preceden; Segnali di precedenza
+10	corsia	376	419	corsia, corsie	Norme sulla circol. dei veicoli; pos. de; Segnaletica orizzontale; segni sugli ost
+11	carreggiata	357	364	carreggiata, carreggiate	Definizioni stradali e di traffico; defi; Norme sulla circol. dei veicoli; pos. de
+12	senso	334	356	senso, sensi	Norme sulla circol. dei veicoli; pos. de; Segnaletica orizzontale; segni sugli ost
+13	transito	327	328	transito	Segnali di divieto; Esempi di precedenza (ordine di preceden
+14	pannello	322	324	pannello, pannelli	Pannelli integrativi dei segnali; Segnali di pericolo
+15	destra	319	324	destra	Segnali di obbligo; Norme sulla circol. dei veicoli; pos. de
+16	circolazione	311	319	circolazione	Norme sulla circol. dei veicoli; pos. de; Definizioni stradali e di traffico; defi
+17	sosta	295	306	sosta, soste	Fermata, sosta, arresto e partenza; Segnali di divieto
+18	caso	282	285	caso, casi	Comportamenti per prevenire  incidenti s; Segnali di pericolo
+19	luce	264	286	luce, luci	Segnalazioni semaforiche; segnalazioni d; Uso delle luci; uso dei dispositivi acus
+20	sinistra	262	269	sinistra	Segnali di obbligo; Norme sulla circol. dei veicoli; pos. de
+21	marcia	259	268	marcia	Norme sulla circol. dei veicoli; pos. de; Uso delle luci; uso dei dispositivi acus
+22	guida	232	237	guida	Patenti di guida; documenti di circolazi; Guida in relazione alle qualità e condiz
+23	patente	231	276	patente, patenti	Patenti di guida; documenti di circolazi; Fermata, sosta, arresto e partenza
+24	motore	224	238	motore, motori	Elementi costitutivi del veicolo importa; Definizioni stradali e di traffico; defi
+25	striscia	223	227	striscia, strisce	Segnaletica orizzontale; segni sugli ost; Definizioni stradali e di traffico; defi
+26	pericolo	216	219	pericolo, pericoli	Segnali di pericolo; Ingombro della carreggiata; segnalazione
+27	centro	216	216	centri, centro	Norme sulla circol. dei veicoli; pos. de; Fermata, sosta, arresto e partenza
+28	sicurezza	214	214	sicurezza	Distanza di sicurezza; Dispositivi di equipaggiamento: funzione
+29	sorpasso	213	216	sorpasso	Norme sul sorpasso; Segnali di divieto
+30	norma	210	210	norme, norma	Esempi di precedenza (ordine di preceden; Norme sulla circol. dei veicoli; pos. de
+31	chilometro	207	209	km, chilometri, chilometro	Limiti di velocità; pericolo e intralcio; Segnali di indicazione
+32	distanza	203	206	distanza, distanze	Distanza di sicurezza; Segnali di indicazione
+33	semaforo	178	204	semaforo	Segnalazioni semaforiche; segnalazioni d; Segnali di precedenza
+34	autostrada	171	171	autostrade, autostrada	Ingombro della carreggiata; segnalazione; Limiti di velocità; pericolo e intralcio
+35	pedone	166	166	pedoni, pedone	Definizioni stradali e di traffico; defi; Segnali di obbligo
+36	ruota	164	176	ruote, ruota	Elementi costitutivi del veicolo importa; Comportamenti per prevenire  incidenti s
+37	tratto	160	160	tratto, tratti	Segnali di pericolo; Pannelli integrativi dei segnali
+38	autovettura	158	159	autovettura, autovetture	Limiti di velocità; pericolo e intralcio; Ingombro della carreggiata; segnalazione
+39	limite	157	157	limite, limiti	Limiti di velocità; pericolo e intralcio; Segnali di divieto
+40	traffico	151	153	traffico	Definizioni stradali e di traffico; defi; Norme sulla circol. dei veicoli; pos. de
+41	direzione	149	150	direzione, direzioni	Uso delle luci; uso dei dispositivi acus; Norme sulla circol. dei veicoli; pos. de
+42	carico	146	148	carico, carichi	Ingombro della carreggiata; segnalazione; Segnali di divieto
+43	passaggio	146	147	passaggio, passaggi	Segnalazioni semaforiche; segnalazioni d; Limiti di velocità; pericolo e intralcio
+44	vicinanza	141	142	vicinanza, vicinanze	Segnali di indicazione; Definizioni stradali e di traffico; defi
+45	fermata	135	137	fermata, fermate	Fermata, sosta, arresto e partenza; Definizioni stradali e di traffico; defi
+46	manovra	133	134	manovra, manovre	Norme sulla circol. dei veicoli; pos. de; Norme sul sorpasso
+47	obbligo	133	133	obbligo, obblighi	Segnali di obbligo; Norme sul sorpasso
+48	metro	132	132	metri, metro	Segnali di divieto; Distanza di sicurezza
+49	motociclo	127	127	motocicli, motociclo	Segnali di divieto; Definizioni stradali e di traffico; defi
+50	categoria	126	141	categoria, categorie	Patenti di guida; documenti di circolazi; Definizioni stradali e di traffico; defi
+51	livello	126	127	livello, livelli	Definizioni stradali e di traffico; defi; Limiti di velocità; pericolo e intralcio
+52	autoveicolo	126	126	autoveicolo, autoveicoli	Norme sulla circol. dei veicoli; pos. de; Segnali di divieto
+53	uso	124	124	uso	Uso delle luci; uso dei dispositivi acus; Dispositivi di equipaggiamento: funzione
+54	massa	123	132	massa, masse	Segnali di divieto; Patenti di guida; documenti di circolazi
+55	area	119	124	area, aree	Definizioni stradali e di traffico; defi; Segnali di indicazione
+56	curva	119	121	curva, curve	Segnali di pericolo; Elementi costitutivi del veicolo importa
+57	diritto	118	118	diritto	Segnali di obbligo; Segnali di precedenza
+58	corrispondenza	117	117	corrispondenza	Segnali di obbligo; Fermata, sosta, arresto e partenza
+59	parte	115	115	parte, parti	Definizioni stradali e di traffico; defi; Ingombro della carreggiata; segnalazione
+60	attraversamento	111	114	attraversamento	Definizioni stradali e di traffico; defi; Segnali di pericolo
+61	fine	106	106	fine, fini	Segnali di obbligo; Segnali di divieto
+62	autobus	104	106	autobus	Definizioni stradali e di traffico; defi; Segnali di indicazione
+63	autocarro	102	102	autocarri, autocarro	Segnali di divieto; Ingombro della carreggiata; segnalazione
+64	divieto	100	101	divieto, divieti	Segnali di divieto; Pannelli integrativi dei segnali
+65	raffigurato	98	98	raffigurato	Pannelli integrativi dei segnali
+66	ora	96	121	ore, ora	Segnali di divieto; Pannelli integrativi dei segnali
+67	persona	96	96	persone, persona	Definizioni stradali e di traffico; defi; Segnali di divieto
+68	rimorchio	94	103	rimorchio	Ingombro della carreggiata; segnalazione; Patenti di guida; documenti di circolazi
+69	incidente	93	94	incidente, incidenti	Comportamenti per prevenire  incidenti s; Responsabilità civile, penale, amministr
+70	spazio	90	94	spazio, spazi	Distanza di sicurezza; Fermata, sosta, arresto e partenza
+71	punto	84	93	punti, punto	Patenti di guida; documenti di circolazi; Pannelli integrativi dei segnali
+72	pneumatico	84	87	pneumatici, pneumatico	Elementi costitutivi del veicolo importa; Distanza di sicurezza
+73	prudenza	83	83	prudenza	Definizioni stradali e di traffico; defi; Segnalazioni semaforiche; segnalazioni d
+74	segnaletica	83	83	segnaletica	Segnaletica orizzontale; segni sugli ost; Definizioni stradali e di traffico; defi
+75	attenzione	82	82	attenzione	Segnali di pericolo; Responsabilità civile, penale, amministr
+76	ordine	81	81	ordine, ordini	Esempi di precedenza (ordine di preceden; Comportamenti per prevenire  incidenti s
+77	zona	80	80	zona, zone	Fermata, sosta, arresto e partenza; Definizioni stradali e di traffico; defi
+78	stato	78	79	stato, stati	Guida in relazione alle qualità e condiz; Segnali di indicazione
+79	emergenza	78	78	emergenza	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+80	inizio	78	78	inizio	Segnali di indicazione; Segnali di obbligo
+81	delineatore	77	77	delineatore, delineatori	Segnali complementari; segnali temporane; Norme sul sorpasso
+82	servizio	75	75	servizio, servizi	Ingombro della carreggiata; segnalazione; Segnalazioni semaforiche; segnalazioni d
+83	visibilità	75	75	visibilità	Ingombro della carreggiata; segnalazione; Segnali di pericolo
+84	ciclomotore	73	73	ciclomotori, ciclomotore	Definizioni stradali e di traffico; defi; Segnali di divieto
+85	modo	72	72	modo	Norme sulla circol. dei veicoli; pos. de; Ingombro della carreggiata; segnalazione
+86	svolta	71	72	svolta, svolte	Norme sulla circol. dei veicoli; pos. de; Segnali di obbligo
+87	colore	70	70	colore	Uso delle luci; uso dei dispositivi acus; Segnaletica orizzontale; segni sugli ost
+88	simbolo	70	70	simbolo	Uso delle luci; uso dei dispositivi acus
+89	freccia	69	71	freccia, frecce	Segnaletica orizzontale; segni sugli ost; Segnalazioni semaforiche; segnalazioni d
+90	margine	66	66	margine, margini	Norme sulla circol. dei veicoli; pos. de; Fermata, sosta, arresto e partenza
+91	prossimità	66	66	prossimità	Fermata, sosta, arresto e partenza; Norme sulla circol. dei veicoli; pos. de
+92	trasporto	66	66	trasporto, trasporti	Definizioni stradali e di traffico; defi; Segnali di divieto
+93	anno	65	85	anni, anno	Patenti di guida; documenti di circolazi; Definizioni stradali e di traffico; defi
+94	bambino	65	66	bambini, bambino	Definizioni stradali e di traffico; defi; Segnali di pericolo
+95	situazione	65	65	situazione, situazioni	Esempi di precedenza (ordine di preceden; Ingombro della carreggiata; segnalazione
+96	sospensione	64	64	sospensione, sospensioni	Elementi costitutivi del veicolo importa; Patenti di guida; documenti di circolazi
+97	indicatore	62	62	indicatori, indicatore	Uso delle luci; uso dei dispositivi acus; Norme sulla circol. dei veicoli; pos. de
+98	spia	62	62	spia	Uso delle luci; uso dei dispositivi acus; Dispositivi di equipaggiamento: funzione
+99	tipo	61	62	tipo, tipi	Segnalazioni semaforiche; segnalazioni d; Definizioni stradali e di traffico; defi
+100	tonnellata	60	60	tonnellate	Segnali di divieto; Limiti di velocità; pericolo e intralcio
+101	responsabilità	59	66	responsabilità	Responsabilità civile, penale, amministr; Limiti di velocità; pericolo e intralcio
+102	barriera	59	61	barriere, barriera	Segnali di pericolo; Segnali complementari; segnali temporane
+103	parcheggio	58	59	parcheggio, parcheggi	Segnali di divieto; Segnali di indicazione
+104	passeggero	58	59	passeggeri, passeggero	Fermata, sosta, arresto e partenza; Dispositivi di equipaggiamento: funzione
+105	condizione	57	57	condizioni, condizione	Limiti di velocità; pericolo e intralcio; Distanza di sicurezza
+106	segnalazione	56	56	segnalazione, segnalazioni	Norme sulla circol. dei veicoli; pos. de; Limiti di velocità; pericolo e intralcio
+107	intersezione	55	57	intersezione, intersezioni	Esempi di precedenza (ordine di preceden; Definizioni stradali e di traffico; defi
+108	arresto	55	55	arresto	Distanza di sicurezza; Segnalazioni semaforiche; segnalazioni d
+109	macchina	54	56	macchine, macchina	Definizioni stradali e di traffico; defi; Pannelli integrativi dei segnali
+110	giorno	54	55	giorni, giorno	Pannelli integrativi dei segnali; Segnali di divieto
+111	bicicletta	54	54	biciclette, bicicletta	Segnali di obbligo; Segnali di divieto
+112	discesa	54	54	discesa, discese	Segnali di pericolo; Limiti di velocità; pericolo e intralcio
+113	numero	53	53	numero, numeri	Segnali di indicazione; Ingombro della carreggiata; segnalazione
+114	binario	52	55	binari, binario	Segnali di pericolo; Limiti di velocità; pericolo e intralcio
+115	frenatura	52	52	frenatura	Elementi costitutivi del veicolo importa; Distanza di sicurezza
+116	sinistro	52	52	sinistro, sinistra, sinistri	Responsabilità civile, penale, amministr; Norme sulla circol. dei veicoli; pos. de
+117	freno	50	51	freno, freni	Elementi costitutivi del veicolo importa; Ingombro della carreggiata; segnalazione
+118	lavoro	49	49	lavori, lavoro	Segnali complementari; segnali temporane; Segnali di indicazione
+119	danno	48	52	danni, danno	Responsabilità civile, penale, amministr; Guida in relazione alle qualità e condiz
+120	lato	48	51	lato, lati	Fermata, sosta, arresto e partenza; Segnali complementari; segnali temporane
+121	ferito	48	49	ferito, ferita, feriti	Guida in relazione alle qualità e condiz; Comportamenti per prevenire  incidenti s
+122	ciclista	48	48	ciclisti, ciclista	Definizioni stradali e di traffico; defi; Ingombro della carreggiata; segnalazione
+123	marciapiede	48	48	marciapiede, marciapiedi	Definizioni stradali e di traffico; defi; Segnaletica orizzontale; segni sugli ost
+124	inquinamento	47	47	inquinamento	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+125	inversione	47	47	inversione	Norme sulla circol. dei veicoli; pos. de; Segnali di indicazione
+126	linea	46	47	linea, linee	Segnali di pericolo; Segnaletica orizzontale; segni sugli ost
+127	mezzo	46	47	mezzo, mezzi	Segnaletica orizzontale; segni sugli ost; Ingombro della carreggiata; segnalazione
+128	bordo	46	46	bordo, bordi	Segnaletica orizzontale; segni sugli ost; Limiti di velocità; pericolo e intralcio
+129	braccio	45	49	braccia, braccio	Segnalazioni semaforiche; segnalazioni d; Segnali di divieto
+130	proiettore	45	46	proiettori, proiettore	Uso delle luci; uso dei dispositivi acus; Norme sulla circol. dei veicoli; pos. de
+131	polizia	45	45	polizia	Segnali di indicazione; Norme sulla circol. dei veicoli; pos. de
+132	posizione	45	45	posizione, posizioni	Uso delle luci; uso dei dispositivi acus; Norme sulla circol. dei veicoli; pos. de
+133	retrovisore	45	45	retrovisore, retrovisori	Norme sulla circol. dei veicoli; pos. de; Definizioni stradali e di traffico; defi
+134	casco	44	45	casco, caschi	Dispositivi di equipaggiamento: funzione; Norme sulla circol. dei veicoli; pos. de
+135	pioggia	44	44	pioggia, piogge	Comportamenti per prevenire  incidenti s; Segnali di pericolo
+136	percorso	43	46	percorso, percorsi	Segnali di obbligo; Segnali di indicazione
+137	fila	43	44	file, fila	Norme sulla circol. dei veicoli; pos. de; Definizioni stradali e di traffico; defi
+138	vigile	43	44	vigile, vigili	Segnalazioni semaforiche; segnalazioni d; Comportamenti per prevenire  incidenti s
+139	isola	43	43	isola	Definizioni stradali e di traffico; defi; Segnaletica orizzontale; segni sugli ost
+140	prescrizione	43	43	prescrizione, prescrizioni	Segnali di obbligo; Segnali di divieto
+141	salita	43	43	salita, salite	Segnali di pericolo; Norme sul sorpasso
+142	soccorso	42	43	soccorso, soccorsi	Guida in relazione alle qualità e condiz; Segnali di indicazione
+143	tempo	42	43	tempo, tempi	Distanza di sicurezza; Fermata, sosta, arresto e partenza
+144	cintura	42	42	cinture, cintura	Dispositivi di equipaggiamento: funzione; Uso delle luci; uso dei dispositivi acus
+145	rimorco	41	41	rimorchi	Ingombro della carreggiata; segnalazione; Definizioni stradali e di traffico; defi
+146	uscita	41	41	uscita	Segnali di indicazione; Segnali di pericolo
+147	dosso	40	40	dosso, dossi	Norme sul sorpasso; Segnali di pericolo
+148	posto	40	40	posto, posti	Segnali di indicazione; Segnali di obbligo
+149	aria	39	39	aria	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+150	catena	39	39	catene, catena	Elementi costitutivi del veicolo importa; Segnali di indicazione
+151	causa	39	39	causa, cause	Comportamenti per prevenire  incidenti s; Ingombro della carreggiata; segnalazione
+152	assicurazione	38	41	assicurazione	Responsabilità civile, penale, amministr; Comportamenti per prevenire  incidenti s
+153	animale	38	38	animali, animale	Segnali di pericolo; Segnali di obbligo
+154	incroco	38	38	incroci	Norme sulla circol. dei veicoli; pos. de; Definizioni stradali e di traffico; defi
+155	intralcio	38	38	intralcio	Norme sulla circol. dei veicoli; pos. de; Norme sul sorpasso
+156	titolare	38	38	titolare, titolari	Patenti di guida; documenti di circolazi; Ingombro della carreggiata; segnalazione
+157	infortunato	37	38	infortunato, infortunati	Guida in relazione alle qualità e condiz
+158	agente	37	37	agenti, agente	Segnalazioni semaforiche; segnalazioni d; Segnali di precedenza
+159	cambio	37	37	cambio, cambi	Limiti di velocità; pericolo e intralcio; Elementi costitutivi del veicolo importa
+160	pista	37	37	pista, piste	Segnali di obbligo; Fermata, sosta, arresto e partenza
+161	possibilità	37	37	possibilità	Segnali di pericolo; Segnali di indicazione
+162	età	36	36	età	Patenti di guida; documenti di circolazi; Dispositivi di equipaggiamento: funzione
+163	funzione	36	36	funzione, funzioni	Norme sulla circol. dei veicoli; pos. de; Segnali di pericolo
+164	utente	36	36	utenti	Norme sulla circol. dei veicoli; pos. de; Definizioni stradali e di traffico; defi
+165	pressione	35	36	pressione	Elementi costitutivi del veicolo importa; Uso delle luci; uso dei dispositivi acus
+166	caduta	35	35	caduta, cadute	Ingombro della carreggiata; segnalazione; Segnali di pericolo
+167	cantiere	35	35	cantiere, cantieri	Segnali complementari; segnali temporane; Segnali di pericolo
+168	fondo	35	35	fondo	Segnali di pericolo; Comportamenti per prevenire  incidenti s
+169	ostacolo	35	35	ostacolo, ostacoli	Segnali di obbligo; Segnali complementari; segnali temporane
+170	piazzola	35	35	piazzola, piazzole	Definizioni stradali e di traffico; defi; Segnali di indicazione
+171	retromarcia	35	35	retromarcia	Norme sulla circol. dei veicoli; pos. de; Segnali di pericolo
+172	rischio	34	34	rischio, rischi	Ingombro della carreggiata; segnalazione; Responsabilità civile, penale, amministr
+173	posteriore	33	33	posteriore, posteriori	Ingombro della carreggiata; segnalazione; Uso delle luci; uso dei dispositivi acus
+174	carburante	32	32	carburante	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+175	dispositivo	32	32	dispositivo, dispositivi	Segnali di pericolo; Ingombro della carreggiata; segnalazione
+176	notte	32	32	notte	Norme sulla circol. dei veicoli; pos. de; Uso delle luci; uso dei dispositivi acus
+177	aderenza	31	31	aderenza	Elementi costitutivi del veicolo importa; Segnali di pericolo
+178	forza	31	31	forza	Elementi costitutivi del veicolo importa; Ingombro della carreggiata; segnalazione
+179	lunghezza	31	31	lunghezza	Ingombro della carreggiata; segnalazione; Segnali di divieto
+180	passo	31	31	passo, passi	Definizioni stradali e di traffico; defi; Fermata, sosta, arresto e partenza
+181	valore	31	31	valore, valori	Distanza di sicurezza; Ingombro della carreggiata; segnalazione
+182	taxi	30	35	taxi	Definizioni stradali e di traffico; defi; Segnali di indicazione
+183	revisione	30	31	revisione	Patenti di guida; documenti di circolazi; Definizioni stradali e di traffico; defi
+184	impianto	30	30	impianto, impianti	Elementi costitutivi del veicolo importa; Segnali di indicazione
+185	perdita	30	30	perdita, perdite	Patenti di guida; documenti di circolazi; Definizioni stradali e di traffico; defi
+186	scarico	29	33	scarico	Elementi costitutivi del veicolo importa; Limitazione dei consumi; rispetto dell¿a
+187	indicazione	29	29	indicazione, indicazioni	Segnali di obbligo; Segnali di divieto
+188	validità	29	29	validità	Patenti di guida; documenti di circolazi; Responsabilità civile, penale, amministr
+189	accelerazione	28	28	accelerazione, accelerazioni	Definizioni stradali e di traffico; defi; Segnali di precedenza
+190	accesso	28	28	accesso, accessi	Segnali di divieto; Patenti di guida; documenti di circolazi
+191	nebbia	27	29	nebbia	Comportamenti per prevenire  incidenti s; Uso delle luci; uso dei dispositivi acus
+192	clacson	27	27	clacson	Norme sulla circol. dei veicoli; pos. de; Segnali di divieto
+193	codice	27	27	codice	Patenti di guida; documenti di circolazi; Responsabilità civile, penale, amministr
+194	relazione	27	27	relazione	Limiti di velocità; pericolo e intralcio; Segnali di pericolo
+195	traino	26	27	traino, traina, traini	Ingombro della carreggiata; segnalazione; Segnali di divieto
+196	galleria	26	26	galleria, gallerie	Segnali di indicazione; Segnali di pericolo
+197	ingresso	26	26	ingresso	Segnali di indicazione; Segnali di pericolo
+198	semafore	26	26	semafori	Segnalazioni semaforiche; segnalazioni d; Segnali di pericolo
+199	svincolo	26	26	svincoli, svincolo	Ingombro della carreggiata; segnalazione; Segnali di indicazione
+200	treno	26	26	treno, treni	Segnalazioni semaforiche; segnalazioni d; Segnali di pericolo
+201	vento	26	26	vento	Segnali di pericolo; Segnali di indicazione
+202	mano	25	27	mano, mani, man	Segnali di obbligo; Norme sulla circol. dei veicoli; pos. de
+203	specchio	25	26	specchio	Norme sulla circol. dei veicoli; pos. de; Responsabilità civile, penale, amministr
+204	comando	25	25	comando	Uso delle luci; uso dei dispositivi acus; Dispositivi di equipaggiamento: funzione
+205	consumo	25	25	consumo, consumi	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+206	frenata	25	25	frenata, frenate	Elementi costitutivi del veicolo importa; Distanza di sicurezza
+207	neve	24	25	neve	Comportamenti per prevenire  incidenti s; Elementi costitutivi del veicolo importa
+208	ammortizzatore	24	24	ammortizzatori	Elementi costitutivi del veicolo importa; Limitazione dei consumi; rispetto dell¿a
+209	autocaravan	24	24	autocaravan	Definizioni stradali e di traffico; defi; Segnali di divieto
+210	base	24	24	base	Distanza di sicurezza; Limiti di velocità; pericolo e intralcio
+211	circolare	24	24	circolare	Norme sulla circol. dei veicoli; pos. de; Patenti di guida; documenti di circolazi
+212	motocicli	24	24	motocicli	Segnalazioni semaforiche; segnalazioni d; Patenti di guida; documenti di circolazi
+213	ponte	24	24	ponte, ponti	Segnali di pericolo; Segnali di indicazione
+214	shock	24	24	shock	Guida in relazione alle qualità e condiz
+215	stazione	24	24	stazione, stazioni	Segnali di indicazione; Segnali di obbligo
+216	località	23	24	località	Segnali di indicazione; Segnaletica orizzontale; segni sugli ost
+217	accensione	23	23	accensione	Uso delle luci; uso dei dispositivi acus; Elementi costitutivi del veicolo importa
+218	carta	23	23	carta	Ingombro della carreggiata; segnalazione; Patenti di guida; documenti di circolazi
+219	corso	23	23	corso	Segnali di indicazione; Segnali di pericolo
+220	flusso	23	23	flusso	Norme sulla circol. dei veicoli; pos. de; Definizioni stradali e di traffico; defi
+221	movimento	23	23	movimento, movimenti	Pannelli integrativi dei segnali; Norme sul sorpasso
+222	organo	23	23	organi, organo	Ingombro della carreggiata; segnalazione; Segnali di obbligo
+223	pavimentazione	23	23	pavimentazione	Segnaletica orizzontale; segni sugli ost; Segnali di pericolo
+224	stazionamento	23	23	stazionamento	Fermata, sosta, arresto e partenza; Elementi costitutivi del veicolo importa
+225	controllo	22	23	controllo	Norme sulla circol. dei veicoli; pos. de; Elementi costitutivi del veicolo importa
+226	rumore	22	23	rumore, rumori	Limitazione dei consumi; rispetto dell¿a; Segnali di pericolo
+227	auto	22	22	auto	Limiti di velocità; pericolo e intralcio; Norme sulla circol. dei veicoli; pos. de
+228	banchina	22	22	banchina, banchine	Definizioni stradali e di traffico; defi; Segnali di pericolo
+229	cilindrata	22	22	cilindrata	Definizioni stradali e di traffico; defi; Patenti di guida; documenti di circolazi
+230	interno	22	22	interno	Limitazione dei consumi; rispetto dell¿a; Segnaletica orizzontale; segni sugli ost
+231	pendenza	22	22	pendenza, pendenze	Segnali di pericolo; Norme sulla circol. dei veicoli; pos. de
+232	incendio	21	23	incendio, incendi	Responsabilità civile, penale, amministr; Elementi costitutivi del veicolo importa
+233	acqua	21	21	acqua, acque	Segnali di divieto; Guida in relazione alle qualità e condiz
+234	asfalto	21	21	asfalto	Elementi costitutivi del veicolo importa; Distanza di sicurezza
+235	cosa	21	21	cose, cosa	Ingombro della carreggiata; segnalazione; Responsabilità civile, penale, amministr
+236	filobus	21	21	filobus	Fermata, sosta, arresto e partenza; Esempi di precedenza (ordine di preceden
+237	olio	21	21	olio	Uso delle luci; uso dei dispositivi acus; Elementi costitutivi del veicolo importa
+238	chilogrammo	20	29	chilogrammi	Patenti di guida; documenti di circolazi; Limiti di velocità; pericolo e intralcio
+239	potenza	20	26	potenza	Patenti di guida; documenti di circolazi; Definizioni stradali e di traffico; defi
+240	gonfiaggio	20	20	gonfiaggio	Elementi costitutivi del veicolo importa; Ingombro della carreggiata; segnalazione
+241	larghezza	20	20	larghezza	Ingombro della carreggiata; segnalazione; Segnali di pericolo
+242	strettoia	20	20	strettoia, strettoie	Segnali di pericolo; Segnali di precedenza
+243	ingombro	19	20	ingombro	Ingombro della carreggiata; segnalazione; Norme sulla circol. dei veicoli; pos. de
+244	autotreno	19	19	autotreno, autotreni	Segnali di divieto; Norme sulla circol. dei veicoli; pos. de
+245	occorrenza	19	19	occorrenza	Limiti di velocità; pericolo e intralcio; Segnali di pericolo
+246	preavviso	19	19	preavviso	Segnali di obbligo; Segnali di indicazione
+247	segno	19	19	segni, segno	Segnaletica orizzontale; segni sugli ost; Segnali di pericolo
+248	temperatura	19	19	temperatura, temperature	Uso delle luci; uso dei dispositivi acus; Limitazione dei consumi; rispetto dell¿a
+249	tonnellato	19	19	tonnellate	Segnali di divieto; Definizioni stradali e di traffico; defi
+250	grado	18	19	grado, gradi	Limiti di velocità; pericolo e intralcio; Norme sulla circol. dei veicoli; pos. de
+251	volta	18	19	volta, volte	Patenti di guida; documenti di circolazi; Segnaletica orizzontale; segni sugli ost
+252	altezza	18	18	altezza, altezze	Ingombro della carreggiata; segnalazione; Segnali di divieto
+253	cavalcavia	18	18	cavalcavia	Segnali di indicazione; Definizioni stradali e di traffico; defi
+254	sbocco	18	18	sbocco, sbocchi	Fermata, sosta, arresto e partenza; Segnali di pericolo
+255	scritta	18	18	scritta, scritte	Segnaletica orizzontale; segni sugli ost; Norme sulla circol. dei veicoli; pos. de
+256	targa	18	18	targa, targhe	Patenti di guida; documenti di circolazi; Uso delle luci; uso dei dispositivi acus
+257	complesso	17	18	complesso, complessi	Patenti di guida; documenti di circolazi; Ingombro della carreggiata; segnalazione
+258	comportamento	17	17	comportamento, comportamenti	Definizioni stradali e di traffico; defi; Norme sulla circol. dei veicoli; pos. de
+259	durata	17	17	durata	Fermata, sosta, arresto e partenza; Segnali di indicazione
+260	intenzione	17	17	intenzione	Norme sulla circol. dei veicoli; pos. de; Uso delle luci; uso dei dispositivi acus
+261	liquido	17	17	liquido	Elementi costitutivi del veicolo importa; Uso delle luci; uso dei dispositivi acus
+262	merce	17	17	merci, merce	Segnali di divieto; Ingombro della carreggiata; segnalazione
+263	profondità	17	17	profondità	Uso delle luci; uso dei dispositivi acus; Norme sulla circol. dei veicoli; pos. de
+264	rampe	17	17	rampe	Ingombro della carreggiata; segnalazione; Definizioni stradali e di traffico; defi
+265	vista	17	17	vista	Guida in relazione alle qualità e condiz; Fermata, sosta, arresto e partenza
+266	azione	16	16	azione, azioni	Distanza di sicurezza; Elementi costitutivi del veicolo importa
+267	catadiottro	16	16	catadiottri	Uso delle luci; uso dei dispositivi acus; Segnaletica orizzontale; segni sugli ost
+268	operazione	16	16	operazioni, operazione	Ingombro della carreggiata; segnalazione; Segnali di divieto
+269	preselezione	16	16	preselezione	Norme sulla circol. dei veicoli; pos. de; Fermata, sosta, arresto e partenza
+270	triciclo	16	16	tricicli, triciclo	Definizioni stradali e di traffico; defi; Patenti di guida; documenti di circolazi
+271	bastone	15	17	bastone	Definizioni stradali e di traffico; defi
+272	faro	15	16	fari	Norme sulla circol. dei veicoli; pos. de; Pannelli integrativi dei segnali
+273	apposito	15	15	apposito, apposita	Segnali di pericolo; Limiti di velocità; pericolo e intralcio
+274	assunzione	15	15	assunzione	Guida in relazione alle qualità e condiz
+275	avaria	15	15	avaria	Ingombro della carreggiata; segnalazione; Segnali di pericolo
+276	confronto	15	15	confronti	Definizioni stradali e di traffico; defi; Norme sulla circol. dei veicoli; pos. de
+277	decelerazione	15	15	decelerazione	Definizioni stradali e di traffico; defi; Ingombro della carreggiata; segnalazione
+278	documento	15	15	documento, documenti	Patenti di guida; documenti di circolazi; Norme sulla circol. dei veicoli; pos. de
+279	idoneità	15	15	idoneità	Guida in relazione alle qualità e condiz; Patenti di guida; documenti di circolazi
+280	limitazione	15	15	limitazione, limitazioni	Patenti di guida; documenti di circolazi; Segnali complementari; segnali temporane
+281	raso	15	15	raso	Definizioni stradali e di traffico; defi; Segnali di indicazione
+282	restringimento	15	15	restringimento	Segnali di pericolo; Segnali di indicazione
+283	sanzione	15	15	sanzione, sanzioni	Responsabilità civile, penale, amministr; Patenti di guida; documenti di circolazi
+284	sistema	15	15	sistemi, sistema	Dispositivi di equipaggiamento: funzione; Elementi costitutivi del veicolo importa
+285	struttura	15	15	struttura	Comportamenti per prevenire  incidenti s; Segnalazioni semaforiche; segnalazioni d
+286	disco	14	15	disco, dischi	Fermata, sosta, arresto e partenza; Segnali di pericolo
+287	guanto	14	15	guanti	Dispositivi di equipaggiamento: funzione
+288	motrice	14	15	motrice	Ingombro della carreggiata; segnalazione; Limiti di velocità; pericolo e intralcio
+289	alcool	14	14	alcool	Guida in relazione alle qualità e condiz; Responsabilità civile, penale, amministr
+290	blocco	14	14	blocco	Segnali di obbligo; Segnali di indicazione
+291	confine	14	14	confine	Segnali di indicazione; Segnali di obbligo
+292	conto	14	14	conto	Definizioni stradali e di traffico; defi; Norme sulla circol. dei veicoli; pos. de
+293	dipinto	14	14	dipinti, dipinto	Segnaletica orizzontale; segni sugli ost
+294	genere	14	14	genere	Norme sulla circol. dei veicoli; pos. de; Elementi costitutivi del veicolo importa
+295	ghiaccio	14	14	ghiaccio	Segnali di pericolo; Pannelli integrativi dei segnali
+296	interruttore	14	14	interruttore	Elementi costitutivi del veicolo importa
+297	luogo	14	14	luogo, luoghi	Segnali di pericolo; Segnali di divieto
+298	orario	14	14	orario, orari	Pannelli integrativi dei segnali; Segnali di pericolo
+299	proprietà	14	14	proprietà	Norme sulla circol. dei veicoli; pos. de; Patenti di guida; documenti di circolazi
+300	reazione	14	14	reazione, reazioni	Distanza di sicurezza; Definizioni stradali e di traffico; defi
+301	revoca	14	14	revoca	Patenti di guida; documenti di circolazi; Responsabilità civile, penale, amministr
+302	trasmissione	14	14	trasmissione	Elementi costitutivi del veicolo importa
+303	polizza	13	14	polizza, polizze	Responsabilità civile, penale, amministr; Patenti di guida; documenti di circolazi
+304	cavallo	13	13	cavalli, cavallo	Segnaletica orizzontale; segni sugli ost; Segnali di divieto
+305	coefficiente	13	13	coefficiente	Elementi costitutivi del veicolo importa
+306	fascia	13	13	fascia, fasce	Pannelli integrativi dei segnali; Ingombro della carreggiata; segnalazione
+307	giubbotto	13	13	giubbotto, giubbotti	Ingombro della carreggiata; segnalazione
+308	materiale	13	13	materiale, materiali	Guida in relazione alle qualità e condiz; Ingombro della carreggiata; segnalazione
+309	pedonale	13	13	pedonali	Definizioni stradali e di traffico; defi; Fermata, sosta, arresto e partenza
+310	richiesta	13	13	richiesta, richieste, richiesti	Segnalazioni semaforiche; segnalazioni d; Patenti di guida; documenti di circolazi
+311	risarcimento	13	13	risarcimento	Responsabilità civile, penale, amministr
+312	rispetto	13	13	rispetto, rispetti	Responsabilità civile, penale, amministr; Distanza di sicurezza
+313	servosterzo	13	13	servosterzo	Elementi costitutivi del veicolo importa; Limiti di velocità; pericolo e intralcio
+314	corteo	12	14	corteo	Norme sulla circol. dei veicoli; pos. de
+315	sagoma	12	13	sagoma	Ingombro della carreggiata; segnalazione; Patenti di guida; documenti di circolazi
+316	apertura	12	12	apertura	Pannelli integrativi dei segnali; Fermata, sosta, arresto e partenza
+317	autotreni	12	12	autotreni	Segnali di divieto; Segnali di indicazione
+318	corpo	12	12	corpo, corpi	Guida in relazione alle qualità e condiz; Dispositivi di equipaggiamento: funzione
+319	dimensione	12	12	dimensioni, dimensione	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+320	elemento	12	12	elemento, elementi	Segnaletica orizzontale; segni sugli ost; Comportamenti per prevenire  incidenti s
+321	file	12	12	file	Norme sulla circol. dei veicoli; pos. de; Definizioni stradali e di traffico; defi
+322	manutenzione	12	12	manutenzione, manutenzioni	Elementi costitutivi del veicolo importa; Segnali complementari; segnali temporane
+323	massimo	12	12	massimo, massime	Definizioni stradali e di traffico; defi; Ingombro della carreggiata; segnalazione
+324	pedale	12	12	pedale	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+325	possesso	12	12	possesso	Patenti di guida; documenti di circolazi; Segnalazioni semaforiche; segnalazioni d
+326	proprietario	12	12	proprietario	Responsabilità civile, penale, amministr; Patenti di guida; documenti di circolazi
+327	ribaltamento	12	12	ribaltamento	Elementi costitutivi del veicolo importa; Ingombro della carreggiata; segnalazione
+328	sterzo	12	12	sterzo	Elementi costitutivi del veicolo importa; Ingombro della carreggiata; segnalazione
+329	trazione	12	12	trazione	Segnali di divieto; Definizioni stradali e di traffico; defi
+330	urto	12	12	urto, urti	Dispositivi di equipaggiamento: funzione; Elementi costitutivi del veicolo importa
+331	usura	12	12	usura	Elementi costitutivi del veicolo importa; Distanza di sicurezza
+332	via	12	12	via, vie	Norme sulla circol. dei veicoli; pos. de; Segnali di divieto
+333	occhio	11	14	occhio, occhi	Guida in relazione alle qualità e condiz; Norme sulla circol. dei veicoli; pos. de
+334	allineamento	11	11	allineamento	Patenti di guida; documenti di circolazi
+335	angolo	11	11	angolo	Segnalazioni semaforiche; segnalazioni d; Norme sulla circol. dei veicoli; pos. de
+336	arrivo	11	11	arrivo	Segnali di pericolo; Guida in relazione alle qualità e condiz
+337	batteria	11	11	batteria	Uso delle luci; uso dei dispositivi acus; Limitazione dei consumi; rispetto dell¿a
+338	caratteristica	11	11	caratteristiche	Limiti di velocità; pericolo e intralcio; Norme sulla circol. dei veicoli; pos. de
+339	carrello	11	11	carrello, carrelli	Limiti di velocità; pericolo e intralcio; Segnali di divieto
+340	città	11	11	città	Segnali di indicazione; Definizioni stradali e di traffico; defi
+341	compleanno	11	11	compleanno	Patenti di guida; documenti di circolazi
+342	confluenza	11	11	confluenza, confluenze	Segnali di precedenza; Segnali di pericolo
+343	data	11	11	data	Patenti di guida; documenti di circolazi
+344	deviazione	11	11	deviazione, deviazioni	Segnali di pericolo; Segnali di indicazione
+345	efficienza	11	11	efficienza	Distanza di sicurezza; Fermata, sosta, arresto e partenza
+346	giallo	11	11	gialli, giallo	Segnaletica orizzontale; segni sugli ost; Definizioni stradali e di traffico; defi
+347	motivo	11	11	motivo, motivi	Norme sul sorpasso; Definizioni stradali e di traffico; defi
+348	officina	11	11	officina, officine	Segnali di indicazione; Pannelli integrativi dei segnali
+349	oggetto	11	11	oggetti, oggetto	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+350	portiera	11	11	portiere, portiera	Fermata, sosta, arresto e partenza; Comportamenti per prevenire  incidenti s
+351	responsabile	11	11	responsabile	Responsabilità civile, penale, amministr
+352	sbandamento	11	11	sbandamenti, sbandamento	Segnali di pericolo; Comportamenti per prevenire  incidenti s
+353	scuolabus	11	11	scuolabus	Definizioni stradali e di traffico; defi; Segnali di pericolo
+354	sottrazione	11	11	sottrazione	Fermata, sosta, arresto e partenza; Norme sulla circol. dei veicoli; pos. de
+355	tetto	11	11	tetto	Norme sulla circol. dei veicoli; pos. de; Limitazione dei consumi; rispetto dell¿a
+356	semibarriera	10	11	semibarriera	Segnalazioni semaforiche; segnalazioni d
+357	anticipo	10	10	anticipo	Norme sulla circol. dei veicoli; pos. de
+358	aumento	10	10	aumento, aumenti	Limitazione dei consumi; rispetto dell¿a; Segnali di indicazione
+359	automobilista	10	10	automobilista, automobilisti	Ingombro della carreggiata; segnalazione; Norme sulla circol. dei veicoli; pos. de
+360	campo	10	10	campo	Ingombro della carreggiata; segnalazione; Segnali di pericolo
+361	casello	10	10	casello, caselli	Segnali di indicazione; Segnalazioni semaforiche; segnalazioni d
+362	contatto	10	10	contatto	Guida in relazione alle qualità e condiz; Comportamenti per prevenire  incidenti s
+363	fase	10	10	fase	Norme sul sorpasso; Segnalazioni semaforiche; segnalazioni d
+364	fronte	10	10	fronte	Segnali di precedenza; Segnalazioni semaforiche; segnalazioni d
+365	garanzia	10	10	garanzia	Responsabilità civile, penale, amministr; Elementi costitutivi del veicolo importa
+366	imbarco	10	10	imbarco	Segnalazioni semaforiche; segnalazioni d; Pannelli integrativi dei segnali
+367	infrazione	10	10	infrazione, infrazioni	Patenti di guida; documenti di circolazi
+368	lubrificazione	10	10	lubrificazione	Uso delle luci; uso dei dispositivi acus; Elementi costitutivi del veicolo importa
+369	raffreddamento	10	10	raffreddamento	Uso delle luci; uso dei dispositivi acus; Elementi costitutivi del veicolo importa
+370	rapporto	10	10	rapporto	Patenti di guida; documenti di circolazi; Fermata, sosta, arresto e partenza
+371	scopo	10	10	scopo	Dispositivi di equipaggiamento: funzione; Elementi costitutivi del veicolo importa
+372	scuola	10	10	scuola, scuole	Segnali di pericolo; Segnalazioni semaforiche; segnalazioni d
+373	sede	10	10	sede	Limiti di velocità; pericolo e intralcio; Segnali di pericolo
+374	sedile	10	10	sedile, sedili	Dispositivi di equipaggiamento: funzione; Norme sulla circol. dei veicoli; pos. de
+375	serie	10	10	serie	Segnali di pericolo; Segnali complementari; segnali temporane
+376	stivale	10	10	stivali	Dispositivi di equipaggiamento: funzione
+377	tamponamento	10	10	tamponamenti, tamponamento	Comportamenti per prevenire  incidenti s; Ingombro della carreggiata; segnalazione
+378	telefono	10	10	telefono, telefoni	Segnali di indicazione; Patenti di guida; documenti di circolazi
+379	tenuta	10	10	tenuta	Elementi costitutivi del veicolo importa; Segnali di pericolo
+380	terra	10	10	terra	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+381	anteriore	9	9	anteriori	Ingombro della carreggiata; segnalazione; Dispositivi di equipaggiamento: funzione
+382	aquaplaning	9	9	aquaplaning	Comportamenti per prevenire  incidenti s
+383	bevanda	9	9	bevande, bevanda	Guida in relazione alle qualità e condiz
+384	cautela	9	9	cautele, cautela	Segnali di precedenza; Fermata, sosta, arresto e partenza
+385	centimetro	9	9	centimetri	Ingombro della carreggiata; segnalazione; Definizioni stradali e di traffico; defi
+386	collegamento	9	9	collegamento	Ingombro della carreggiata; segnalazione; Definizioni stradali e di traffico; defi
+387	collisione	9	9	collisione, collisioni	Ingombro della carreggiata; segnalazione; Limiti di velocità; pericolo e intralcio
+388	colonna	9	9	colonna, colonne	Ingombro della carreggiata; segnalazione; Pannelli integrativi dei segnali
+389	concentrazione	9	9	concentrazione	Guida in relazione alle qualità e condiz; Distanza di sicurezza
+390	cono	9	9	cono	Segnali complementari; segnali temporane
+391	costruzione	9	9	costruzione	Ingombro della carreggiata; segnalazione; Definizioni stradali e di traffico; defi
+392	cunetta	9	9	cunetta	Segnali di pericolo; Segnali di indicazione
+393	esame	9	9	esame, esami	Patenti di guida; documenti di circolazi
+394	fenomeno	9	9	fenomeno	Comportamenti per prevenire  incidenti s
+395	finestrino	9	9	finestrini, finestrino	Definizioni stradali e di traffico; defi; Limitazione dei consumi; rispetto dell¿a
+396	formazione	9	9	formazione	Definizioni stradali e di traffico; defi; Pannelli integrativi dei segnali
+397	frizione	9	9	frizione	Segnali di pericolo; Limitazione dei consumi; rispetto dell¿a
+398	funzionamento	9	9	funzionamento	Fermata, sosta, arresto e partenza; Elementi costitutivi del veicolo importa
+399	gabbia	9	9	gabbia	Guida in relazione alle qualità e condiz; Definizioni stradali e di traffico; defi
+400	gara	9	9	gare, gara	Definizioni stradali e di traffico; defi; Segnalazioni semaforiche; segnalazioni d
+401	gas	9	9	gas	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+402	illuminazione	9	9	illuminazione	Ingombro della carreggiata; segnalazione; Uso delle luci; uso dei dispositivi acus
+403	mancanza	9	9	mancanza	Comportamenti per prevenire  incidenti s; Elementi costitutivi del veicolo importa
+404	paese	9	9	paese, paesi	Segnali di indicazione; Segnali di obbligo
+405	parabrezza	9	9	parabrezza	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+406	pericolosità	9	9	pericolosità	Norme sul sorpasso; Segnali di precedenza
+407	piede	9	9	piedi, piede	Dispositivi di equipaggiamento: funzione; Definizioni stradali e di traffico; defi
+408	problema	9	9	problemi	Elementi costitutivi del veicolo importa; Definizioni stradali e di traffico; defi
+409	pulizia	9	9	pulizia	Segnali di divieto; Pannelli integrativi dei segnali
+410	raggio	9	9	raggio	Segnali di pericolo; Ingombro della carreggiata; segnalazione
+411	requisito	9	9	requisiti	Patenti di guida; documenti di circolazi
+412	ritenuta	9	9	ritenuta	Dispositivi di equipaggiamento: funzione
+413	rottura	9	9	rottura	Elementi costitutivi del veicolo importa; Dispositivi di equipaggiamento: funzione
+414	sangue	9	9	sangue	Guida in relazione alle qualità e condiz; Responsabilità civile, penale, amministr
+415	scolaro	9	9	scolari	Definizioni stradali e di traffico; defi; Segnali di indicazione
+416	serbatoio	9	9	serbatoio, serbatoi	Elementi costitutivi del veicolo importa; Segnali di divieto
+417	sovraccarico	9	9	sovraccarico	Elementi costitutivi del veicolo importa; Limiti di velocità; pericolo e intralcio
+418	specchietto	9	9	specchietto, specchietti	Ingombro della carreggiata; segnalazione; Definizioni stradali e di traffico; defi
+419	tombino	9	9	tombini	Comportamenti per prevenire  incidenti s
+420	vetro	9	9	vetri, vetro	Elementi costitutivi del veicolo importa; Ingombro della carreggiata; segnalazione
+421	viale	9	9	viale	Segnali di obbligo; Segnali di pericolo
+422	arte	8	9	arti	Guida in relazione alle qualità e condiz
+423	alimentazione	8	8	alimentazione	Distanza di sicurezza; Guida in relazione alle qualità e condiz
+424	ambiente	8	8	ambiente	Limitazione dei consumi; rispetto dell¿a; Responsabilità civile, penale, amministr
+425	camper	8	8	camper	Definizioni stradali e di traffico; defi; Patenti di guida; documenti di circolazi
+426	capacità	8	8	capacità	Responsabilità civile, penale, amministr; Definizioni stradali e di traffico; defi
+427	caravan	8	8	caravan	Limiti di velocità; pericolo e intralcio; Segnali di divieto
+428	cellulare	8	8	cellulare, cellulari	Responsabilità civile, penale, amministr; Distanza di sicurezza
+429	certificato	8	8	certificato	Patenti di guida; documenti di circolazi; Segnalazioni semaforiche; segnalazioni d
+430	cliente	8	8	cliente, clienti	Responsabilità civile, penale, amministr; Segnali di indicazione
+431	coda	8	8	code, coda	Definizioni stradali e di traffico; defi; Pannelli integrativi dei segnali
+432	consiglio	8	8	consiglia, consiglio	Segnali di indicazione; Segnali di pericolo
+433	contrassegno	8	8	contrassegni, contrassegno	Limiti di velocità; pericolo e intralcio; Segnali di divieto
+434	contratto	8	8	contratto	Responsabilità civile, penale, amministr
+435	corrente	8	8	correnti, corrente	Segnalazioni semaforiche; segnalazioni d; Limiti di velocità; pericolo e intralcio
+436	distrazione	8	8	distrazione	Distanza di sicurezza; Responsabilità civile, penale, amministr
+437	ebbrezza	8	8	ebbrezza	Patenti di guida; documenti di circolazi; Guida in relazione alle qualità e condiz
+438	esempio	8	8	esempio	Limiti di velocità; pericolo e intralcio; Fermata, sosta, arresto e partenza
+439	esigenza	8	8	esigenze	Fermata, sosta, arresto e partenza
+440	fischietto	8	8	fischietto	Segnalazioni semaforiche; segnalazioni d
+441	frattura	8	8	fratture	Guida in relazione alle qualità e condiz
+442	fuoristrada	8	8	fuoristrada	Ingombro della carreggiata; segnalazione
+443	impresa	8	8	impresa	Responsabilità civile, penale, amministr
+444	incoscienza	8	8	incoscienza	Guida in relazione alle qualità e condiz
+445	intervento	8	8	intervento, interventi	Guida in relazione alle qualità e condiz
+446	minuto	8	8	minuti	Fermata, sosta, arresto e partenza; Responsabilità civile, penale, amministr
+447	montagna	8	8	montagna	Segnali complementari; segnali temporane; Segnali di divieto
+448	nave	8	8	navi	Segnalazioni semaforiche; segnalazioni d; Segnali di pericolo
+449	occhiale	8	8	occhiali	Guida in relazione alle qualità e condiz
+450	onda	8	8	onda	Segnalazioni semaforiche; segnalazioni d
+451	ospedale	8	8	ospedale, ospedali	Segnali di indicazione; Norme sul sorpasso
+452	pallone	8	8	pallone	Limiti di velocità; pericolo e intralcio
+453	periodo	8	8	periodo, periodi	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+454	pontile	8	8	pontile, pontili	Segnalazioni semaforiche; segnalazioni d; Segnali di pericolo
+455	prestazione	8	8	prestazioni	Norme sulla circol. dei veicoli; pos. de; Comportamenti per prevenire  incidenti s
+456	profilo	8	8	profilo	Segnalazioni semaforiche; segnalazioni d
+457	prova	8	8	prova, prove	Patenti di guida; documenti di circolazi; Dispositivi di equipaggiamento: funzione
+458	rotaie	8	8	rotaie	Comportamenti per prevenire  incidenti s; Segnalazioni semaforiche; segnalazioni d
+459	rotatoria	8	8	rotatoria	Norme sulla circol. dei veicoli; pos. de; Segnali di obbligo
+460	salvagente	8	8	salvagente	Definizioni stradali e di traffico; defi; Segnali di obbligo
+461	seguito	8	8	seguito	Patenti di guida; documenti di circolazi; Segnali di indicazione
+462	separato	8	8	separate	Segnali di indicazione; Norme sul sorpasso
+463	servofreno	8	8	servofreno	Limiti di velocità; pericolo e intralcio; Elementi costitutivi del veicolo importa
+464	sole	8	8	sole	Limiti di velocità; pericolo e intralcio; Uso delle luci; uso dei dispositivi acus
+465	sostituzione	8	8	sostituzione, sostituzioni	Elementi costitutivi del veicolo importa; Limitazione dei consumi; rispetto dell¿a
+466	sottopassaggio	8	8	sottopassaggio, sottopassaggi	Segnali di indicazione; Definizioni stradali e di traffico; defi
+467	suono	8	8	suono	Segnalazioni semaforiche; segnalazioni d
+468	traghetto	8	8	traghetto	Segnalazioni semaforiche; segnalazioni d; Segnali di pericolo
+469	trauma	8	8	trauma	Guida in relazione alle qualità e condiz
+470	triangolo	8	8	triangolo, triangoli	Segnalazioni semaforiche; segnalazioni d; Ingombro della carreggiata; segnalazione
+471	visiera	8	8	visiera	Dispositivi di equipaggiamento: funzione
+472	vittima	8	8	vittime, vittima	Responsabilità civile, penale, amministr; Guida in relazione alle qualità e condiz
+473	parchimetro	7	8	parchimetro, parchimetri	Fermata, sosta, arresto e partenza; Segnali di divieto
+474	accese	7	7	accesi	Definizioni stradali e di traffico; defi; Comportamenti per prevenire  incidenti s
+475	aeroporto	7	7	aeroporto, aeroporti	Segnali di pericolo; Segnali di indicazione
+476	bretella	7	7	bretelle	Ingombro della carreggiata; segnalazione
+477	brusca	7	7	brusche	Segnali di pericolo; Norme sulla circol. dei veicoli; pos. de
+478	cambiamento	7	7	cambiamento, cambiamenti	Ingombro della carreggiata; segnalazione; Norme sulla circol. dei veicoli; pos. de
+479	campeggio	7	7	campeggio	Segnali di indicazione
+480	carreggiare	7	7	carreggiate, carreggiata	Segnaletica orizzontale; segni sugli ost; Norme sulla circol. dei veicoli; pos. de
+481	diminuzione	7	7	diminuzione	Segnali complementari; segnali temporane; Elementi costitutivi del veicolo importa
+482	emorragia	7	7	emorragia	Guida in relazione alle qualità e condiz
+483	esterno	7	7	esterno	Elementi costitutivi del veicolo importa; Segnali di indicazione
+484	facoltà	7	7	facoltà	Guida in relazione alle qualità e condiz; Segnali di obbligo
+485	forma	7	7	forma	Segnalazioni semaforiche; segnalazioni d; Segnali di indicazione
+486	fuoco	7	7	fuoco	Comportamenti per prevenire  incidenti s; Responsabilità civile, penale, amministr
+487	gioco	7	7	giochi, gioco	Elementi costitutivi del veicolo importa; Segnali di pericolo
+488	guasto	7	7	guasto	Limiti di velocità; pericolo e intralcio; Definizioni stradali e di traffico; defi
+489	immissione	7	7	immissione, immissioni	Segnali di precedenza; Definizioni stradali e di traffico; defi
+490	informazione	7	7	informazioni	Segnali di indicazione; Fermata, sosta, arresto e partenza
+491	interruzione	7	7	interruzione	Fermata, sosta, arresto e partenza; Segnali di indicazione
+492	legge	7	7	legge	Responsabilità civile, penale, amministr; Guida in relazione alle qualità e condiz
+493	lesione	7	7	lesioni, lesione	Guida in relazione alle qualità e condiz; Responsabilità civile, penale, amministr
+494	massimale	7	7	massimali	Responsabilità civile, penale, amministr
+495	pelle	7	7	pelle	Guida in relazione alle qualità e condiz; Limitazione dei consumi; rispetto dell¿a
+496	peso	7	7	peso	Patenti di guida; documenti di circolazi; Limitazione dei consumi; rispetto dell¿a
+497	poggiatesta	7	7	poggiatesta	Dispositivi di equipaggiamento: funzione; Norme sulla circol. dei veicoli; pos. de
+498	posteggio	7	7	posteggio	Definizioni stradali e di traffico; defi; Norme sulla circol. dei veicoli; pos. de
+499	prodotto	7	7	prodotti	Segnali di divieto; Definizioni stradali e di traffico; defi
+500	quantità	7	7	quantità	Guida in relazione alle qualità e condiz; Limitazione dei consumi; rispetto dell¿a
+501	raccordo	7	7	raccordo, raccordi	Fermata, sosta, arresto e partenza; Segnali di precedenza
+502	rotaia	7	7	rotaie, rotaia	Comportamenti per prevenire  incidenti s; Fermata, sosta, arresto e partenza
+503	scorrimento	7	7	scorrimento	Fermata, sosta, arresto e partenza; Definizioni stradali e di traffico; defi
+504	slittamento	7	7	slittamento	Elementi costitutivi del veicolo importa; Segnali di pericolo
+505	terreno	7	7	terreno	Ingombro della carreggiata; segnalazione; Limitazione dei consumi; rispetto dell¿a
+506	traiettoria	7	7	traiettoria	Elementi costitutivi del veicolo importa; Ingombro della carreggiata; segnalazione
+507	zag	7	7	zag	Segnaletica orizzontale; segni sugli ost; Norme sulla circol. dei veicoli; pos. de
+508	zig	7	7	zig	Segnaletica orizzontale; segni sugli ost; Norme sulla circol. dei veicoli; pos. de
+509	distributore	6	7	distributore, distributori	Segnali di indicazione; Fermata, sosta, arresto e partenza
+510	gancio	6	7	gancio	Ingombro della carreggiata; segnalazione
+511	acceso	6	6	accesa	Segnalazioni semaforiche; segnalazioni d
+512	addetto	6	6	addetti	Segnalazioni semaforiche; segnalazioni d; Segnali complementari; segnali temporane
+513	alloggio	6	6	alloggio	Definizioni stradali e di traffico; defi; Ingombro della carreggiata; segnalazione
+514	anomalo	6	6	anomalo	Elementi costitutivi del veicolo importa; Comportamenti per prevenire  incidenti s
+515	apparecchio	6	6	apparecchio, apparecchi	Segnali di indicazione; Distanza di sicurezza
+516	attesa	6	6	attesa	Ingombro della carreggiata; segnalazione; Guida in relazione alle qualità e condiz
+517	autorizzazione	6	6	autorizzazione	Definizioni stradali e di traffico; defi; Patenti di guida; documenti di circolazi
+518	avvisatore	6	6	avvisatore, avvisatori	Segnali di pericolo; Norme sulla circol. dei veicoli; pos. de
+519	battistrada	6	6	battistrada	Elementi costitutivi del veicolo importa; Segnali di obbligo
+520	benzina	6	6	benzina	Dispositivi di equipaggiamento: funzione; Definizioni stradali e di traffico; defi
+521	canalizzazione	6	6	canalizzazione	Fermata, sosta, arresto e partenza; Segnali di indicazione
+522	carrozzetta	6	6	carrozzetta	Patenti di guida; documenti di circolazi
+523	cavalletto	6	6	cavalletti, cavalletto	Segnali di pericolo; Elementi costitutivi del veicolo importa
+524	circolante	6	6	circolanti	Norme sulla circol. dei veicoli; pos. de; Fermata, sosta, arresto e partenza
+525	difficoltà	6	6	difficoltà	Segnali di pericolo; Ingombro della carreggiata; segnalazione
+526	display	6	6	display	Norme sulla circol. dei veicoli; pos. de
+527	donna	6	6	donna, donne	Definizioni stradali e di traffico; defi; Dispositivi di equipaggiamento: funzione
+528	ente	6	6	ente	Definizioni stradali e di traffico; defi; Ingombro della carreggiata; segnalazione
+529	entrata	6	6	entrata	Elementi costitutivi del veicolo importa; Segnali di pericolo
+530	foratura	6	6	foratura	Elementi costitutivi del veicolo importa
+531	inerzia	6	6	inerzia	Ingombro della carreggiata; segnalazione
+532	itinerario	6	6	itinerario	Segnali di obbligo; Segnali di indicazione
+533	kg	6	6	kg	Patenti di guida; documenti di circolazi; Definizioni stradali e di traffico; defi
+534	malessere	6	6	malessere	Ingombro della carreggiata; segnalazione; Definizioni stradali e di traffico; defi
+535	manubrio	6	6	manubrio	Elementi costitutivi del veicolo importa; Definizioni stradali e di traffico; defi
+536	materia	6	6	materie	Ingombro della carreggiata; segnalazione
+537	motociclisto	6	6	motociclisti	Dispositivi di equipaggiamento: funzione; Segnali di divieto
+538	nome	6	6	nome, nomi	Segnali di indicazione; Segnaletica orizzontale; segni sugli ost
+539	pagamento	6	6	pagamento	Segnaletica orizzontale; segni sugli ost; Segnali di divieto
+540	pietra	6	6	pietre, pietra	Segnali di pericolo; Pannelli integrativi dei segnali
+541	presegnalazione	6	6	presegnalazione	Ingombro della carreggiata; segnalazione
+542	rallentamento	6	6	rallentamento, rallentamenti	Definizioni stradali e di traffico; defi; Pannelli integrativi dei segnali
+543	rifiuto	6	6	rifiuti	Fermata, sosta, arresto e partenza; Limitazione dei consumi; rispetto dell¿a
+544	rifornimento	6	6	rifornimento	Segnali di indicazione; Segnali di obbligo
+545	rotaio	6	6	rotaia	Fermata, sosta, arresto e partenza
+546	ruotino	6	6	ruotino	Segnali di pericolo; Elementi costitutivi del veicolo importa
+547	salute	6	6	salute	Guida in relazione alle qualità e condiz; Limiti di velocità; pericolo e intralcio
+548	spargimento	6	6	spargimento	Ingombro della carreggiata; segnalazione
+549	superficie	6	6	superficie	Segnali di pericolo; Norme sulla circol. dei veicoli; pos. de
+550	tramonto	6	6	tramonto	Uso delle luci; uso dei dispositivi acus; Limiti di velocità; pericolo e intralcio
+551	transita	6	6	transita	Esempi di precedenza (ordine di preceden
+552	ultimo	6	6	ultimo, ultimi	Esempi di precedenza (ordine di preceden; Ingombro della carreggiata; segnalazione
+553	violazione	6	6	violazione, violazioni	Patenti di guida; documenti di circolazi; Responsabilità civile, penale, amministr
+554	volante	6	6	volante	Segnali di pericolo; Elementi costitutivi del veicolo importa
+555	aeroplano	5	5	aeroplani	Segnali di pericolo
+556	andamento	5	5	andamento	Segnali complementari; segnali temporane; Segnali di precedenza
+557	asse	5	5	asse	Segnali di divieto; Segnali di obbligo
+558	assenza	5	5	assenza	Segnali di divieto; Norme sulla circol. dei veicoli; pos. de
+559	assistenza	5	5	assistenza	Segnali di indicazione; Comportamenti per prevenire  incidenti s
+560	carrozzeria	5	5	carrozzeria	Definizioni stradali e di traffico; defi; Ingombro della carreggiata; segnalazione
+561	carrozzina	5	5	carrozzina	Definizioni stradali e di traffico; defi
+562	chiave	5	5	chiave	Elementi costitutivi del veicolo importa; Limiti di velocità; pericolo e intralcio
+563	chiusura	5	5	chiusura	Segnali complementari; segnali temporane; Segnali di pericolo
+564	colpo	5	5	colpo, colpi	Segnali di indicazione; Norme sulla circol. dei veicoli; pos. de
+565	continuazione	5	5	continuazione	Pannelli integrativi dei segnali
+566	farmaco	5	5	farmaci	Guida in relazione alle qualità e condiz
+567	fermato	5	5	fermata	Segnali di divieto; Segnali di pericolo
+568	fiamma	5	5	fiamme	Guida in relazione alle qualità e condiz; Elementi costitutivi del veicolo importa
+569	fianco	5	5	fianco	Segnali di obbligo; Norme sulla circol. dei veicoli; pos. de
+570	fretta	5	5	fretta	Limitazione dei consumi; rispetto dell¿a; Definizioni stradali e di traffico; defi
+571	frontiera	5	5	frontiera	Segnali di indicazione; Segnali di obbligo
+572	gamba	5	5	gambe, gamba	Guida in relazione alle qualità e condiz; Dispositivi di equipaggiamento: funzione
+573	gomma	5	5	gomma, gomme	Elementi costitutivi del veicolo importa; Dispositivi di equipaggiamento: funzione
+574	gravidanza	5	5	gravidanza	Definizioni stradali e di traffico; defi; Dispositivi di equipaggiamento: funzione
+575	imbarcazione	5	5	imbarcazioni, imbarcazione	Limiti di velocità; pericolo e intralcio; Segnali di divieto
+576	lente	5	5	lenti	Guida in relazione alle qualità e condiz
+577	lento	5	5	lenti	Guida in relazione alle qualità e condiz; Patenti di guida; documenti di circolazi
+578	marciapiedio	5	5	marciapiedi	Fermata, sosta, arresto e partenza
+579	masso	5	5	massi	Segnali di pericolo
+580	medico	5	5	medici, medico	Segnali di indicazione; Patenti di guida; documenti di circolazi
+581	momento	5	5	momento	Responsabilità civile, penale, amministr; Segnali di divieto
+582	motociclista	5	5	motociclista, motociclisti	Definizioni stradali e di traffico; defi; Norme sulla circol. dei veicoli; pos. de
+583	nastro	5	5	nastro, nastri	Dispositivi di equipaggiamento: funzione; Elementi costitutivi del veicolo importa
+584	parco	5	5	parco	Segnali di pericolo; Segnali di divieto
+585	piano	5	5	piano	Segnali di divieto; Segnali di indicazione
+586	principio	5	5	principio	Elementi costitutivi del veicolo importa; Responsabilità civile, penale, amministr
+587	regola	5	5	regola, regole	Segnali di precedenza; Segnali di divieto
+588	rettilineo	5	5	rettilineo, rettilinei	Segnali di indicazione; Segnali di pericolo
+589	scivolo	5	5	scivoli	Fermata, sosta, arresto e partenza; Definizioni stradali e di traffico; defi
+590	scolare	5	5	scolari	Definizioni stradali e di traffico; defi
+591	semirimorco	5	5	semirimorchi	Definizioni stradali e di traffico; defi; Segnali di divieto
+592	soccorritore	5	5	soccorritore	Guida in relazione alle qualità e condiz
+593	specco	5	5	specchi	Norme sulla circol. dei veicoli; pos. de; Fermata, sosta, arresto e partenza
+594	spegnimento	5	5	spegnimento	Elementi costitutivi del veicolo importa
+595	sportello	5	5	sportello, sportelli	Fermata, sosta, arresto e partenza; Definizioni stradali e di traffico; defi
+596	spostamento	5	5	spostamento, spostamenti	Pannelli integrativi dei segnali; Norme sul sorpasso
+597	trombe	5	5	trombe	Norme sulla circol. dei veicoli; pos. de; Limitazione dei consumi; rispetto dell¿a
+598	varco	5	5	varco, varchi	Segnali di obbligo; Segnali di precedenza
+599	viadotto	5	5	viadotto	Segnali di pericolo; Segnali di indicazione
+600	circuito	4	5	circuito	Elementi costitutivi del veicolo importa; Limitazione dei consumi; rispetto dell¿a
+601	acceleratore	4	4	acceleratore	Limitazione dei consumi; rispetto dell¿a
+602	accertamento	4	4	accertamento, accertamenti	Patenti di guida; documenti di circolazi
+603	albergo	4	4	alberghi, albergo	Segnali di indicazione
+604	ammalato	4	4	ammalati	Uso delle luci; uso dei dispositivi acus; Segnali di divieto
+605	andatura	4	4	andatura	Segnali di pericolo; Norme sulla circol. dei veicoli; pos. de
+606	appendice	4	4	appendice	Segnali di divieto; Definizioni stradali e di traffico; defi
+607	apposita	4	4	apposita, apposite	Definizioni stradali e di traffico; defi; Norme sulla circol. dei veicoli; pos. de
+608	attrezzatura	4	4	attrezzature	Definizioni stradali e di traffico; defi; Limiti di velocità; pericolo e intralcio
+609	autoarticolato	4	4	autoarticolato, autoarticolati	Pannelli integrativi dei segnali; Segnali di divieto
+610	avvicinamento	4	4	avvicinamento	Ingombro della carreggiata; segnalazione; Norme sul sorpasso
+611	bagaglio	4	4	bagagli	Limitazione dei consumi; rispetto dell¿a
+612	barra	4	4	barre	Segnali di pericolo
+613	bivio	4	4	bivio	Segnali di indicazione; Segnali di pericolo
+614	calore	4	4	calore	Ingombro della carreggiata; segnalazione; Dispositivi di equipaggiamento: funzione
+615	carro	4	4	carri, carro	Definizioni stradali e di traffico; defi; Segnali di divieto
+616	cartello	4	4	cartelli, cartello	Definizioni stradali e di traffico; defi; Segnali di indicazione
+617	chilogramma	4	4	chilogrammi	Patenti di guida; documenti di circolazi
+618	ciclomotorista	4	4	ciclomotorista	Ingombro della carreggiata; segnalazione
+619	cingolo	4	4	cingoli	Definizioni stradali e di traffico; defi; Pannelli integrativi dei segnali
+620	climatizzatore	4	4	climatizzatore	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+621	colonnina	4	4	colonnina, colonnine	Segnali di obbligo; Definizioni stradali e di traffico; defi
+622	comandi	4	4	comandi	Dispositivi di equipaggiamento: funzione; Distanza di sicurezza
+623	cric	4	4	cric	Elementi costitutivi del veicolo importa
+624	danneggiato	4	4	danneggiato	Responsabilità civile, penale, amministr
+625	decurtazione	4	4	decurtazione	Patenti di guida; documenti di circolazi; Dispositivi di equipaggiamento: funzione
+626	eccezione	4	4	eccezione	Norme sulla circol. dei veicoli; pos. de; Segnali di divieto
+627	effetto	4	4	effetto, effetti	Dispositivi di equipaggiamento: funzione; Ingombro della carreggiata; segnalazione
+628	esperienza	4	4	esperienza	Definizioni stradali e di traffico; defi; Ingombro della carreggiata; segnalazione
+629	estero	4	4	estero	Patenti di guida; documenti di circolazi; Segnali di indicazione
+630	fango	4	4	fango	Elementi costitutivi del veicolo importa; Segnali di pericolo
+631	filtro	4	4	filtro	Limitazione dei consumi; rispetto dell¿a
+632	firma	4	4	firma	Responsabilità civile, penale, amministr
+633	fisso	4	4	fissa	Segnalazioni semaforiche; segnalazioni d
+634	formula	4	4	formula	Responsabilità civile, penale, amministr
+635	furto	4	4	furto	Responsabilità civile, penale, amministr
+636	giacca	4	4	giacche	Dispositivi di equipaggiamento: funzione
+637	guarnizione	4	4	guarnizioni	Elementi costitutivi del veicolo importa; Uso delle luci; uso dei dispositivi acus
+638	impatto	4	4	impatto, impatti	Dispositivi di equipaggiamento: funzione; Ingombro della carreggiata; segnalazione
+639	importanza	4	4	importanza	Segnali di precedenza; Segnali di indicazione
+640	leggero	4	4	leggeri	Definizioni stradali e di traffico; defi; Segnali di pericolo
+641	lubrificante	4	4	lubrificante	Elementi costitutivi del veicolo importa; Uso delle luci; uso dei dispositivi acus
+642	malus	4	4	malus	Responsabilità civile, penale, amministr
+643	marce	4	4	marce	Distanza di sicurezza; Norme sul sorpasso
+644	martinetto	4	4	martinetto	Elementi costitutivi del veicolo importa
+645	mercato	4	4	mercato	Segnali di divieto; Fermata, sosta, arresto e partenza
+646	mezzeria	4	4	mezzeria	Norme sulla circol. dei veicoli; pos. de; Norme sul sorpasso
+647	navigatore	4	4	navigatore	Responsabilità civile, penale, amministr; Norme sulla circol. dei veicoli; pos. de
+648	partenza	4	4	partenza, partenze	Definizioni stradali e di traffico; defi; Segnali di indicazione
+649	pedaggio	4	4	pedaggio	Segnali di obbligo; Segnali di indicazione
+650	percezione	4	4	percezione	Responsabilità civile, penale, amministr; Distanza di sicurezza
+651	piazza	4	4	piazza	Segnali di obbligo; Definizioni stradali e di traffico; defi
+652	precisione	4	4	precisione	Elementi costitutivi del veicolo importa
+653	premio	4	4	premio	Responsabilità civile, penale, amministr
+654	quota	4	4	quota	Segnali di pericolo
+655	regolazione	4	4	regolazione	Norme sulla circol. dei veicoli; pos. de; Segnali di divieto
+656	rientro	4	4	rientro	Norme sul sorpasso
+657	riflesso	4	4	riflessi	Distanza di sicurezza; Definizioni stradali e di traffico; defi
+658	rilascio	4	4	rilascio	Patenti di guida; documenti di circolazi; Segnali di divieto
+659	rimozione	4	4	rimozione	Segnali di divieto; Pannelli integrativi dei segnali
+660	riparazione	4	4	riparazione, riparazioni	Segnali di indicazione; Uso delle luci; uso dei dispositivi acus
+661	rosso	4	4	rosso	Segnalazioni semaforiche; segnalazioni d; Definizioni stradali e di traffico; defi
+662	scorta	4	4	scorta	Elementi costitutivi del veicolo importa
+663	scritto	4	4	scritta	Segnaletica orizzontale; segni sugli ost; Segnali di pericolo
+664	sella	4	4	sella	Segnali di obbligo
+665	separata	4	4	separate	Segnali di indicazione; Norme sulla circol. dei veicoli; pos. de
+666	sguardo	4	4	sguardo	Norme sulla circol. dei veicoli; pos. de; Responsabilità civile, penale, amministr
+667	silenziatore	4	4	silenziatore	Elementi costitutivi del veicolo importa; Definizioni stradali e di traffico; defi
+668	sirena	4	4	sirena	Norme sulla circol. dei veicoli; pos. de; Definizioni stradali e di traffico; defi
+669	sovrappasso	4	4	sovrappassi, sovrappasso	Definizioni stradali e di traffico; defi; Segnali di pericolo
+670	spazzatura	4	4	spazzatura	Pannelli integrativi dei segnali; Ingombro della carreggiata; segnalazione
+671	spessore	4	4	spessore	Elementi costitutivi del veicolo importa; Segnali di obbligo
+672	sporgenza	4	4	sporgenza	Ingombro della carreggiata; segnalazione; Norme sulla circol. dei veicoli; pos. de
+673	sprovvista	4	4	sprovvisti	Segnali di divieto; Segnali di obbligo
+674	stabilità	4	4	stabilità	Elementi costitutivi del veicolo importa; Norme sul sorpasso
+675	sterzata	4	4	sterzata	Elementi costitutivi del veicolo importa
+676	surriscaldamento	4	4	surriscaldamento	Elementi costitutivi del veicolo importa
+677	traforo	4	4	traforo	Comportamenti per prevenire  incidenti s
+678	trainanto	4	4	trainanti	Patenti di guida; documenti di circolazi; Segnali di divieto
+679	tunnel	4	4	tunnel	Comportamenti per prevenire  incidenti s
+680	variazione	4	4	variazione, variazioni	Segnali di pericolo; Limiti di velocità; pericolo e intralcio
+681	visione	4	4	visione	Norme sulla circol. dei veicoli; pos. de; Dispositivi di equipaggiamento: funzione
+682	voce	4	4	voce	Segnali di indicazione; Patenti di guida; documenti di circolazi
+683	abbandono	3	3	abbandono	Limitazione dei consumi; rispetto dell¿a; Segnali di divieto
+684	abrasione	3	3	abrasione, abrasioni	Dispositivi di equipaggiamento: funzione
+685	acciaio	3	3	acciaio	Elementi costitutivi del veicolo importa; Dispositivi di equipaggiamento: funzione
+686	adulto	3	3	adulto	Definizioni stradali e di traffico; defi; Dispositivi di equipaggiamento: funzione
+687	allagamento	3	3	allagamento	Segnali di pericolo; Segnali di divieto
+688	alternativa	3	3	alternativa	Uso delle luci; uso dei dispositivi acus; Responsabilità civile, penale, amministr
+689	ambulanza	3	3	ambulanza, ambulanze	Segnali di indicazione; Norme sul sorpasso
+690	anello	3	3	anello	Norme sulla circol. dei veicoli; pos. de
+691	apposto	3	3	apposto	Patenti di guida; documenti di circolazi
+692	autosnodato	3	3	autosnodati, autosnodato	Segnali di divieto; Definizioni stradali e di traffico; defi
+693	barro	3	3	barra	Segnalazioni semaforiche; segnalazioni d; Segnali di pericolo
+694	biforcazione	3	3	biforcazione	Segnali di obbligo
+695	bloccaggio	3	3	bloccaggio	Elementi costitutivi del veicolo importa
+696	bullone	3	3	bulloni	Elementi costitutivi del veicolo importa
+697	calotta	3	3	calotta	Dispositivi di equipaggiamento: funzione
+698	cane	3	3	cane, cani	Definizioni stradali e di traffico; defi; Ingombro della carreggiata; segnalazione
+699	casa	3	3	casa	Uso delle luci; uso dei dispositivi acus; Limitazione dei consumi; rispetto dell¿a
+700	cassonetto	3	3	cassonetti	Fermata, sosta, arresto e partenza
+701	cellula	3	3	cellula	Dispositivi di equipaggiamento: funzione; Segnali di divieto
+702	cittadino	3	3	cittadino	Segnali di indicazione
+703	completamento	3	3	completamento	Segnaletica orizzontale; segni sugli ost; Segnali di indicazione
+704	conseguimento	3	3	conseguimento	Patenti di guida; documenti di circolazi
+705	corona	3	3	corona	Elementi costitutivi del veicolo importa
+706	cruscotto	3	3	cruscotto	Dispositivi di equipaggiamento: funzione; Uso delle luci; uso dei dispositivi acus
+707	decimo	3	3	decimi	Norme sulla circol. dei veicoli; pos. de; Ingombro della carreggiata; segnalazione
+708	deposito	3	3	deposito, depositi	Segnali di divieto; Segnali complementari; segnali temporane
+709	depressione	3	3	depressione	Elementi costitutivi del veicolo importa; Limiti di velocità; pericolo e intralcio
+710	destinazione	3	3	destinazioni	Segnali di indicazione
+711	differenza	3	3	differenza, differenze	Norme sul sorpasso; Ingombro della carreggiata; segnalazione
+712	discontinue	3	3	discontinue	Norme sulla circol. dei veicoli; pos. de; Segnaletica orizzontale; segni sugli ost
+713	dispersione	3	3	dispersione	Ingombro della carreggiata; segnalazione; Fermata, sosta, arresto e partenza
+714	disposizione	3	3	disposizione	Segnali di pericolo; Limiti di velocità; pericolo e intralcio
+715	dolore	3	3	dolore	Guida in relazione alle qualità e condiz
+716	dubbio	3	3	dubbi, dubbio	Patenti di guida; documenti di circolazi; Definizioni stradali e di traffico; defi
+717	emozione	3	3	emozioni, emozione	Guida in relazione alle qualità e condiz; Responsabilità civile, penale, amministr
+718	entità	3	3	entità	Responsabilità civile, penale, amministr; Distanza di sicurezza
+719	estintore	3	3	estintore	Elementi costitutivi del veicolo importa; Uso delle luci; uso dei dispositivi acus
+720	estremità	3	3	estremità	Ingombro della carreggiata; segnalazione
+721	fatto	3	3	fatto	Responsabilità civile, penale, amministr; Comportamenti per prevenire  incidenti s
+722	ferita	3	3	ferita, ferite	Guida in relazione alle qualità e condiz
+723	fiume	3	3	fiume	Segnali di indicazione; Segnali di pericolo
+724	foglio	3	3	foglio	Fermata, sosta, arresto e partenza; Dispositivi di equipaggiamento: funzione
+725	forato	3	3	forata	Elementi costitutivi del veicolo importa; Ingombro della carreggiata; segnalazione
+726	fornico	3	3	fornici	Fermata, sosta, arresto e partenza
+727	fumo	3	3	fumo	Limitazione dei consumi; rispetto dell¿a
+728	fuoriuscita	3	3	fuoriuscita	Guida in relazione alle qualità e condiz
+729	garage	3	3	garage	Definizioni stradali e di traffico; defi; Segnali di indicazione
+730	giardino	3	3	giardini	Segnali di pericolo; Segnaletica orizzontale; segni sugli ost
+731	immatricolazione	3	3	immatricolazione	Definizioni stradali e di traffico; defi
+732	impossibilità	3	3	impossibilità	Segnali di obbligo; Fermata, sosta, arresto e partenza
+733	inclinazione	3	3	inclinazione, inclinazioni	Ingombro della carreggiata; segnalazione; Dispositivi di equipaggiamento: funzione
+734	ingorgo	3	3	ingorgo	Ingombro della carreggiata; segnalazione; Segnali di divieto
+735	iniezione	3	3	iniezione	Comportamenti per prevenire  incidenti s; Limitazione dei consumi; rispetto dell¿a
+736	iscrizione	3	3	iscrizione, iscrizioni	Segnaletica orizzontale; segni sugli ost; Segnali di divieto
+737	kw	3	3	kw	Patenti di guida; documenti di circolazi
+738	lampada	3	3	lampade	Uso delle luci; uso dei dispositivi acus
+739	lavaggio	3	3	lavaggio	Segnali di pericolo; Dispositivi di equipaggiamento: funzione
+740	libertà	3	3	libertà	Ingombro della carreggiata; segnalazione; Norme sulla circol. dei veicoli; pos. de
+741	limitata	3	3	limitata	Segnali di pericolo; Ingombro della carreggiata; segnalazione
+742	lunotto	3	3	lunotto	Norme sulla circol. dei veicoli; pos. de; Comportamenti per prevenire  incidenti s
+743	maniera	3	3	maniera	Norme sulla circol. dei veicoli; pos. de; Uso delle luci; uso dei dispositivi acus
+744	mese	3	3	mesi, mese	Segnali di pericolo; Uso delle luci; uso dei dispositivi acus
+745	millimetro	3	3	millimetri	Elementi costitutivi del veicolo importa; Segnali di obbligo
+746	moto	3	3	moto	Norme sulla circol. dei veicoli; pos. de; Dispositivi di equipaggiamento: funzione
+747	motoveicolo	3	3	motoveicoli, motoveicolo	Patenti di guida; documenti di circolazi; Ingombro della carreggiata; segnalazione
+748	mozzicone	3	3	mozziconi	Definizioni stradali e di traffico; defi
+749	necessità	3	3	necessità	Segnali di pericolo; Segnalazioni semaforiche; segnalazioni d
+750	omologato	3	3	omologati	Dispositivi di equipaggiamento: funzione
+751	origine	3	3	origine	Segnali di indicazione
+752	oscillazione	3	3	oscillazioni	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+753	panno	3	3	panno, panni	Guida in relazione alle qualità e condiz; Norme sulla circol. dei veicoli; pos. de
+754	partire	3	3	parte	Norme sulla circol. dei veicoli; pos. de
+755	pedivella	3	3	pedivelle, pedivella	Dispositivi di equipaggiamento: funzione; Comportamenti per prevenire  incidenti s
+756	personale	3	3	personale	Segnali di indicazione; Comportamenti per prevenire  incidenti s
+757	pertinenza	3	3	pertinenza	Ingombro della carreggiata; segnalazione
+758	pietrisco	3	3	pietrisco	Segnali di pericolo
+759	pignone	3	3	pignone	Elementi costitutivi del veicolo importa
+760	polvere	3	3	polvere	Definizioni stradali e di traffico; defi; Pannelli integrativi dei segnali
+761	porta	3	3	porte	Fermata, sosta, arresto e partenza; Dispositivi di equipaggiamento: funzione
+762	portata	3	3	portata	Norme sulla circol. dei veicoli; pos. de; Dispositivi di equipaggiamento: funzione
+763	presa	3	3	presa	Segnali di pericolo; Dispositivi di equipaggiamento: funzione
+764	protezione	3	3	protezione	Dispositivi di equipaggiamento: funzione; Segnali di precedenza
+765	prudente	3	3	prudenti	Definizioni stradali e di traffico; defi; Norme sulla circol. dei veicoli; pos. de
+766	pulsante	3	3	pulsante, pulsanti	Fermata, sosta, arresto e partenza; Uso delle luci; uso dei dispositivi acus
+767	punteggio	3	3	punteggio	Patenti di guida; documenti di circolazi
+768	radio	3	3	radio	Segnali di indicazione; Distanza di sicurezza
+769	rampa	3	3	rampe, rampa	Ingombro della carreggiata; segnalazione; Segnali di precedenza
+770	reclusione	3	3	reclusione	Definizioni stradali e di traffico; defi
+771	residuo	3	3	residui	Limitazione dei consumi; rispetto dell¿a; Segnali di indicazione
+772	riduzione	3	3	riduzione	Segnali di precedenza; Segnali di indicazione
+773	riferimento	3	3	riferimento	Segnali di divieto; Distanza di sicurezza
+774	rumorosità	3	3	rumorosità	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+775	sale	3	3	sale, sali	Distanza di sicurezza; Guida in relazione alle qualità e condiz
+776	scoppio	3	3	scoppio	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+777	seggiolino	3	3	seggiolino, seggiolini	Dispositivi di equipaggiamento: funzione
+778	semicarreggiata	3	3	semicarreggiata	Norme sul sorpasso; Segnali di divieto
+779	sensore	3	3	sensori, sensore	Norme sulla circol. dei veicoli; pos. de; Ingombro della carreggiata; segnalazione
+780	sentiero	3	3	sentiero	Definizioni stradali e di traffico; defi
+781	solito	3	3	solito	Definizioni stradali e di traffico; defi; Responsabilità civile, penale, amministr
+782	sostanza	3	3	sostanze	Segnali di divieto; Guida in relazione alle qualità e condiz
+783	sottovia	3	3	sottovia	Fermata, sosta, arresto e partenza
+784	sovrapassaggio	3	3	sovrapassaggi	Fermata, sosta, arresto e partenza
+785	spalla	3	3	spalle	Segnalazioni semaforiche; segnalazioni d; Ingombro della carreggiata; segnalazione
+786	spavento	3	3	spavento	Segnali di pericolo; Limiti di velocità; pericolo e intralcio
+787	spinta	3	3	spinta	Ingombro della carreggiata; segnalazione
+788	stagione	3	3	stagione	Dispositivi di equipaggiamento: funzione; Limitazione dei consumi; rispetto dell¿a
+789	stanchezza	3	3	stanchezza	Guida in relazione alle qualità e condiz
+790	svolgimento	3	3	svolgimento	Segnalazioni semaforiche; segnalazioni d; Dispositivi di equipaggiamento: funzione
+791	tagliando	3	3	tagliando	Segnali di divieto; Uso delle luci; uso dei dispositivi acus
+792	telaio	3	3	telaio	Elementi costitutivi del veicolo importa; Ingombro della carreggiata; segnalazione
+793	tensione	3	3	tensione	Elementi costitutivi del veicolo importa; Uso delle luci; uso dei dispositivi acus
+794	territorio	3	3	territorio	Segnali di indicazione; Patenti di guida; documenti di circolazi
+795	tornante	3	3	tornanti	Segnali complementari; segnali temporane; Segnali di pericolo
+796	tram	3	3	tram	Segnali di pericolo; Segnali di precedenza
+797	tranviaria	3	3	tranviarie	Fermata, sosta, arresto e partenza
+798	tubo	3	3	tubo	Elementi costitutivi del veicolo importa; Limitazione dei consumi; rispetto dell¿a
+799	ufficio	3	3	ufficio	Segnali di indicazione; Patenti di guida; documenti di circolazi
+800	uomo	3	3	uomo, uomini	Segnali di divieto; Segnali complementari; segnali temporane
+801	ure ti	3	3	urti	Segnali di pericolo; Dispositivi di equipaggiamento: funzione
+802	utilizzo	3	3	utilizzo	Dispositivi di equipaggiamento: funzione; Patenti di guida; documenti di circolazi
+803	valutazione	3	3	valutazione	Ingombro della carreggiata; segnalazione
+804	veicolare	3	3	veicolare	Definizioni stradali e di traffico; defi; Ingombro della carreggiata; segnalazione
+805	verde	3	3	verde	Definizioni stradali e di traffico; defi; Segnalazioni semaforiche; segnalazioni d
+806	zebratura	3	3	zebrature	Definizioni stradali e di traffico; defi
+807	normativa	2	3	normativa	Limitazione dei consumi; rispetto dell¿a
+808	abbagliamento	2	2	abbagliamento	Segnali di pericolo; Limiti di velocità; pericolo e intralcio
+809	abilita	2	2	abilita	Patenti di guida; documenti di circolazi
+810	accorgimente	2	2	accorgimenti	Fermata, sosta, arresto e partenza; Ingombro della carreggiata; segnalazione
+811	accortezza	2	2	accortezza	Definizioni stradali e di traffico; defi; Norme sulla circol. dei veicoli; pos. de
+812	accumulo	2	2	accumulo	Segnali di pericolo
+813	adesiva	2	2	adesive	Ingombro della carreggiata; segnalazione
+814	aggancio	2	2	aggancio	Dispositivi di equipaggiamento: funzione
+815	aiuto	2	2	aiuto	Norme sulla circol. dei veicoli; pos. de; Ingombro della carreggiata; segnalazione
+816	alternatore	2	2	alternatore	Uso delle luci; uso dei dispositivi acus
+817	alto	2	2	alto	Segnalazioni semaforiche; segnalazioni d
+818	ambo	2	2	ambo	Segnali di divieto; Norme sul sorpasso
+819	ansia	2	2	ansia	Responsabilità civile, penale, amministr
+820	antifurto	2	2	antifurti, antifurto	Segnali di indicazione; Elementi costitutivi del veicolo importa
+821	antinquinamento	2	2	antinquinamento	Limitazione dei consumi; rispetto dell¿a
+822	appannamento	2	2	appannamento	Dispositivi di equipaggiamento: funzione; Comportamenti per prevenire  incidenti s
+823	appenode	2	2	appendice	Uso delle luci; uso dei dispositivi acus
+824	applicazione	2	2	applicazione	Norme sulla circol. dei veicoli; pos. de; Elementi costitutivi del veicolo importa
+825	appoggio	2	2	appoggio	Ingombro della carreggiata; segnalazione; Dispositivi di equipaggiamento: funzione
+826	are	2	2	asse	Elementi costitutivi del veicolo importa
+827	articolazione	2	2	articolazioni	Dispositivi di equipaggiamento: funzione
+828	attività	2	2	attività	Ingombro della carreggiata; segnalazione; Dispositivi di equipaggiamento: funzione
+829	atto	2	2	atto, atti	Distanza di sicurezza; Responsabilità civile, penale, amministr
+830	attrezzo	2	2	attrezzi	Pannelli integrativi dei segnali
+831	attribuzione	2	2	attribuzione	Patenti di guida; documenti di circolazi
+832	autocistere ne	2	2	autocisterne	Segnali di divieto
+833	autolavaggio	2	2	autolavaggio, autolavaggi	Pannelli integrativi dei segnali
+834	autospazzatrico	2	2	autospazzatrici	Pannelli integrativi dei segnali
+835	avvistamento	2	2	avvistamento	Ingombro della carreggiata; segnalazione
+836	azienda	2	2	aziende	Definizioni stradali e di traffico; defi; Segnali di divieto
+837	bar	2	2	bar	Elementi costitutivi del veicolo importa
+838	basso	2	2	basso	Segnalazioni semaforiche; segnalazioni d; Ingombro della carreggiata; segnalazione
+839	bilanciatura	2	2	bilanciatura	Elementi costitutivi del veicolo importa
+840	bloccarglielo	2	2	bloccarglieli	Guida in relazione alle qualità e condiz
+841	bollo	2	2	bollo	Segnalazioni semaforiche; segnalazioni d; Patenti di guida; documenti di circolazi
+842	bosco	2	2	boschi, bosco	Definizioni stradali e di traffico; defi; Segnali di pericolo
+843	buca	2	2	buche	Segnali di indicazione; Limiti di velocità; pericolo e intralcio
+844	busto	2	2	busto	Ingombro della carreggiata; segnalazione; Guida in relazione alle qualità e condiz
+845	caffè	2	2	caffè	Guida in relazione alle qualità e condiz
+846	calzatura	2	2	calzature	Dispositivi di equipaggiamento: funzione
+847	campagna	2	2	campagna	Segnali di pericolo; Segnali di indicazione
+848	carrelle	2	2	carrelli	Uso delle luci; uso dei dispositivi acus
+849	carrozza	2	2	carrozze	Segnali di divieto
+850	cassone	2	2	cassone	Segnali di divieto
+851	catalitica	2	2	catalitica	Limitazione dei consumi; rispetto dell¿a
+852	caviglia	2	2	caviglie, caviglia	Dispositivi di equipaggiamento: funzione
+853	cavo	2	2	cavo, cavi	Segnali di divieto; Uso delle luci; uso dei dispositivi acus
+854	centralina	2	2	centralina	Uso delle luci; uso dei dispositivi acus; Comportamenti per prevenire  incidenti s
+855	chiodio	2	2	chiodi	Segnaletica orizzontale; segni sugli ost
+856	chiodo	2	2	chiodo	Elementi costitutivi del veicolo importa
+857	cibo	2	2	cibi	Guida in relazione alle qualità e condiz
+858	ciclomotoristo	2	2	ciclomotoristi	Ingombro della carreggiata; segnalazione
+859	cimitero	2	2	cimitero	Segnali di indicazione; Pannelli integrativi dei segnali
+860	collaudo	2	2	collaudo	Ingombro della carreggiata; segnalazione; Responsabilità civile, penale, amministr
+861	competenza	2	2	competenza	Guida in relazione alle qualità e condiz
+862	compimento	2	2	compimento	Definizioni stradali e di traffico; defi; Patenti di guida; documenti di circolazi
+863	comune	2	2	comune	Segnali di indicazione
+864	conferma	2	2	conferma	Segnali di indicazione; Patenti di guida; documenti di circolazi
+865	confort	2	2	confort	Elementi costitutivi del veicolo importa
+866	conseguenza	2	2	conseguenza, conseguenze	Elementi costitutivi del veicolo importa; Responsabilità civile, penale, amministr
+867	consenso	2	2	consenso	Definizioni stradali e di traffico; defi; Fermata, sosta, arresto e partenza
+868	coperta	2	2	coperta	Guida in relazione alle qualità e condiz; Elementi costitutivi del veicolo importa
+869	cordolo	2	2	cordolo, cordoli	Segnali di pericolo; Pannelli integrativi dei segnali
+870	corsa	2	2	corsa	Definizioni stradali e di traffico; defi; Segnali di obbligo
+871	costruttore	2	2	costruttore	Ingombro della carreggiata; segnalazione; Uso delle luci; uso dei dispositivi acus
+872	croce	2	2	croce	Definizioni stradali e di traffico; defi; Segnaletica orizzontale; segni sugli ost
+873	curvatura	2	2	curvatura	Elementi costitutivi del veicolo importa
+874	deformazione	2	2	deformazioni	Ingombro della carreggiata; segnalazione; Dispositivi di equipaggiamento: funzione
+875	delimitazione	2	2	delimitazione	Definizioni stradali e di traffico; defi; Segnaletica orizzontale; segni sugli ost
+876	denaro	2	2	denaro	Responsabilità civile, penale, amministr
+877	densità	2	2	densità	Norme sulla circol. dei veicoli; pos. de; Dispositivi di equipaggiamento: funzione
+878	depositeria	2	2	depositeria	Pannelli integrativi dei segnali
+879	detergente	2	2	detergenti, detergente	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+880	detrito	2	2	detriti	Definizioni stradali e di traffico; defi; Segnali di pericolo
+881	dirigibilità	2	2	dirigibilità	Comportamenti per prevenire  incidenti s; Elementi costitutivi del veicolo importa
+882	discarico	2	2	discarica	Segnali complementari; segnali temporane; Pannelli integrativi dei segnali
+883	distorsione	2	2	distorsione, distorsioni	Norme sulla circol. dei veicoli; pos. de; Dispositivi di equipaggiamento: funzione
+884	divisa	2	2	divisa	Definizioni stradali e di traffico; defi; Segnalazioni semaforiche; segnalazioni d
+885	doppio	2	2	doppio	Patenti di guida; documenti di circolazi
+886	dotato	2	2	dotato	Ingombro della carreggiata; segnalazione; Patenti di guida; documenti di circolazi
+887	effettuazione	2	2	effettuazione	Norme sulla circol. dei veicoli; pos. de; Norme sul sorpasso
+888	emissione	2	2	emissione	Definizioni stradali e di traffico; defi; Limitazione dei consumi; rispetto dell¿a
+889	energia	2	2	energia	Comportamenti per prevenire  incidenti s; Elementi costitutivi del veicolo importa
+890	equipaggiamento	2	2	equipaggiamento	Ingombro della carreggiata; segnalazione
+891	escavatore	2	2	escavatori	Pannelli integrativi dei segnali
+892	esecuzione	2	2	esecuzione	Definizioni stradali e di traffico; defi; Norme sul sorpasso
+893	esercizio	2	2	esercizio	Fermata, sosta, arresto e partenza; Limitazione dei consumi; rispetto dell¿a
+894	esplosione	2	2	esplosioni	Segnali di pericolo
+895	estate	2	2	estate	Dispositivi di equipaggiamento: funzione
+896	fanciullo	2	2	fanciulli	Segnali di pericolo
+897	fascio	2	2	fascio	Norme sulla circol. dei veicoli; pos. de; Ingombro della carreggiata; segnalazione
+898	fastidio	2	2	fastidio	Norme sulla circol. dei veicoli; pos. de; Dispositivi di equipaggiamento: funzione
+899	fermo	2	2	fermi, fermo	Norme sulla circol. dei veicoli; pos. de; Limitazione dei consumi; rispetto dell¿a
+900	finestrella	2	2	finestrella	Elementi costitutivi del veicolo importa
+901	foglia	2	2	foglie	Limiti di velocità; pericolo e intralcio; Elementi costitutivi del veicolo importa
+902	formato	2	2	formato	Segnali di precedenza
+903	foro	2	2	fori, foro	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+904	freddo	2	2	freddo	Dispositivi di equipaggiamento: funzione
+905	frontale	2	2	frontale	Segnali di obbligo; Segnali di indicazione
+906	furgone	2	2	furgone	Segnali di divieto
+907	grammo	2	2	grammi	Ingombro della carreggiata; segnalazione; Responsabilità civile, penale, amministr
+908	grazie	2	2	grazie	Dispositivi di equipaggiamento: funzione; Elementi costitutivi del veicolo importa
+909	guardrails	2	2	guardrails	Segnali complementari; segnali temporane; Comportamenti per prevenire  incidenti s
+910	hashish	2	2	hashish	Guida in relazione alle qualità e condiz
+911	hotel	2	2	hotel	Segnali di indicazione
+912	impedimento	2	2	impedimenti, impedimento	Norme sul sorpasso; Ingombro della carreggiata; segnalazione
+913	impostazione	2	2	impostazione, impostazioni	Uso delle luci; uso dei dispositivi acus; Comportamenti per prevenire  incidenti s
+914	improvvisa	2	2	improvvise	Segnali di pericolo
+915	inattività	2	2	inattività	Ingombro della carreggiata; segnalazione
+916	incertezza	2	2	incertezza	Definizioni stradali e di traffico; defi; Limiti di velocità; pericolo e intralcio
+917	incolumità	2	2	incolumità	Definizioni stradali e di traffico; defi; Limiti di velocità; pericolo e intralcio
+918	indumento	2	2	indumenti	Dispositivi di equipaggiamento: funzione
+919	inefficienza	2	2	inefficienza	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+920	infortunare	2	2	infortunato	Guida in relazione alle qualità e condiz
+921	infossamento	2	2	infossamento	Comportamenti per prevenire  incidenti s
+922	infrastruttura	2	2	infrastrutture	Definizioni stradali e di traffico; defi; Patenti di guida; documenti di circolazi
+923	iniettore	2	2	iniettori	Limitazione dei consumi; rispetto dell¿a
+924	iniziativa	2	2	iniziativa, iniziative	Segnali di pericolo; Guida in relazione alle qualità e condiz
+925	inserimento	2	2	inserimento	Segnali di pericolo; Norme sulla circol. dei veicoli; pos. de
+926	insetto	2	2	insetti	Dispositivi di equipaggiamento: funzione
+927	insistenza	2	2	insistenza	Segnali di pericolo; Norme sulla circol. dei veicoli; pos. de
+928	integratore	2	2	integratori	Guida in relazione alle qualità e condiz
+929	invito	2	2	invito, inviti	Patenti di guida; documenti di circolazi; Responsabilità civile, penale, amministr
+930	irregolarità	2	2	irregolarità	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+931	legno	2	2	legno	Comportamenti per prevenire  incidenti s; Guida in relazione alle qualità e condiz
+932	lettura	2	2	lettura	Uso delle luci; uso dei dispositivi acus; Elementi costitutivi del veicolo importa
+933	leva	2	2	leva, leve	Ingombro della carreggiata; segnalazione; Elementi costitutivi del veicolo importa
+934	litro	2	2	litro	Ingombro della carreggiata; segnalazione; Responsabilità civile, penale, amministr
+935	maggiorenna	2	2	maggiorenne	Dispositivi di equipaggiamento: funzione; Patenti di guida; documenti di circolazi
+936	mareggiate	2	2	mareggiate	Segnali di pericolo; Segnali di indicazione
+937	marijuana	2	2	marijuana	Guida in relazione alle qualità e condiz
+938	meccanismo	2	2	meccanismo, meccanismi	Responsabilità civile, penale, amministr; Elementi costitutivi del veicolo importa
+939	messaggio	2	2	messaggio	Elementi costitutivi del veicolo importa; Responsabilità civile, penale, amministr
+940	milliseconde	2	2	millisecondi	Dispositivi di equipaggiamento: funzione; Responsabilità civile, penale, amministr
+941	minimo	2	2	minimo	Norme sulla circol. dei veicoli; pos. de; Elementi costitutivi del veicolo importa
+942	misto	2	2	misto	Segnali di obbligo
+943	molo	2	2	molo	Segnali di pericolo
+944	nevicata	2	2	nevicata	Distanza di sicurezza; Comportamenti per prevenire  incidenti s
+945	occupante	2	2	occupanti	Ingombro della carreggiata; segnalazione; Dispositivi di equipaggiamento: funzione
+946	omologazione	2	2	omologazione	Dispositivi di equipaggiamento: funzione; Elementi costitutivi del veicolo importa
+947	opera	2	2	opere	Definizioni stradali e di traffico; defi; Limitazione dei consumi; rispetto dell¿a
+948	operaio	2	2	operai	Segnali di indicazione; Segnali complementari; segnali temporane
+949	orientamento	2	2	orientamento	Uso delle luci; uso dei dispositivi acus; Elementi costitutivi del veicolo importa
+950	pala	2	2	pale	Pannelli integrativi dei segnali
+951	paletta	2	2	paletta	Segnalazioni semaforiche; segnalazioni d
+952	parallelo	2	2	parallelo	Segnali di obbligo
+953	paraurti	2	2	paraurti	Ingombro della carreggiata; segnalazione
+954	particolare	2	2	particolare	Limiti di velocità; pericolo e intralcio
+955	pompa	2	2	pompa	Comportamenti per prevenire  incidenti s; Limitazione dei consumi; rispetto dell¿a
+956	portico	2	2	portici	Fermata, sosta, arresto e partenza
+957	portiere	2	2	portiere	Uso delle luci; uso dei dispositivi acus; Comportamenti per prevenire  incidenti s
+958	precipitazione	2	2	precipitazioni	Limiti di velocità; pericolo e intralcio
+959	quadriciclo	2	2	quadriciclo	Definizioni stradali e di traffico; defi; Dispositivi di equipaggiamento: funzione
+960	quadro	2	2	quadro	Elementi costitutivi del veicolo importa
+961	quintale	2	2	quintali	Segnali di divieto; Segnaletica orizzontale; segni sugli ost
+962	raccolta	2	2	raccolta	Pannelli integrativi dei segnali; Limitazione dei consumi; rispetto dell¿a
+963	radiatore	2	2	radiatore	Uso delle luci; uso dei dispositivi acus; Comportamenti per prevenire  incidenti s
+964	raffica	2	2	raffiche	Segnali di pericolo
+965	rallentatore	2	2	rallentatore	Segnaletica orizzontale; segni sugli ost
+966	rendimento	2	2	rendimento	Limitazione dei consumi; rispetto dell¿a
+967	repentaglio	2	2	repentaglio	Ingombro della carreggiata; segnalazione; Guida in relazione alle qualità e condiz
+968	residente	2	2	residenti	Segnali di divieto; Segnali di indicazione
+969	resistenza	2	2	resistenza	Dispositivi di equipaggiamento: funzione
+970	rete	2	2	rete	Segnali di divieto; Ingombro della carreggiata; segnalazione
+971	rigidità	2	2	rigidità	Elementi costitutivi del veicolo importa
+972	ripresa	2	2	ripresa	Norme sulla circol. dei veicoli; pos. de; Ingombro della carreggiata; segnalazione
+973	riscaldamento	2	2	riscaldamento	Uso delle luci; uso dei dispositivi acus; Elementi costitutivi del veicolo importa
+974	ritiro	2	2	ritiro	Patenti di guida; documenti di circolazi; Limitazione dei consumi; rispetto dell¿a
+975	salvo	2	2	salvo	Limiti di velocità; pericolo e intralcio; Ingombro della carreggiata; segnalazione
+976	sanguinamento	2	2	sanguinamento	Guida in relazione alle qualità e condiz
+977	scambio	2	2	scambi, scambio	Segnalazioni semaforiche; segnalazioni d; Norme sulla circol. dei veicoli; pos. de
+978	sci	2	2	sci	Segnali di indicazione; Dispositivi di equipaggiamento: funzione
+979	scia	2	2	scia	Norme sul sorpasso
+980	scontro	2	2	scontro	Distanza di sicurezza
+981	secondo	2	2	secondi	Distanza di sicurezza; Dispositivi di equipaggiamento: funzione
+982	segnalatore	2	2	segnalatore	Segnali di pericolo; Norme sulla circol. dei veicoli; pos. de
+983	separazione	2	2	separazione	Segnali complementari; segnali temporane; Ingombro della carreggiata; segnalazione
+984	sigaretta	2	2	sigarette, sigaretta	Segnali di pericolo; Distanza di sicurezza
+985	smaltimento	2	2	smaltimento	Limitazione dei consumi; rispetto dell¿a
+986	solidità	2	2	solidità	Ingombro della carreggiata; segnalazione
+987	solvento	2	2	solventi	Dispositivi di equipaggiamento: funzione
+988	somma	2	2	somma, somme	Responsabilità civile, penale, amministr
+989	sottopasso	2	2	sottopassi, sottopasso	Definizioni stradali e di traffico; defi; Segnali di pericolo
+990	spartitraffico	2	2	spartitraffico	Segnali di obbligo; Ingombro della carreggiata; segnalazione
+991	statura	2	2	statura	Fermata, sosta, arresto e partenza
+992	stile	2	2	stile	Limitazione dei consumi; rispetto dell¿a; Elementi costitutivi del veicolo importa
+993	stimole	2	2	stimoli	Responsabilità civile, penale, amministr
+994	strisciamento	2	2	strisciamento	Dispositivi di equipaggiamento: funzione; Limitazione dei consumi; rispetto dell¿a
+995	studente	2	2	studenti	Segnalazioni semaforiche; segnalazioni d; Ingombro della carreggiata; segnalazione
+996	successione	2	2	successione	Segnali di indicazione; Pannelli integrativi dei segnali
+997	sudorazione	2	2	sudorazione	Guida in relazione alle qualità e condiz
+998	suolo	2	2	suolo	Ingombro della carreggiata; segnalazione
+999	superamento	2	2	superamento	Patenti di guida; documenti di circolazi
+1000	svoltare	2	2	svoltare	Ingombro della carreggiata; segnalazione
+1001	tassa	2	2	tassa	Segnalazioni semaforiche; segnalazioni d; Patenti di guida; documenti di circolazi
+1002	telefonia	2	2	telefonia	Segnali di indicazione
+1003	tergicristallo	2	2	tergicristalli, tergicristallo	Comportamenti per prevenire  incidenti s; Elementi costitutivi del veicolo importa
+1004	termine	2	2	termini	Patenti di guida; documenti di circolazi
+1005	testa	2	2	testa	Dispositivi di equipaggiamento: funzione; Guida in relazione alle qualità e condiz
+1006	tettuccio	2	2	tettuccio	Limitazione dei consumi; rispetto dell¿a
+1007	traccia	2	2	traccia, tracce	Definizioni stradali e di traffico; defi; Comportamenti per prevenire  incidenti s
+1008	tragitto	2	2	tragitti	Dispositivi di equipaggiamento: funzione; Responsabilità civile, penale, amministr
+1009	trattore	2	2	trattori	Definizioni stradali e di traffico; defi; Segnali di divieto
+1010	triplo	2	2	triplo	Patenti di guida; documenti di circolazi
+1011	tromba	2	2	trombe	Norme sulla circol. dei veicoli; pos. de
+1012	tubeless	2	2	tubeless	Elementi costitutivi del veicolo importa
+1013	unico	2	2	unica	Segnaletica orizzontale; segni sugli ost
+1014	ustione	2	2	ustioni	Guida in relazione alle qualità e condiz
+1015	velocipedio	2	2	velocipedi	Ingombro della carreggiata; segnalazione
+1016	venditore	2	2	venditori	Segnali di divieto; Segnali di indicazione
+1017	verifica	2	2	verifiche	Elementi costitutivi del veicolo importa
+1018	versione	2	2	versione	Patenti di guida; documenti di circolazi
+1019	verso	2	2	verso	Segnali di obbligo
+1020	vestito	2	2	vestiti	Guida in relazione alle qualità e condiz
+1021	vettura	2	2	vetture	Definizioni stradali e di traffico; defi; Dispositivi di equipaggiamento: funzione
+1022	viaggiatore	2	2	viaggiatore, viaggiatori	Segnali di indicazione
+1023	viaggio	2	2	viaggio	Fermata, sosta, arresto e partenza; Elementi costitutivi del veicolo importa
+1024	visita	2	2	visita	Patenti di guida; documenti di circolazi
+1025	viso	2	2	viso	Dispositivi di equipaggiamento: funzione
+1026	vita	2	2	vita	Guida in relazione alle qualità e condiz
+1027	volo	2	2	volo	Segnali di pericolo
+1028	abbagliante	1	1	abbaglianti	Norme sulla circol. dei veicoli; pos. de
+1029	abbassamento	1	1	abbassamento	Segnalazioni semaforiche; segnalazioni d
+1030	abbigliamento	1	1	abbigliamento	Comportamenti per prevenire  incidenti s
+1031	abilità	1	1	abilità	Responsabilità civile, penale, amministr
+1032	abitacolo	1	1	abitacolo	Limitazione dei consumi; rispetto dell¿a
+1033	abitato	1	1	abitati	Limiti di velocità; pericolo e intralcio
+1034	accaduto	1	1	accaduto	Ingombro della carreggiata; segnalazione
+1035	accesa	1	1	accesa	Segnalazioni semaforiche; segnalazioni d
+1036	accettazione	1	1	accettazione	Segnali di indicazione
+1037	accostamento	1	1	accostamento	Segnaletica orizzontale; segni sugli ost
+1038	acquaragia	1	1	acquaragia	Dispositivi di equipaggiamento: funzione
+1039	addome	1	1	addome	Guida in relazione alle qualità e condiz
+1040	aerazione	1	1	aerazione	Dispositivi di equipaggiamento: funzione
+1041	aeronautica	1	1	aeronautica	Segnali di pericolo
+1042	affaticamento	1	1	affaticamento	Elementi costitutivi del veicolo importa
+1043	affidamento	1	1	affidamento	Definizioni stradali e di traffico; defi
+1044	afflusso	1	1	afflusso	Elementi costitutivi del veicolo importa
+1045	agganciamento	1	1	agganciamento	Dispositivi di equipaggiamento: funzione
+1046	agganciato	1	1	agganciato	Ingombro della carreggiata; segnalazione
+1047	alettatura	1	1	alettature	Elementi costitutivi del veicolo importa
+1048	alianti	1	1	alianti	Limiti di velocità; pericolo e intralcio
+1049	allacciamento	1	1	allacciamento	Uso delle luci; uso dei dispositivi acus
+1050	allargamento	1	1	allargamento	Segnali di indicazione
+1051	allargho	1	1	allarghi	Norme sulla circol. dei veicoli; pos. de
+1052	allarme	1	1	allarme	Esempi di precedenza (ordine di preceden
+1053	allucinogene	1	1	allucinogeni	Guida in relazione alle qualità e condiz
+1054	alluvione	1	1	alluvione	Segnali di pericolo
+1055	alpinismo	1	1	alpinismo	Dispositivi di equipaggiamento: funzione
+1056	alternato	1	1	alternato	Segnali di pericolo
+1057	ammontare	1	1	ammontare	Responsabilità civile, penale, amministr
+1058	ampiezza	1	1	ampiezza	Distanza di sicurezza
+1059	ancoraggio	1	1	ancoraggio	Segnali complementari; segnali temporane
+1060	anfetamina	1	1	anfetamina	Guida in relazione alle qualità e condiz
+1061	anziano	1	1	anziani	Ingombro della carreggiata; segnalazione
+1062	approvata	1	1	approvata	Limitazione dei consumi; rispetto dell¿a
+1063	arco	1	1	arco	Segnali di divieto
+1064	arrotolatore	1	1	arrotolatore	Dispositivi di equipaggiamento: funzione
+1065	articolo	1	1	articoli	Patenti di guida; documenti di circolazi
+1066	ascensore	1	1	ascensore	Segnalazioni semaforiche; segnalazioni d
+1067	ascolto	1	1	ascolto	Responsabilità civile, penale, amministr
+1068	asino	1	1	asini	Segnali di divieto
+1069	asperità	1	1	asperità	Elementi costitutivi del veicolo importa
+1070	assetto	1	1	assetto	Ingombro della carreggiata; segnalazione
+1071	assistita	1	1	assistita	Definizioni stradali e di traffico; defi
+1072	assorbimento	1	1	assorbimento	Comportamenti per prevenire  incidenti s
+1073	attaccato	1	1	attaccati	Guida in relazione alle qualità e condiz
+1074	atterraggio	1	1	atterraggio	Segnali di pericolo
+1075	attestazione	1	1	attestazione	Segnalazioni semaforiche; segnalazioni d
+1076	auricolare	1	1	auricolare	Elementi costitutivi del veicolo importa
+1077	ausilio	1	1	ausilio	Elementi costitutivi del veicolo importa
+1078	autista	1	1	autista	Elementi costitutivi del veicolo importa
+1079	autocarrare	1	1	autocarri	Segnali di obbligo
+1080	autocarrozzeria	1	1	autocarrozzerie	Responsabilità civile, penale, amministr
+1081	autodemolitore	1	1	autodemolitore	Limitazione dei consumi; rispetto dell¿a
+1082	autoradio	1	1	autoradio	Responsabilità civile, penale, amministr
+1083	autorimesso	1	1	autorimessa	Segnali complementari; segnali temporane
+1084	autorizzato	1	1	autorizzata	Patenti di guida; documenti di circolazi
+1085	avanti	1	1	avanti	Ingombro della carreggiata; segnalazione
+1086	aviazione	1	1	aviazione	Segnali di pericolo
+1087	avvolgendolo	1	1	avvolgendolo	Elementi costitutivi del veicolo importa
+1088	azionamento	1	1	azionamento	Ingombro della carreggiata; segnalazione
+1089	azoto	1	1	azoto	Elementi costitutivi del veicolo importa
+1090	azzeramento	1	1	azzeramento	Patenti di guida; documenti di circolazi
+1091	bag	1	1	bag	Dispositivi di equipaggiamento: funzione
+1092	banchine	1	1	banchine	Segnali di pericolo
+1093	bandiera	1	1	bandiera	Ingombro della carreggiata; segnalazione
+1094	baricentro	1	1	baricentro	Ingombro della carreggiata; segnalazione
+1095	bars	1	1	bars	Ingombro della carreggiata; segnalazione
+1096	battito	1	1	battiti	Guida in relazione alle qualità e condiz
+1097	bisogno	1	1	bisogno	Norme sulla circol. dei veicoli; pos. de
+1098	bocca	1	1	bocca	Guida in relazione alle qualità e condiz
+1099	bocchettone	1	1	bocchettone	Uso delle luci; uso dei dispositivi acus
+1100	bomboletta	1	1	bombolette	Elementi costitutivi del veicolo importa
+1101	brecciolino	1	1	brecciolino	Definizioni stradali e di traffico; defi
+1102	brivido	1	1	brividi	Guida in relazione alle qualità e condiz
+1103	bruciatura	1	1	bruciature	Guida in relazione alle qualità e condiz
+1104	buonsenso	1	1	buonsenso	Norme sulla circol. dei veicoli; pos. de
+1105	bus	1	1	bus	Segnaletica orizzontale; segni sugli ost
+1106	caccia	1	1	caccia	Dispositivi di equipaggiamento: funzione
+1107	calma	1	1	calma	Limiti di velocità; pericolo e intralcio
+1108	camera	1	1	camera	Elementi costitutivi del veicolo importa
+1109	canale	1	1	canale	Segnali di pericolo
+1110	cancello	1	1	cancelli	Segnalazioni semaforiche; segnalazioni d
+1111	cantoniero	1	1	cantonieri	Segnali di indicazione
+1112	capannone	1	1	capannoni	Segnali di pericolo
+1113	carabiniere	1	1	carabinieri	Segnali di obbligo
+1114	carabinieri	1	1	carabinieri	Segnali di indicazione
+1115	carattere	1	1	caratteri	Uso delle luci; uso dei dispositivi acus
+1116	carcere	1	1	carceri	Segnali di pericolo
+1117	carno	1	1	carni	Segnali di divieto
+1118	carretto	1	1	carretti	Segnali di divieto
+1119	caserma	1	1	caserma	Segnali di divieto
+1120	casuale	1	1	casuali	Responsabilità civile, penale, amministr
+1121	cautele	1	1	cautele	Segnali di precedenza
+1122	cava	1	1	cave	Segnali di pericolo
+1123	celebrazione	1	1	celebrazione	Pannelli integrativi dei segnali
+1124	cenno	1	1	cenno	Definizioni stradali e di traffico; defi
+1125	cerchione	1	1	cerchioni	Elementi costitutivi del veicolo importa
+1126	certezza	1	1	certezza	Segnalazioni semaforiche; segnalazioni d
+1127	chiamata	1	1	chiamata	Segnali di indicazione
+1128	chiesa	1	1	chiese	Pannelli integrativi dei segnali
+1129	chiodato	1	1	chiodati	Elementi costitutivi del veicolo importa
+1130	ciclabile	1	1	ciclabili	Definizioni stradali e di traffico; defi
+1131	cifra	1	1	cifra	Responsabilità civile, penale, amministr
+1132	ciondolo	1	1	ciondoli	Elementi costitutivi del veicolo importa
+1133	circostanza	1	1	circostanza	Segnali di divieto
+1134	cisterna	1	1	cisterne	Segnali di divieto
+1135	classificazione	1	1	classificazione	Segnali di indicazione
+1136	cm	1	1	cm	Norme sulla circol. dei veicoli; pos. de
+1137	cocaina	1	1	cocaina	Guida in relazione alle qualità e condiz
+1138	cognome	1	1	cognome	Guida in relazione alle qualità e condiz
+1139	colorito	1	1	colorito	Guida in relazione alle qualità e condiz
+1140	colpa	1	1	colpa	Limiti di velocità; pericolo e intralcio
+1141	combustione	1	1	combustione	Limitazione dei consumi; rispetto dell¿a
+1142	comfort	1	1	comfort	Elementi costitutivi del veicolo importa
+1143	commercio	1	1	commercio	Ingombro della carreggiata; segnalazione
+1144	commissariato	1	1	commissariato	Segnali di obbligo
+1145	comparsa	1	1	comparsa	Guida in relazione alle qualità e condiz
+1146	competizione	1	1	competizioni	Definizioni stradali e di traffico; defi
+1147	compito	1	1	compito	Responsabilità civile, penale, amministr
+1148	concessionario	1	1	concessionario	Limitazione dei consumi; rispetto dell¿a
+1149	concezione	1	1	concezione	Dispositivi di equipaggiamento: funzione
+1150	concorso	1	1	concorso	Limiti di velocità; pericolo e intralcio
+1151	cone	1	1	coni	Definizioni stradali e di traffico; defi
+1152	confisca	1	1	confisca	Responsabilità civile, penale, amministr
+1153	confusione	1	1	confusione	Norme sulla circol. dei veicoli; pos. de
+1154	congestione	1	1	congestione	Norme sul sorpasso
+1155	conoscenza	1	1	conoscenze	Guida in relazione alle qualità e condiz
+1156	conseguita	1	1	conseguita	Patenti di guida; documenti di circolazi
+1157	consentito	1	1	consentiti	Limiti di velocità; pericolo e intralcio
+1158	consulente	1	1	consulente	Responsabilità civile, penale, amministr
+1159	contachilometro	1	1	contachilometri	Fermata, sosta, arresto e partenza
+1160	contempo	1	1	contempo	Norme sulla circol. dei veicoli; pos. de
+1161	contraddistinto	1	1	contraddistinto	Segnali di pericolo
+1162	convenzione	1	1	convenzione	Responsabilità civile, penale, amministr
+1163	convergenza	1	1	convergenza	Elementi costitutivi del veicolo importa
+1164	conviene	1	1	conviene	Elementi costitutivi del veicolo importa
+1165	copertura	1	1	copertura	Ingombro della carreggiata; segnalazione
+1166	coppa	1	1	coppa	Elementi costitutivi del veicolo importa
+1167	corridore	1	1	corridori	Segnaletica orizzontale; segni sugli ost
+1168	cortile	1	1	cortili	Definizioni stradali e di traffico; defi
+1169	costo	1	1	costi	Limitazione dei consumi; rispetto dell¿a
+1170	crocevia	1	1	crocevia	Norme sulla circol. dei veicoli; pos. de
+1171	cuneo	1	1	cunei	Ingombro della carreggiata; segnalazione
+1172	cuore	1	1	cuore	Guida in relazione alle qualità e condiz
+1173	cura	1	1	cura	Fermata, sosta, arresto e partenza
+1174	cuscino	1	1	cuscino	Dispositivi di equipaggiamento: funzione
+1175	danneggiamento	1	1	danneggiamento	Limiti di velocità; pericolo e intralcio
+1176	dato	1	1	dati	Segnali di indicazione
+1177	decollo	1	1	decollo	Segnali di pericolo
+1178	denuncia	1	1	denuncia	Responsabilità civile, penale, amministr
+1179	denunzia	1	1	denunzia	Comportamenti per prevenire  incidenti s
+1180	destro	1	1	destri	Uso delle luci; uso dei dispositivi acus
+1181	deteriorare	1	1	deteriorata	Elementi costitutivi del veicolo importa
+1182	detersivo	1	1	detersivi	Dispositivi di equipaggiamento: funzione
+1183	diametro	1	1	diametro	Limitazione dei consumi; rispetto dell¿a
+1184	dichiarazione	1	1	dichiarazione	Patenti di guida; documenti di circolazi
+1185	diesel	1	1	diesel	Limitazione dei consumi; rispetto dell¿a
+1186	differenziale	1	1	differenziale	Limitazione dei consumi; rispetto dell¿a
+1187	digestione	1	1	digestione	Guida in relazione alle qualità e condiz
+1188	dinamica	1	1	dinamica	Comportamenti per prevenire  incidenti s
+1189	direttore	1	1	direttrice	Comportamenti per prevenire  incidenti s
+1190	diritta	1	1	diritta	Segnaletica orizzontale; segni sugli ost
+1191	disabile	1	1	disabile	Limiti di velocità; pericolo e intralcio
+1192	disabili	1	1	disabili	Patenti di guida; documenti di circolazi
+1193	disabilitazione	1	1	disabilitazione	Dispositivi di equipaggiamento: funzione
+1194	disappannamento	1	1	disappannamento	Elementi costitutivi del veicolo importa
+1195	disattenzione	1	1	disattenzione	Comportamenti per prevenire  incidenti s
+1196	discendente	1	1	discendente	Norme sul sorpasso
+1197	discese	1	1	discese	Elementi costitutivi del veicolo importa
+1198	disegno	1	1	disegno	Comportamenti per prevenire  incidenti s
+1199	dislivello	1	1	dislivelli	Ingombro della carreggiata; segnalazione
+1200	disordine	1	1	disordine	Limiti di velocità; pericolo e intralcio
+1201	distanziamento	1	1	distanziamento	Segnali di divieto
+1202	distribuzione	1	1	distribuzione	Segnali di indicazione
+1203	divertimento	1	1	divertimenti	Segnali di divieto
+1204	documentazione	1	1	documentazione	Patenti di guida; documenti di circolazi
+1205	dogana	1	1	dogana	Segnali di obbligo
+1206	domenica	1	1	domenica	Pannelli integrativi dei segnali
+1207	dormitorio	1	1	dormitorio	Segnali di indicazione
+1208	dorso	1	1	dorso	Dispositivi di equipaggiamento: funzione
+1209	dotazione	1	1	dotazione	Patenti di guida; documenti di circolazi
+1210	dovere	1	1	dovere	Guida in relazione alle qualità e condiz
+1211	durezza	1	1	durezza	Elementi costitutivi del veicolo importa
+1212	eccessivi	1	1	eccessivi	Elementi costitutivi del veicolo importa
+1213	eccitazione	1	1	eccitazione	Guida in relazione alle qualità e condiz
+1214	ecstasy	1	1	ecstasy	Guida in relazione alle qualità e condiz
+1215	edificio	1	1	edifici	Limiti di velocità; pericolo e intralcio
+1216	efficacia	1	1	efficacia	Segnali di precedenza
+1217	elenco	1	1	elenco	Responsabilità civile, penale, amministr
+1218	elettore	1	1	elettrici	Definizioni stradali e di traffico; defi
+1219	elettricità	1	1	elettricità	Ingombro della carreggiata; segnalazione
+1220	equilibrio	1	1	equilibrio	Ingombro della carreggiata; segnalazione
+1221	equitazione	1	1	equitazione	Segnali di obbligo
+1222	eroina	1	1	eroina	Guida in relazione alle qualità e condiz
+1223	errata	1	1	errata	Uso delle luci; uso dei dispositivi acus
+1224	esausta	1	1	esausta	Limitazione dei consumi; rispetto dell¿a
+1225	esclusione	1	1	esclusione	Segnali di divieto
+1226	esercitazione	1	1	esercitazioni	Patenti di guida; documenti di circolazi
+1227	esista	1	1	esista	Fermata, sosta, arresto e partenza
+1228	esito	1	1	esito	Patenti di guida; documenti di circolazi
+1229	esperto	1	1	esperto	Dispositivi di equipaggiamento: funzione
+1230	esteso	1	1	esteso	Guida in relazione alle qualità e condiz
+1231	estrema	1	1	estremi	Comportamenti per prevenire  incidenti s
+1232	euforia	1	1	euforia	Guida in relazione alle qualità e condiz
+1233	evento	1	1	eventi	Responsabilità civile, penale, amministr
+1234	eventualità	1	1	eventualità	Comportamenti per prevenire  incidenti s
+1235	evito	1	1	eviti	Limitazione dei consumi; rispetto dell¿a
+1236	extraurbana	1	1	extraurbana	Segnali di precedenza
+1237	fabbrica	1	1	fabbrica	Segnali di indicazione
+1238	facilità	1	1	facilità	Elementi costitutivi del veicolo importa
+1239	facoltativo	1	1	facoltativo	Dispositivi di equipaggiamento: funzione
+1240	falde	1	1	falde	Limitazione dei consumi; rispetto dell¿a
+1241	farge li	1	1	fargli	Guida in relazione alle qualità e condiz
+1242	farglio	1	1	fargli	Guida in relazione alle qualità e condiz
+1243	farmacia	1	1	farmacia	Segnali di indicazione
+1244	fatica	1	1	fatica	Guida in relazione alle qualità e condiz
+1245	fattore	1	1	fattore	Ingombro della carreggiata; segnalazione
+1246	fattoria	1	1	fattoria	Segnali di pericolo
+1247	fendinebbia	1	1	fendinebbia	Comportamenti per prevenire  incidenti s
+1248	fermare	1	1	fermata	Segnaletica orizzontale; segni sugli ost
+1249	ferro	1	1	ferro	Elementi costitutivi del veicolo importa
+1250	fiere	1	1	fiere	Segnali di divieto
+1251	filo	1	1	filo	Elementi costitutivi del veicolo importa
+1252	fischio	1	1	fischio	Segnalazioni semaforiche; segnalazioni d
+1253	fissa	1	1	fisse	Segnalazioni semaforiche; segnalazioni d
+1254	fissaggio	1	1	fissaggio	Elementi costitutivi del veicolo importa
+1255	fogliame	1	1	fogliame	Limiti di velocità; pericolo e intralcio
+1256	fognatura	1	1	fognatura	Limitazione dei consumi; rispetto dell¿a
+1257	foschia	1	1	foschia	Limiti di velocità; pericolo e intralcio
+1258	fotografia	1	1	fotografie	Responsabilità civile, penale, amministr
+1259	frana	1	1	frana	Segnali di pericolo
+1260	frase	1	1	frasi	Guida in relazione alle qualità e condiz
+1261	frequenza	1	1	frequenza	Patenti di guida; documenti di circolazi
+1262	frusta	1	1	frusta	Dispositivi di equipaggiamento: funzione
+1263	fuga	1	1	fuga	Comportamenti per prevenire  incidenti s
+1264	fune	1	1	fune	Ingombro della carreggiata; segnalazione
+1265	ganare	1	1	ganasce	Pannelli integrativi dei segnali
+1266	garze	1	1	garze	Guida in relazione alle qualità e condiz
+1267	gasolio	1	1	gasolio	Distanza di sicurezza
+1268	generale	1	1	generali	Definizioni stradali e di traffico; defi
+1269	generalità	1	1	generalità	Comportamenti per prevenire  incidenti s
+1270	generatore	1	1	generatore	Uso delle luci; uso dei dispositivi acus
+1271	gesto	1	1	gesto	Definizioni stradali e di traffico; defi
+1272	ginocchio	1	1	ginocchio	Dispositivi di equipaggiamento: funzione
+1273	gioia	1	1	gioia	Guida in relazione alle qualità e condiz
+1274	giornata	1	1	giornata	Uso delle luci; uso dei dispositivi acus
+1275	giro	1	1	giri	Limitazione dei consumi; rispetto dell¿a
+1276	giudice	1	1	giudice	Responsabilità civile, penale, amministr
+1277	gomito	1	1	gomito	Dispositivi di equipaggiamento: funzione
+1278	gommatura	1	1	gommatura	Ingombro della carreggiata; segnalazione
+1279	gommone	1	1	gommoni	Limiti di velocità; pericolo e intralcio
+1280	gradazione	1	1	gradazione	Responsabilità civile, penale, amministr
+1281	gradino	1	1	gradino	Segnaletica orizzontale; segni sugli ost
+1282	grandine	1	1	grandine	Limiti di velocità; pericolo e intralcio
+1283	guance	1	1	guance	Guida in relazione alle qualità e condiz
+1284	guantone	1	1	guantoni	Segnalazioni semaforiche; segnalazioni d
+1285	guinzaglio	1	1	guinzaglio	Ingombro della carreggiata; segnalazione
+1286	igiene	1	1	igiene	Fermata, sosta, arresto e partenza
+1287	imbocco	1	1	imbocchi	Norme sulla circol. dei veicoli; pos. de
+1288	imbottitura	1	1	imbottiture	Dispositivi di equipaggiamento: funzione
+1289	immobilità	1	1	immobilità	Fermata, sosta, arresto e partenza
+1290	impazienza	1	1	impazienza	Definizioni stradali e di traffico; defi
+1291	impennata	1	1	impennata	Comportamenti per prevenire  incidenti s
+1292	impiego	1	1	impiego	Segnali di divieto
+1293	importo	1	1	importi	Responsabilità civile, penale, amministr
+1294	imprevista	1	1	imprevisti	Limiti di velocità; pericolo e intralcio
+1295	imprudenza	1	1	imprudenze	Ingombro della carreggiata; segnalazione
+1296	incanalamento	1	1	incanalamento	Definizioni stradali e di traffico; defi
+1297	incolonnamento	1	1	incolonnamento	Comportamenti per prevenire  incidenti s
+1298	incoraggiamento	1	1	incoraggiamento	Segnaletica orizzontale; segni sugli ost
+1299	incrinatura	1	1	incrinature	Ingombro della carreggiata; segnalazione
+1300	indietro	1	1	indietro	Ingombro della carreggiata; segnalazione
+1301	indifferentemente	1	1	indifferentemente	Esempi di precedenza (ordine di preceden
+1302	indirizzo	1	1	indirizzo	Segnali di indicazione
+1303	individuazione	1	1	individuazione	Ingombro della carreggiata; segnalazione
+1304	individuo	1	1	individui	Limiti di velocità; pericolo e intralcio
+1305	influenza	1	1	influenza	Elementi costitutivi del veicolo importa
+1306	infortunistica	1	1	infortunistica	Responsabilità civile, penale, amministr
+1307	infuore	1	1	infuori	Ingombro della carreggiata; segnalazione
+1308	ingestione	1	1	ingestione	Responsabilità civile, penale, amministr
+1309	innaffiatrico	1	1	innaffiatrici	Segnali di divieto
+1310	innevamento	1	1	innevamento	Segnali complementari; segnali temporane
+1311	inserto	1	1	inserti	Dispositivi di equipaggiamento: funzione
+1312	insieme	1	1	insieme	Definizioni stradali e di traffico; defi
+1313	insofferenza	1	1	insofferenza	Definizioni stradali e di traffico; defi
+1314	instabilità	1	1	instabilità	Ingombro della carreggiata; segnalazione
+1315	intasamento	1	1	intasamento	Pannelli integrativi dei segnali
+1316	intensità	1	1	intensità	Responsabilità civile, penale, amministr
+1317	intermittenza	1	1	intermittenza	Limitazione dei consumi; rispetto dell¿a
+1318	interprete	1	1	interprete	Segnali di indicazione
+1319	intestatario	1	1	intestatario	Patenti di guida; documenti di circolazi
+1320	intolleranza	1	1	intolleranza	Norme sulla circol. dei veicoli; pos. de
+1321	invalida	1	1	invalidi	Segnali di divieto
+1322	invecchiamento	1	1	invecchiamento	Dispositivi di equipaggiamento: funzione
+1323	ippodromo	1	1	ippodromo	Segnali di obbligo
+1324	irritazione	1	1	irritazione	Limitazione dei consumi; rispetto dell¿a
+1325	istantaneo	1	1	istantaneo	Elementi costitutivi del veicolo importa
+1326	istruttore	1	1	istruttori	Dispositivi di equipaggiamento: funzione
+1327	istruzione	1	1	istruzioni	Comportamenti per prevenire  incidenti s
+1328	lacrimazione	1	1	lacrimazione	Guida in relazione alle qualità e condiz
+1329	lampeggiante	1	1	lampeggiante	Segnali di precedenza
+1330	lampeggio	1	1	lampeggio	Norme sulla circol. dei veicoli; pos. de
+1331	lana	1	1	lana	Elementi costitutivi del veicolo importa
+1332	lanterna	1	1	lanterna	Segnali complementari; segnali temporane
+1333	largo	1	1	larghi	Segnali di divieto
+1334	lasciandolo	1	1	lasciandolo	Segnali di obbligo
+1335	lettera	1	1	lettera	Patenti di guida; documenti di circolazi
+1336	leve	1	1	leve	Fermata, sosta, arresto e partenza
+1337	libretto	1	1	libretto	Responsabilità civile, penale, amministr
+1338	limitrofare	1	1	limitrofa	Ingombro della carreggiata; segnalazione
+1339	liquore	1	1	liquore	Responsabilità civile, penale, amministr
+1340	longherone	1	1	longherone	Elementi costitutivi del veicolo importa
+1341	lontananza	1	1	lontananza	Definizioni stradali e di traffico; defi
+1342	macchia	1	1	macchie	Guida in relazione alle qualità e condiz
+1343	macchinario	1	1	macchinari	Segnali complementari; segnali temporane
+1344	maggiorenne	1	1	maggiorenni	Dispositivi di equipaggiamento: funzione
+1345	mal	1	1	mal	Patenti di guida; documenti di circolazi
+1346	malagevola	1	1	malagevole	Limiti di velocità; pericolo e intralcio
+1347	malattia	1	1	malattie	Dispositivi di equipaggiamento: funzione
+1348	male	1	1	mal	Elementi costitutivi del veicolo importa
+1349	manomissione	1	1	manomissione	Elementi costitutivi del veicolo importa
+1350	manovre	1	1	manovre	Ingombro della carreggiata; segnalazione
+1351	manuale	1	1	manuale	Responsabilità civile, penale, amministr
+1352	marca	1	1	marca	Limiti di velocità; pericolo e intralcio
+1353	marciarvi	1	1	marciarvi	Segnaletica orizzontale; segni sugli ost
+1354	mareggiata	1	1	mareggiata	Pannelli integrativi dei segnali
+1355	mastice	1	1	mastice	Elementi costitutivi del veicolo importa
+1356	media	1	1	media	Norme sulla circol. dei veicoli; pos. de
+1357	meglio	1	1	meglio	Guida in relazione alle qualità e condiz
+1358	membro	1	1	membro	Segnali di indicazione
+1359	merceo	1	1	merce	Pannelli integrativi dei segnali
+1360	messa	1	1	messa	Limitazione dei consumi; rispetto dell¿a
+1361	metano	1	1	metano	Limitazione dei consumi; rispetto dell¿a
+1362	minibus	1	1	minibus	Patenti di guida; documenti di circolazi
+1363	ministero	1	1	ministero	Patenti di guida; documenti di circolazi
+1364	minore	1	1	minori	Ingombro della carreggiata; segnalazione
+1365	misura	1	1	misure	Guida in relazione alle qualità e condiz
+1366	modalità	1	1	modalità	Uso delle luci; uso dei dispositivi acus
+1367	modellismo	1	1	modellismo	Pannelli integrativi dei segnali
+1368	modello	1	1	modello	Patenti di guida; documenti di circolazi
+1369	moderazione	1	1	moderazione	Segnalazioni semaforiche; segnalazioni d
+1370	modificandone	1	1	modificandone	Comportamenti per prevenire  incidenti s
+1371	modulo	1	1	moduli	Comportamenti per prevenire  incidenti s
+1372	molla	1	1	molle	Elementi costitutivi del veicolo importa
+1373	morsetto	1	1	morsetti	Uso delle luci; uso dei dispositivi acus
+1374	morte	1	1	morte	Responsabilità civile, penale, amministr
+1375	motociclirre	1	1	motociclisti	Definizioni stradali e di traffico; defi
+1376	muretti	1	1	muretti	Segnali di pericolo
+1377	muscolatura	1	1	muscolatura	Dispositivi di equipaggiamento: funzione
+1378	museo	1	1	museo	Pannelli integrativi dei segnali
+1379	musica	1	1	musica	Responsabilità civile, penale, amministr
+1380	naso	1	1	naso	Guida in relazione alle qualità e condiz
+1381	navigazione	1	1	navigazione	Elementi costitutivi del veicolo importa
+1382	nazionalità	1	1	nazionalità	Segnali di indicazione
+1383	nazione	1	1	nazione	Segnali di indicazione
+1384	negozio	1	1	negozio	Segnali di indicazione
+1385	neopatentato	1	1	neopatentato	Patenti di guida; documenti di circolazi
+1386	netto	1	1	netto	Comportamenti per prevenire  incidenti s
+1387	nevicato	1	1	nevicata	Uso delle luci; uso dei dispositivi acus
+1388	nozione	1	1	nozioni	Responsabilità civile, penale, amministr
+1389	nuvola	1	1	nuvole	Pannelli integrativi dei segnali
+1390	nylon	1	1	nylon	Dispositivi di equipaggiamento: funzione
+1391	officine	1	1	officine	Pannelli integrativi dei segnali
+1392	officino	1	1	officina	Segnali di indicazione
+1393	oltrepassandolo	1	1	oltrepassandolo	Norme sulla circol. dei veicoli; pos. de
+1394	ombra	1	1	ombra	Comportamenti per prevenire  incidenti s
+1395	omicidio	1	1	omicidio	Responsabilità civile, penale, amministr
+1396	onde	1	1	onde	Norme sulla circol. dei veicoli; pos. de
+1397	osservanza	1	1	osservanza	Fermata, sosta, arresto e partenza
+1398	osso	1	1	osso	Guida in relazione alle qualità e condiz
+1399	ostruzione	1	1	ostruzioni	Guida in relazione alle qualità e condiz
+1400	ovalizzazione	1	1	ovalizzazione	Ingombro della carreggiata; segnalazione
+1401	paletto	1	1	paletto	Segnali complementari; segnali temporane
+1402	palmo	1	1	palmo	Dispositivi di equipaggiamento: funzione
+1403	palpebra	1	1	palpebra	Guida in relazione alle qualità e condiz
+1404	parete	1	1	parete	Segnali di pericolo
+1405	parola	1	1	parole	Guida in relazione alle qualità e condiz
+1406	particolarità	1	1	particolarità	Definizioni stradali e di traffico; defi
+1407	pascolo	1	1	pascolo	Segnali di pericolo
+1408	passeggino	1	1	passeggino	Limiti di velocità; pericolo e intralcio
+1409	pastiglia	1	1	pastiglie	Elementi costitutivi del veicolo importa
+1410	pasto	1	1	pasto	Guida in relazione alle qualità e condiz
+1411	paziente	1	1	paziente	Definizioni stradali e di traffico; defi
+1412	pellicolo	1	1	pellicole	Ingombro della carreggiata; segnalazione
+1413	pena	1	1	pene	Responsabilità civile, penale, amministr
+1414	permesso	1	1	permesso	Patenti di guida; documenti di circolazi
+1415	pesa	1	1	pesa	Segnali di divieto
+1416	pesatura	1	1	pesatura	Segnali di indicazione
+1417	pesca	1	1	pesca	Dispositivi di equipaggiamento: funzione
+1418	pezzo	1	1	pezzi	Comportamenti per prevenire  incidenti s
+1419	piscina	1	1	piscina	Pannelli integrativi dei segnali
+1420	plastica	1	1	plastica	Comportamenti per prevenire  incidenti s
+1421	poligono	1	1	poligono	Segnali di indicazione
+1422	polso	1	1	polso	Dispositivi di equipaggiamento: funzione
+1423	porre	1	1	posta	Segnali di obbligo
+1424	portapacco	1	1	portapacchi	Limitazione dei consumi; rispetto dell¿a
+1425	porzione	1	1	porzione	Norme sulla circol. dei veicoli; pos. de
+1426	possibile	1	1	possibile	Norme sul sorpasso
+1427	postazione	1	1	postazione	Segnali di indicazione
+1428	postino	1	1	postino	Dispositivi di equipaggiamento: funzione
+1429	potere	1	1	potere	Segnali di pericolo
+1430	pozzanghera	1	1	pozzanghere	Definizioni stradali e di traffico; defi
+1431	preannuncia	1	1	preannuncia	Segnali di precedenza
+1432	precauzione	1	1	precauzioni	Definizioni stradali e di traffico; defi
+1433	precoce	1	1	precoce	Elementi costitutivi del veicolo importa
+1434	pretensionatore	1	1	pretensionatore	Uso delle luci; uso dei dispositivi acus
+1435	procedura	1	1	procedura	Responsabilità civile, penale, amministr
+1436	processo	1	1	processo	Dispositivi di equipaggiamento: funzione
+1437	procinto	1	1	procinto	Limiti di velocità; pericolo e intralcio
+1438	professione	1	1	professione	Dispositivi di equipaggiamento: funzione
+1439	promiscua	1	1	promiscua	Comportamenti per prevenire  incidenti s
+1440	prontezza	1	1	prontezza	Distanza di sicurezza
+1441	pronuncia	1	1	pronuncia	Guida in relazione alle qualità e condiz
+1442	proseguimento	1	1	proseguimento	Segnali di divieto
+1443	protratta	1	1	protratta	Fermata, sosta, arresto e partenza
+1444	provincia	1	1	provincia	Segnali di indicazione
+1445	provvedimento	1	1	provvedimenti	Norme sulla circol. dei veicoli; pos. de
+1446	pulito	1	1	pulito	Guida in relazione alle qualità e condiz
+1447	punta	1	1	punte	Segnali complementari; segnali temporane
+1448	rabbia	1	1	rabbia	Guida in relazione alle qualità e condiz
+1449	raffineria	1	1	raffineria	Segnali di indicazione
+1450	rafforzato	1	1	rafforzati	Ingombro della carreggiata; segnalazione
+1451	ragione	1	1	ragioni	Elementi costitutivi del veicolo importa
+1452	razza	1	1	razze	Elementi costitutivi del veicolo importa
+1453	reato	1	1	reato	Responsabilità civile, penale, amministr
+1454	recinzione	1	1	recinzione	Segnali di pericolo
+1455	regolamentazione	1	1	regolamentazione	Comportamenti per prevenire  incidenti s
+1456	rendita	1	1	rendita	Responsabilità civile, penale, amministr
+1457	respirazione	1	1	respirazione	Guida in relazione alle qualità e condiz
+1458	resto	1	1	resti	Dispositivi di equipaggiamento: funzione
+1459	retro	1	1	retro	Distanza di sicurezza
+1460	ricerca	1	1	ricerca	Distanza di sicurezza
+1461	ricevuta	1	1	ricevuta	Patenti di guida; documenti di circolazi
+1462	richiedente	1	1	richiedente	Patenti di guida; documenti di circolazi
+1463	ricircolo	1	1	ricircolo	Limitazione dei consumi; rispetto dell¿a
+1464	riconoscimento	1	1	riconoscimento	Ingombro della carreggiata; segnalazione
+1465	ricostruzione	1	1	ricostruzione	Ingombro della carreggiata; segnalazione
+1466	ridotta	1	1	ridotta	Norme sul sorpasso
+1467	rifugio	1	1	rifugio	Segnaletica orizzontale; segni sugli ost
+1468	riga	1	1	riga	Segnali di indicazione
+1469	rilasciare	1	1	rilasciata	Patenti di guida; documenti di circolazi
+1470	rilevamento	1	1	rilevamento	Elementi costitutivi del veicolo importa
+1471	rilievo	1	1	rilievo	Definizioni stradali e di traffico; defi
+1472	riparo	1	1	riparo	Definizioni stradali e di traffico; defi
+1473	ripristino	1	1	ripristino	Segnali di precedenza
+1474	riquadro	1	1	riquadro	Segnali di indicazione
+1475	risalita	1	1	risalita	Pannelli integrativi dei segnali
+1476	riservata	1	1	riservata	Segnali di divieto
+1477	ritenere	1	1	ritenuta	Dispositivi di equipaggiamento: funzione
+1478	rivenditore	1	1	rivenditore	Limitazione dei consumi; rispetto dell¿a
+1479	robustezza	1	1	robustezza	Dispositivi di equipaggiamento: funzione
+1480	rossa	1	1	rossa	Segnali di pericolo
+1481	roulotte	1	1	roulotte	Ingombro della carreggiata; segnalazione
+1482	rovesciamento	1	1	rovesciamenti	Ingombro della carreggiata; segnalazione
+1483	ruggine	1	1	ruggine	Ingombro della carreggiata; segnalazione
+1484	sabbia	1	1	sabbia	Elementi costitutivi del veicolo importa
+1485	saltellamento	1	1	saltellamenti	Elementi costitutivi del veicolo importa
+1486	sbandi	1	1	sbandi	Elementi costitutivi del veicolo importa
+1487	sbarra	1	1	sbarre	Segnali complementari; segnali temporane
+1488	scadenza	1	1	scadenza	Patenti di guida; documenti di circolazi
+1489	scala	1	1	scala	Segnalazioni semaforiche; segnalazioni d
+1490	scalo	1	1	scali	Pannelli integrativi dei segnali
+1491	scalzamente	1	1	scalzamenti	Dispositivi di equipaggiamento: funzione
+1492	scarpa	1	1	scarpe	Dispositivi di equipaggiamento: funzione
+1493	scelta	1	1	scelta	Responsabilità civile, penale, amministr
+1494	schema	1	1	schema	Segnali di indicazione
+1495	schermo	1	1	schermo	Norme sulla circol. dei veicoli; pos. de
+1496	schiaffo	1	1	schiaffi	Guida in relazione alle qualità e condiz
+1497	schienale	1	1	schienale	Dispositivi di equipaggiamento: funzione
+1498	scivolamento	1	1	scivolamento	Dispositivi di equipaggiamento: funzione
+1499	sconnessione	1	1	sconnessioni	Limiti di velocità; pericolo e intralcio
+1500	scorrevole	1	1	scorrevole	Limitazione dei consumi; rispetto dell¿a
+1501	scure	1	1	scure	Guida in relazione alle qualità e condiz
+1502	seconda	1	1	seconde	Dispositivi di equipaggiamento: funzione
+1503	segatura	1	1	segatura	Ingombro della carreggiata; segnalazione
+1504	semirimorchio	1	1	semirimorchio	Definizioni stradali e di traffico; defi
+1505	sensibilità	1	1	sensibilità	Dispositivi di equipaggiamento: funzione
+1506	sequestro	1	1	sequestro	Patenti di guida; documenti di circolazi
+1507	serra	1	1	serra	Limitazione dei consumi; rispetto dell¿a
+1508	sfilamento	1	1	sfilamento	Dispositivi di equipaggiamento: funzione
+1509	sganciamento	1	1	sganciamento	Ingombro della carreggiata; segnalazione
+1510	sgonfiamente	1	1	sgonfiamenti	Elementi costitutivi del veicolo importa
+1511	sgrassante	1	1	sgrassante	Elementi costitutivi del veicolo importa
+1512	sidecar	1	1	sidecar	Definizioni stradali e di traffico; defi
+1513	significato	1	1	significato	Pannelli integrativi dei segnali
+1514	sintomo	1	1	sintomo	Limitazione dei consumi; rispetto dell¿a
+1515	slalom	1	1	slalom	Definizioni stradali e di traffico; defi
+1516	smog	1	1	smog	Limitazione dei consumi; rispetto dell¿a
+1517	sms	1	1	sms	Elementi costitutivi del veicolo importa
+1518	società	1	1	società	Segnali di obbligo
+1519	solco	1	1	solco	Comportamenti per prevenire  incidenti s
+1520	sollecitazione	1	1	sollecitazioni	Segnali di pericolo
+1521	sollevamento	1	1	sollevamento	Segnalazioni semaforiche; segnalazioni d
+1522	sollevare	1	1	solleva	Elementi costitutivi del veicolo importa
+1523	sonnolenzo	1	1	sonnolenza	Guida in relazione alle qualità e condiz
+1524	sonore	1	1	sonori	Ingombro della carreggiata; segnalazione
+1525	sopraggiungento	1	1	sopraggiungenti	Ingombro della carreggiata; segnalazione
+1526	sostegno	1	1	sostegni	Ingombro della carreggiata; segnalazione
+1527	sostituendolo	1	1	sostituendoli	Limitazione dei consumi; rispetto dell¿a
+1528	sottovalutazione	1	1	sottovalutazione	Guida in relazione alle qualità e condiz
+1529	sovrannumero	1	1	sovrannumero	Patenti di guida; documenti di circolazi
+1530	spazzola	1	1	spazzole	Elementi costitutivi del veicolo importa
+1531	specialista	1	1	specialista	Guida in relazione alle qualità e condiz
+1532	specifica	1	1	specifiche	Patenti di guida; documenti di circolazi
+1533	spento	1	1	spenti	Segnalazioni semaforiche; segnalazioni d
+1534	spesa	1	1	spesa	Norme sulla circol. dei veicoli; pos. de
+1535	sporgente	1	1	sporgenti	Ingombro della carreggiata; segnalazione
+1536	sprovvisto	1	1	sprovvisti	Segnali di divieto
+1537	stabilimento	1	1	stabilimenti	Segnali di pericolo
+1538	stallo	1	1	stallo	Fermata, sosta, arresto e partenza
+1539	strato	1	1	strato	Comportamenti per prevenire  incidenti s
+1540	stress	1	1	stress	Responsabilità civile, penale, amministr
+1541	strettoie	1	1	strettoie	Comportamenti per prevenire  incidenti s
+1542	stringa	1	1	stringhe	Dispositivi di equipaggiamento: funzione
+1543	strumento	1	1	strumenti	Dispositivi di equipaggiamento: funzione
+1544	sudore	1	1	sudore	Guida in relazione alle qualità e condiz
+1545	suola	1	1	suola	Dispositivi di equipaggiamento: funzione
+1546	supera	1	1	supera	Guida in relazione alle qualità e condiz
+1547	superalcolice	1	1	superalcolici	Guida in relazione alle qualità e condiz
+1548	supere	1	1	superi	Patenti di guida; documenti di circolazi
+1549	superfice	1	1	superfici	Dispositivi di equipaggiamento: funzione
+1550	supporto	1	1	supporto	Patenti di guida; documenti di circolazi
+1551	sviluppo	1	1	sviluppi	Patenti di guida; documenti di circolazi
+1552	tabaccheria	1	1	tabaccheria	Segnali di indicazione
+1553	taglia	1	1	taglia	Dispositivi di equipaggiamento: funzione
+1554	taglio	1	1	taglio	Dispositivi di equipaggiamento: funzione
+1555	tambure	1	1	tamburi	Elementi costitutivi del veicolo importa
+1556	tandem	1	1	tandem	Segnali di divieto
+1557	tappeto	1	1	tappeti	Comportamenti per prevenire  incidenti s
+1558	tara	1	1	tara	Segnali di divieto
+1559	targhetta	1	1	targhetta	Ingombro della carreggiata; segnalazione
+1560	tasso	1	1	tasso	Ingombro della carreggiata; segnalazione
+1561	telefone	1	1	telefoni	Segnali di indicazione
+1562	telo	1	1	telo	Comportamenti per prevenire  incidenti s
+1563	tenda	1	1	tende	Segnali di indicazione
+1564	tenditore	1	1	tenditore	Elementi costitutivi del veicolo importa
+1565	terriccio	1	1	terriccio	Definizioni stradali e di traffico; defi
+1566	tessuto	1	1	tessuti	Guida in relazione alle qualità e condiz
+1567	tiro	1	1	tiro	Segnali di indicazione
+1568	toglierglielo	1	1	toglierglielo	Guida in relazione alle qualità e condiz
+1569	tollerante	1	1	tolleranti	Definizioni stradali e di traffico; defi
+1570	torace	1	1	torace	Guida in relazione alle qualità e condiz
+1571	torsione	1	1	torsione	Ingombro della carreggiata; segnalazione
+1572	tossicità	1	1	tossicità	Elementi costitutivi del veicolo importa
+1573	totale	1	1	totale	Definizioni stradali e di traffico; defi
+1574	transitabilità	1	1	transitabilità	Segnali di indicazione
+1575	trasferimento	1	1	trasferimento	Definizioni stradali e di traffico; defi
+1576	trasparenza	1	1	trasparenza	Elementi costitutivi del veicolo importa
+1577	trattrice	1	1	trattrici	Segnali di divieto
+1578	traume	1	1	traumi	Dispositivi di equipaggiamento: funzione
+1579	traumo	1	1	traumi	Guida in relazione alle qualità e condiz
+1580	traversa	1	1	traversa	Segnali di indicazione
+1581	traverso	1	1	traversa	Segnali di indicazione
+1582	trekking	1	1	trekking	Dispositivi di equipaggiamento: funzione
+1583	turbolenza	1	1	turbolenze	Limitazione dei consumi; rispetto dell¿a
+1584	tè	1	1	tè	Guida in relazione alle qualità e condiz
+1585	udito	1	1	udito	Responsabilità civile, penale, amministr
+1586	umidità	1	1	umidità	Limitazione dei consumi; rispetto dell¿a
+1587	uniforme	1	1	uniforme	Segnalazioni semaforiche; segnalazioni d
+1588	urbano	1	1	urbani	Segnali di indicazione
+1589	usandone	1	1	usandone	Limitazione dei consumi; rispetto dell¿a
+1590	utilità	1	1	utilità	Dispositivi di equipaggiamento: funzione
+1591	vagante	1	1	vaganti	Segnali di pericolo
+1592	vagone	1	1	vagoni	Segnali di indicazione
+1593	valigetta	1	1	valigetta	Segnalazioni semaforiche; segnalazioni d
+1594	vampato	1	1	vampate	Guida in relazione alle qualità e condiz
+1595	vapore	1	1	vapore	Elementi costitutivi del veicolo importa
+1596	vela	1	1	vela	Segnali di pericolo
+1597	vernice	1	1	vernici	Dispositivi di equipaggiamento: funzione
+1598	vibrazione	1	1	vibrazioni	Norme sulla circol. dei veicoli; pos. de
+1599	vicenda	1	1	vicenda	Definizioni stradali e di traffico; defi
+1600	vigore	1	1	vigore	Segnali di divieto
+1601	visuale	1	1	visuale	Definizioni stradali e di traffico; defi
+1602	vitaliziare	1	1	vitalizia	Responsabilità civile, penale, amministr
+1603	vitalizio	1	1	vitalizio	Responsabilità civile, penale, amministr
+1604	volontaria	1	1	volontaria	Segnali di divieto
+1605	volontà	1	1	volontà	Responsabilità civile, penale, amministr
+1606	volume	1	1	volume	Responsabilità civile, penale, amministr
+1607	zoo	1	1	zoo	Segnali di pericolo
