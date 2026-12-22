@@ -544,6 +544,27 @@ class AppLocalizationsNe extends AppLocalizations {
   String get reviewReasonScheduled => 'निर्धारित पुनरावलोकन';
 
   @override
+  String get reviewNeedsPracticeTitle => 'अभ्यास आवश्यक';
+
+  @override
+  String reviewNeedsPracticeCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count कार्डहरूमा थप अभ्यास आवश्यक छ',
+      one: '1 कार्डमा थप अभ्यास आवश्यक छ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reviewNeedsPracticeDesc =>
+      'हालसालै दुई पटक गलत भएका वा “मलाई राम्रोसँग थाहा छ” भन्दा गलत भएका शब्दहरू। लगातार दुई पटक सही उत्तर दिएपछि यहाँबाट हट्नेछन्।';
+
+  @override
+  String get reviewStartNeedsPractice => 'कठिन कार्ड अभ्यास गर्नुहोस्';
+
+  @override
   String reviewBookmarkedTitle(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

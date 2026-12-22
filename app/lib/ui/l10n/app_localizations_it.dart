@@ -546,6 +546,27 @@ class AppLocalizationsIt extends AppLocalizations {
   String get reviewReasonScheduled => 'Ripasso programmato';
 
   @override
+  String get reviewNeedsPracticeTitle => 'Da esercitare';
+
+  @override
+  String reviewNeedsPracticeCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count schede richiedono più pratica',
+      one: '1 scheda richiede più pratica',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reviewNeedsPracticeDesc =>
+      'Parole sbagliate due volte di recente o sbagliate con “Lo so bene”. Rispondi correttamente due volte di fila per superarle.';
+
+  @override
+  String get reviewStartNeedsPractice => 'Esercita le schede difficili';
+
+  @override
   String reviewBookmarkedTitle(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,

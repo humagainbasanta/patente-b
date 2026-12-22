@@ -266,6 +266,17 @@
   "reviewReasonLearning": "Learning step",
   "reviewReasonMisconception": "Priority review",
   "reviewReasonScheduled": "Scheduled review",
+  "reviewNeedsPracticeTitle": "Needs practice",
+  "reviewNeedsPracticeCount": "{count, plural, =1{1 card needs extra practice} other{{count} cards need extra practice}}",
+  "@reviewNeedsPracticeCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewNeedsPracticeDesc": "Words missed twice recently or missed when marked “I know this well”. Get two right in a row to clear them.",
+  "reviewStartNeedsPractice": "Practise tricky cards",
   "reviewBookmarkedTitle": "{count, plural, =1{1 saved word} other{{count} saved words}}",
   "@reviewBookmarkedTitle": {
     "placeholders": {

@@ -27,6 +27,7 @@ class LearnerProgressSnapshot {
     required this.todayScoredCount,
     required this.delayedRecallAttempts,
     required this.delayedRecallCorrect,
+    this.strugglingCards = const [],
   });
 
   final DateTime generatedAtUtc;
@@ -43,6 +44,7 @@ class LearnerProgressSnapshot {
   final int todayScoredCount;
   final int delayedRecallAttempts;
   final int delayedRecallCorrect;
+  final List<String> strugglingCards;
 
   int get dueCount => dueCards.length;
 
@@ -229,6 +231,9 @@ abstract final class LearnerProgressQueries {
       todayScoredCount: todayScoredCount,
       delayedRecallAttempts: delayedAttempts,
       delayedRecallCorrect: delayedCorrect,
+      strugglingCards: List<String>.unmodifiable(
+        strugglingCardIds(eventsByCard),
+      ),
     );
   }
 

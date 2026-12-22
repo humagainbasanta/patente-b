@@ -955,6 +955,30 @@ abstract class AppLocalizations {
   /// **'Scheduled review'**
   String get reviewReasonScheduled;
 
+  /// No description provided for @reviewNeedsPracticeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs practice'**
+  String get reviewNeedsPracticeTitle;
+
+  /// No description provided for @reviewNeedsPracticeCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 card needs extra practice} other{{count} cards need extra practice}}'**
+  String reviewNeedsPracticeCount(int count);
+
+  /// No description provided for @reviewNeedsPracticeDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Words missed twice recently or missed when marked “I know this well”. Get two right in a row to clear them.'**
+  String get reviewNeedsPracticeDesc;
+
+  /// No description provided for @reviewStartNeedsPractice.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise tricky cards'**
+  String get reviewStartNeedsPractice;
+
   /// No description provided for @reviewBookmarkedTitle.
   ///
   /// In en, this message translates to:

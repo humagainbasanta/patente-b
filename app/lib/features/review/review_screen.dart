@@ -24,6 +24,17 @@ class ReviewScreen extends ConsumerWidget {
     final progress = progressAsync.value;
     final dueCards = progress?.dueCards ?? const [];
     final dueCount = dueCards.length;
+    final strugglingCards = progress?.strugglingCards ?? const [];
+    final strugglingConcepts = <ContentConcept>[];
+    if (content != null && strugglingCards.isNotEmpty) {
+      final seen = <String>{};
+      for (final cardId in strugglingCards) {
+        final cid = cardId.split('|').first;
+        if (!seen.add(cid)) continue;
+        final concept = content.getConcept(cid);
+        if (concept != null) strugglingConcepts.add(concept);
+      }
+    }
 
     // Group due cards by lesson so multi-lesson packs show clear coverage.
     final dueByLesson = <ContentLesson, int>{};
@@ -108,6 +119,80 @@ class ReviewScreen extends ConsumerWidget {
                 ),
               ),
             ),
+            if (strugglingCards.isNotEmpty) ...[
+              const SizedBox(height: AppSpacing.space4),
+              Card(
+                key: const Key('review_needs_practice_card'),
+                child: Padding(
+                  padding: const EdgeInsets.all(AppSpacing.space4),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Icon(
+                            Icons.priority_high_rounded,
+                            color: context.semanticColors.incorrect.ink,
+                          ),
+                          const SizedBox(width: AppSpacing.space2),
+                          Expanded(
+                            child: Text(
+                              l10n.reviewNeedsPracticeTitle,
+                              style: context.appTypography.title,
+                              textHeightBehavior:
+                                  AppTypography.devanagariTextHeightBehavior,
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: AppSpacing.space1),
+                      Text(
+                        l10n.reviewNeedsPracticeCount(strugglingCards.length),
+                        style: AppTypography.tabular(
+                          context.appTypography.bodyLarge,
+                        ),
+                        textHeightBehavior:
+                            AppTypography.devanagariTextHeightBehavior,
+                      ),
+                      const SizedBox(height: AppSpacing.space1),
+                      Text(
+                        l10n.reviewNeedsPracticeDesc,
+                        style: context.appTypography.bodyMedium,
+                        textHeightBehavior:
+                            AppTypography.devanagariTextHeightBehavior,
+                      ),
+                      if (strugglingConcepts.isNotEmpty) ...[
+                        const SizedBox(height: AppSpacing.space3),
+                        Wrap(
+                          spacing: AppSpacing.space2,
+                          runSpacing: AppSpacing.space2,
+                          children: [
+                            for (final concept in strugglingConcepts)
+                              Chip(
+                                key: Key(
+                                  'review_struggling_concept_${concept.id}',
+                                ),
+                                label: Text(concept.displayIt),
+                              ),
+                          ],
+                        ),
+                      ],
+                      const SizedBox(height: AppSpacing.space3),
+                      SizedBox(
+                        width: double.infinity,
+                        child: FilledButton.tonal(
+                          key: const Key('review_start_struggling_button'),
+                          onPressed: () => context.push(
+                            '${AppRoutes.reviewSession}?struggling=true',
+                          ),
+                          child: Text(l10n.reviewStartNeedsPractice),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
             const SizedBox(height: AppSpacing.space4),
             Card(
               child: Padding(
