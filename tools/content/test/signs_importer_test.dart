@@ -212,4 +212,46 @@ void main() {
     expect(report.errors, anyElement(contains('missing source')));
     expect(report.errors, anyElement(contains('unknown official quiz_id')));
   });
+
+  test(
+      'importSigns prefers curated name_it and meanings from the source record',
+      () {
+    final tmp = Directory.systemTemp.createTempSync('signs_curated_test_');
+    addTearDown(() => tmp.deleteSync(recursive: true));
+    final signsDir = Directory('${tmp.path}/src')..createSync();
+    Directory('${signsDir.path}/png').createSync();
+    File('${signsDir.path}/png/stop.png')
+        .writeAsBytesSync([0x89, 0x50, 0x4E, 0x47, 1]);
+    File('${signsDir.path}/signs.json').writeAsStringSync(jsonEncode([
+      {
+        'file': 'stop.png',
+        'title': 'Segnale stradale italiano - fermarsi e dare precedenza.svg',
+        'kind': 'priority',
+        'name_it': 'fermarsi e dare precedenza - stop',
+        'meaning_en': 'STOP and give way',
+        'meaning_ne': 'रोक्नुहोस् र बाटो दिनुहोस्',
+        'license': 'Public domain',
+        'author': 'MIT',
+        'source': 'https://commons.wikimedia.org/wiki/File:stop.svg',
+      },
+    ]));
+    final feedback = File('${tmp.path}/fb.jsonl')
+      ..writeAsStringSync('{"file":"stop.png","decision":"approve"}\n');
+    final repo = Directory('${tmp.path}/repo')..createSync();
+    File('${repo.path}/content/official/quiz_ab.json')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(jsonEncode({'questions': []}));
+
+    final res = importSigns(
+      repoRoot: repo.path,
+      signsDir: signsDir.path,
+      feedbackPath: feedback.path,
+      resizeWithSips: false,
+    );
+
+    final sign = res.signs.single;
+    expect(sign['name_it'], 'fermarsi e dare precedenza - stop');
+    expect(sign['meaning_en'], 'STOP and give way');
+    expect(sign['meaning_ne'], 'रोक्नुहोस् र बाटो दिनुहोस्');
+  });
 }
