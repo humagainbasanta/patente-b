@@ -9,6 +9,8 @@ import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
 import '../../ui/ui.dart';
 import 'dictionary_detail_screen.dart';
+import 'dictionary_practice_screen.dart';
+import 'vocabulary_quiz_screen.dart';
 
 enum _DictFilter { all, needsReview, saved }
 
@@ -69,6 +71,53 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
               padding: const EdgeInsets.fromLTRB(
                 AppSpacing.space4,
                 AppSpacing.space3,
+                AppSpacing.space4,
+                AppSpacing.space1,
+              ),
+              child: Align(
+                alignment: Alignment.centerLeft,
+                child: Wrap(
+                  spacing: AppSpacing.space2,
+                  runSpacing: AppSpacing.space2,
+                  children: [
+                    FilledButton.tonalIcon(
+                      key: const Key('dict_practice_button'),
+                      onPressed: () =>
+                          Navigator.of(context, rootNavigator: true).push<void>(
+                            MaterialPageRoute<void>(
+                              builder: (_) => const DictionaryPracticeScreen(),
+                            ),
+                          ),
+                      icon: const Icon(Icons.style_outlined, size: 18),
+                      label: Text(
+                        l10n.dictPracticeButton,
+                        textHeightBehavior:
+                            AppTypography.devanagariTextHeightBehavior,
+                      ),
+                    ),
+                    OutlinedButton.icon(
+                      key: const Key('dict_vocab_quiz_button'),
+                      onPressed: () =>
+                          Navigator.of(context, rootNavigator: true).push<void>(
+                            MaterialPageRoute<void>(
+                              builder: (_) => const VocabularyQuizScreen(),
+                            ),
+                          ),
+                      icon: const Icon(Icons.quiz_outlined, size: 18),
+                      label: Text(
+                        l10n.dictVocabQuizButton,
+                        textHeightBehavior:
+                            AppTypography.devanagariTextHeightBehavior,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(
+                AppSpacing.space4,
+                AppSpacing.space2,
                 AppSpacing.space4,
                 AppSpacing.space2,
               ),
@@ -151,11 +200,16 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
                     )
                   : ListView.separated(
                       padding: const EdgeInsets.all(AppSpacing.space4),
-                      itemCount: filtered.length + 1,
+                      itemCount:
+                          filtered.length +
+                          (_searchController.text.trim().isEmpty ? 1 : 0),
                       separatorBuilder: (_, _) =>
                           const SizedBox(height: AppSpacing.space2),
                       itemBuilder: (context, index) {
-                        if (index == 0) {
+                        final showSignsBanner = _searchController.text
+                            .trim()
+                            .isEmpty;
+                        if (showSignsBanner && index == 0) {
                           return Card(
                             child: ListTile(
                               key: const Key('dictionary_open_signs_button'),
@@ -180,7 +234,8 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
                             ),
                           );
                         }
-                        final concept = filtered[index - 1];
+                        final concept =
+                            filtered[showSignsBanner ? index - 1 : index];
                         final image = concept.imageId == null
                             ? null
                             : content.getImage(concept.imageId!);

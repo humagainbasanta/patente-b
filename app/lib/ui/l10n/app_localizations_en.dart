@@ -981,4 +981,62 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsAutoPlayWords => 'Play words automatically';
+
+  @override
+  String get dictPracticeButton => 'Practice';
+
+  @override
+  String get dictVocabQuizButton => 'Vocabulary quiz';
+
+  @override
+  String get dictFilterWithPictures => 'With pictures';
+
+  @override
+  String get dictPracticeTitle => 'Dictionary practice';
+
+  @override
+  String get dictPracticeReveal => 'Show meaning';
+
+  @override
+  String get dictPracticeDidNotKnow => 'Didn\'t know';
+
+  @override
+  String dictPracticeCompleted(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count words',
+      one: '1 word',
+    );
+    return 'Practised $_temp0';
+  }
+
+  @override
+  String get dictPracticeEmptyFilter => 'No words match this filter.';
+
+  @override
+  String get dictPracticeAgain => 'Practise again';
+
+  @override
+  String get vocabQuizTitle => 'Vocabulary quiz';
+
+  @override
+  String get vocabQuizPickMeaning => 'Pick the meaning';
+
+  @override
+  String get vocabQuizPickWordAudio => 'Listen and pick the Italian word';
+
+  @override
+  String get vocabQuizPickPicture => 'Pick the matching picture';
+
+  @override
+  String vocabQuizScoreSummary(int correct, int total, int percent) {
+    return 'Score: $correct/$total ($percent%)';
+  }
+
+  @override
+  String get vocabQuizSavedToHistory => 'Saved to quiz history.';
+
+  @override
+  String get vocabQuizPlayAgain => 'New 20-question quiz';
 }

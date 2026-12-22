@@ -978,4 +978,62 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get settingsAutoPlayWords => 'शब्दहरू स्वतः सुनाउनुहोस्';
+
+  @override
+  String get dictPracticeButton => 'अभ्यास';
+
+  @override
+  String get dictVocabQuizButton => 'शब्दावली क्विज';
+
+  @override
+  String get dictFilterWithPictures => 'चित्रसहित';
+
+  @override
+  String get dictPracticeTitle => 'शब्दकोश अभ्यास';
+
+  @override
+  String get dictPracticeReveal => 'अर्थ हेर्नुहोस्';
+
+  @override
+  String get dictPracticeDidNotKnow => 'थाहा थिएन';
+
+  @override
+  String dictPracticeCompleted(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count शब्दहरू',
+      one: '1 शब्द',
+    );
+    return '$_temp0 अभ्यास गरियो';
+  }
+
+  @override
+  String get dictPracticeEmptyFilter => 'यो फिल्टरमा कुनै शब्द छैन।';
+
+  @override
+  String get dictPracticeAgain => 'फेरि अभ्यास गर्नुहोस्';
+
+  @override
+  String get vocabQuizTitle => 'शब्दावली क्विज';
+
+  @override
+  String get vocabQuizPickMeaning => 'सही अर्थ छान्नुहोस्';
+
+  @override
+  String get vocabQuizPickWordAudio => 'सुन्नुहोस् र इटालियन शब्द छान्नुहोस्';
+
+  @override
+  String get vocabQuizPickPicture => 'मिल्ने चित्र छान्नुहोस्';
+
+  @override
+  String vocabQuizScoreSummary(int correct, int total, int percent) {
+    return 'अङ्क: $correct/$total ($percent%)';
+  }
+
+  @override
+  String get vocabQuizSavedToHistory => 'क्विज इतिहासमा बचत गरियो।';
+
+  @override
+  String get vocabQuizPlayAgain => 'नयाँ २० प्रश्नको क्विज';
 }

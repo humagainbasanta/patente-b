@@ -980,4 +980,62 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get settingsAutoPlayWords => 'Riproduci automaticamente le parole';
+
+  @override
+  String get dictPracticeButton => 'Esercitati';
+
+  @override
+  String get dictVocabQuizButton => 'Quiz vocaboli';
+
+  @override
+  String get dictFilterWithPictures => 'Con immagini';
+
+  @override
+  String get dictPracticeTitle => 'Pratica dizionario';
+
+  @override
+  String get dictPracticeReveal => 'Mostra significato';
+
+  @override
+  String get dictPracticeDidNotKnow => 'Non lo sapevo';
+
+  @override
+  String dictPracticeCompleted(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count parole',
+      one: '1 parola',
+    );
+    return 'Ripassate $_temp0';
+  }
+
+  @override
+  String get dictPracticeEmptyFilter => 'Nessuna parola per questo filtro.';
+
+  @override
+  String get dictPracticeAgain => 'Esercitati di nuovo';
+
+  @override
+  String get vocabQuizTitle => 'Quiz vocaboli';
+
+  @override
+  String get vocabQuizPickMeaning => 'Scegli il significato';
+
+  @override
+  String get vocabQuizPickWordAudio => 'Ascolta e scegli la parola italiana';
+
+  @override
+  String get vocabQuizPickPicture => 'Scegli l\'immagine corretta';
+
+  @override
+  String vocabQuizScoreSummary(int correct, int total, int percent) {
+    return 'Punteggio: $correct/$total ($percent%)';
+  }
+
+  @override
+  String get vocabQuizSavedToHistory => 'Salvato nello storico dei quiz.';
+
+  @override
+  String get vocabQuizPlayAgain => 'Nuovo quiz da 20 domande';
 }
