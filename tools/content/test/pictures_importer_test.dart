@@ -39,7 +39,7 @@ void main() {
   });
 
   test(
-      'importPictures copies approved matched PNGs, sets vocabulary image, preserves lesson1 media, and lists unmatched',
+      'importPictures writes approved matched JPEGs, removes stale PNGs, sets vocabulary image, preserves lesson1 media, and lists unmatched',
       () {
     final tmp = Directory.systemTemp.createTempSync('pictures_import_test_');
     addTearDown(() => tmp.deleteSync(recursive: true));
@@ -104,6 +104,14 @@ void main() {
         ],
       }));
 
+    // Seed a stale old PNG to verify the importer removes it.
+    File('${repo.path}/app/assets/media/words/img_noun_veicolo.png')
+      ..createSync(recursive: true)
+      ..writeAsBytesSync([1, 2, 3]);
+    File('${repo.path}/content/media/words/img_noun_veicolo.png')
+      ..createSync(recursive: true)
+      ..writeAsBytesSync([1, 2, 3]);
+
     final res = importPictures(
       repoRoot: repo.path,
       generatedDir: genDir.path,
@@ -116,12 +124,22 @@ void main() {
     expect(res.matched.map((m) => m.conceptId).toList(), ['voc_veicolo']);
     expect(res.unmatched.map((u) => u.imageId).toList(), ['img_noun_ruota']);
     expect(
-      File('${repo.path}/app/assets/media/words/img_noun_veicolo.png')
+      File('${repo.path}/app/assets/media/words/img_noun_veicolo.jpg')
           .existsSync(),
       isTrue,
     );
     expect(
-      File('${repo.path}/app/assets/media/words/img_noun_ruota.png')
+      File('${repo.path}/app/assets/media/words/img_noun_veicolo.png')
+          .existsSync(),
+      isFalse,
+    );
+    expect(
+      File('${repo.path}/content/media/words/img_noun_veicolo.png')
+          .existsSync(),
+      isFalse,
+    );
+    expect(
+      File('${repo.path}/app/assets/media/words/img_noun_ruota.jpg')
           .existsSync(),
       isFalse,
     );
@@ -137,15 +155,71 @@ void main() {
     final updatedManifest = jsonDecode(
       File('${repo.path}/content/media/manifest.json').readAsStringSync(),
     ) as Map<String, dynamic>;
-    final ids = (updatedManifest['images'] as List<dynamic>)
-        .cast<Map<String, dynamic>>()
-        .map((m) => m['id'])
-        .toList();
-    expect(ids, ['img_voc_strada', 'img_noun_veicolo']);
+    final entries = (updatedManifest['images'] as List<dynamic>)
+        .cast<Map<String, dynamic>>();
+    expect(
+      entries.map((m) => m['id']).toList(),
+      ['img_voc_strada', 'img_noun_veicolo'],
+    );
+    expect(entries.last['file'], 'media/words/img_noun_veicolo.jpg');
+    expect(entries.last['mime'], 'image/jpeg');
 
     expect(
       File('${repo.path}/docs/content/PICTURES.md').readAsStringSync(),
       contains('FLUX.2 klein 4B'),
     );
+  });
+
+  group('validateWordPictureSizes and validateWordPictures', () {
+    test('accepts files within 150 KB each and 40 MB total', () {
+      final report = validateWordPictureSizes({
+        'a.jpg': 35 * 1024,
+        'b.jpg': wordPictureMaxFileBytes,
+      });
+      expect(report.ok, isTrue, reason: report.errors.join('\n'));
+    });
+
+    test('rejects a single picture exceeding 150 KB', () {
+      final report = validateWordPictureSizes({
+        'ok.jpg': 40 * 1024,
+        'too_big.jpg': wordPictureMaxFileBytes + 1,
+      });
+      expect(report.ok, isFalse);
+      expect(report.errors.single, contains('too_big.jpg'));
+      expect(report.errors.single, contains('150 KB'));
+    });
+
+    test('rejects total word pictures exceeding 40 MB', () {
+      final files = <String, int>{
+        for (var i = 0; i < 400; i++) 'img_$i.jpg': 110 * 1024,
+      };
+      final report = validateWordPictureSizes(files);
+      expect(report.ok, isFalse);
+      expect(report.errors.single, contains('40 MB'));
+    });
+
+    test('real repo bundled word pictures pass size and checksum checks', () {
+      final repoRoot = Directory.current.parent.parent.path;
+      final report = validateWordPictures(repoRoot, checkBundledCopies: true);
+      expect(report.ok, isTrue, reason: report.errors.join('\n'));
+    });
+
+    test('flags leftover unreferenced PNG files in words directory', () {
+      final tmp = Directory.systemTemp.createTempSync('pictures_validate_');
+      addTearDown(() => tmp.deleteSync(recursive: true));
+      File('${tmp.path}/content/media/manifest.json')
+        ..createSync(recursive: true)
+        ..writeAsStringSync(jsonEncode({'images': <Object?>[]}));
+      File('${tmp.path}/app/assets/media/words/stale.png')
+        ..createSync(recursive: true)
+        ..writeAsBytesSync([1, 2, 3]);
+
+      final report = validateWordPictures(tmp.path, checkBundledCopies: true);
+      expect(report.ok, isFalse);
+      expect(
+        report.errors.join('\n'),
+        contains('unreferenced file app/assets/media/words/stale.png'),
+      );
+    });
   });
 }

@@ -1,8 +1,15 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'pack_builder.dart';
 import 'sha256.dart';
 import 'signs_importer.dart';
+
+/// Per-file size budget for bundled vocabulary word pictures (150 KB).
+const wordPictureMaxFileBytes = 150 * 1024;
+
+/// Total size budget for all bundled vocabulary word pictures (40 MB).
+const wordPicturesMaxTotalBytes = 40 * 1024 * 1024;
 
 /// Strips a leading Italian definite or indefinite article (`il `, `lo `, `la `,
 /// `l'`, `i `, `gli `, `le `, `un `, `uno `, `una `, `un'`) and normalizes
@@ -99,14 +106,15 @@ class PictureImportResult {
   final int totalAssetBytes;
 }
 
-/// Re-runnable IMG-002 importer:
+/// Re-runnable IMG-002 / IMG-003 importer:
 /// 1. Reads approved generated word pictures for their current round.
 /// 2. Matches each approved picture to an existing concept in
 ///    `content/seed/vocabulary.json` by lemma (ignoring a leading article).
-/// 3. Copies & resizes matched PNGs to 512 px into `content/media/words/` and
-///    `app/assets/media/words/`.
+/// 3. Converts & resizes matched source images to 512 px JPEG (quality 80) into
+///    `content/media/words/` and `app/assets/media/words/`.
 /// 4. Updates `content/media/manifest.json`, sets `"image"` on matched concepts
-///    in `content/seed/vocabulary.json`, and writes `docs/content/PICTURES.md`.
+///    in `content/seed/vocabulary.json`, removes stale files (including old
+///    PNGs), and writes `docs/content/PICTURES.md`.
 PictureImportResult importPictures({
   required String repoRoot,
   required String generatedDir,
@@ -207,21 +215,35 @@ PictureImportResult importPictures({
     }
 
     final conceptId = concept['id'] as String;
-    final outFileName = '$id.png';
+    final outFileName = '$id.jpg';
     final contentDst = File('${contentWordsDir.path}/$outFileName');
     final appDst = File('${appWordsDir.path}/$outFileName');
 
-    srcFile.copySync(contentDst.path);
     if (resizeWithSips) {
-      final res = Process.runSync('sips', ['-Z', '512', contentDst.path]);
+      final sipsArgs = [
+        '-s',
+        'format',
+        'jpeg',
+        '-s',
+        'formatOptions',
+        '80',
+        '-Z',
+        '512',
+        srcFile.path,
+        '--out',
+        contentDst.path,
+      ];
+      final res = Process.runSync('sips', sipsArgs);
       if (res.exitCode != 0) {
         throw ProcessException(
           'sips',
-          ['-Z', '512', contentDst.path],
+          sipsArgs,
           '${res.stderr}',
           res.exitCode,
         );
       }
+    } else {
+      srcFile.copySync(contentDst.path);
     }
     final resizedBytes = contentDst.readAsBytesSync();
     appDst.writeAsBytesSync(resizedBytes);
@@ -241,7 +263,7 @@ PictureImportResult importPictures({
       'concept_id': conceptId,
       'kind': 'illustration',
       'file': 'media/words/$outFileName',
-      'mime': 'image/png',
+      'mime': 'image/jpeg',
       'width': 512,
       'height': 512,
       'sha256': digest,
@@ -291,7 +313,7 @@ PictureImportResult importPictures({
     }
   }
 
-  // Clean stale PNGs from both words directories.
+  // Clean stale files (including old PNGs) from both words directories.
   var totalBytes = 0;
   for (final dir in [contentWordsDir, appWordsDir]) {
     for (final f in dir.listSync().whereType<File>()) {
@@ -357,7 +379,10 @@ String renderPicturesDocsMarkdown({
       '- **Licence**: Apache-2.0 model, locally generated original artwork; '
       'each bundled image was individually reviewed and approved by the product owner.',
     )
-    ..writeln('- **Dimensions**: Resized to 512 px (`sips -Z 512`).')
+    ..writeln(
+      '- **Format & dimensions**: Resized to 512 px JPEG at quality 80 '
+      '(`sips -s format jpeg -s formatOptions 80 -Z 512`).',
+    )
     ..writeln(
       '- **Policy**: Traffic signs are never AI-generated; real road signs come '
       'exclusively from Wikimedia Commons (see `docs/content/SIGNS.md`).',
@@ -395,4 +420,137 @@ String renderPicturesDocsMarkdown({
     }
   }
   return sb.toString();
+}
+
+/// Validates per-file and total byte budgets for vocabulary word pictures.
+ValidationReport validateWordPictureSizes(
+  Map<String, int> bytesByFile, {
+  int maxFileBytes = wordPictureMaxFileBytes,
+  int maxTotalBytes = wordPicturesMaxTotalBytes,
+}) {
+  final r = ValidationReport();
+  var totalBytes = 0;
+  final sortedFiles = bytesByFile.keys.toList()..sort();
+  for (final name in sortedFiles) {
+    final size = bytesByFile[name]!;
+    totalBytes += size;
+    if (size > maxFileBytes) {
+      final kb = (size / 1024).toStringAsFixed(1);
+      final limitKb = (maxFileBytes / 1024).toStringAsFixed(0);
+      r.errors.add(
+        'word_pictures: $name is $kb KB (exceeds $limitKb KB per-file limit)',
+      );
+    }
+  }
+  if (totalBytes > maxTotalBytes) {
+    final mb = (totalBytes / (1024 * 1024)).toStringAsFixed(2);
+    final limitMb = (maxTotalBytes / (1024 * 1024)).toStringAsFixed(0);
+    r.errors.add(
+      'word_pictures: total size is $mb MB (exceeds $limitMb MB total limit)',
+    );
+  }
+  return r;
+}
+
+/// Validates bundled vocabulary word pictures under `content/media/words/` and
+/// `app/assets/media/words/`:
+/// - every manifest `media/words/*` entry exists and matches its SHA-256;
+/// - no stale unreferenced files (such as old PNGs) linger in either folder;
+/// - every picture is <= [maxFileBytes] (150 KB) and total size is <=
+///   [maxTotalBytes] (40 MB).
+ValidationReport validateWordPictures(
+  String repoRoot, {
+  bool checkBundledCopies = true,
+  int maxFileBytes = wordPictureMaxFileBytes,
+  int maxTotalBytes = wordPicturesMaxTotalBytes,
+}) {
+  final r = ValidationReport();
+  final manifestFile = File('$repoRoot/content/media/manifest.json');
+  if (!manifestFile.existsSync()) {
+    r.errors.add('word_pictures: missing content/media/manifest.json');
+    return r;
+  }
+
+  final manifestDoc =
+      jsonDecode(manifestFile.readAsStringSync()) as Map<String, Object?>;
+  final wordEntries = ((manifestDoc['images'] as List?) ?? const [])
+      .cast<Map<String, Object?>>()
+      .where((m) => (m['file'] as String? ?? '').startsWith('media/words/'))
+      .toList();
+
+  final expectedNames = <String>{};
+  final contentSizes = <String, int>{};
+  final bundledSizes = <String, int>{};
+
+  for (final entry in wordEntries) {
+    final rel = entry['file'] as String;
+    final name = rel.substring('media/words/'.length);
+    expectedNames.add(name);
+    final expectedSha = entry['sha256'] as String?;
+
+    final contentFile = File('$repoRoot/content/$rel');
+    if (!contentFile.existsSync()) {
+      r.errors.add('word_pictures: missing content/$rel');
+    } else {
+      final bytes = contentFile.readAsBytesSync();
+      contentSizes[name] = bytes.length;
+      if (expectedSha != null && sha256Hex(bytes) != expectedSha) {
+        r.errors.add('word_pictures: content/$rel sha256 mismatch');
+      }
+    }
+
+    if (checkBundledCopies) {
+      final appFile = File('$repoRoot/app/assets/$rel');
+      if (!appFile.existsSync()) {
+        r.errors.add('word_pictures: missing bundled app/assets/$rel');
+      } else {
+        final bytes = appFile.readAsBytesSync();
+        bundledSizes[name] = bytes.length;
+        if (expectedSha != null && sha256Hex(bytes) != expectedSha) {
+          r.errors.add('word_pictures: app/assets/$rel sha256 mismatch');
+        }
+      }
+    }
+  }
+
+  // Detect any leftover/unreferenced files (e.g. old PNGs) and include them in
+  // size checks.
+  final contentDir = Directory('$repoRoot/content/media/words');
+  if (contentDir.existsSync()) {
+    for (final f in contentDir.listSync().whereType<File>()) {
+      final name = f.uri.pathSegments.last;
+      if (name == '.gitkeep') continue;
+      if (!expectedNames.contains(name)) {
+        r.errors.add(
+          'word_pictures: unreferenced file content/media/words/$name',
+        );
+        contentSizes[name] = f.lengthSync();
+      }
+    }
+  }
+
+  if (checkBundledCopies) {
+    final appDir = Directory('$repoRoot/app/assets/media/words');
+    if (appDir.existsSync()) {
+      for (final f in appDir.listSync().whereType<File>()) {
+        final name = f.uri.pathSegments.last;
+        if (name == '.gitkeep') continue;
+        if (!expectedNames.contains(name)) {
+          r.errors.add(
+            'word_pictures: unreferenced file app/assets/media/words/$name',
+          );
+          bundledSizes[name] = f.lengthSync();
+        }
+      }
+    }
+  }
+
+  final sizeReport = validateWordPictureSizes(
+    checkBundledCopies && bundledSizes.isNotEmpty ? bundledSizes : contentSizes,
+    maxFileBytes: maxFileBytes,
+    maxTotalBytes: maxTotalBytes,
+  );
+  r.errors.addAll(sizeReport.errors);
+  r.warnings.addAll(sizeReport.warnings);
+  return r;
 }
