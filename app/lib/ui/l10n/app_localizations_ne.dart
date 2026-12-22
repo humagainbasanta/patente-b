@@ -864,4 +864,65 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get signsReviewPrompt => 'यो सडक सङ्केतको अर्थ के हो?';
+
+  @override
+  String get examEndAction => 'परीक्षा समाप्त';
+
+  @override
+  String get examEndDialogTitle => 'परीक्षा समाप्त गर्ने?';
+
+  @override
+  String examEndDialogBody(int answered, int total, int unanswered) {
+    String _temp0 = intl.Intl.pluralLogic(
+      unanswered,
+      locale: localeName,
+      other: '$unanswered (गल्ती मानिन्छन्)',
+      one: '1 (गल्ती मानिन्छ)',
+      zero: '0',
+    );
+    return 'अहिलेसम्मका तपाईँका उत्तरहरूको मूल्याङ्कन गरिनेछ। उत्तर दिइएको: $answered / $total · उत्तर नदिइएको: $_temp0।';
+  }
+
+  @override
+  String get examContinueAction => 'परीक्षा जारी राख्नुहोस्';
+
+  @override
+  String get examEndAndSeeResult => 'समाप्त गरी नतिजा हेर्नुहोस्';
+
+  @override
+  String examResultCorrectCount(int correct, int total) {
+    return 'सही: $correct/$total';
+  }
+
+  @override
+  String examResultWrongCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count गलत',
+      one: '1 गलत',
+      zero: '0 गलत',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String examResultUnansweredCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count उत्तर नदिइएको (गल्ती मानिन्छन्)',
+      one: '1 उत्तर नदिइएको (गल्ती मानिन्छ)',
+      zero: '0 उत्तर नदिइएको',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String examYourAnswerLabel(String answer) {
+    return 'तपाईँको उत्तर: $answer';
+  }
+
+  @override
+  String get examUnansweredLabel => 'उत्तर नदिइएको';
 }

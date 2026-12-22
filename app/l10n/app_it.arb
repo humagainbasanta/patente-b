@@ -221,5 +221,15 @@
   "signsAuthorLabel": "Autore",
   "signsSourceLabel": "Fonte",
   "signsOfficialRefLabel": "Riferimento normativo (DPR 495/1992)",
-  "signsReviewPrompt": "Che cosa indica questo segnale stradale?"
+  "signsReviewPrompt": "Che cosa indica questo segnale stradale?",
+  "examEndAction": "Termina esame",
+  "examEndDialogTitle": "Terminare l'esame?",
+  "examEndDialogBody": "Le risposte date finora verranno valutate. Risposte: {answered} di {total} · Senza risposta: {unanswered, plural, =0{0} =1{1 (conta come errore)} other{{unanswered} (contano come errori)}}.",
+  "examContinueAction": "Continua esame",
+  "examEndAndSeeResult": "Termina e vedi risultato",
+  "examResultCorrectCount": "Corrette: {correct}/{total}",
+  "examResultWrongCount": "{count, plural, =0{0 errate} =1{1 errata} other{{count} errate}}",
+  "examResultUnansweredCount": "{count, plural, =0{0 senza risposta} =1{1 senza risposta (conta come errore)} other{{count} senza risposta (contano come errori)}}",
+  "examYourAnswerLabel": "Tua risposta: {answer}",
+  "examUnansweredLabel": "Senza risposta"
 }
