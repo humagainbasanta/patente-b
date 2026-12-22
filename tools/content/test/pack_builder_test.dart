@@ -29,7 +29,11 @@ void main() {
 
   test('Lesson 1 images are present, hashed and used', () {
     final images = (pack['images'] as List).cast<Map<String, Object?>>();
-    expect(images, hasLength(8));
+    final lesson1Images = images
+        .where((i) => (i['file'] as String).startsWith('media/lesson1/'))
+        .toList();
+    expect(lesson1Images, hasLength(8));
+    expect(images.length, greaterThanOrEqualTo(8));
     final lesson1 = (pack['lessons'] as List).first as Map<String, Object?>;
     final lesson1ConceptIds = (lesson1['concept_ids'] as List).toSet();
     final concepts = (pack['concepts'] as List).cast<Map<String, Object?>>();

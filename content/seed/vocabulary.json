@@ -14,7 +14,8 @@
     "source_ids": [
       "R24"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_strada"
   },
   {
     "id": "voc_carreggiata",
@@ -48,7 +49,8 @@
     "source_ids": [
       "R24"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_corsia"
   },
   {
     "id": "voc_marciapiede",
@@ -99,7 +101,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_incrocio"
   },
   {
     "id": "voc_rotatoria",
@@ -133,7 +136,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_semaforo"
   },
   {
     "id": "voc_veicolo",
@@ -150,7 +154,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_veicolo"
   },
   {
     "id": "voc_conducente",
@@ -167,7 +172,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_conducente"
   },
   {
     "id": "voc_ciclista",
@@ -235,7 +241,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_autocarro"
   },
   {
     "id": "voc_autobus",
@@ -252,7 +259,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_autobus"
   },
   {
     "id": "voc_curva",
@@ -269,7 +277,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_curva"
   },
   {
     "id": "voc_dosso",
@@ -337,7 +346,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_autostrada"
   },
   {
     "id": "voc_banchina",
@@ -456,7 +466,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_pneumatico"
   },
   {
     "id": "voc_proiettore",
@@ -539,7 +550,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_verb_guidare"
   },
   {
     "id": "voc_fermarsi",
@@ -554,7 +566,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_verb_fermarsi"
   },
   {
     "id": "voc_frenare",
@@ -614,7 +627,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_verb_svoltare"
   },
   {
     "id": "voc_sorpassare",
@@ -629,7 +643,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_verb_sorpassare"
   },
   {
     "id": "voc_sostare",
@@ -674,7 +689,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_verb_attraversare"
   },
   {
     "id": "voc_parcheggiare",
@@ -1207,7 +1223,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_striscia"
   },
   {
     "id": "voc_pericolo",
@@ -1292,7 +1309,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_destra"
   },
   {
     "id": "voc_sinistra",
@@ -1539,7 +1557,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_sorpasso"
   },
   {
     "id": "voc_sosta",
@@ -1556,7 +1575,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_sosta"
   },
   {
     "id": "voc_fermata",
@@ -1675,7 +1695,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_luce"
   },
   {
     "id": "voc_spia",
@@ -1724,7 +1745,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_verb_accendere"
   },
   {
     "id": "voc_sicurezza",
@@ -1758,7 +1780,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_incidente"
   },
   {
     "id": "voc_prudenza",
@@ -1843,7 +1866,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_motore"
   },
   {
     "id": "voc_carico",
@@ -1860,7 +1884,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_carico"
   },
   {
     "id": "voc_massa",

@@ -192,6 +192,581 @@
       "review_status": "draft",
       "reviewer": null,
       "notes": "Original diagram, not an official sign. Needs human review before approved."
+    },
+    {
+      "id": "img_noun_autobus",
+      "concept_id": "voc_autobus",
+      "kind": "illustration",
+      "file": "media/words/img_noun_autobus.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "3c75a39da449b5dcf76af7899363be7a90ba6cbfb6bcd405186dce541afd3a10",
+      "alt_text": {
+        "it": "Illustrazione: l'autobus.",
+        "en": "Illustration of bus (l'autobus).",
+        "ne": "बस को चित्र (l'autobus)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_autocarro",
+      "concept_id": "voc_autocarro",
+      "kind": "illustration",
+      "file": "media/words/img_noun_autocarro.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "8f904b153219990ea7fba1946ea4b529d62f059f3cde7b4e207ed8b9cd07db1b",
+      "alt_text": {
+        "it": "Illustrazione: l'autocarro.",
+        "en": "Illustration of truck (l'autocarro).",
+        "ne": "ट्रक को चित्र (l'autocarro)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_autostrada",
+      "concept_id": "voc_autostrada",
+      "kind": "illustration",
+      "file": "media/words/img_noun_autostrada.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "a1978fe2bbd01d182fc0f5bef8a6cecedcc21adbf621fee6fbe33670cd03a193",
+      "alt_text": {
+        "it": "Illustrazione: l'autostrada.",
+        "en": "Illustration of motorway (l'autostrada).",
+        "ne": "द्रुतमार्ग को चित्र (l'autostrada)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_carico",
+      "concept_id": "voc_carico",
+      "kind": "illustration",
+      "file": "media/words/img_noun_carico.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "986a4e58d7e3b623f17d39de4d6a5ff8e4f298f48dc4cbb5433a69d3c445cbf3",
+      "alt_text": {
+        "it": "Illustrazione: il carico.",
+        "en": "Illustration of load / cargo (il carico).",
+        "ne": "भार / सामान को चित्र (il carico)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_conducente",
+      "concept_id": "voc_conducente",
+      "kind": "illustration",
+      "file": "media/words/img_noun_conducente.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "b790bd845075e76ab8a251db97fe2e6348465780bc34b059e4ada4dd9ff1c684",
+      "alt_text": {
+        "it": "Illustrazione: il conducente.",
+        "en": "Illustration of driver (il conducente).",
+        "ne": "चालक को चित्र (il conducente)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_corsia",
+      "concept_id": "voc_corsia",
+      "kind": "illustration",
+      "file": "media/words/img_noun_corsia.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "356a7fdcebedc06fb68d5d2a94d9114435a0503695f6b38827d979a3537f92cb",
+      "alt_text": {
+        "it": "Illustrazione: la corsia.",
+        "en": "Illustration of traffic lane (la corsia).",
+        "ne": "सवारी लेन को चित्र (la corsia)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_curva",
+      "concept_id": "voc_curva",
+      "kind": "illustration",
+      "file": "media/words/img_noun_curva.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "ef044dd371a5ed8060f2880f91a9c7a24792d5d59b9ead7b08017d3c5ba3f396",
+      "alt_text": {
+        "it": "Illustrazione: la curva.",
+        "en": "Illustration of bend (la curva).",
+        "ne": "मोड को चित्र (la curva)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_destra",
+      "concept_id": "voc_destra",
+      "kind": "illustration",
+      "file": "media/words/img_noun_destra.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "8ea7a93a3c988cb7c174aff468ed863f994198c8455660af096542d8113be717",
+      "alt_text": {
+        "it": "Illustrazione: la destra.",
+        "en": "Illustration of right side / right (la destra).",
+        "ne": "दायाँ को चित्र (la destra)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_incidente",
+      "concept_id": "voc_incidente",
+      "kind": "illustration",
+      "file": "media/words/img_noun_incidente.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "b2ca14b6343404284ada0051ef131483c6f5f9696ebe71d9bfd82cb7c61bc840",
+      "alt_text": {
+        "it": "Illustrazione: l'incidente.",
+        "en": "Illustration of accident / crash (l'incidente).",
+        "ne": "दुर्घटना को चित्र (l'incidente)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_incrocio",
+      "concept_id": "voc_incrocio",
+      "kind": "illustration",
+      "file": "media/words/img_noun_incrocio.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "00282ec50fb29c4e02ffa838b84bdb2247ada9d2be36de88844bff9ebacaaace",
+      "alt_text": {
+        "it": "Illustrazione: l'incrocio.",
+        "en": "Illustration of intersection (l'incrocio).",
+        "ne": "चोक को चित्र (l'incrocio)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_luce",
+      "concept_id": "voc_luce",
+      "kind": "illustration",
+      "file": "media/words/img_noun_luce.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "4f51a8a649ec93e5ff6968e1a03675d370c5c909a91c16e9d306abdf8d7e2cd8",
+      "alt_text": {
+        "it": "Illustrazione: la luce.",
+        "en": "Illustration of light (la luce).",
+        "ne": "बत्ती को चित्र (la luce)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_motore",
+      "concept_id": "voc_motore",
+      "kind": "illustration",
+      "file": "media/words/img_noun_motore.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "3fad27da264360a30224eed65e776846d536d4b91fcb315f9ccd278fb361fd28",
+      "alt_text": {
+        "it": "Illustrazione: il motore.",
+        "en": "Illustration of engine / motor (il motore).",
+        "ne": "इन्जिन को चित्र (il motore)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_pneumatico",
+      "concept_id": "voc_pneumatico",
+      "kind": "illustration",
+      "file": "media/words/img_noun_pneumatico.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "936500be4c5e6ab88e3c7d41348df48a45f118a2bb35f2cd49ef3f7a4133fe84",
+      "alt_text": {
+        "it": "Illustrazione: il pneumatico.",
+        "en": "Illustration of tyre (il pneumatico).",
+        "ne": "टायर को चित्र (il pneumatico)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_semaforo",
+      "concept_id": "voc_semaforo",
+      "kind": "illustration",
+      "file": "media/words/img_noun_semaforo.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "07bf7efb5f5f7bd16019f55017c52db515b0c14d397722857b066259aa9c1e4a",
+      "alt_text": {
+        "it": "Illustrazione: il semaforo.",
+        "en": "Illustration of traffic light (il semaforo).",
+        "ne": "ट्राफिक बत्ती को चित्र (il semaforo)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_sorpasso",
+      "concept_id": "voc_sorpasso",
+      "kind": "illustration",
+      "file": "media/words/img_noun_sorpasso.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "aecd892eb30f3d08848fc417a3cd98281904d9bd2d7b2a4ca5d7880a9bd23d21",
+      "alt_text": {
+        "it": "Illustrazione: il sorpasso.",
+        "en": "Illustration of overtaking (il sorpasso).",
+        "ne": "ओभरटेकिङ को चित्र (il sorpasso)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_sosta",
+      "concept_id": "voc_sosta",
+      "kind": "illustration",
+      "file": "media/words/img_noun_sosta.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "62caac0491255d2b5725517189799fec3ed1b6d17ca5503f630c04017bb601c7",
+      "alt_text": {
+        "it": "Illustrazione: la sosta.",
+        "en": "Illustration of parking (extended stop) (la sosta).",
+        "ne": "पार्किङ (लामो रोकाइ) को चित्र (la sosta)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_strada",
+      "concept_id": "voc_strada",
+      "kind": "illustration",
+      "file": "media/words/img_noun_strada.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "f11d7615a1639306e1c81f739ea4fc48df475a54072b5873c0777e869d7f7464",
+      "alt_text": {
+        "it": "Illustrazione: la strada.",
+        "en": "Illustration of road (la strada).",
+        "ne": "सडक को चित्र (la strada)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_striscia",
+      "concept_id": "voc_striscia",
+      "kind": "illustration",
+      "file": "media/words/img_noun_striscia.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "06983d7d8d8ab221031c3bafbfde9ab63cda16ec566943643cc49e9521d0f82b",
+      "alt_text": {
+        "it": "Illustrazione: la striscia.",
+        "en": "Illustration of road marking line (la striscia).",
+        "ne": "सडकको रेखा को चित्र (la striscia)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_noun_veicolo",
+      "concept_id": "voc_veicolo",
+      "kind": "illustration",
+      "file": "media/words/img_noun_veicolo.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "77836162ed0fef089c0098de9c5a64142b4b880a2793e897c4288e0e26ec738f",
+      "alt_text": {
+        "it": "Illustrazione: il veicolo.",
+        "en": "Illustration of vehicle (il veicolo).",
+        "ne": "सवारी साधन को चित्र (il veicolo)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_verb_accendere",
+      "concept_id": "voc_accendere",
+      "kind": "illustration",
+      "file": "media/words/img_verb_accendere.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "42b90c32d9cc33d34f0fd61fdc92b891deeef4ad54027c732f81bb540f6e401a",
+      "alt_text": {
+        "it": "Illustrazione: accendere.",
+        "en": "Illustration of to switch on / turn on (accendere).",
+        "ne": "बाल्नु को चित्र (accendere)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_verb_attraversare",
+      "concept_id": "voc_attraversare",
+      "kind": "illustration",
+      "file": "media/words/img_verb_attraversare.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "bb7e891888d347a661e1e5adee277a9d6b980f9ba67da2a262422a241b323cc7",
+      "alt_text": {
+        "it": "Illustrazione: attraversare.",
+        "en": "Illustration of to cross (attraversare).",
+        "ne": "पार गर्नु को चित्र (attraversare)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_verb_fermarsi",
+      "concept_id": "voc_fermarsi",
+      "kind": "illustration",
+      "file": "media/words/img_verb_fermarsi.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "273e7d770ec30680c2499a20e29c68d9196a063cb46519c100da6b4a7ca3448b",
+      "alt_text": {
+        "it": "Illustrazione: fermarsi.",
+        "en": "Illustration of to stop (fermarsi).",
+        "ne": "रोकिनु को चित्र (fermarsi)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_verb_guidare",
+      "concept_id": "voc_guidare",
+      "kind": "illustration",
+      "file": "media/words/img_verb_guidare.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "bc17d9c3f06e6bdb708a7ea3da635bc599a6d219cd2a0a9b740a2da5c691c6ff",
+      "alt_text": {
+        "it": "Illustrazione: guidare.",
+        "en": "Illustration of to drive (guidare).",
+        "ne": "गाडी चलाउनु को चित्र (guidare)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_verb_sorpassare",
+      "concept_id": "voc_sorpassare",
+      "kind": "illustration",
+      "file": "media/words/img_verb_sorpassare.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "f29e487213c1bdba3bee42b24f2bdf7ac8b673f7d593521b5f9d5fd73cb394ad",
+      "alt_text": {
+        "it": "Illustrazione: sorpassare.",
+        "en": "Illustration of to overtake (sorpassare).",
+        "ne": "ओभरटेक गर्नु को चित्र (sorpassare)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
+    },
+    {
+      "id": "img_verb_svoltare",
+      "concept_id": "voc_svoltare",
+      "kind": "illustration",
+      "file": "media/words/img_verb_svoltare.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sha256": "6bdd13fe831c98828f857a4e21b217ab2cb8f482f7873302bb17d49f7eaadb90",
+      "alt_text": {
+        "it": "Illustrazione: svoltare.",
+        "en": "Illustration of to turn (svoltare).",
+        "ne": "मोडिनु को चित्र (svoltare)।"
+      },
+      "origin": "ai_generated",
+      "generator": "FLUX.2 klein 4B (Apache-2.0, locally generated)",
+      "generated_at": "2026-12-22",
+      "brief": "patente-source/db/images/image_list.json (outside repo)",
+      "license": "Apache-2.0 model (FLUX.2 klein 4B), locally generated; owner-approved",
+      "review_status": "approved",
+      "reviewer": "owner",
+      "notes": "Original flat vector illustration of vocabulary word; not a traffic sign."
     }
   ],
   "concepts": [
@@ -211,7 +786,7 @@
         "R24"
       ],
       "status": "draft",
-      "image": "img_voc_strada"
+      "image": "img_noun_strada"
     },
     {
       "id": "voc_carreggiata",
@@ -247,7 +822,7 @@
         "R24"
       ],
       "status": "draft",
-      "image": "img_voc_corsia"
+      "image": "img_noun_corsia"
     },
     {
       "id": "voc_marciapiede",
@@ -301,7 +876,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": "img_voc_incrocio"
+      "image": "img_noun_incrocio"
     },
     {
       "id": "voc_rotatoria",
@@ -337,7 +912,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": "img_voc_semaforo"
+      "image": "img_noun_semaforo"
     },
     {
       "id": "voc_veicolo",
@@ -355,7 +930,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_veicolo"
     },
     {
       "id": "voc_conducente",
@@ -373,7 +948,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_conducente"
     },
     {
       "id": "voc_ciclista",
@@ -445,7 +1020,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_autocarro"
     },
     {
       "id": "voc_autobus",
@@ -463,7 +1038,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_autobus"
     },
     {
       "id": "voc_curva",
@@ -481,7 +1056,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_curva"
     },
     {
       "id": "voc_dosso",
@@ -553,7 +1128,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_autostrada"
     },
     {
       "id": "voc_banchina",
@@ -679,7 +1254,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_pneumatico"
     },
     {
       "id": "voc_proiettore",
@@ -767,8 +1342,8 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "article_it": null,
-      "image": null
+      "image": "img_verb_guidare",
+      "article_it": null
     },
     {
       "id": "voc_fermarsi",
@@ -784,8 +1359,8 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "article_it": null,
-      "image": null
+      "image": "img_verb_fermarsi",
+      "article_it": null
     },
     {
       "id": "voc_frenare",
@@ -852,8 +1427,8 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "article_it": null,
-      "image": null
+      "image": "img_verb_svoltare",
+      "article_it": null
     },
     {
       "id": "voc_sorpassare",
@@ -869,8 +1444,8 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "article_it": null,
-      "image": null
+      "image": "img_verb_sorpassare",
+      "article_it": null
     },
     {
       "id": "voc_sostare",
@@ -920,8 +1495,8 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "article_it": null,
-      "image": null
+      "image": "img_verb_attraversare",
+      "article_it": null
     },
     {
       "id": "voc_parcheggiare",
@@ -1520,7 +2095,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_striscia"
     },
     {
       "id": "voc_pericolo",
@@ -1610,7 +2185,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_destra"
     },
     {
       "id": "voc_sinistra",
@@ -1876,7 +2451,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_sorpasso"
     },
     {
       "id": "voc_sosta",
@@ -1894,7 +2469,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_sosta"
     },
     {
       "id": "voc_fermata",
@@ -2020,7 +2595,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_luce"
     },
     {
       "id": "voc_spia",
@@ -2072,8 +2647,8 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "article_it": null,
-      "image": null
+      "image": "img_verb_accendere",
+      "article_it": null
     },
     {
       "id": "voc_sicurezza",
@@ -2109,7 +2684,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_incidente"
     },
     {
       "id": "voc_prudenza",
@@ -2199,7 +2774,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_motore"
     },
     {
       "id": "voc_carico",
@@ -2217,7 +2792,7 @@
         "draft_general_language"
       ],
       "status": "draft",
-      "image": null
+      "image": "img_noun_carico"
     },
     {
       "id": "voc_massa",
