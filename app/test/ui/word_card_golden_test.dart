@@ -90,11 +90,11 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      // Precache the approved FLUX.2 word picture so it paints in the golden.
+      // Precache the approved FLUX.2 word picture (JPEG) so it paints in the golden.
       await tester.runAsync(() async {
         final ctx = tester.element(find.byType(ConceptMediaFrame));
         await precacheImage(
-          const AssetImage('assets/media/words/img_noun_veicolo.png'),
+          const AssetImage('assets/media/words/img_noun_veicolo.jpg'),
           ctx,
         );
       });

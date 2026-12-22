@@ -3,6 +3,7 @@
 import 'dart:io';
 
 import 'package:content_tools/pack_builder.dart';
+import 'package:content_tools/pictures_importer.dart';
 import 'package:content_tools/signs_importer.dart';
 
 void main(List<String> args) {
@@ -26,6 +27,12 @@ void main(List<String> args) {
   );
   report.errors.addAll(signsReport.errors);
   report.warnings.addAll(signsReport.warnings);
+  final wordPicturesReport = validateWordPictures(
+    repo,
+    checkBundledCopies: check || outIdx >= 0,
+  );
+  report.errors.addAll(wordPicturesReport.errors);
+  report.warnings.addAll(wordPicturesReport.warnings);
   for (final w in report.warnings) {
     stdout.writeln('warning: $w');
   }

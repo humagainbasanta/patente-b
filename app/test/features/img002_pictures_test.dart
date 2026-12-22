@@ -18,24 +18,25 @@ void main() {
     content = await ContentRepository.load();
   });
 
-  test('IMG-002 links all 64 approved word pictures to matching vocabulary concepts in pack.json', () {
+  test('IMG-002/IMG-003 links all 64 approved JPEG word pictures to matching vocabulary concepts in pack.json', () {
     final wordImages = content.images
         .where((img) => img.assetPath.startsWith('assets/media/words/'))
         .toList();
     expect(wordImages.length, 64);
+    expect(wordImages.every((img) => img.assetPath.endsWith('.jpg')), isTrue);
 
     final veicolo = content.getConcept('voc_veicolo')!;
     expect(veicolo.imageId, 'img_noun_veicolo');
     expect(
       content.getImage(veicolo.imageId!)?.assetPath,
-      'assets/media/words/img_noun_veicolo.png',
+      'assets/media/words/img_noun_veicolo.jpg',
     );
 
     final autovettura = content.getConcept('voc_autovettura')!;
     expect(autovettura.imageId, 'img_noun_autovettura');
     expect(
       content.getImage(autovettura.imageId!)?.assetPath,
-      'assets/media/words/img_noun_autovettura.png',
+      'assets/media/words/img_noun_autovettura.jpg',
     );
 
     // Concepts without an approved word picture cleanly remain null (fallback).
@@ -77,7 +78,7 @@ void main() {
       final frame = tester.widget<ConceptMediaFrame>(
         find.byType(ConceptMediaFrame),
       );
-      expect(frame.imageAssetPath, 'assets/media/words/img_noun_veicolo.png');
+      expect(frame.imageAssetPath, 'assets/media/words/img_noun_veicolo.jpg');
 
       // 2. Review (voluntary extra practice scoped to voc_veicolo): shows picture on choice card.
       await tester.pumpWidget(
@@ -236,7 +237,7 @@ void main() {
       );
       expect(
         detailFrame.imageAssetPath,
-        'assets/media/words/img_noun_veicolo.png',
+        'assets/media/words/img_noun_veicolo.jpg',
       );
       expect(tester.takeException(), isNull);
     },
