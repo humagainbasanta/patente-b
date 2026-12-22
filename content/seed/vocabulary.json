@@ -765,5 +765,125 @@
       "draft_general_language"
     ],
     "status": "draft"
+  },
+  {
+    "id": "voc_obbligatorio",
+    "lemma_it": "obbligatorio",
+    "pos": "adjective",
+    "meaning_en": "mandatory",
+    "meaning_ne": "अनिवार्य",
+    "definition_it": "Imposto dalla legge o da un segnale stradale, senza scelta.",
+    "example_it": "La cintura di sicurezza è obbligatoria per tutti.",
+    "example_en": "The seat belt is mandatory for everyone.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_vietato",
+    "lemma_it": "vietato",
+    "pos": "adjective",
+    "meaning_en": "prohibited",
+    "meaning_ne": "निषेधित",
+    "definition_it": "Non permesso dalla legge o da un segnale di divieto.",
+    "example_it": "La sosta è vietata in curva e sul dosso.",
+    "example_en": "Parking is prohibited on a bend and on a hill crest.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_consentito",
+    "lemma_it": "consentito",
+    "pos": "adjective",
+    "meaning_en": "permitted",
+    "meaning_ne": "अनुमति प्राप्त",
+    "definition_it": "Permesso dalle regole della circolazione.",
+    "example_it": "La sosta è consentita negli spazi del parcheggio.",
+    "example_en": "Parking is permitted in the parking area spaces.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_pericoloso",
+    "lemma_it": "pericoloso",
+    "pos": "adjective",
+    "meaning_en": "dangerous",
+    "meaning_ne": "खतरनाक",
+    "definition_it": "Che può causare un rischio o un incidente stradale.",
+    "example_it": "La curva senza visibilità è pericolosa.",
+    "example_en": "A blind bend is dangerous.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_scivoloso",
+    "lemma_it": "scivoloso",
+    "pos": "adjective",
+    "meaning_en": "slippery",
+    "meaning_ne": "चिप्लो",
+    "definition_it": "Che fa perdere aderenza ai pneumatici, per pioggia, neve o ghiaccio.",
+    "example_it": "La carreggiata bagnata diventa molto scivolosa.",
+    "example_en": "The wet carriageway becomes very slippery.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_stretto",
+    "lemma_it": "stretto",
+    "pos": "adjective",
+    "meaning_en": "narrow",
+    "meaning_ne": "साँघुरो",
+    "definition_it": "Di larghezza ridotta rispetto al normale spazio di transito.",
+    "example_it": "La corsia stretta richiede velocità moderata.",
+    "example_en": "The narrow lane requires moderate speed.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_massimo",
+    "lemma_it": "massimo",
+    "pos": "adjective",
+    "meaning_en": "maximum",
+    "meaning_ne": "अधिकतम",
+    "definition_it": "Che indica il limite più alto che non si può superare.",
+    "example_it": "Il conducente rispetta la velocità massima consentita.",
+    "example_en": "The driver obeys the maximum permitted speed.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_minimo",
+    "lemma_it": "minimo",
+    "pos": "adjective",
+    "meaning_en": "minimum",
+    "meaning_ne": "न्यूनतम",
+    "definition_it": "Che indica il valore più basso richiesto dalla regola.",
+    "example_it": "Su alcune corsie esiste una velocità minima obbligatoria.",
+    "example_en": "On some lanes there is a mandatory minimum speed.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
   }
 ]

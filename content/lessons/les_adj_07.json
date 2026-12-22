@@ -1,0 +1,1174 @@
+{
+  "id": "les_adj_07",
+  "order": 7,
+  "topic_id": "top_rule_adjectives",
+  "title": {
+    "it": "Aggettivi di regole e condizioni",
+    "en": "Adjectives of rules and conditions",
+    "ne": "नियम र अवस्थाका विशेषणहरू"
+  },
+  "concept_ids": [
+    "voc_obbligatorio",
+    "voc_vietato",
+    "voc_consentito",
+    "voc_pericoloso",
+    "voc_scivoloso",
+    "voc_stretto",
+    "voc_massimo",
+    "voc_minimo"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex_l7_voc_obbligatorio_discover",
+      "type": "discover",
+      "concept_id": "voc_obbligatorio",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "obbligatorio"
+      }
+    },
+    {
+      "id": "ex_l7_voc_vietato_discover",
+      "type": "discover",
+      "concept_id": "voc_vietato",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "vietato"
+      }
+    },
+    {
+      "id": "ex_l7_voc_consentito_discover",
+      "type": "discover",
+      "concept_id": "voc_consentito",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "consentito"
+      }
+    },
+    {
+      "id": "ex_l7_voc_pericoloso_discover",
+      "type": "discover",
+      "concept_id": "voc_pericoloso",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "pericoloso"
+      }
+    },
+    {
+      "id": "ex_l7_voc_scivoloso_discover",
+      "type": "discover",
+      "concept_id": "voc_scivoloso",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "scivoloso"
+      }
+    },
+    {
+      "id": "ex_l7_voc_stretto_discover",
+      "type": "discover",
+      "concept_id": "voc_stretto",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "stretto"
+      }
+    },
+    {
+      "id": "ex_l7_voc_massimo_discover",
+      "type": "discover",
+      "concept_id": "voc_massimo",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "massimo"
+      }
+    },
+    {
+      "id": "ex_l7_voc_minimo_discover",
+      "type": "discover",
+      "concept_id": "voc_minimo",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "minimo"
+      }
+    },
+    {
+      "id": "ex_l7_voc_obbligatorio_meaning",
+      "type": "choice",
+      "concept_id": "voc_obbligatorio",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "obbligatorio",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_obbligatorio",
+          "text": {
+            "en": "mandatory",
+            "ne": "अनिवार्य"
+          }
+        },
+        {
+          "id": "voc_vietato",
+          "text": {
+            "en": "prohibited",
+            "ne": "निषेधित"
+          }
+        },
+        {
+          "id": "voc_pericoloso",
+          "text": {
+            "en": "dangerous",
+            "ne": "खतरनाक"
+          }
+        },
+        {
+          "id": "voc_stretto",
+          "text": {
+            "en": "narrow",
+            "ne": "साँघुरो"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_obbligatorio"
+      },
+      "feedback": {
+        "en": "‘Obbligatorio’ (feminine: ‘obbligatoria’) means mandatory — you must obey it.",
+        "ne": "‘Obbligatorio’ (स्त्रीलिङ्ग: ‘obbligatoria’) को अर्थ अनिवार्य हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_vietato_meaning",
+      "type": "choice",
+      "concept_id": "voc_vietato",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "vietato",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_consentito",
+          "text": {
+            "en": "permitted",
+            "ne": "अनुमति प्राप्त"
+          }
+        },
+        {
+          "id": "voc_vietato",
+          "text": {
+            "en": "prohibited",
+            "ne": "निषेधित"
+          }
+        },
+        {
+          "id": "voc_scivoloso",
+          "text": {
+            "en": "slippery",
+            "ne": "चिप्लो"
+          }
+        },
+        {
+          "id": "voc_massimo",
+          "text": {
+            "en": "maximum",
+            "ne": "अधिकतम"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_vietato"
+      },
+      "feedback": {
+        "en": "‘Vietato’ (feminine: ‘vietata’) means prohibited / forbidden.",
+        "ne": "‘Vietato’ (स्त्रीलिङ्ग: ‘vietata’) को अर्थ निषेधित (मनाही) हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_consentito_meaning",
+      "type": "choice",
+      "concept_id": "voc_consentito",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "consentito",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_pericoloso",
+          "text": {
+            "en": "dangerous",
+            "ne": "खतरनाक"
+          }
+        },
+        {
+          "id": "voc_stretto",
+          "text": {
+            "en": "narrow",
+            "ne": "साँघुरो"
+          }
+        },
+        {
+          "id": "voc_consentito",
+          "text": {
+            "en": "permitted",
+            "ne": "अनुमति प्राप्त"
+          }
+        },
+        {
+          "id": "voc_minimo",
+          "text": {
+            "en": "minimum",
+            "ne": "न्यूनतम"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_consentito"
+      },
+      "feedback": {
+        "en": "‘Consentito’ (feminine: ‘consentita’) means allowed / permitted — the opposite of ‘vietato’.",
+        "ne": "‘Consentito’ (स्त्रीलिङ्ग: ‘consentita’) को अर्थ अनुमति प्राप्त हो — ‘vietato’ को विपरीत।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_pericoloso_meaning",
+      "type": "choice",
+      "concept_id": "voc_pericoloso",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "pericoloso",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_scivoloso",
+          "text": {
+            "en": "slippery",
+            "ne": "चिप्लो"
+          }
+        },
+        {
+          "id": "voc_massimo",
+          "text": {
+            "en": "maximum",
+            "ne": "अधिकतम"
+          }
+        },
+        {
+          "id": "voc_obbligatorio",
+          "text": {
+            "en": "mandatory",
+            "ne": "अनिवार्य"
+          }
+        },
+        {
+          "id": "voc_pericoloso",
+          "text": {
+            "en": "dangerous",
+            "ne": "खतरनाक"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_pericoloso"
+      },
+      "feedback": {
+        "en": "‘Pericoloso’ (feminine: ‘pericolosa’) describes a road condition or manoeuvre with accident risk.",
+        "ne": "‘Pericoloso’ (स्त्रीलिङ्ग: ‘pericolosa’) ले दुर्घटनाको जोखिम हुने खतरनाक अवस्था जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_scivoloso_meaning",
+      "type": "choice",
+      "concept_id": "voc_scivoloso",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "scivoloso",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_scivoloso",
+          "text": {
+            "en": "slippery",
+            "ne": "चिप्लो"
+          }
+        },
+        {
+          "id": "voc_stretto",
+          "text": {
+            "en": "narrow",
+            "ne": "साँघुरो"
+          }
+        },
+        {
+          "id": "voc_minimo",
+          "text": {
+            "en": "minimum",
+            "ne": "न्यूनतम"
+          }
+        },
+        {
+          "id": "voc_vietato",
+          "text": {
+            "en": "prohibited",
+            "ne": "निषेधित"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_scivoloso"
+      },
+      "feedback": {
+        "en": "‘Scivoloso’ (feminine: ‘scivolosa’) means slippery — requiring gentle braking and lower speed.",
+        "ne": "‘Scivoloso’ (स्त्रीलिङ्ग: ‘scivolosa’) को अर्थ चिप्लो हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_stretto_meaning",
+      "type": "choice",
+      "concept_id": "voc_stretto",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "stretto",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_massimo",
+          "text": {
+            "en": "maximum",
+            "ne": "अधिकतम"
+          }
+        },
+        {
+          "id": "voc_stretto",
+          "text": {
+            "en": "narrow",
+            "ne": "साँघुरो"
+          }
+        },
+        {
+          "id": "voc_obbligatorio",
+          "text": {
+            "en": "mandatory",
+            "ne": "अनिवार्य"
+          }
+        },
+        {
+          "id": "voc_consentito",
+          "text": {
+            "en": "permitted",
+            "ne": "अनुमति प्राप्त"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_stretto"
+      },
+      "feedback": {
+        "en": "‘Stretto’ (feminine: ‘stretta’) means narrow — often describing lanes, bridges, or roads.",
+        "ne": "‘Stretto’ (स्त्रीलिङ्ग: ‘stretta’) को अर्थ साँघुरो हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_massimo_meaning",
+      "type": "choice",
+      "concept_id": "voc_massimo",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "massimo",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_minimo",
+          "text": {
+            "en": "minimum",
+            "ne": "न्यूनतम"
+          }
+        },
+        {
+          "id": "voc_vietato",
+          "text": {
+            "en": "prohibited",
+            "ne": "निषेधित"
+          }
+        },
+        {
+          "id": "voc_massimo",
+          "text": {
+            "en": "maximum",
+            "ne": "अधिकतम"
+          }
+        },
+        {
+          "id": "voc_pericoloso",
+          "text": {
+            "en": "dangerous",
+            "ne": "खतरनाक"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_massimo"
+      },
+      "feedback": {
+        "en": "‘Massimo’ (feminine: ‘massima’) means maximum — an upper limit you may not exceed.",
+        "ne": "‘Massimo’ (स्त्रीलिङ्ग: ‘massima’) ले नाघ्न नहुने अधिकतम सीमा जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_minimo_meaning",
+      "type": "choice",
+      "concept_id": "voc_minimo",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "minimo",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_obbligatorio",
+          "text": {
+            "en": "mandatory",
+            "ne": "अनिवार्य"
+          }
+        },
+        {
+          "id": "voc_consentito",
+          "text": {
+            "en": "permitted",
+            "ne": "अनुमति प्राप्त"
+          }
+        },
+        {
+          "id": "voc_scivoloso",
+          "text": {
+            "en": "slippery",
+            "ne": "चिप्लो"
+          }
+        },
+        {
+          "id": "voc_minimo",
+          "text": {
+            "en": "minimum",
+            "ne": "न्यूनतम"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_minimo"
+      },
+      "feedback": {
+        "en": "‘Minimo’ (feminine: ‘minima’) means minimum — the lowest value required.",
+        "ne": "‘Minimo’ (स्त्रीलिङ्ग: ‘minima’) को अर्थ न्यूनतम हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_obbligatorio_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_obbligatorio",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "obbligatorio",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_consentito",
+          "text": {
+            "it": "consentito"
+          }
+        },
+        {
+          "id": "voc_scivoloso",
+          "text": {
+            "it": "scivoloso"
+          }
+        },
+        {
+          "id": "voc_obbligatorio",
+          "text": {
+            "it": "obbligatorio"
+          }
+        },
+        {
+          "id": "voc_massimo",
+          "text": {
+            "it": "massimo"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_obbligatorio"
+      },
+      "feedback": {
+        "en": "‘Obbligatorio’ (feminine: ‘obbligatoria’) means mandatory — you must obey it.",
+        "ne": "‘Obbligatorio’ (स्त्रीलिङ्ग: ‘obbligatoria’) को अर्थ अनिवार्य हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_vietato_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_vietato",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "vietato",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_pericoloso",
+          "text": {
+            "it": "pericoloso"
+          }
+        },
+        {
+          "id": "voc_stretto",
+          "text": {
+            "it": "stretto"
+          }
+        },
+        {
+          "id": "voc_minimo",
+          "text": {
+            "it": "minimo"
+          }
+        },
+        {
+          "id": "voc_vietato",
+          "text": {
+            "it": "vietato"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_vietato"
+      },
+      "feedback": {
+        "en": "‘Vietato’ (feminine: ‘vietata’) means prohibited / forbidden.",
+        "ne": "‘Vietato’ (स्त्रीलिङ्ग: ‘vietata’) को अर्थ निषेधित (मनाही) हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_consentito_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_consentito",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "consentito",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_consentito",
+          "text": {
+            "it": "consentito"
+          }
+        },
+        {
+          "id": "voc_scivoloso",
+          "text": {
+            "it": "scivoloso"
+          }
+        },
+        {
+          "id": "voc_massimo",
+          "text": {
+            "it": "massimo"
+          }
+        },
+        {
+          "id": "voc_obbligatorio",
+          "text": {
+            "it": "obbligatorio"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_consentito"
+      },
+      "feedback": {
+        "en": "‘Consentito’ (feminine: ‘consentita’) means allowed / permitted — the opposite of ‘vietato’.",
+        "ne": "‘Consentito’ (स्त्रीलिङ्ग: ‘consentita’) को अर्थ अनुमति प्राप्त हो — ‘vietato’ को विपरीत।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_pericoloso_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_pericoloso",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "pericoloso",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_stretto",
+          "text": {
+            "it": "stretto"
+          }
+        },
+        {
+          "id": "voc_pericoloso",
+          "text": {
+            "it": "pericoloso"
+          }
+        },
+        {
+          "id": "voc_minimo",
+          "text": {
+            "it": "minimo"
+          }
+        },
+        {
+          "id": "voc_vietato",
+          "text": {
+            "it": "vietato"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_pericoloso"
+      },
+      "feedback": {
+        "en": "‘Pericoloso’ (feminine: ‘pericolosa’) describes a road condition or manoeuvre with accident risk.",
+        "ne": "‘Pericoloso’ (स्त्रीलिङ्ग: ‘pericolosa’) ले दुर्घटनाको जोखिम हुने खतरनाक अवस्था जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_scivoloso_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_scivoloso",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "scivoloso",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_massimo",
+          "text": {
+            "it": "massimo"
+          }
+        },
+        {
+          "id": "voc_obbligatorio",
+          "text": {
+            "it": "obbligatorio"
+          }
+        },
+        {
+          "id": "voc_scivoloso",
+          "text": {
+            "it": "scivoloso"
+          }
+        },
+        {
+          "id": "voc_consentito",
+          "text": {
+            "it": "consentito"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_scivoloso"
+      },
+      "feedback": {
+        "en": "‘Scivoloso’ (feminine: ‘scivolosa’) means slippery — requiring gentle braking and lower speed.",
+        "ne": "‘Scivoloso’ (स्त्रीलिङ्ग: ‘scivolosa’) को अर्थ चिप्लो हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_stretto_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_stretto",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "stretto",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_minimo",
+          "text": {
+            "it": "minimo"
+          }
+        },
+        {
+          "id": "voc_vietato",
+          "text": {
+            "it": "vietato"
+          }
+        },
+        {
+          "id": "voc_pericoloso",
+          "text": {
+            "it": "pericoloso"
+          }
+        },
+        {
+          "id": "voc_stretto",
+          "text": {
+            "it": "stretto"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_stretto"
+      },
+      "feedback": {
+        "en": "‘Stretto’ (feminine: ‘stretta’) means narrow — often describing lanes, bridges, or roads.",
+        "ne": "‘Stretto’ (स्त्रीलिङ्ग: ‘stretta’) को अर्थ साँघुरो हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_massimo_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_massimo",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "massimo",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_massimo",
+          "text": {
+            "it": "massimo"
+          }
+        },
+        {
+          "id": "voc_obbligatorio",
+          "text": {
+            "it": "obbligatorio"
+          }
+        },
+        {
+          "id": "voc_consentito",
+          "text": {
+            "it": "consentito"
+          }
+        },
+        {
+          "id": "voc_scivoloso",
+          "text": {
+            "it": "scivoloso"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_massimo"
+      },
+      "feedback": {
+        "en": "‘Massimo’ (feminine: ‘massima’) means maximum — an upper limit you may not exceed.",
+        "ne": "‘Massimo’ (स्त्रीलिङ्ग: ‘massima’) ले नाघ्न नहुने अधिकतम सीमा जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_minimo_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_minimo",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "minimo",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_vietato",
+          "text": {
+            "it": "vietato"
+          }
+        },
+        {
+          "id": "voc_minimo",
+          "text": {
+            "it": "minimo"
+          }
+        },
+        {
+          "id": "voc_pericoloso",
+          "text": {
+            "it": "pericoloso"
+          }
+        },
+        {
+          "id": "voc_stretto",
+          "text": {
+            "it": "stretto"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_minimo"
+      },
+      "feedback": {
+        "en": "‘Minimo’ (feminine: ‘minima’) means minimum — the lowest value required.",
+        "ne": "‘Minimo’ (स्त्रीलिङ्ग: ‘minima’) को अर्थ न्यूनतम हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_obbligatorio_typed",
+      "type": "typed",
+      "concept_id": "voc_obbligatorio",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “mandatory”.",
+        "ne": "“अनिवार्य” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "obbligatorio"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Obbligatorio’ (feminine: ‘obbligatoria’) means mandatory — you must obey it.",
+        "ne": "‘Obbligatorio’ (स्त्रीलिङ्ग: ‘obbligatoria’) को अर्थ अनिवार्य हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_vietato_typed",
+      "type": "typed",
+      "concept_id": "voc_vietato",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “prohibited”.",
+        "ne": "“निषेधित” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "vietato"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Vietato’ (feminine: ‘vietata’) means prohibited / forbidden.",
+        "ne": "‘Vietato’ (स्त्रीलिङ्ग: ‘vietata’) को अर्थ निषेधित (मनाही) हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_consentito_typed",
+      "type": "typed",
+      "concept_id": "voc_consentito",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “permitted”.",
+        "ne": "“अनुमति प्राप्त” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "consentito"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Consentito’ (feminine: ‘consentita’) means allowed / permitted — the opposite of ‘vietato’.",
+        "ne": "‘Consentito’ (स्त्रीलिङ्ग: ‘consentita’) को अर्थ अनुमति प्राप्त हो — ‘vietato’ को विपरीत।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_pericoloso_typed",
+      "type": "typed",
+      "concept_id": "voc_pericoloso",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “dangerous”.",
+        "ne": "“खतरनाक” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "pericoloso"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Pericoloso’ (feminine: ‘pericolosa’) describes a road condition or manoeuvre with accident risk.",
+        "ne": "‘Pericoloso’ (स्त्रीलिङ्ग: ‘pericolosa’) ले दुर्घटनाको जोखिम हुने खतरनाक अवस्था जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_scivoloso_typed",
+      "type": "typed",
+      "concept_id": "voc_scivoloso",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “slippery”.",
+        "ne": "“चिप्लो” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "scivoloso"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Scivoloso’ (feminine: ‘scivolosa’) means slippery — requiring gentle braking and lower speed.",
+        "ne": "‘Scivoloso’ (स्त्रीलिङ्ग: ‘scivolosa’) को अर्थ चिप्लो हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_stretto_typed",
+      "type": "typed",
+      "concept_id": "voc_stretto",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “narrow”.",
+        "ne": "“साँघुरो” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "stretto"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Stretto’ (feminine: ‘stretta’) means narrow — often describing lanes, bridges, or roads.",
+        "ne": "‘Stretto’ (स्त्रीलिङ्ग: ‘stretta’) को अर्थ साँघुरो हो।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_massimo_typed",
+      "type": "typed",
+      "concept_id": "voc_massimo",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “maximum”.",
+        "ne": "“अधिकतम” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "massimo"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Massimo’ (feminine: ‘massima’) means maximum — an upper limit you may not exceed.",
+        "ne": "‘Massimo’ (स्त्रीलिङ्ग: ‘massima’) ले नाघ्न नहुने अधिकतम सीमा जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l7_voc_minimo_typed",
+      "type": "typed",
+      "concept_id": "voc_minimo",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “minimum”.",
+        "ne": "“न्यूनतम” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "minimo"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Minimo’ (feminine: ‘minima’) means minimum — the lowest value required.",
+        "ne": "‘Minimo’ (स्त्रीलिङ्ग: ‘minima’) को अर्थ न्यूनतम हो।"
+      }
+    },
+    {
+      "id": "ex_l7_tf_obbligatoria",
+      "type": "true_false",
+      "concept_id": "voc_obbligatorio",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "La cintura di sicurezza è obbligatoria per conducente e passeggeri.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: seat belts are mandatory (‘obbligatoria’) for both driver and passengers.",
+        "ne": "सही (Vero): चालक र यात्रु दुवैका लागि सिट बेल्ट अनिवार्य (‘obbligatoria’) छ।"
+      }
+    },
+    {
+      "id": "ex_l7_tf_scivolosa",
+      "type": "true_false",
+      "concept_id": "voc_scivoloso",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Quando la carreggiata è scivolosa, il conducente deve accelerare.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "Falso: on a slippery carriageway (‘carreggiata scivolosa’), you must slow down and brake gently.",
+        "ne": "गलत (Falso): सडक चिप्लो हुँदा गति कम गर्नुपर्छ, बढाउनु हुँदैन।"
+      }
+    },
+    {
+      "id": "ex_l7_tf_massima",
+      "type": "true_false",
+      "concept_id": "voc_massimo",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "La velocità massima indica il limite che non è consentito superare.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: ‘velocità massima’ is the upper speed limit you may not exceed.",
+        "ne": "सही (Vero): ‘velocità massima’ नाघ्न अनुमति नहुने अधिकतम गति सीमा हो।"
+      }
+    },
+    {
+      "id": "ex_l7_order_scivolosa",
+      "type": "order",
+      "concept_id": "voc_scivoloso",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The wet carriageway becomes very slippery.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “भिजेको सडक धेरै चिप्लो हुन्छ।”"
+      },
+      "tokens": [
+        "La",
+        "carreggiata",
+        "bagnata",
+        "diventa",
+        "molto",
+        "scivolosa"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "La",
+            "carreggiata",
+            "bagnata",
+            "diventa",
+            "molto",
+            "scivolosa"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "La carreggiata bagnata diventa molto scivolosa. — notice feminine agreement ‘bagnata’ and ‘scivolosa’.",
+        "ne": "La carreggiata bagnata diventa molto scivolosa. — स्त्रीलिङ्गी विशेषण ‘bagnata’ र ‘scivolosa’।"
+      }
+    },
+    {
+      "id": "ex_l7_order_obbligatoria",
+      "type": "order",
+      "concept_id": "voc_obbligatorio",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The seat belt is mandatory.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “सिट बेल्ट अनिवार्य छ।”"
+      },
+      "tokens": [
+        "La",
+        "cintura",
+        "di",
+        "sicurezza",
+        "è",
+        "obbligatoria"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "La",
+            "cintura",
+            "di",
+            "sicurezza",
+            "è",
+            "obbligatoria"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "La cintura di sicurezza è obbligatoria. — ‘obbligatoria’ agrees with feminine ‘la cintura’.",
+        "ne": "La cintura di sicurezza è obbligatoria. — ‘la cintura’ स्त्रीलिङ्गी भएकाले ‘obbligatoria’ प्रयोग हुन्छ।"
+      }
+    }
+  ]
+}
