@@ -13,8 +13,11 @@ import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
 import '../../core/content/official_quiz_repository.dart';
 import '../../core/content/signs_repository.dart';
+import '../../core/db/exam_history_store.dart';
 import '../../ui/ui.dart';
+import 'exam_history_detail_screen.dart';
 import 'exam_simulation_screen.dart';
+import 'exam_trend_chart.dart';
 import 'exam_word_helper.dart';
 import 'official_figure_view.dart';
 import 'word_help_row.dart';
@@ -50,6 +53,8 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
   int _practiceIndex = 0;
   bool? _practiceSelectedAnswer;
   String _practiceSessionId = '';
+  int _practiceAnsweredCount = 0;
+  int _practiceCorrectCount = 0;
 
   void _startChapterPractice(
     OfficialQuizChapter chapter,
@@ -87,6 +92,8 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
       _practiceIndex = 0;
       _practiceSelectedAnswer = null;
       _practiceSessionId = 'official:${chapter.id}:${_uuid.v4()}';
+      _practiceAnsweredCount = 0;
+      _practiceCorrectCount = 0;
       _phase = _ExamPhase.chapterPractice;
     });
   }
@@ -94,7 +101,12 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
   Future<void> _answerChapterQuestion(bool chosen) async {
     if (_practiceSelectedAnswer != null) return;
     final q = _practiceQuestions[_practiceIndex];
-    setState(() => _practiceSelectedAnswer = chosen);
+    final isCorrect = chosen == q.answer;
+    setState(() {
+      _practiceSelectedAnswer = chosen;
+      _practiceAnsweredCount++;
+      if (isCorrect) _practiceCorrectCount++;
+    });
 
     await ref
         .read(learningServiceProvider)
@@ -111,6 +123,32 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
     ref.read(progressRevisionProvider.notifier).bump();
   }
 
+  Future<void> _exitChapterPractice() async {
+    final chapter = _activeChapter;
+    final answered = _practiceAnsweredCount;
+    final correct = _practiceCorrectCount;
+    setState(() {
+      _phase = _ExamPhase.hub;
+      _practiceSelectedAnswer = null;
+      _practiceAnsweredCount = 0;
+      _practiceCorrectCount = 0;
+    });
+    if (chapter != null && answered > 0) {
+      await ref
+          .read(examHistoryStoreProvider)
+          .saveChapterSession(
+            ChapterPracticeRecord(
+              chapterId: chapter.id,
+              completedAtUtc: ref.read(clockProvider).nowUtc(),
+              answered: answered,
+              correct: correct,
+              wrong: answered - correct,
+            ),
+          );
+      ref.read(progressRevisionProvider.notifier).bump();
+    }
+  }
+
   void _nextChapterQuestion() {
     if (_practiceIndex + 1 < _practiceQuestions.length) {
       setState(() {
@@ -118,10 +156,7 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
         _practiceSelectedAnswer = null;
       });
     } else {
-      setState(() {
-        _phase = _ExamPhase.hub;
-        _practiceSelectedAnswer = null;
-      });
+      _exitChapterPractice();
     }
   }
 
@@ -146,6 +181,11 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
     final settings =
         ref.watch(appSettingsProvider).value ?? const AppSettings();
     final speech = ref.watch(uiSpeechControllerProvider);
+    final simulations =
+        ref.watch(examHistoryProvider).value ?? const <ExamSimulationRecord>[];
+    final chapterHistory =
+        ref.watch(chapterPracticeHistoryProvider).value ??
+        const <String, List<ChapterPracticeRecord>>{};
 
     return officialAsync.when(
       loading: () => Center(child: Text(l10n.navExam)),
@@ -161,6 +201,8 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
             content,
             progress,
             settings,
+            simulations,
+            chapterHistory,
           ),
           _ExamPhase.chapterPractice => _buildChapterPractice(
             context,
@@ -181,6 +223,8 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
     ContentRepository content,
     LearnerProgressSnapshot? progress,
     AppSettings settings,
+    List<ExamSimulationRecord> simulations,
+    Map<String, List<ChapterPracticeRecord>> chapterHistory,
   ) {
     final eventsByCard = progress?.eventsByCard ?? const {};
     final signsChapters = officialQuiz.chapters
@@ -244,36 +288,73 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                 ),
               ),
             ),
-            if (settings.examHistory.isNotEmpty) ...[
+            if (simulations.isNotEmpty) ...[
               const SizedBox(height: AppSpacing.space4),
-              Text(
-                l10n.examHistoryHeading,
-                style: context.appTypography.title,
-                textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
-              ),
-              const SizedBox(height: AppSpacing.space2),
-              for (final entry in settings.examHistory.take(5)) ...[
-                Card(
-                  child: ListTile(
-                    leading: Icon(
-                      entry['passed'] == true
-                          ? Icons.check_circle_rounded
-                          : Icons.cancel_rounded,
-                      color: entry['passed'] == true
-                          ? context.semanticColors.correct.ink
-                          : context.semanticColors.incorrect.ink,
-                    ),
-                    title: Text(
-                      '${entry['passed'] == true ? l10n.examPassed : l10n.examNotPassed} · '
-                      '${entry['correct']}/${(entry['correct'] as int? ?? 0) + (entry['wrong'] as int? ?? 0) + (entry['unanswered'] as int? ?? 0)}',
-                    ),
-                    subtitle: Text(
-                      l10n.examErrorCount(entry['errors'] as int? ?? 0),
-                    ),
+              Card(
+                key: const Key('exam_history_card'),
+                child: Padding(
+                  padding: const EdgeInsets.all(AppSpacing.space4),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Text(
+                        l10n.examHistoryCardTitle,
+                        style: context.appTypography.title,
+                        textHeightBehavior:
+                            AppTypography.devanagariTextHeightBehavior,
+                      ),
+                      const SizedBox(height: AppSpacing.space3),
+                      ExamTrendChart(simulationsNewestFirst: simulations),
+                      const SizedBox(height: AppSpacing.space3),
+                      const Divider(height: 1),
+                      for (final record in simulations) ...[
+                        ListTile(
+                          key: Key('exam_history_item_${record.id}'),
+                          contentPadding: EdgeInsets.zero,
+                          leading: Icon(
+                            record.passed
+                                ? Icons.check_circle_rounded
+                                : Icons.cancel_rounded,
+                            color: record.passed
+                                ? context.semanticColors.correct.ink
+                                : context.semanticColors.incorrect.ink,
+                          ),
+                          title: Text(
+                            '${record.passed ? l10n.examPassed : l10n.examNotPassed} · '
+                            '${record.correct}/${record.totalQuestions} '
+                            '(${record.roundedPercentCorrect}%)',
+                            style: AppTypography.tabular(
+                              context.appTypography.labelLarge,
+                            ),
+                            textHeightBehavior:
+                                AppTypography.devanagariTextHeightBehavior,
+                          ),
+                          subtitle: Text(
+                            '${formatSimulationDate(record.completedAtUtc)} · '
+                            '${formatSimulationDuration(record.duration)} · '
+                            '${l10n.examErrorCount(record.errors)}',
+                            style: AppTypography.tabular(
+                              context.appTypography.caption,
+                            ),
+                            textHeightBehavior:
+                                AppTypography.devanagariTextHeightBehavior,
+                          ),
+                          trailing: const Icon(Icons.chevron_right_rounded),
+                          onTap: () =>
+                              Navigator.of(context, rootNavigator: true).push(
+                                MaterialPageRoute<void>(
+                                  builder: (_) => ExamHistoryDetailScreen(
+                                    record: record,
+                                    officialQuiz: officialQuiz,
+                                  ),
+                                ),
+                              ),
+                        ),
+                      ],
+                    ],
                   ),
                 ),
-                const SizedBox(height: AppSpacing.space2),
-              ],
+              ),
             ],
             const SizedBox(height: AppSpacing.space4),
             Text(
@@ -301,6 +382,7 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                   ),
                   eventsByCard: eventsByCard,
                 ),
+                sessionsNewestFirst: chapterHistory[chapter.id] ?? const [],
                 onTap: () => _startChapterPractice(
                   chapter,
                   officialQuiz,
@@ -329,6 +411,7 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                   ),
                   eventsByCard: eventsByCard,
                 ),
+                sessionsNewestFirst: chapterHistory[chapter.id] ?? const [],
                 onTap: () => _startChapterPractice(
                   chapter,
                   officialQuiz,
@@ -360,167 +443,172 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
         ? ExamWordHelper.findKnownWords(q.text, content.concepts)
         : const <ContentConcept>[];
 
-    return Align(
-      alignment: Alignment.topCenter,
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(
-          maxWidth: AppBreakpoints.maxExamContentWidth,
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Container(
-              padding: const EdgeInsets.symmetric(
-                horizontal: AppSpacing.space3,
-                vertical: AppSpacing.space2,
-              ),
-              decoration: BoxDecoration(
-                color: colors.surfaceContainerLow,
-                border: Border(
-                  bottom: BorderSide(color: colors.outlineVariant),
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _exitChapterPractice();
+      },
+      child: Align(
+        alignment: Alignment.topCenter,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(
+            maxWidth: AppBreakpoints.maxExamContentWidth,
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.space3,
+                  vertical: AppSpacing.space2,
                 ),
-              ),
-              child: Row(
-                children: [
-                  IconButton(
-                    key: const Key('exam_practice_back_button'),
-                    tooltip: l10n.examBackToChapters,
-                    onPressed: () => setState(() {
-                      _phase = _ExamPhase.hub;
-                      _practiceSelectedAnswer = null;
-                    }),
-                    icon: const Icon(Icons.arrow_back_rounded),
+                decoration: BoxDecoration(
+                  color: colors.surfaceContainerLow,
+                  border: Border(
+                    bottom: BorderSide(color: colors.outlineVariant),
                   ),
-                  Expanded(
-                    child: Text(
-                      chapter.titleIt,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: context.appTypography.labelLarge,
-                    ),
-                  ),
-                  const SizedBox(width: AppSpacing.space2),
-                  Text(
-                    '${_practiceIndex + 1} / ${_practiceQuestions.length}',
-                    style: AppTypography.tabular(
-                      context.appTypography.labelLarge,
-                    ),
-                  ),
-                  if (chapter.isSigns)
-                    IconButton(
-                      key: const Key('exam_chapter_open_signs_button'),
-                      tooltip: l10n.signsOpenFromExam,
-                      onPressed: () => context.push(
-                        AppRoutes.signsForKind(
-                          signKindForOfficialChapter(chapter.id),
-                        ),
-                      ),
-                      icon: const Icon(Icons.signpost_outlined),
-                    ),
-                ],
-              ),
-            ),
-            Expanded(
-              child: SingleChildScrollView(
-                padding: const EdgeInsets.all(AppSpacing.space4),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                ),
+                child: Row(
                   children: [
-                    if (q.figureAssetPath != null) ...[
-                      OfficialFigureView(
-                        assetPath: q.figureAssetPath!,
-                        semanticLabel: '${chapter.titleIt} · #${q.id}',
-                      ),
-                      const SizedBox(height: AppSpacing.space3),
-                    ],
-                    Card(
-                      child: Padding(
-                        padding: const EdgeInsets.all(AppSpacing.space4),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              q.text,
-                              style: context.appTypography.italianSentence,
-                            ),
-                            const SizedBox(height: AppSpacing.space3),
-                            AudioControlBar(
-                              controller: speech,
-                              italianText: q.text,
-                              normalRate: settings.defaultSpeechRate,
-                            ),
-                          ],
-                        ),
+                    IconButton(
+                      key: const Key('exam_practice_back_button'),
+                      tooltip: l10n.examBackToChapters,
+                      onPressed: _exitChapterPractice,
+                      icon: const Icon(Icons.arrow_back_rounded),
+                    ),
+                    Expanded(
+                      child: Text(
+                        chapter.titleIt,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: context.appTypography.labelLarge,
                       ),
                     ),
-                    const SizedBox(height: AppSpacing.space4),
-                    Wrap(
-                      spacing: AppSpacing.space3,
-                      runSpacing: AppSpacing.space3,
-                      children: [
-                        NeutralExamChoiceButton(
-                          key: const Key('exam_practice_vero_button'),
-                          label: l10n.examTrueLabel,
-                          selected: _practiceSelectedAnswer == true,
-                          enabled: !answered,
-                          onTap: () => _answerChapterQuestion(true),
-                        ),
-                        NeutralExamChoiceButton(
-                          key: const Key('exam_practice_falso_button'),
-                          label: l10n.examFalseLabel,
-                          selected: _practiceSelectedAnswer == false,
-                          enabled: !answered,
-                          onTap: () => _answerChapterQuestion(false),
-                        ),
-                      ],
-                    ),
-                    if (answered) ...[
-                      const SizedBox(height: AppSpacing.space4),
-                      SemanticFeedbackBanner(
-                        verdict: isCorrect
-                            ? FeedbackVerdict.correct
-                            : FeedbackVerdict.incorrect,
-                        acceptedAnswer: q.answer
-                            ? l10n.examTrueLabel
-                            : l10n.examFalseLabel,
-                        detail: l10n.examCorrectAnswerLabel(
-                          q.answer ? l10n.examTrueLabel : l10n.examFalseLabel,
-                        ),
+                    const SizedBox(width: AppSpacing.space2),
+                    Text(
+                      '${_practiceIndex + 1} / ${_practiceQuestions.length}',
+                      style: AppTypography.tabular(
+                        context.appTypography.labelLarge,
                       ),
-                      if (knownWords.isNotEmpty) ...[
-                        const SizedBox(height: AppSpacing.space3),
-                        WordHelpRow(
-                          words: knownWords,
-                          supportLocaleCode: settings.supportLocaleCode,
-                          speech: speech,
+                    ),
+                    if (chapter.isSigns)
+                      IconButton(
+                        key: const Key('exam_chapter_open_signs_button'),
+                        tooltip: l10n.signsOpenFromExam,
+                        onPressed: () => context.push(
+                          AppRoutes.signsForKind(
+                            signKindForOfficialChapter(chapter.id),
+                          ),
                         ),
-                      ],
-                    ],
+                        icon: const Icon(Icons.signpost_outlined),
+                      ),
                   ],
                 ),
               ),
-            ),
-            if (answered)
-              DecoratedBox(
-                decoration: BoxDecoration(
-                  color: colors.surface,
-                  border: Border(top: BorderSide(color: colors.outlineVariant)),
-                ),
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(
-                    AppSpacing.space4,
-                    AppSpacing.space2,
-                    AppSpacing.space4,
-                    AppSpacing.space3,
-                  ),
-                  child: FilledButton(
-                    key: const Key('exam_practice_next_button'),
-                    onPressed: _nextChapterQuestion,
-                    child: Text(l10n.examNextQuestion),
+              Expanded(
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.all(AppSpacing.space4),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (q.figureAssetPath != null) ...[
+                        OfficialFigureView(
+                          assetPath: q.figureAssetPath!,
+                          semanticLabel: '${chapter.titleIt} · #${q.id}',
+                        ),
+                        const SizedBox(height: AppSpacing.space3),
+                      ],
+                      Card(
+                        child: Padding(
+                          padding: const EdgeInsets.all(AppSpacing.space4),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                q.text,
+                                style: context.appTypography.italianSentence,
+                              ),
+                              const SizedBox(height: AppSpacing.space3),
+                              AudioControlBar(
+                                controller: speech,
+                                italianText: q.text,
+                                normalRate: settings.defaultSpeechRate,
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                      const SizedBox(height: AppSpacing.space4),
+                      Wrap(
+                        spacing: AppSpacing.space3,
+                        runSpacing: AppSpacing.space3,
+                        children: [
+                          NeutralExamChoiceButton(
+                            key: const Key('exam_practice_vero_button'),
+                            label: l10n.examTrueLabel,
+                            selected: _practiceSelectedAnswer == true,
+                            enabled: !answered,
+                            onTap: () => _answerChapterQuestion(true),
+                          ),
+                          NeutralExamChoiceButton(
+                            key: const Key('exam_practice_falso_button'),
+                            label: l10n.examFalseLabel,
+                            selected: _practiceSelectedAnswer == false,
+                            enabled: !answered,
+                            onTap: () => _answerChapterQuestion(false),
+                          ),
+                        ],
+                      ),
+                      if (answered) ...[
+                        const SizedBox(height: AppSpacing.space4),
+                        SemanticFeedbackBanner(
+                          verdict: isCorrect
+                              ? FeedbackVerdict.correct
+                              : FeedbackVerdict.incorrect,
+                          acceptedAnswer: q.answer
+                              ? l10n.examTrueLabel
+                              : l10n.examFalseLabel,
+                          detail: l10n.examCorrectAnswerLabel(
+                            q.answer ? l10n.examTrueLabel : l10n.examFalseLabel,
+                          ),
+                        ),
+                        if (knownWords.isNotEmpty) ...[
+                          const SizedBox(height: AppSpacing.space3),
+                          WordHelpRow(
+                            words: knownWords,
+                            supportLocaleCode: settings.supportLocaleCode,
+                            speech: speech,
+                          ),
+                        ],
+                      ],
+                    ],
                   ),
                 ),
               ),
-          ],
+              if (answered)
+                DecoratedBox(
+                  decoration: BoxDecoration(
+                    color: colors.surface,
+                    border: Border(
+                      top: BorderSide(color: colors.outlineVariant),
+                    ),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(
+                      AppSpacing.space4,
+                      AppSpacing.space2,
+                      AppSpacing.space4,
+                      AppSpacing.space3,
+                    ),
+                    child: FilledButton(
+                      key: const Key('exam_practice_next_button'),
+                      onPressed: _nextChapterQuestion,
+                      child: Text(l10n.examNextQuestion),
+                    ),
+                  ),
+                ),
+            ],
+          ),
         ),
       ),
     );
@@ -532,12 +620,14 @@ class _ChapterCard extends StatelessWidget {
     required this.chapter,
     required this.supportLocaleCode,
     required this.stats,
+    required this.sessionsNewestFirst,
     required this.onTap,
   });
 
   final OfficialQuizChapter chapter;
   final String supportLocaleCode;
   final ChapterProgressStats stats;
+  final List<ChapterPracticeRecord> sessionsNewestFirst;
   final VoidCallback onTap;
 
   @override
@@ -545,6 +635,10 @@ class _ChapterCard extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final colors = Theme.of(context).colorScheme;
     final subtitle = chapter.title(supportLocaleCode);
+    final recentChronological = sessionsNewestFirst.take(5).toList().reversed;
+    final trendText = [
+      for (final s in recentChronological) '${s.roundedPercentCorrect}%',
+    ].join(' → ');
 
     return Card(
       key: Key('exam_chapter_${chapter.id}'),
@@ -603,6 +697,23 @@ class _ChapterCard extends StatelessWidget {
                 style: AppTypography.tabular(context.appTypography.caption),
                 textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
               ),
+              if (sessionsNewestFirst.isNotEmpty) ...[
+                const SizedBox(height: AppSpacing.space1),
+                Text(
+                  l10n.examChapterSessionsTrend(
+                    sessionsNewestFirst.length,
+                    trendText,
+                  ),
+                  key: Key('exam_chapter_trend_${chapter.id}'),
+                  style: AppTypography.tabular(
+                    context.appTypography.caption.copyWith(
+                      color: colors.primary,
+                    ),
+                  ),
+                  textHeightBehavior:
+                      AppTypography.devanagariTextHeightBehavior,
+                ),
+              ],
             ],
           ),
         ),

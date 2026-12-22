@@ -927,4 +927,45 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get examUnansweredLabel => 'Senza risposta';
+
+  @override
+  String get examHistoryCardTitle => 'Storico';
+
+  @override
+  String get examTrendChartTitle => 'Andamento punteggi (% corrette)';
+
+  @override
+  String get examTrendPassLineLabel => 'Soglia 90%';
+
+  @override
+  String examTrendFirstVsLast(
+    int window,
+    int firstAvg,
+    int lastAvg,
+    String delta,
+  ) {
+    return 'Media prime $window: $firstAvg% · Media ultime $window: $lastAvg% ($delta)';
+  }
+
+  @override
+  String get examHistoryTapToReview => 'Tocca per rivedere gli errori';
+
+  @override
+  String get examHistoryReviewTitle => 'Revisione simulazione';
+
+  @override
+  String examHistoryDurationLabel(String duration) {
+    return 'Durata: $duration';
+  }
+
+  @override
+  String examChapterSessionsTrend(int count, String trend) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sessioni',
+      one: '1 sessione',
+    );
+    return '$_temp0: $trend';
+  }
 }

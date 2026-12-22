@@ -10,6 +10,7 @@ import '../../app/app_settings.dart';
 import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
 import '../../core/content/official_quiz_repository.dart';
+import '../../core/db/exam_history_store.dart';
 import '../../ui/ui.dart';
 import 'exam_word_helper.dart';
 import 'official_figure_view.dart';
@@ -103,14 +104,28 @@ class _ExamSimulationScreenState extends ConsumerState<ExamSimulationScreen> {
     final key = [for (final q in _questions) q.answer];
     final result = scoreExam(_policy, key, _answers);
 
+    final now = ref.read(clockProvider).nowUtc();
+    final rawElapsed = now.difference(_timer.startedAt);
+    final elapsed = rawElapsed.isNegative
+        ? Duration.zero
+        : (rawElapsed > _policy.duration ? _policy.duration : rawElapsed);
+    final wrongQuestionIds = <int>[];
+    final unansweredQuestionIds = <int>[];
+
     // Record answered simulation questions through LearningService so chapter
     // accuracy updates and wrong answers enter Needs practice automatically.
     final service = ref.read(learningServiceProvider);
     final simSessionId = 'official_sim:${_uuid.v4()}';
     for (var i = 0; i < _questions.length; i++) {
-      final given = _answers[i];
-      if (given == null) continue;
       final q = _questions[i];
+      final given = _answers[i];
+      if (given == null) {
+        unansweredQuestionIds.add(q.id);
+        continue;
+      }
+      if (given != q.answer) {
+        wrongQuestionIds.add(q.id);
+      }
       await service.recordAttempt(
         AttemptCommand(
           attemptId: _uuid.v4(),
@@ -122,6 +137,23 @@ class _ExamSimulationScreenState extends ConsumerState<ExamSimulationScreen> {
         ),
       );
     }
+
+    await ref
+        .read(examHistoryStoreProvider)
+        .saveSimulation(
+          ExamSimulationRecord(
+            completedAtUtc: now,
+            duration: elapsed,
+            totalQuestions: _questions.length,
+            correct: result.correct,
+            wrong: result.wrong,
+            unanswered: result.unanswered,
+            errors: result.errors,
+            passed: result.passed,
+            wrongQuestionIds: wrongQuestionIds,
+            unansweredQuestionIds: unansweredQuestionIds,
+          ),
+        );
     ref.read(progressRevisionProvider.notifier).bump();
 
     await ref.read(appSettingsProvider.notifier).recordExamResult({
@@ -131,8 +163,11 @@ class _ExamSimulationScreenState extends ConsumerState<ExamSimulationScreen> {
       'unanswered': result.unanswered,
       'errors': result.errors,
       'passed': result.passed,
+      'duration_seconds': elapsed.inSeconds,
+      'wrong_question_ids': wrongQuestionIds,
+      'unanswered_question_ids': unansweredQuestionIds,
       'is_full_mock': _questions.length >= 30,
-      'at_utc': ref.read(clockProvider).nowUtc().toIso8601String(),
+      'at_utc': now.toIso8601String(),
     });
     if (!mounted) return;
     setState(() {
@@ -664,7 +699,7 @@ class _ExamSimulationScreenState extends ConsumerState<ExamSimulationScreen> {
               )
             else
               for (final item in mistakes) ...[
-                _ExamMistakeCard(
+                ExamMistakeCard(
                   index: item.$1,
                   question: item.$2,
                   givenAnswer: item.$3,
@@ -745,8 +780,9 @@ class NeutralExamChoiceButton extends StatelessWidget {
   }
 }
 
-class _ExamMistakeCard extends StatelessWidget {
-  const _ExamMistakeCard({
+class ExamMistakeCard extends StatelessWidget {
+  const ExamMistakeCard({
+    super.key,
     required this.index,
     required this.question,
     required this.givenAnswer,

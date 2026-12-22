@@ -284,6 +284,8 @@ abstract final class LearnerProgressQueries {
         await db.delete(db.learnerEvents).go();
         await db.delete(db.learnerCards).go();
         await db.delete(db.learnerSessions).go();
+        await db.delete(db.examSimulations).go();
+        await db.delete(db.chapterPracticeSessions).go();
       });
     }
   }

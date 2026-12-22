@@ -231,5 +231,13 @@
   "examResultWrongCount": "{count, plural, =0{0 गलत} =1{1 गलत} other{{count} गलत}}",
   "examResultUnansweredCount": "{count, plural, =0{0 उत्तर नदिइएको} =1{1 उत्तर नदिइएको (गल्ती मानिन्छ)} other{{count} उत्तर नदिइएको (गल्ती मानिन्छन्)}}",
   "examYourAnswerLabel": "तपाईँको उत्तर: {answer}",
-  "examUnansweredLabel": "उत्तर नदिइएको"
+  "examUnansweredLabel": "उत्तर नदिइएको",
+  "examHistoryCardTitle": "इतिहास",
+  "examTrendChartTitle": "अङ्क प्रवृत्ति (% सही)",
+  "examTrendPassLineLabel": "९०% उत्तीर्ण रेखा",
+  "examTrendFirstVsLast": "पहिला {window} औसत: {firstAvg}% · पछिल्ला {window} औसत: {lastAvg}% ({delta})",
+  "examHistoryTapToReview": "गल्तीहरू समीक्षा गर्न ट्याप गर्नुहोस्",
+  "examHistoryReviewTitle": "परीक्षा समीक्षा",
+  "examHistoryDurationLabel": "अवधि: {duration}",
+  "examChapterSessionsTrend": "{count, plural, =1{1 सत्र} other{{count} सत्रहरू}}: {trend}"
 }

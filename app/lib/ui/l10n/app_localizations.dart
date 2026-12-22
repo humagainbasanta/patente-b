@@ -1488,6 +1488,59 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Unanswered'**
   String get examUnansweredLabel;
+
+  /// No description provided for @examHistoryCardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get examHistoryCardTitle;
+
+  /// No description provided for @examTrendChartTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Score trend (% correct)'**
+  String get examTrendChartTitle;
+
+  /// No description provided for @examTrendPassLineLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'90% pass line'**
+  String get examTrendPassLineLabel;
+
+  /// No description provided for @examTrendFirstVsLast.
+  ///
+  /// In en, this message translates to:
+  /// **'First {window} avg: {firstAvg}% · Last {window} avg: {lastAvg}% ({delta})'**
+  String examTrendFirstVsLast(
+    int window,
+    int firstAvg,
+    int lastAvg,
+    String delta,
+  );
+
+  /// No description provided for @examHistoryTapToReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to review mistakes'**
+  String get examHistoryTapToReview;
+
+  /// No description provided for @examHistoryReviewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulation review'**
+  String get examHistoryReviewTitle;
+
+  /// No description provided for @examHistoryDurationLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Duration: {duration}'**
+  String examHistoryDurationLabel(String duration);
+
+  /// No description provided for @examChapterSessionsTrend.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 session} other{{count} sessions}}: {trend}'**
+  String examChapterSessionsTrend(int count, String trend);
 }
 
 class _AppLocalizationsDelegate

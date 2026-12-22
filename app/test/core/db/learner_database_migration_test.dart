@@ -7,6 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:learning/learning.dart';
 import 'package:learning/testing.dart';
 import 'package:patente_italiano/core/db/drift_learner_store.dart';
+import 'package:patente_italiano/core/db/exam_history_store.dart';
 import 'package:patente_italiano/core/db/learner_database.dart';
 import 'package:patente_italiano/core/db/review_event_codec.dart';
 
@@ -101,8 +102,9 @@ void main() {
 
       final database = LearnerDatabase(NativeDatabase(file));
       final store = DriftLearnerStore(database);
+      final examHistory = DriftExamHistoryStore(database);
       try {
-        expect(database.schemaVersion, 2);
+        expect(database.schemaVersion, 3);
         expect(await store.card(cardId), before);
         expect((await store.event('old-attempt'))!.eventId, event.eventId);
         expect((await store.session('old-session'))!.cursor, 1);
@@ -118,6 +120,34 @@ void main() {
         expect(
           (await store.session('old-session'))!.lastEventId,
           'new-attempt',
+        );
+        // v3 exam history tables are created and usable right after migration.
+        await examHistory.saveSimulation(
+          ExamSimulationRecord(
+            completedAtUtc: at,
+            duration: const Duration(minutes: 6),
+            totalQuestions: 30,
+            correct: 28,
+            wrong: 2,
+            unanswered: 0,
+            errors: 2,
+            passed: true,
+            wrongQuestionIds: const [101, 202],
+          ),
+        );
+        expect(await examHistory.listSimulations(), hasLength(1));
+        await examHistory.saveChapterSession(
+          ChapterPracticeRecord(
+            chapterId: 'ch_01_pericolo',
+            completedAtUtc: at,
+            answered: 10,
+            correct: 8,
+            wrong: 2,
+          ),
+        );
+        expect(
+          await examHistory.listChapterSessions(chapterId: 'ch_01_pericolo'),
+          hasLength(1),
         );
       } finally {
         await database.close();

@@ -41,13 +41,48 @@ class LearnerSessions extends Table {
   Set<Column> get primaryKey => {sessionId};
 }
 
-@DriftDatabase(tables: [LearnerCards, LearnerEvents, LearnerSessions])
+/// Completed exam simulations (and vocabulary quizzes in AG-011E).
+class ExamSimulations extends Table {
+  IntColumn get id => integer().autoIncrement()();
+  TextColumn get kind => text().withDefault(const Constant('official_sim'))();
+  IntColumn get completedAtUtcUs => integer()();
+  IntColumn get durationSeconds => integer()();
+  IntColumn get totalQuestions => integer()();
+  IntColumn get correct => integer()();
+  IntColumn get wrong => integer()();
+  IntColumn get unanswered => integer()();
+  IntColumn get errors => integer()();
+  BoolColumn get passed => boolean()();
+  TextColumn get wrongQuestionIdsJson => text()();
+  TextColumn get unansweredQuestionIdsJson =>
+      text().withDefault(const Constant('[]'))();
+}
+
+/// Completed official chapter-practice sessions for per-chapter accuracy over time.
+class ChapterPracticeSessions extends Table {
+  IntColumn get id => integer().autoIncrement()();
+  TextColumn get chapterId => text()();
+  IntColumn get completedAtUtcUs => integer()();
+  IntColumn get answered => integer()();
+  IntColumn get correct => integer()();
+  IntColumn get wrong => integer()();
+}
+
+@DriftDatabase(
+  tables: [
+    LearnerCards,
+    LearnerEvents,
+    LearnerSessions,
+    ExamSimulations,
+    ChapterPracticeSessions,
+  ],
+)
 class LearnerDatabase extends _$LearnerDatabase {
   LearnerDatabase([QueryExecutor? executor])
     : super(executor ?? driftDatabase(name: 'patente_learner'));
 
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -58,6 +93,10 @@ class LearnerDatabase extends _$LearnerDatabase {
     onUpgrade: (m, from, to) async {
       if (from < 2) {
         await m.addColumn(learnerSessions, learnerSessions.lastEventId);
+      }
+      if (from < 3) {
+        await m.createTable(examSimulations);
+        await m.createTable(chapterPracticeSessions);
       }
       await _createIndexes();
     },
@@ -75,6 +114,14 @@ class LearnerDatabase extends _$LearnerDatabase {
     await customStatement(
       'CREATE INDEX IF NOT EXISTS learner_events_card_seq_idx '
       'ON learner_events (card_id, sequence)',
+    );
+    await customStatement(
+      'CREATE INDEX IF NOT EXISTS exam_simulations_kind_at_idx '
+      'ON exam_simulations (kind, completed_at_utc_us DESC)',
+    );
+    await customStatement(
+      'CREATE INDEX IF NOT EXISTS chapter_practice_sessions_chapter_at_idx '
+      'ON chapter_practice_sessions (chapter_id, completed_at_utc_us DESC)',
     );
   }
 }
