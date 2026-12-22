@@ -360,12 +360,13 @@ void main() {
 
   test('SIG-002 bundled signs include DPR 495/1992 official_ref entries and enhanced quiz_ids links', () async {
     final realSigns = await SignsRepository.load();
-    expect(realSigns.signs.length, 558);
+    // Curated set: one sign per numeric family, only signs used by exam questions.
+    expect(realSigns.signs.length, greaterThanOrEqualTo(250));
     final withRef = realSigns.signs
         .where((s) => s.officialRef != null && s.officialRef!.isNotEmpty)
         .length;
     final withQuiz = realSigns.signs.where((s) => s.quizIds.isNotEmpty).length;
-    expect(withRef, greaterThanOrEqualTo(250));
-    expect(withQuiz, greaterThanOrEqualTo(350));
+    expect(withRef, greaterThanOrEqualTo(120));
+    expect(withQuiz, realSigns.signs.length);
   });
 }
