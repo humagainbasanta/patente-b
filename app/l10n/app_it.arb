@@ -220,5 +220,6 @@
   "signsLicenseLabel": "Licenza",
   "signsAuthorLabel": "Autore",
   "signsSourceLabel": "Fonte",
+  "signsOfficialRefLabel": "Riferimento normativo (DPR 495/1992)",
   "signsReviewPrompt": "Che cosa indica questo segnale stradale?"
 }

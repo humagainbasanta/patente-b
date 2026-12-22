@@ -1417,6 +1417,12 @@ abstract class AppLocalizations {
   /// **'Source'**
   String get signsSourceLabel;
 
+  /// No description provided for @signsOfficialRefLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Official reference (DPR 495/1992)'**
+  String get signsOfficialRefLabel;
+
   /// No description provided for @signsReviewPrompt.
   ///
   /// In en, this message translates to:

@@ -860,5 +860,8 @@ class AppLocalizationsNe extends AppLocalizations {
   String get signsSourceLabel => 'स्रोत';
 
   @override
+  String get signsOfficialRefLabel => 'आधिकारिक सन्दर्भ (DPR 495/1992)';
+
+  @override
   String get signsReviewPrompt => 'यो सडक सङ्केतको अर्थ के हो?';
 }

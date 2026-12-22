@@ -254,4 +254,129 @@ void main() {
     expect(sign['meaning_en'], 'STOP and give way');
     expect(sign['meaning_ne'], 'रोक्नुहोस् र बाटो दिनुहोस्');
   });
+
+  test('extractOfficialRef normalizes DPR 495/1992 fig/modello/art references',
+      () {
+    expect(
+      extractOfficialRef({
+        'description':
+            'Segnale di curva a destra (fig. II.35 art. 84 DPR 495/1992)',
+      }),
+      'Fig. II.35, Art. 84',
+    );
+    expect(
+      extractOfficialRef({
+        'description':
+            "Pannello integrativo modello II 6/l dell'articolo 83 del Regolamento",
+      }),
+      'Mod. II.6/l, Art. 83',
+    );
+    expect(
+      extractOfficialRef({
+        'description': 'Segnale previsto come figura II 352',
+      }),
+      'Fig. II.352',
+    );
+    expect(
+      extractOfficialRef({
+        'description': 'Senso unico (Art. 135)',
+      }),
+      'Art. 135',
+    );
+    expect(
+      extractOfficialRef({
+        'description': 'Segnale generico senza riferimento normativo.',
+      }),
+      isNull,
+    );
+  });
+
+  test(
+      'validateSignsData accepts valid official_ref and rejects malformed values',
+      () {
+    final okReport = validateSignsData(
+      signsDoc: {
+        'signs': [
+          {
+            'id': 'sig_ok',
+            'file': 'ok.png',
+            'kind': 'warning',
+            'name_it': 'Curva a destra',
+            'license': 'Public domain',
+            'author': 'MIT',
+            'source': 'https://commons.wikimedia.org/',
+            'official_ref': 'Fig. II.35, Art. 84',
+            'quiz_ids': <int>[],
+          },
+        ],
+      },
+      availableAssets: const {'ok.png'},
+    );
+    expect(okReport.ok, isTrue, reason: '${okReport.errors}');
+
+    final badReport = validateSignsData(
+      signsDoc: {
+        'signs': [
+          {
+            'id': 'sig_bad_ref',
+            'file': 'ok.png',
+            'kind': 'warning',
+            'name_it': 'Curva a destra',
+            'license': 'Public domain',
+            'author': 'MIT',
+            'source': 'https://commons.wikimedia.org/',
+            'official_ref': 'fig 35 invalid',
+            'quiz_ids': <int>[],
+          },
+        ],
+      },
+      availableAssets: const {'ok.png'},
+    );
+    expect(badReport.ok, isFalse);
+    expect(badReport.errors, anyElement(contains('invalid official_ref')));
+  });
+
+  test(
+      'matchSignQuizIds matches Patente B synonyms and temporary variants accent-insensitively',
+      () {
+    final questions = [
+      {
+        'id': 10,
+        'chapter': 'Segnali di pericolo',
+        'text':
+            'Il segnale raffigurato preannuncia una curva pericolosa a destra.',
+      },
+      {
+        'id': 20,
+        'chapter': 'Segnali complementari; segnali temporanei e di cantiere',
+        'text':
+            'Il segnale di altri pericoli con fondo giallo riguarda un cantiere.',
+      },
+      {
+        'id': 30,
+        'chapter': 'Segnali di divieto',
+        'text': 'Vieta il transito ai veicoli a trazione animale.',
+      },
+    ];
+    expect(
+      matchSignQuizIds('curva a destra', questions, kind: 'warning'),
+      [10],
+    );
+    expect(
+      matchSignQuizIds(
+        'altri pericoli - provvisorio',
+        questions,
+        kind: 'temporary',
+      ),
+      [20],
+    );
+    expect(
+      matchSignQuizIds(
+        'divieto di transito alla trazione animale',
+        questions,
+        kind: 'prohibitory',
+      ),
+      [30],
+    );
+  });
 }

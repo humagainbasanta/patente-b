@@ -174,26 +174,560 @@ Set<String> parseSignFeedback(String jsonlContent) {
   };
 }
 
-/// Finds up to [maxCount] official A/B question IDs whose Italian text mentions
-/// [nameIt] (accent- and case-insensitive).
-List<int> matchSignQuizIds(
-  String nameIt,
-  List<Map<String, Object?>> officialQuestions, {
-  int maxCount = maxSignQuizIds,
-}) {
-  final needle = foldItalian(nameIt);
-  if (needle.length < 3) return const [];
+/// Canonical DPR 495/1992 regulation reference format, e.g.
+/// `"Fig. II.35, Art. 84"`, `"Mod. II.6/l, Art. 83"`, `"Fig. II.352"`, `"Art. 135"`.
+final officialRefPattern = RegExp(
+  r'^(?:(?:Fig|Mod)\.\s*(?:(?:I{1,3}|IV|V)\.)?\d{1,3}(?:/[a-z0-9]{1,3})?(?:\s*(?:bis|ter))?(?:,\s*Art\.\s*\d{1,3}(?:/[a-z0-9]{1,2})?(?:\s*(?:bis|ter))?)?|Art\.\s*\d{1,3}(?:/[a-z0-9]{1,2})?(?:\s*(?:bis|ter))?)$',
+);
 
-  final matches = <int>[];
+final _rawFigPattern = RegExp(
+  r'\b(fig(?:ura|\.)?|mod(?:ello|\.)?)\s*(?:n\.?\s*)?(?:(I{1,3}|IV|V)\s*[.\s\-]?\s*)?(\d{1,3}(?:\s*[/\-]\s*[a-z0-9]{1,3})?(?:\s*(?:bis|ter))?)\b',
+  caseSensitive: false,
+);
+
+final _rawArtPattern = RegExp(
+  r'\b(?:art(?:icolo|\.?)|article)\s*(\d{1,3}(?:\s*[/\-]\s*[a-z0-9]{1,2})?(?:\s*(?:bis|ter))?)\b',
+  caseSensitive: false,
+);
+
+/// Extracts a normalized DPR 495/1992 reference from Wikimedia sign metadata
+/// (`description` and `title`), e.g. `"fig. II.35 art. 84"` -> `"Fig. II.35, Art. 84"`.
+String? extractOfficialRef(Map<String, Object?> raw) {
+  final text =
+      '${raw['description']?.toString() ?? ''}\n${raw['title']?.toString() ?? ''}';
+  final mf = _rawFigPattern.firstMatch(text);
+  final ma = _rawArtPattern.firstMatch(text);
+
+  final parts = <String>[];
+  if (mf != null) {
+    final prefix =
+        mf.group(1)!.toLowerCase().startsWith('mod') ? 'Mod.' : 'Fig.';
+    final roman = (mf.group(2) ?? '').toUpperCase();
+    final num = mf
+        .group(3)!
+        .trim()
+        .toLowerCase()
+        .replaceAll(RegExp(r'\s*[/\-]\s*'), '/')
+        .replaceAll(RegExp(r'\s+'), ' ');
+    parts.add(roman.isNotEmpty ? '$prefix $roman.$num' : '$prefix $num');
+  }
+  if (ma != null) {
+    final art = ma
+        .group(1)!
+        .trim()
+        .toLowerCase()
+        .replaceAll(RegExp(r'\s*[/\-]\s*'), '/')
+        .replaceAll(RegExp(r'\s+'), ' ');
+    parts.add('Art. $art');
+  }
+  if (parts.isEmpty) return null;
+  final candidate = parts.join(', ');
+  return officialRefPattern.hasMatch(candidate) ? candidate : null;
+}
+
+const _kindChapterPrefixes = <String, List<String>>{
+  'warning': ['Segnali di pericolo', 'Segnali complementari'],
+  'priority': ['Segnali di precedenza', 'Esempi di precedenza'],
+  'prohibitory': ['Segnali di divieto'],
+  'mandatory': ['Segnali di obbligo'],
+  'direction': ['Segnali di indicazione'],
+  'additional': ['Pannelli integrativi', 'Segnali complementari'],
+  'temporary': ['Segnali complementari'],
+  'markings': ['Segnaletica orizzontale'],
+  'lights': ['Segnalazioni semaforiche'],
+  'agents': ['Segnalazioni semaforiche'],
+};
+
+const _signQuizSynonyms = <String, List<String>>{
+  'curva a destra': ['curva pericolosa a destra'],
+  'curva a sinistra': ['curva pericolosa a sinistra'],
+  'doppia curva la prima a destra': [
+    'doppia curva pericolosa la prima a destra',
+    'doppia curva a destra',
+  ],
+  'doppia curva la prima a sinistra': [
+    'doppia curva pericolosa la prima a sinistra',
+    'doppia curva a sinistra',
+  ],
+  'dare precedenza nei sensi unici alternati': [
+    'senso unico alternato',
+    'precedenza nei sensi unici alternati',
+  ],
+  'diritto di precedenza nei sensi unici alternati': [
+    'diritto di precedenza nei sensi unici alternati',
+    'senso unico alternato',
+  ],
+  'fermarsi e dare precedenza stop': [
+    'fermarsi e dare precedenza',
+    'segnale di stop',
+  ],
+  'strada dissestata': ['strada deformata'],
+  'materiale instabile': ['materiale instabile sulla strada', 'pietrisco'],
+  'confluenza dx': ['confluenza a destra'],
+  'confluenza sx': ['confluenza a sinistra'],
+  'attraversamento tramviario': [
+    'linea tramviaria',
+    'binari del tram',
+    'passaggio del tram',
+  ],
+  'aeromobili': ['aeromobili a bassa quota', 'aerei a bassa quota'],
+  'caduta massi da destra': ['caduta massi', 'caduta di massi'],
+  'caduta massi da sinistra': ['caduta massi', 'caduta di massi'],
+  'croce di sant andrea verticale': ['croce di sant andrea'],
+  'doppia croce di sant andrea': [
+    'doppia croce di sant andrea',
+    'croce di sant andrea',
+  ],
+  'doppia croce di sant andrea verticale': [
+    'doppia croce di sant andrea',
+    'croce di sant andrea',
+  ],
+  'andamento strada principale': ['andamento della strada principale'],
+  'distanziamento minimo obbligatorio': [
+    'distanziamento minimo',
+    'distanza minima',
+  ],
+  'catene da neve obbligatorie': ['catene da neve', 'catene per neve'],
+  'direzione obbligatoria dritto': [
+    'direzione obbligatoria diritto',
+    'proseguire diritto',
+  ],
+  'direzioni consentite a destra ed a sinistra': [
+    'direzioni consentite destra e sinistra',
+    'destra o a sinistra',
+  ],
+  'direzioni consentite a dritto ed a destra': [
+    'direzioni consentite diritto e destra',
+    'diritto o a destra',
+  ],
+  'direzioni consentite a dritto ed a sinistra': [
+    'direzioni consentite diritto e sinistra',
+    'diritto o a sinistra',
+  ],
+  'passaggio obbligatorio a destra': ['passare a destra'],
+  'passaggio obbligatorio a sinistra': ['passare a sinistra'],
+  'rimozione forzata': [
+    'rimozione coatta',
+    'rimozione forzata',
+    'rimozione del veicolo',
+  ],
+  'attraversamento binari': ['binari di raccordo', 'binari ferroviari'],
+  'divieto di sorpasso per veicoli oltre 3 5t': [
+    'divieto di sorpasso per gli autocarri',
+    'autocarri di massa superiore a 3 5',
+  ],
+  'divieto di transito a tutti gli autoveicoli': [
+    'vieta il transito a tutti gli autoveicoli',
+    'vieta il transito agli autoveicoli',
+  ],
+  'divieto di transito a veicoli a braccia': ['veicoli a braccia'],
+  'divieto di transito alla trazione animale': ['trazione animale'],
+  'divieto di transito alle macchine agricole': ['macchine agricole'],
+  'divieto di transito ai veicoli a motore con rimorchio': [
+    'trainanti un rimorchio',
+    'veicoli a motore con rimorchio',
+  ],
+  'divieto di transito ai veicoli con esplosivi od infiammabili': [
+    'esplosivi',
+    'prodotti facilmente infiammabili',
+  ],
+  'divieto di transito agli inquinanti idrici': [
+    'contaminare l acqua',
+    'contaminare le acque',
+  ],
+  'divieto di transito ai veicoli da trasporto': [
+    'veicoli adibiti al trasporto di cose',
+    'autocarri',
+  ],
+  'divieto di transito ai veicoli lunghi': ['lunghezza superiore'],
+  'divieto di transito a trasporti pericolosi': ['merci pericolose'],
+  'divieto di transito autocarri': ['transito agli autocarri', 'autocarri'],
+  'divieto di sosta temporaneo': [
+    'divieto di sosta temporaneo',
+    'divieto di sosta',
+  ],
+  'lanterna semaforica veicolare normale': [
+    'semaforo veicolare normale',
+    'semaforo veicolare',
+  ],
+  'semaforo veicolare di corsia': [
+    'semaforo di corsia',
+    'lanterne semaforiche di corsia',
+  ],
+  'lanterne semaforiche veicolari di corsia': [
+    'semaforo di corsia',
+    'lanterne semaforiche di corsia',
+  ],
+  'lanterne semaforiche gialle lampeggianti': [
+    'luce gialla lampeggiante',
+    'luci gialle lampeggianti',
+  ],
+  'lanterne semaforiche per corsie reversibili': ['corsie reversibili'],
+  'lanterne semaforiche speciali': ['semaforo per', 'lanterne semaforiche'],
+  'fermata autobus': [
+    'fermata di autobus',
+    'fermata degli autobus',
+    'fermata autobus',
+  ],
+  'fermata tram': ['fermata di tram', 'fermata del tram', 'tram'],
+  'parcheggio autostradale': ['parcheggio'],
+  'sos': ['richiesta di soccorso', 'colonnina sos', 'soccorso stradale'],
+  'freccia di rientro': ['frecce di rientro', 'freccia di rientro'],
+  'barriere normali': ['barriere normali', 'barriera normale', 'barriere'],
+  'delineatori di margine doppio senso': [
+    'delineatori normali di margine',
+    'delineatori di margine',
+  ],
+  'delineatori di margine senso unico': [
+    'delineatori normali di margine',
+    'delineatori di margine',
+  ],
+  'delineatori per gallerie': [
+    'delineatori per gallerie',
+    'gallerie a senso unico',
+  ],
+  'delineatore di curva': [
+    'delineatore di curva',
+    'delineatori di curva',
+    'curve strette',
+  ],
+  'delineatore modulare di curva': [
+    'delineatore modulare di curva',
+    'delineatori modulari di curva',
+  ],
+  'casa avanzata segnaletica orizzontale': ['casa avanzata'],
+  'corsia ciclabile delimitata da linea continua': [
+    'corsia ciclabile',
+    'pista ciclabile',
+  ],
+  'corsia ciclabile segnaletica orizzontale': [
+    'corsia ciclabile',
+    'pista ciclabile',
+  ],
+  'attraversamenti ciclabili diretti': ['attraversamento ciclabile'],
+  'attraversamenti ciclabili obliqui': ['attraversamento ciclabile'],
+  'aree di sosta': ['area di sosta', 'aree di sosta', 'parcheggio'],
+  'senso unico a destra': ['senso unico parallelo', 'senso unico'],
+  'senso unico a sinistra': ['senso unico parallelo', 'senso unico'],
+  'inizio centro abitato frazione': [
+    'centro abitato',
+    'inizio di un centro abitato',
+  ],
+  'inizio territorio comunale': ['territorio comunale', 'centro abitato'],
+  'tornante': ['tornante', 'tornanti'],
+  'numero del tornante': ['numero del tornante', 'tornante', 'tornanti'],
+  'pulizia meccanica della strada': [
+    'pulizia meccanica',
+    'macchine operatrici'
+  ],
+  'segni orizzontali in rifacimento': [
+    'segni orizzontali in rifacimento',
+    'strisce in rifacimento',
+    'segnaletica orizzontale',
+  ],
+  'mezzi di lavoro in azione': ['mezzi di lavoro', 'macchine operatrici'],
+  'autocarri in rallentamento': ['autocarri in rallentamento', 'veicoli lenti'],
+  'coda': ['code', 'coda', 'rallentamento'],
+  'inizio verticale': ['inizio'],
+  'continua verticale': ['continuazione', 'continua'],
+  'fine verticale': ['fine'],
+  'inizio orizzontale': ['inizio'],
+  'continua orizzontale': ['continuazione', 'continua'],
+  'fine orizzontale': ['fine'],
+  'estesa': ['estesa', 'lunghezza del tratto'],
+  'distanza': ['distanza', 'lontananza'],
+  'eccezione': ['eccezione', 'eccetto'],
+  'limitazione': ['limitazione', 'limitata ai'],
+  'limitazione od eccezione': ['limitazione', 'eccezione', 'eccetto'],
+  'validita': ['validita', 'fasce orarie'],
+  'incidente': ['incidente', 'sinistro'],
+  'segnale di corsia': ['corsia'],
+  'uscita obbligatoria': ['uscita obbligatoria'],
+  'segnale di carreggiata chiusa': ['carreggiata chiusa', 'chiusura'],
+  'segnale di corsia chiusa chiusura corsia di destra': [
+    'chiusura di una corsia',
+    'corsia chiusa',
+    'corsia di destra',
+  ],
+  'segnale di corsia chiusa chiusura corsia di sinistra': [
+    'chiusura di una corsia',
+    'corsia chiusa',
+    'corsia di sinistra',
+  ],
+  'corsie a larghezza ridotta': ['larghezza ridotta', 'strettoia'],
+  'itinerario obbligatorio merci pericolose': ['merci pericolose'],
+  'area con scarico liquami': ['autocaravan', 'scarico'],
+  'area pic nic': ['area attrezzata', 'area di sosta'],
+  'auto al seguito': ['auto al seguito', 'treno'],
+  'auto su treno': ['auto al seguito', 'treno'],
+  'auto su nave': ['imbarco', 'traghetto'],
+  'strada riservata ai veicoli a motore': ['veicoli a motore'],
+  'zona a velocita limitata': ['velocita limitata', 'zona 30'],
+  'alt dogana': ['alt dogana', 'dogana'],
+  'alt polizia': ['alt polizia', 'polizia'],
+  'alt stazione': ['alt stazione', 'casello'],
+};
+
+List<String> _signSearchPhrases(String nameIt) {
+  final f = foldItalian(nameIt);
+  final out = <String>[];
+  void add(String p) {
+    final trimmed = p.trim();
+    if (trimmed.length >= 3 && !out.contains(trimmed)) {
+      out.add(trimmed);
+    }
+  }
+
+  add(f);
+  final cleaned = f
+      .replaceAll(
+        RegExp(
+          r'\b(provvisorio|provvisoria|icon|verticale|orizzontale|modello.*|figura.*|tipo\s+[a-z0-9]+)\b',
+        ),
+        '',
+      )
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+  add(cleaned);
+
+  final expanded = cleaned
+      .replaceAll(RegExp(r'\bdx\b'), 'destra')
+      .replaceAll(RegExp(r'\bsx\b'), 'sinistra')
+      .replaceAll(RegExp(r'\bdritto\b'), 'diritto');
+  add(expanded);
+
+  final noNum = expanded
+      .replaceAll(RegExp(r'\b\d+(?:\s+\d+)?\s*(?:t|m|km|kmh|h)?\b'), '')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+  add(noNum);
+
+  for (final p in List<String>.from(out)) {
+    final syns = _signQuizSynonyms[p];
+    if (syns != null) {
+      for (final syn in syns) {
+        add(foldItalian(syn));
+      }
+    }
+    for (final pref in const [
+      'segnale di ',
+      'segnali di ',
+      'segnale complementare di ',
+      'pannello integrativo ',
+    ]) {
+      if (p.startsWith(pref)) add(p.substring(pref.length));
+    }
+    if (p.startsWith('freccia direzionale')) {
+      add('frecce direzionali');
+      add('corsie di preselezione');
+    }
+    if (p.startsWith('divieto di transito ')) {
+      add(p.replaceFirst('divieto di ', ''));
+    }
+    if (p.startsWith('fine divieto di ')) {
+      add(p.substring(5));
+    }
+    if (p.startsWith('fine ') && p.length >= 11) {
+      add(p.substring(5));
+    }
+    if (p.startsWith('inizio ') && p.length >= 13) {
+      add(p.substring(7));
+    }
+    if (p.startsWith('preavviso di ') && p.length >= 19) {
+      add(p.substring(13));
+    }
+    if (p.contains('direzione') && p.contains('blu')) add('sfondo blu');
+    if (p.contains('direzione') && p.contains('verde')) add('sfondo verde');
+    if (p.contains('direzione') && p.contains('marrone')) add('sfondo marrone');
+    if (p.contains('direzione') && p.contains('giallo')) add('sfondo giallo');
+    if (p.contains('direzione') && p.contains('bianco')) add('sfondo bianco');
+    if (p.contains('aeroporto')) add('aeroporto');
+    if (p.contains('stazione')) add('stazione');
+    if (p.contains('industria') || p.contains('industrial')) {
+      add('zona industriale');
+    }
+    if (p.contains('corsia ciclabile')) {
+      add('corsia ciclabile');
+      add('pista ciclabile');
+    }
+    if (p.contains('passaggio a livello')) add('passaggio a livello');
+    if (p.contains('parcheggio')) add('parcheggio');
+    if (p.contains('autostrad')) add('autostrada');
+    if (p.contains('senso unico')) add('senso unico');
+    if (p.contains('zona a traffico limitato') || p.contains('ztl')) {
+      add('zona a traffico limitato');
+    }
+    if (p.contains('area pedonale')) add('area pedonale');
+    if (p.contains('lavori')) {
+      add('lavori in corso');
+      add('lavori');
+    }
+    if (p.contains('ospedale') || p.contains('pronto soccorso')) {
+      add('ospedale');
+      add('pronto soccorso');
+    }
+    if (p.contains('alberg')) add('albergo');
+    if (p.contains('campeggio')) add('campeggio');
+    if (p.contains('rifornimento') || p.contains('carburante')) {
+      add('rifornimento');
+    }
+    if (p.contains('polizia')) add('polizia');
+    if (p.contains('taxi')) add('taxi');
+    if (p.contains('inversione')) add('inversione di marcia');
+    if (p.contains('rotatoria')) {
+      add('rotatoria');
+      add('circolazione rotatoria');
+    }
+    if (p.contains('stazione') && p.contains('servizio')) {
+      add('stazione di servizio');
+      add('area di servizio');
+    }
+    if (p.contains('fermata') && p.contains('autobus')) {
+      add('fermata autobus');
+      add('fermata degli autobus');
+    }
+    if (p.contains('limite') && p.contains('velocita')) {
+      add('limite massimo di velocita');
+      add('limite minimo di velocita');
+    }
+    if (p.contains('velocita limitata')) add('velocita limitata');
+    if (p.contains('deviazione')) add('deviazione');
+    if (p.contains('galleri')) add('galleria');
+    if (p.contains('svolta') && p.contains('destra')) add('svolta a destra');
+    if (p.contains('svolta') && p.contains('sinistra')) {
+      add('svolta a sinistra');
+    }
+    if (p.contains('strettoia')) add('strettoia');
+    if (p.contains('doppio senso')) add('doppio senso di circolazione');
+    if (p.contains('semaforo') || p.contains('countdown')) add('semaforo');
+    if (p.contains('linea continua') ||
+        (p.contains('striscia') && p.contains('continua'))) {
+      add('striscia longitudinale continua');
+    }
+    if (p.contains('linea discontinua') ||
+        (p.contains('striscia') && p.contains('discontinua'))) {
+      add('striscia longitudinale discontinua');
+    }
+    if (p.contains('delineator')) add('delineatori');
+    if (p.contains('pedon') && p.contains('percorso')) {
+      add('percorso pedonale');
+    }
+    if (p.contains('ciclabil') && p.contains('percorso')) {
+      add('pista ciclabile');
+    }
+    if (p.contains('bambini')) add('bambini');
+    if (p.contains('animali')) add('animali');
+    if (p.contains('dosso')) add('dosso');
+    if (p.contains('cunetta')) add('cunetta');
+    if (p.contains('discesa')) add('discesa pericolosa');
+    if (p.contains('salita')) add('salita ripida');
+    if (p.contains('ponte mobile')) add('ponte mobile');
+    if (p.contains('banchina')) add('banchina pericolosa');
+    if (p.contains('sdrucciolevole')) add('strada sdrucciolevole');
+    if (p.contains('vento')) add('forte vento laterale');
+    if (p.contains('incendio')) add('pericolo di incendio');
+    if (p.contains('molo') || p.contains('argine')) add('sbocco su molo');
+    if (p.contains('altri pericoli')) add('altri pericoli');
+    if (p.contains('merci pericolose')) add('merci pericolose');
+    if (p.contains('larghezza')) add('larghezza superiore');
+    if (p.contains('altezza')) add('altezza superiore');
+    if (p.contains('massa') && p.contains('asse')) add('massa per asse');
+    if (p.contains('corsia riservata')) add('corsia riservata');
+    if (p.contains('senza uscita')) add('strada senza uscita');
+    if (p.contains('transito') && p.contains('divieto')) {
+      add('divieto di transito');
+    }
+    if (p.contains('sosta') && p.contains('divieto')) add('divieto di sosta');
+    if (p.contains('fermata') && p.contains('divieto')) {
+      add('divieto di fermata');
+    }
+    if (p.contains('sorpasso') && p.contains('divieto')) {
+      add('divieto di sorpasso');
+    }
+    if (p.contains('direzione obbligatoria')) add('direzione obbligatoria');
+    if (p.contains('passaggio obbligatorio')) add('passaggio obbligatorio');
+  }
+  return out;
+}
+
+class _FoldedQuestion {
+  const _FoldedQuestion(this.id, this.chapter, this.paddedFoldedText);
+  final int id;
+  final String chapter;
+  final String paddedFoldedText;
+}
+
+List<_FoldedQuestion> _indexOfficialQuestions(
+  List<Map<String, Object?>> officialQuestions,
+) {
+  final indexed = <_FoldedQuestion>[];
   for (final q in officialQuestions) {
     final id = q['id'];
     final text = q['text'];
     if (id is! int || text is! String) continue;
-    final hay = foldItalian(text);
-    if (_containsPhrase(hay, needle)) {
-      matches.add(id);
+    final chapter = (q['chapter'] as String?) ?? '';
+    indexed.add(_FoldedQuestion(id, chapter, ' ${foldItalian(text)} '));
+  }
+  return indexed;
+}
+
+List<int> _matchIndexedQuestions(
+  String nameIt,
+  List<_FoldedQuestion> indexed, {
+  String? kind,
+  int maxCount = maxSignQuizIds,
+}) {
+  final phrases = _signSearchPhrases(nameIt);
+  if (phrases.isEmpty) return const [];
+
+  final chPrefixes = kind == null
+      ? const <String>[]
+      : (_kindChapterPrefixes[kind] ?? const <String>[]);
+  final seen = <int>{};
+  final matches = <int>[];
+
+  // Tier 1: exact normalized name_it across all official chapters.
+  final exactNeedle = ' ${phrases.first} ';
+  for (final q in indexed) {
+    if (q.paddedFoldedText.contains(exactNeedle) && seen.add(q.id)) {
+      matches.add(q.id);
     }
   }
+
+  // Tier 2: synonyms & normalized variants within the sign's matching official chapters.
+  if (matches.length < maxCount && chPrefixes.isNotEmpty) {
+    for (final p in phrases.skip(1)) {
+      final needle = ' $p ';
+      for (final q in indexed) {
+        if (seen.contains(q.id)) continue;
+        final inChapter = chPrefixes.any((pref) => q.chapter.startsWith(pref));
+        if (inChapter && q.paddedFoldedText.contains(needle)) {
+          seen.add(q.id);
+          matches.add(q.id);
+          if (matches.length >= maxCount) break;
+        }
+      }
+      if (matches.length >= maxCount) break;
+    }
+  }
+
+  // Tier 3: multi-word or long (>= 7 chars) synonyms across all chapters.
+  if (matches.length < maxCount) {
+    for (final p in phrases.skip(1)) {
+      if (!p.contains(' ') && p.length < 7) continue;
+      final needle = ' $p ';
+      for (final q in indexed) {
+        if (seen.contains(q.id)) continue;
+        if (q.paddedFoldedText.contains(needle)) {
+          seen.add(q.id);
+          matches.add(q.id);
+          if (matches.length >= maxCount) break;
+        }
+      }
+      if (matches.length >= maxCount) break;
+    }
+  }
+
   matches.sort();
   if (matches.length > maxCount) {
     return matches.sublist(0, maxCount);
@@ -201,10 +735,20 @@ List<int> matchSignQuizIds(
   return matches;
 }
 
-bool _containsPhrase(String haystack, String needle) {
-  final paddedHay = ' $haystack ';
-  final paddedNeedle = ' $needle ';
-  return paddedHay.contains(paddedNeedle);
+/// Finds up to [maxCount] official A/B question IDs whose Italian text mentions
+/// [nameIt] or its Patente B synonyms (accent- and case-insensitive).
+List<int> matchSignQuizIds(
+  String nameIt,
+  List<Map<String, Object?>> officialQuestions, {
+  String? kind,
+  int maxCount = maxSignQuizIds,
+}) {
+  return _matchIndexedQuestions(
+    nameIt,
+    _indexOfficialQuestions(officialQuestions),
+    kind: kind,
+    maxCount: maxCount,
+  );
 }
 
 /// Curated EN/NE translations for standard Italian Patente B road signs.
@@ -432,6 +976,7 @@ SignImportResult importSigns({
               as Map<String, Object?>)['questions'] as List)
           .cast<Map<String, Object?>>()
       : const <Map<String, Object?>>[];
+  final indexedQuestions = _indexOfficialQuestions(officialQuestions);
 
   final assetsDir = Directory('$repoRoot/app/assets/signs')
     ..createSync(recursive: true);
@@ -487,7 +1032,12 @@ SignImportResult importSigns({
         (raw['author'] as String?)?.replaceAll(RegExp(r'\s+'), ' ').trim() ??
             '';
     final source = (raw['source'] as String?)?.trim() ?? '';
-    final quizIds = matchSignQuizIds(effectiveNameIt, officialQuestions);
+    final officialRef = extractOfficialRef(raw);
+    final quizIds = _matchIndexedQuestions(
+      effectiveNameIt,
+      indexedQuestions,
+      kind: kind,
+    );
 
     final dstPng = File('${assetsDir.path}/$file');
     srcPng.copySync(dstPng.path);
@@ -516,6 +1066,7 @@ SignImportResult importSigns({
       'license_url': licenseUrlFor(license),
       'author': author,
       'source': source,
+      if (officialRef != null) 'official_ref': officialRef,
       'quiz_ids': quizIds,
     });
   }
@@ -615,17 +1166,19 @@ String renderSignsAttributionMarkdown(
     );
   } else {
     sb
-      ..writeln('| Sign (IT) | Kind | Author | Licence | Source |')
-      ..writeln('|---|---|---|---|---|');
+      ..writeln(
+          '| Sign (IT) | Kind | Official ref (DPR 495/1992) | Author | Licence | Source |')
+      ..writeln('|---|---|---|---|---|---|');
     for (final s in signs) {
       final name = (s['name_it'] as String).replaceAll('|', r'\|');
       final kind = s['kind'] as String;
+      final officialRef = (s['official_ref'] as String?) ?? '—';
       final author = (s['author'] as String).replaceAll('|', r'\|');
       final license = s['license'] as String;
       final licenseUrl = s['license_url'] as String? ?? licenseUrlFor(license);
       final source = s['source'] as String;
       sb.writeln(
-        '| $name | `$kind` | $author | [$license]($licenseUrl) | [Commons]($source) |',
+        '| $name | `$kind` | $officialRef | $author | [$license]($licenseUrl) | [Commons]($source) |',
       );
     }
   }
@@ -684,6 +1237,15 @@ ValidationReport validateSignsData({
 
     final source = (s['source'] as String?)?.trim() ?? '';
     if (source.isEmpty) r.errors.add('$at: missing source');
+
+    if (s.containsKey('official_ref') && s['official_ref'] != null) {
+      final ref = s['official_ref'];
+      if (ref is! String || !officialRefPattern.hasMatch(ref)) {
+        r.errors.add(
+          '$at: invalid official_ref "$ref" (expected e.g. "Fig. II.35, Art. 84")',
+        );
+      }
+    }
 
     final quizIds = s['quiz_ids'];
     if (quizIds is! List) {

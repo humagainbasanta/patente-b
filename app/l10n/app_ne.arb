@@ -220,5 +220,6 @@
   "signsLicenseLabel": "इजाजतपत्र",
   "signsAuthorLabel": "लेखक",
   "signsSourceLabel": "स्रोत",
+  "signsOfficialRefLabel": "आधिकारिक सन्दर्भ (DPR 495/1992)",
   "signsReviewPrompt": "यो सडक सङ्केतको अर्थ के हो?"
 }

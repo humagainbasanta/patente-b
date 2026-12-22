@@ -862,5 +862,8 @@ class AppLocalizationsIt extends AppLocalizations {
   String get signsSourceLabel => 'Fonte';
 
   @override
+  String get signsOfficialRefLabel => 'Riferimento normativo (DPR 495/1992)';
+
+  @override
   String get signsReviewPrompt => 'Che cosa indica questo segnale stradale?';
 }
