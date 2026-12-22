@@ -194,4 +194,59 @@ void main() {
       );
     });
   });
+
+  group('official_explanations validation', () {
+    test('missing explanations.json is valid (optional file)', () {
+      final tmp = Directory.systemTemp.createTempSync('expl_missing_');
+      addTearDown(() => tmp.deleteSync(recursive: true));
+      final r = validateOfficialExplanations(tmp.path);
+      expect(r.ok, isTrue);
+      expect(r.warnings, isEmpty);
+    });
+
+    test('accepts valid explanations and rejects unknown ids or empty strings',
+        () {
+      final validReport = validateOfficialExplanationsData(
+        explanations: {
+          '101': {
+            'why_it': 'Il segnale indica una curva pericolosa a destra.',
+            'why_en': 'The sign warns of a dangerous right bend.',
+            'why_ne': 'यो सङ्केतले दायाँतिरको खतरनाक घुम्ती जनाउँछ।',
+            'review': 'draft',
+          },
+        },
+        validQuestionIds: {101, 102},
+      );
+      expect(validReport.ok, isTrue, reason: validReport.errors.join('\n'));
+      expect(validReport.warnings, hasLength(1));
+
+      final badIdReport = validateOfficialExplanationsData(
+        explanations: {
+          '999999': {
+            'why_it': 'a',
+            'why_en': 'b',
+            'why_ne': 'c',
+            'review': 'draft',
+          },
+        },
+        validQuestionIds: {101},
+      );
+      expect(badIdReport.ok, isFalse);
+      expect(badIdReport.errors.single, contains('unknown question id'));
+
+      final emptyFieldReport = validateOfficialExplanationsData(
+        explanations: {
+          '101': {
+            'why_it': 'ok',
+            'why_en': '   ',
+            'why_ne': 'ok',
+            'review': 'draft',
+          },
+        },
+        validQuestionIds: {101},
+      );
+      expect(emptyFieldReport.ok, isFalse);
+      expect(emptyFieldReport.errors.single, contains('why_en'));
+    });
+  });
 }

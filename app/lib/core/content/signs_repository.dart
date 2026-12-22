@@ -171,7 +171,7 @@ class RoadSign {
 
 /// Immutable in-memory repository of bundled owner-approved Italian road signs.
 class SignsRepository {
-  SignsRepository._(this._signsById, this._signsByKind);
+  SignsRepository._(this._signsById, this._signsByKind, this._signByQuizId);
 
   static const assetKey = 'assets/signs/signs.json';
   static const cardIdPrefix = 'sign:';
@@ -186,11 +186,15 @@ class SignsRepository {
 
   final Map<String, RoadSign> _signsById;
   final Map<String, List<RoadSign>> _signsByKind;
+  final Map<int, RoadSign> _signByQuizId;
 
   List<RoadSign> get signs => List.unmodifiable(_signsById.values);
   bool get isEmpty => _signsById.isEmpty;
 
   RoadSign? getSign(String id) => _signsById[id];
+
+  /// Returns the first bundled road sign linked to official question [quizId].
+  RoadSign? signForQuizId(int quizId) => _signByQuizId[quizId];
 
   List<RoadSign> signsForKind(String kind) =>
       _signsByKind[kind] ?? const <RoadSign>[];
@@ -218,6 +222,7 @@ class SignsRepository {
     final rawSigns = (doc['signs'] as List?) ?? const [];
     final byId = <String, RoadSign>{};
     final byKind = <String, List<RoadSign>>{};
+    final byQuizId = <int, RoadSign>{};
 
     for (final entry in rawSigns.whereType<Map<String, Object?>>()) {
       final id = entry['id'] as String;
@@ -244,6 +249,9 @@ class SignsRepository {
       );
       byId[id] = sign;
       (byKind[kind] ??= []).add(sign);
+      for (final qid in sign.quizIds) {
+        byQuizId.putIfAbsent(qid, () => sign);
+      }
     }
 
     return SignsRepository._(
@@ -251,6 +259,7 @@ class SignsRepository {
       Map.unmodifiable(
         byKind.map((k, v) => MapEntry(k, List<RoadSign>.unmodifiable(v))),
       ),
+      Map.unmodifiable(byQuizId),
     );
   }
 

@@ -11,6 +11,7 @@ import '../../app/app_settings.dart';
 import '../../app/learner_progress_snapshot.dart';
 import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
+import '../../core/content/official_explanations_repository.dart';
 import '../../core/content/official_quiz_repository.dart';
 import '../../core/content/signs_repository.dart';
 import '../../core/db/exam_history_store.dart';
@@ -19,6 +20,7 @@ import 'exam_history_detail_screen.dart';
 import 'exam_simulation_screen.dart';
 import 'exam_trend_chart.dart';
 import 'exam_word_helper.dart';
+import 'official_explanation_card.dart';
 import 'official_figure_view.dart';
 import 'word_help_row.dart';
 
@@ -186,6 +188,10 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
     final chapterHistory =
         ref.watch(chapterPracticeHistoryProvider).value ??
         const <String, List<ChapterPracticeRecord>>{};
+    final explanations = ref
+        .watch(officialExplanationsRepositoryProvider)
+        .value;
+    final signs = ref.watch(signsRepositoryProvider).value;
 
     return officialAsync.when(
       loading: () => Center(child: Text(l10n.navExam)),
@@ -210,6 +216,8 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
             content,
             settings,
             speech,
+            explanations,
+            signs,
           ),
         };
       },
@@ -433,6 +441,8 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
     ContentRepository content,
     AppSettings settings,
     UiSpeechController speech,
+    OfficialExplanationsRepository? explanations,
+    SignsRepository? signs,
   ) {
     final colors = Theme.of(context).colorScheme;
     final chapter = _activeChapter!;
@@ -442,6 +452,10 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
     final knownWords = answered
         ? ExamWordHelper.findKnownWords(q.text, content.concepts)
         : const <ContentConcept>[];
+    final explanation = answered ? explanations?.forQuestion(q.id) : null;
+    final matchedSign = (answered && q.figure != null)
+        ? signs?.signForQuizId(q.id)
+        : null;
 
     return PopScope(
       canPop: false,
@@ -572,6 +586,14 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                             q.answer ? l10n.examTrueLabel : l10n.examFalseLabel,
                           ),
                         ),
+                        if (explanation != null || matchedSign != null) ...[
+                          const SizedBox(height: AppSpacing.space3),
+                          OfficialExplanationSection(
+                            explanation: explanation,
+                            matchedSign: matchedSign,
+                            supportLocaleCode: settings.supportLocaleCode,
+                          ),
+                        ],
                         if (knownWords.isNotEmpty) ...[
                           const SizedBox(height: AppSpacing.space3),
                           WordHelpRow(

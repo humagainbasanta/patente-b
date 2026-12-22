@@ -966,4 +966,10 @@ class AppLocalizationsNe extends AppLocalizations {
     );
     return '$_temp0: $trend';
   }
+
+  @override
+  String get examWhyHeading => 'किन?';
+
+  @override
+  String get examAboutThisSign => 'यस सङ्केतको बारेमा';
 }

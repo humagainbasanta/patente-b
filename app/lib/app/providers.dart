@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:learning/learning.dart';
 
 import '../core/content/content_repository.dart';
+import '../core/content/official_explanations_repository.dart';
 import '../core/content/official_quiz_repository.dart';
 import '../core/content/signs_repository.dart';
 import '../core/db/drift_learner_store.dart';
@@ -99,6 +100,11 @@ final contentRepositoryProvider = FutureProvider<ContentRepository>(
 final officialQuizRepositoryProvider = FutureProvider<OfficialQuizRepository>(
   (ref) => OfficialQuizRepository.load(),
 );
+
+final officialExplanationsRepositoryProvider =
+    FutureProvider<OfficialExplanationsRepository>(
+      (ref) => OfficialExplanationsRepository.load(),
+    );
 
 final signsRepositoryProvider = FutureProvider<SignsRepository>(
   (ref) => SignsRepository.load(),
