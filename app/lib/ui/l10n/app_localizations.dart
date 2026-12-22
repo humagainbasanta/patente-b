@@ -694,7 +694,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsExportButton.
   ///
   /// In en, this message translates to:
-  /// **'Export progress (JSON)'**
+  /// **'Export progress'**
   String get settingsExportButton;
 
   /// No description provided for @settingsExportWarning.
@@ -702,6 +702,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This local export contains your learning history and may include typed Italian answers.'**
   String get settingsExportWarning;
+
+  /// No description provided for @settingsExportSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress exported.'**
+  String get settingsExportSuccess;
+
+  /// No description provided for @settingsExportError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not export progress. Please try again.'**
+  String get settingsExportError;
+
+  /// No description provided for @settingsImportButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Import progress'**
+  String get settingsImportButton;
+
+  /// No description provided for @settingsImportTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Import progress?'**
+  String get settingsImportTitle;
+
+  /// No description provided for @settingsImportBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This replaces your current progress on this device with the selected backup file.'**
+  String get settingsImportBody;
+
+  /// No description provided for @settingsImportConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Import progress'**
+  String get settingsImportConfirm;
+
+  /// No description provided for @settingsImportSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress imported.'**
+  String get settingsImportSuccess;
+
+  /// No description provided for @settingsImportInvalidFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not import: this file is not a valid Patente Italiano progress backup.'**
+  String get settingsImportInvalidFile;
+
+  /// No description provided for @settingsImportError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not import progress. Please try another file.'**
+  String get settingsImportError;
 
   /// No description provided for @settingsResetButton.
   ///

@@ -380,11 +380,42 @@ class AppLocalizationsNe extends AppLocalizations {
   String get settingsDataSection => 'डेटा र गोपनीयता';
 
   @override
-  String get settingsExportButton => 'प्रगति निर्यात गर्नुहोस् (JSON)';
+  String get settingsExportButton => 'प्रगति निर्यात गर्नुहोस्';
 
   @override
   String get settingsExportWarning =>
       'यो स्थानीय निर्यातमा तपाईँको अध्ययन इतिहास र टाइप गरिएका इटालियन उत्तरहरू हुन सक्छन्।';
+
+  @override
+  String get settingsExportSuccess => 'प्रगति निर्यात गरियो।';
+
+  @override
+  String get settingsExportError =>
+      'प्रगति निर्यात गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।';
+
+  @override
+  String get settingsImportButton => 'प्रगति आयात गर्नुहोस्';
+
+  @override
+  String get settingsImportTitle => 'प्रगति आयात गर्ने?';
+
+  @override
+  String get settingsImportBody =>
+      'यसले यस उपकरणमा भएको तपाईँको हालको प्रगतिलाई छानिएको ब्याकअप फाइलले प्रतिस्थापन गर्नेछ।';
+
+  @override
+  String get settingsImportConfirm => 'प्रगति आयात गर्नुहोस्';
+
+  @override
+  String get settingsImportSuccess => 'प्रगति आयात गरियो।';
+
+  @override
+  String get settingsImportInvalidFile =>
+      'आयात गर्न सकिएन: यो फाइल मान्य Patente Italiano प्रगति ब्याकअप होइन।';
+
+  @override
+  String get settingsImportError =>
+      'प्रगति आयात गर्न सकिएन। कृपया अर्को फाइल प्रयास गर्नुहोस्।';
 
   @override
   String get settingsResetButton => 'प्रगति रिसेट गर्नुहोस्';
