@@ -573,5 +573,7 @@
         "type": "String"
       }
     }
-  }
+  },
+  "examWhyHeading": "Why?",
+  "examAboutThisSign": "About this sign"
 }

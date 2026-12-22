@@ -21,6 +21,12 @@ void main(List<String> args) {
   );
   report.errors.addAll(officialReport.errors);
   report.warnings.addAll(officialReport.warnings);
+  final explanationsReport = validateOfficialExplanations(
+    repo,
+    checkBundledCopy: check || outIdx >= 0,
+  );
+  report.errors.addAll(explanationsReport.errors);
+  report.warnings.addAll(explanationsReport.warnings);
   final signsReport = validateSigns(
     repo,
     checkBundledCopies: check || outIdx >= 0,

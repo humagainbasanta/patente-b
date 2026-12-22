@@ -239,5 +239,7 @@
   "examHistoryTapToReview": "गल्तीहरू समीक्षा गर्न ट्याप गर्नुहोस्",
   "examHistoryReviewTitle": "परीक्षा समीक्षा",
   "examHistoryDurationLabel": "अवधि: {duration}",
-  "examChapterSessionsTrend": "{count, plural, =1{1 सत्र} other{{count} सत्रहरू}}: {trend}"
+  "examChapterSessionsTrend": "{count, plural, =1{1 सत्र} other{{count} सत्रहरू}}: {trend}",
+  "examWhyHeading": "किन?",
+  "examAboutThisSign": "यस सङ्केतको बारेमा"
 }

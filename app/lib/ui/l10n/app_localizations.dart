@@ -1541,6 +1541,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count, plural, =1{1 session} other{{count} sessions}}: {trend}'**
   String examChapterSessionsTrend(int count, String trend);
+
+  /// No description provided for @examWhyHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Why?'**
+  String get examWhyHeading;
+
+  /// No description provided for @examAboutThisSign.
+  ///
+  /// In en, this message translates to:
+  /// **'About this sign'**
+  String get examAboutThisSign;
 }
 
 class _AppLocalizationsDelegate

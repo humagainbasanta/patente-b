@@ -969,4 +969,10 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0: $trend';
   }
+
+  @override
+  String get examWhyHeading => 'Why?';
+
+  @override
+  String get examAboutThisSign => 'About this sign';
 }

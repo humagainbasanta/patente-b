@@ -444,4 +444,100 @@ void syncOfficialQuizAssets(String repoRoot) {
       ..createSync(recursive: true)
       ..writeAsBytesSync(src.readAsBytesSync());
   }
+  final explSrc = File('$repoRoot/content/official/explanations.json');
+  if (explSrc.existsSync()) {
+    final explDst = File('$repoRoot/app/assets/official/explanations.json');
+    explDst
+      ..createSync(recursive: true)
+      ..writeAsBytesSync(explSrc.readAsBytesSync());
+  }
+}
+
+/// Validates optional `content/official/explanations.json` in memory:
+/// - every key must parse as an integer question id present in [validQuestionIds];
+/// - every entry must be a JSON object with non-empty `why_it`, `why_en`, `why_ne`.
+ValidationReport validateOfficialExplanationsData({
+  required Map<String, Object?> explanations,
+  required Set<int> validQuestionIds,
+}) {
+  final r = ValidationReport();
+  for (final entry in explanations.entries) {
+    final rawKey = entry.key;
+    final qid = int.tryParse(rawKey);
+    if (qid == null || !validQuestionIds.contains(qid)) {
+      r.errors.add('official_explanations: unknown question id "$rawKey"');
+      continue;
+    }
+    final value = entry.value;
+    if (value is! Map<String, Object?>) {
+      r.errors.add('official_explanations $rawKey: expected an object');
+      continue;
+    }
+    for (final field in ['why_it', 'why_en', 'why_ne']) {
+      final text = value[field];
+      if (text is! String || text.trim().isEmpty) {
+        r.errors.add(
+          'official_explanations $rawKey: missing or empty "$field"',
+        );
+      }
+    }
+    if (value['review'] == 'draft') {
+      r.warnings.add('official_explanations $rawKey: review draft');
+    }
+  }
+  return r;
+}
+
+/// Validates optional `content/official/explanations.json` when present.
+/// Missing file is valid (returns 0 errors, 0 warnings).
+ValidationReport validateOfficialExplanations(
+  String repoRoot, {
+  bool checkBundledCopy = true,
+}) {
+  final explFile = File('$repoRoot/content/official/explanations.json');
+  final r = ValidationReport();
+  if (!explFile.existsSync()) return r;
+
+  final quizFile = File('$repoRoot/content/official/quiz_ab.json');
+  if (!quizFile.existsSync()) {
+    r.errors
+        .add('official_explanations: missing content/official/quiz_ab.json');
+    return r;
+  }
+
+  final decoded = jsonDecode(explFile.readAsStringSync());
+  if (decoded is! Map<String, Object?>) {
+    r.errors.add(
+      'official_explanations: top-level JSON must be an object keyed by question id',
+    );
+    return r;
+  }
+
+  final quiz = jsonDecode(quizFile.readAsStringSync()) as Map<String, Object?>;
+  final validIds = <int>{
+    for (final raw in (quiz['questions'] as List?) ?? const [])
+      if (raw is Map && raw['id'] is int) raw['id'] as int,
+  };
+
+  final dataReport = validateOfficialExplanationsData(
+    explanations: decoded,
+    validQuestionIds: validIds,
+  );
+  r.errors.addAll(dataReport.errors);
+  r.warnings.addAll(dataReport.warnings);
+
+  if (checkBundledCopy) {
+    final bundled = File('$repoRoot/app/assets/official/explanations.json');
+    if (!bundled.existsSync()) {
+      r.errors.add(
+        'official_explanations: missing bundled app/assets/official/explanations.json',
+      );
+    } else if (sha256Hex(explFile.readAsBytesSync()) !=
+        sha256Hex(bundled.readAsBytesSync())) {
+      r.errors.add(
+        'official_explanations: app/assets/official/explanations.json differs from content/official/explanations.json',
+      );
+    }
+  }
+  return r;
 }

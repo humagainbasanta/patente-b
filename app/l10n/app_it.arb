@@ -239,5 +239,7 @@
   "examHistoryTapToReview": "Tocca per rivedere gli errori",
   "examHistoryReviewTitle": "Revisione simulazione",
   "examHistoryDurationLabel": "Durata: {duration}",
-  "examChapterSessionsTrend": "{count, plural, =1{1 sessione} other{{count} sessioni}}: {trend}"
+  "examChapterSessionsTrend": "{count, plural, =1{1 sessione} other{{count} sessioni}}: {trend}",
+  "examWhyHeading": "Perché?",
+  "examAboutThisSign": "Scopri questo segnale"
 }
