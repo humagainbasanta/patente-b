@@ -645,5 +645,125 @@
       "draft_general_language"
     ],
     "status": "draft"
+  },
+  {
+    "id": "voc_dare_la_precedenza",
+    "lemma_it": "dare la precedenza",
+    "pos": "phrase",
+    "meaning_en": "to give way",
+    "meaning_ne": "प्राथमिकता दिनु",
+    "definition_it": "Lasciare passare prima un altro veicolo o un pedone secondo le regole.",
+    "example_it": "All'incrocio il conducente deve dare la precedenza a destra.",
+    "example_en": "At the intersection the driver must give way to the right.",
+    "image_brief": "Car stopping before an inverted triangle give-way sign as another vehicle passes",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_attraversare",
+    "lemma_it": "attraversare",
+    "pos": "verb",
+    "meaning_en": "to cross",
+    "meaning_ne": "पार गर्नु",
+    "definition_it": "Passare da un lato all'altro di una strada o di un incrocio.",
+    "example_it": "Il pedone può attraversare la strada sulle strisce.",
+    "example_en": "The pedestrian may cross the road on the crosswalk.",
+    "image_brief": "Pedestrian crossing a road across white zebra stripes",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_parcheggiare",
+    "lemma_it": "parcheggiare",
+    "pos": "verb",
+    "meaning_en": "to park",
+    "meaning_ne": "पार्किङ गर्नु",
+    "definition_it": "Sistemare il veicolo fermo in un parcheggio o in uno spazio consentito.",
+    "example_it": "Il conducente può parcheggiare il veicolo negli spazi consentiti.",
+    "example_en": "The driver may park the vehicle in the permitted spaces.",
+    "image_brief": "Car pulling cleanly into a marked parking space",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_segnalare",
+    "lemma_it": "segnalare",
+    "pos": "verb",
+    "meaning_en": "to signal",
+    "meaning_ne": "सङ्केत दिनु",
+    "definition_it": "Indicare in anticipo una manovra o un pericolo agli altri utenti.",
+    "example_it": "Il conducente deve segnalare la svolta con la freccia.",
+    "example_en": "The driver must signal the turn with the indicator.",
+    "image_brief": "Car flashing amber turn indicator before changing lane",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_procedere",
+    "lemma_it": "procedere",
+    "pos": "verb",
+    "meaning_en": "to proceed",
+    "meaning_ne": "अगाडि बढ्नु",
+    "definition_it": "Continuare la marcia in avanti lungo la strada.",
+    "example_it": "Con il semaforo verde i veicoli possono procedere.",
+    "example_en": "At a green traffic light vehicles may proceed.",
+    "image_brief": "Vehicles moving forward smoothly after a traffic light turns green",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_circolare",
+    "lemma_it": "circolare",
+    "pos": "verb",
+    "meaning_en": "to travel on the road",
+    "meaning_ne": "सडकमा गुड्नु",
+    "definition_it": "Muoversi con un veicolo sulle strade aperte al traffico.",
+    "example_it": "I veicoli devono circolare vicino al margine destro.",
+    "example_en": "Vehicles must travel close to the right edge.",
+    "image_brief": "Vehicles circulating smoothly on the right side of a two-way road",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_mantenere",
+    "lemma_it": "mantenere",
+    "pos": "verb",
+    "meaning_en": "to maintain",
+    "meaning_ne": "कायम राख्नु",
+    "definition_it": "Conservare costante una posizione, una velocità o una distanza di sicurezza.",
+    "example_it": "Il conducente deve mantenere la distanza di sicurezza.",
+    "example_en": "The driver must keep the safety distance.",
+    "image_brief": "Two cars maintaining a clear safe following gap on an open road",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_superare",
+    "lemma_it": "superare",
+    "pos": "verb",
+    "meaning_en": "to exceed",
+    "meaning_ne": "नाघ्नु",
+    "definition_it": "Andare oltre un limite stabilito o oltrepassare un punto.",
+    "example_it": "Non è consentito superare il limite massimo di velocità.",
+    "example_en": "It is not permitted to exceed the maximum speed limit.",
+    "image_brief": "Speed limit sign next to a road illustrating maximum permitted speed",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
   }
 ]
