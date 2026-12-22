@@ -7,7 +7,9 @@ import '../../app/app_router.dart';
 import '../../app/app_settings.dart';
 import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
+import '../../core/content/sign_lessons_repository.dart';
 import '../../ui/ui.dart';
+import '../signs/sign_lesson_player_screen.dart';
 import 'learning_units.dart';
 
 /// Home & Multi-Lesson Learn Path screen (`docs/ui/DESIGN.md` S2, AG-006):
@@ -22,6 +24,12 @@ class HomeScreen extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final contentAsync = ref.watch(contentRepositoryProvider);
     final progressAsync = ref.watch(learnerProgressProvider);
+    final signLessons =
+        ref.watch(signLessonsRepositoryProvider).value?.lessons ??
+        const <SignLesson>[];
+    final signSessions =
+        ref.watch(signLessonSessionsProvider).value ??
+        const <String, SessionState>{};
     final settings =
         ref.watch(appSettingsProvider).value ?? const AppSettings();
 
@@ -206,6 +214,15 @@ class HomeScreen extends ConsumerWidget {
                   ),
                   if (g + 1 < unitGroups.length)
                     const SizedBox(height: AppSpacing.space4),
+                ],
+                if (signLessons.isNotEmpty) ...[
+                  const SizedBox(height: AppSpacing.space4),
+                  _RoadSignsChapterSection(
+                    chapterNumber: unitGroups.length + 1,
+                    lessons: signLessons,
+                    sessions: signSessions,
+                    supportLocaleCode: supportCode,
+                  ),
                 ],
               ],
             ),
@@ -634,6 +651,176 @@ class _UnitSectionHeader extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+class _RoadSignsChapterSection extends StatelessWidget {
+  const _RoadSignsChapterSection({
+    required this.chapterNumber,
+    required this.lessons,
+    required this.sessions,
+    required this.supportLocaleCode,
+  });
+
+  static const _roadSignsUnit = LearningUnit(
+    id: 'unit_road_signs',
+    order: 9,
+    titleIt: 'Segnali stradali',
+    titleEn: 'Road signs',
+    titleNe: 'सडक सङ्केतहरू',
+    icon: Icons.signpost_outlined,
+    topicIds: {},
+  );
+
+  final int chapterNumber;
+  final List<SignLesson> lessons;
+  final Map<String, SessionState> sessions;
+  final String supportLocaleCode;
+
+  void _openSignLesson(BuildContext context, SignLesson lesson) {
+    final router = GoRouter.maybeOf(context);
+    if (router != null) {
+      router.push(AppRoutes.signLesson(lesson.id));
+    } else {
+      Navigator.of(context, rootNavigator: true).push<void>(
+        MaterialPageRoute<void>(
+          builder: (_) => SignLessonPlayerScreen(lessonId: lesson.id),
+        ),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final colors = Theme.of(context).colorScheme;
+    final semantic = context.semanticColors;
+    final completedCount = lessons.where((l) {
+      final cur = (sessions[l.id]?.cursor ?? 0).clamp(0, l.steps.length);
+      return l.steps.isNotEmpty && cur >= l.steps.length;
+    }).length;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        _UnitSectionHeader(
+          unit: _roadSignsUnit,
+          chapterNumber: chapterNumber,
+          supportLocaleCode: supportLocaleCode,
+          completedLessons: completedCount,
+          totalLessons: lessons.length,
+        ),
+        const SizedBox(height: AppSpacing.space1),
+        for (var i = 0; i < lessons.length; i++) ...[
+          Builder(
+            builder: (context) {
+              final lesson = lessons[i];
+              final cursor = (sessions[lesson.id]?.cursor ?? 0).clamp(
+                0,
+                lesson.steps.length,
+              );
+              final isCompleted =
+                  lesson.steps.isNotEmpty && cursor >= lesson.steps.length;
+              final isInProgress = cursor > 0 && !isCompleted;
+              final ctaLabel = isInProgress
+                  ? l10n.homeResumeLesson
+                  : isCompleted
+                  ? l10n.homePractiseAgain
+                  : l10n.homeStartLesson;
+              final subtitle = lesson.subtitle(supportLocaleCode);
+
+              return Card(
+                key: Key('home_sign_lesson_card_${lesson.id}'),
+                color: colors.surfaceContainerLow,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: AppSpacing.space4,
+                    vertical: AppSpacing.space3,
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Wrap(
+                        spacing: AppSpacing.space2,
+                        runSpacing: AppSpacing.space1,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: [
+                          Text(
+                            l10n.signLessonSignsCount(lesson.signIds.length),
+                            style: context.appTypography.caption.copyWith(
+                              color: colors.primary,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                          if (isCompleted)
+                            _StatusBadge(
+                              icon: Icons.check_circle_rounded,
+                              label: l10n.homeLessonCompletedBadge,
+                              fill: semantic.correct.fill,
+                              ink: semantic.correct.ink,
+                              border: semantic.correct.border,
+                            ),
+                        ],
+                      ),
+                      const SizedBox(height: AppSpacing.space1),
+                      Text(
+                        lesson.titleIt,
+                        style: context.appTypography.headline,
+                      ),
+                      if (subtitle != lesson.titleIt) ...[
+                        const SizedBox(height: AppSpacing.space1),
+                        Text(
+                          subtitle,
+                          style: AppTypography.forText(
+                            context.appTypography.bodyLarge.copyWith(
+                              color: colors.onSurfaceVariant,
+                            ),
+                            subtitle,
+                          ),
+                          textHeightBehavior:
+                              AppTypography.devanagariTextHeightBehavior,
+                        ),
+                      ],
+                      const SizedBox(height: AppSpacing.space2),
+                      LinearProgressIndicator(
+                        value: lesson.steps.isEmpty
+                            ? 0
+                            : cursor / lesson.steps.length,
+                        minHeight: 6,
+                        backgroundColor: colors.surfaceContainerHigh,
+                      ),
+                      const SizedBox(height: AppSpacing.space2),
+                      Text(
+                        l10n.homeLessonProgress(cursor, lesson.steps.length),
+                        style: AppTypography.tabular(
+                          context.appTypography.caption,
+                        ),
+                        textHeightBehavior:
+                            AppTypography.devanagariTextHeightBehavior,
+                      ),
+                      const SizedBox(height: AppSpacing.space2),
+                      SizedBox(
+                        width: double.infinity,
+                        child: FilledButton(
+                          key: Key('home_sign_lesson_cta_${lesson.id}'),
+                          onPressed: () => _openSignLesson(context, lesson),
+                          child: Text(
+                            ctaLabel,
+                            textHeightBehavior:
+                                AppTypography.devanagariTextHeightBehavior,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              );
+            },
+          ),
+          if (i + 1 < lessons.length) const SizedBox(height: AppSpacing.space3),
+        ],
+      ],
     );
   }
 }

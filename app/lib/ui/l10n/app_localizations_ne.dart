@@ -1036,4 +1036,28 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get vocabQuizPlayAgain => 'नयाँ २० प्रश्नको क्विज';
+
+  @override
+  String get signLessonPickNamePrompt => 'यो सङ्केतको इटालियन नाम छान्नुहोस्';
+
+  @override
+  String get signLessonPickSignPrompt => 'मिल्ने सडक सङ्केत छान्नुहोस्';
+
+  @override
+  String get signLessonListenPickPrompt => 'सुन्नुहोस् र सडक सङ्केत छान्नुहोस्';
+
+  @override
+  String get signLessonOfficialTfPrompt =>
+      'आधिकारिक परीक्षा प्रश्न (Vero / Falso)';
+
+  @override
+  String signLessonSignsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count सङ्केतहरू',
+      one: '1 सङ्केत',
+    );
+    return '$_temp0';
+  }
 }
