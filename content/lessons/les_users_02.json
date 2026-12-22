@@ -1,0 +1,1168 @@
+{
+  "id": "les_users_02",
+  "order": 2,
+  "topic_id": "top_road_users",
+  "title": {
+    "it": "Gli utenti della strada e i veicoli",
+    "en": "Road users and vehicles",
+    "ne": "सडक प्रयोगकर्ता र सवारी साधनहरू"
+  },
+  "concept_ids": [
+    "voc_veicolo",
+    "voc_conducente",
+    "voc_pedone",
+    "voc_ciclista",
+    "voc_passeggero",
+    "voc_motocicletta",
+    "voc_autocarro",
+    "voc_autobus"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex_l2_voc_veicolo_discover",
+      "type": "discover",
+      "concept_id": "voc_veicolo",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il veicolo"
+      }
+    },
+    {
+      "id": "ex_l2_voc_conducente_discover",
+      "type": "discover",
+      "concept_id": "voc_conducente",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il conducente"
+      }
+    },
+    {
+      "id": "ex_l2_voc_pedone_discover",
+      "type": "discover",
+      "concept_id": "voc_pedone",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il pedone"
+      }
+    },
+    {
+      "id": "ex_l2_voc_ciclista_discover",
+      "type": "discover",
+      "concept_id": "voc_ciclista",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il ciclista"
+      }
+    },
+    {
+      "id": "ex_l2_voc_passeggero_discover",
+      "type": "discover",
+      "concept_id": "voc_passeggero",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il passeggero"
+      }
+    },
+    {
+      "id": "ex_l2_voc_motocicletta_discover",
+      "type": "discover",
+      "concept_id": "voc_motocicletta",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la motocicletta"
+      }
+    },
+    {
+      "id": "ex_l2_voc_autocarro_discover",
+      "type": "discover",
+      "concept_id": "voc_autocarro",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "l'autocarro"
+      }
+    },
+    {
+      "id": "ex_l2_voc_autobus_discover",
+      "type": "discover",
+      "concept_id": "voc_autobus",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "l'autobus"
+      }
+    },
+    {
+      "id": "ex_l2_voc_veicolo_meaning",
+      "type": "choice",
+      "concept_id": "voc_veicolo",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il veicolo",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_veicolo",
+          "text": {
+            "en": "vehicle",
+            "ne": "सवारी साधन"
+          }
+        },
+        {
+          "id": "voc_conducente",
+          "text": {
+            "en": "driver",
+            "ne": "चालक"
+          }
+        },
+        {
+          "id": "voc_autocarro",
+          "text": {
+            "en": "truck",
+            "ne": "ट्रक"
+          }
+        },
+        {
+          "id": "voc_autobus",
+          "text": {
+            "en": "bus",
+            "ne": "बस"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_veicolo"
+      },
+      "feedback": {
+        "en": "‘Il veicolo’ is any road vehicle steered by a person, from bicycles to buses.",
+        "ne": "‘Il veicolo’ भन्नाले मानिसले चलाउने जुनसुकै सडक सवारी साधन (साइकलदेखि बससम्म) बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_conducente_meaning",
+      "type": "choice",
+      "concept_id": "voc_conducente",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il conducente",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_passeggero",
+          "text": {
+            "en": "passenger",
+            "ne": "यात्रु"
+          }
+        },
+        {
+          "id": "voc_conducente",
+          "text": {
+            "en": "driver",
+            "ne": "चालक"
+          }
+        },
+        {
+          "id": "voc_pedone",
+          "text": {
+            "en": "pedestrian",
+            "ne": "पैदल यात्री"
+          }
+        },
+        {
+          "id": "voc_ciclista",
+          "text": {
+            "en": "cyclist",
+            "ne": "साइकल चालक"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_conducente"
+      },
+      "feedback": {
+        "en": "‘Il conducente’ is the person driving the vehicle, not a passenger.",
+        "ne": "‘Il conducente’ भन्नाले सवारी साधन चलाउने व्यक्ति (चालक) बुझिन्छ, यात्रु होइन।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_pedone_meaning",
+      "type": "choice",
+      "concept_id": "voc_pedone",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il pedone",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_ciclista",
+          "text": {
+            "en": "cyclist",
+            "ne": "साइकल चालक"
+          }
+        },
+        {
+          "id": "voc_passeggero",
+          "text": {
+            "en": "passenger",
+            "ne": "यात्रु"
+          }
+        },
+        {
+          "id": "voc_pedone",
+          "text": {
+            "en": "pedestrian",
+            "ne": "पैदल यात्री"
+          }
+        },
+        {
+          "id": "voc_conducente",
+          "text": {
+            "en": "driver",
+            "ne": "चालक"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_pedone"
+      },
+      "feedback": {
+        "en": "‘Il pedone’ is a person moving on foot, not riding a vehicle.",
+        "ne": "‘Il pedone’ भन्नाले पैदल हिँड्ने व्यक्ति (पैदल यात्री) बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_ciclista_meaning",
+      "type": "choice",
+      "concept_id": "voc_ciclista",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il ciclista",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_pedone",
+          "text": {
+            "en": "pedestrian",
+            "ne": "पैदल यात्री"
+          }
+        },
+        {
+          "id": "voc_motocicletta",
+          "text": {
+            "en": "motorcycle",
+            "ne": "मोटरसाइकल"
+          }
+        },
+        {
+          "id": "voc_conducente",
+          "text": {
+            "en": "driver",
+            "ne": "चालक"
+          }
+        },
+        {
+          "id": "voc_ciclista",
+          "text": {
+            "en": "cyclist",
+            "ne": "साइकल चालक"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_ciclista"
+      },
+      "feedback": {
+        "en": "‘Il ciclista’ rides a bicycle. A motorcycle is ‘la motocicletta’.",
+        "ne": "‘Il ciclista’ ले साइकल चलाउँछ। मोटरसाइकललाई ‘la motocicletta’ भनिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_passeggero_meaning",
+      "type": "choice",
+      "concept_id": "voc_passeggero",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il passeggero",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_passeggero",
+          "text": {
+            "en": "passenger",
+            "ne": "यात्रु"
+          }
+        },
+        {
+          "id": "voc_conducente",
+          "text": {
+            "en": "driver",
+            "ne": "चालक"
+          }
+        },
+        {
+          "id": "voc_pedone",
+          "text": {
+            "en": "pedestrian",
+            "ne": "पैदल यात्री"
+          }
+        },
+        {
+          "id": "voc_veicolo",
+          "text": {
+            "en": "vehicle",
+            "ne": "सवारी साधन"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_passeggero"
+      },
+      "feedback": {
+        "en": "‘Il passeggero’ is carried in a vehicle without driving it.",
+        "ne": "‘Il passeggero’ भन्नाले गाडी नचलाई सवारीमा यात्रा गर्ने यात्रु बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_motocicletta_meaning",
+      "type": "choice",
+      "concept_id": "voc_motocicletta",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la motocicletta",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_autocarro",
+          "text": {
+            "en": "truck",
+            "ne": "ट्रक"
+          }
+        },
+        {
+          "id": "voc_motocicletta",
+          "text": {
+            "en": "motorcycle",
+            "ne": "मोटरसाइकल"
+          }
+        },
+        {
+          "id": "voc_autobus",
+          "text": {
+            "en": "bus",
+            "ne": "बस"
+          }
+        },
+        {
+          "id": "voc_ciclista",
+          "text": {
+            "en": "cyclist",
+            "ne": "साइकल चालक"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_motocicletta"
+      },
+      "feedback": {
+        "en": "‘La motocicletta’ is a two-wheeled motor vehicle.",
+        "ne": "‘La motocicletta’ दुई पाङ्ग्रे मोटर भएको सवारी साधन (मोटरसाइकल) हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_autocarro_meaning",
+      "type": "choice",
+      "concept_id": "voc_autocarro",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "l'autocarro",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_autobus",
+          "text": {
+            "en": "bus",
+            "ne": "बस"
+          }
+        },
+        {
+          "id": "voc_veicolo",
+          "text": {
+            "en": "vehicle",
+            "ne": "सवारी साधन"
+          }
+        },
+        {
+          "id": "voc_autocarro",
+          "text": {
+            "en": "truck",
+            "ne": "ट्रक"
+          }
+        },
+        {
+          "id": "voc_motocicletta",
+          "text": {
+            "en": "motorcycle",
+            "ne": "मोटरसाइकल"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_autocarro"
+      },
+      "feedback": {
+        "en": "‘L’autocarro’ is a motor vehicle built to transport goods (a truck), not passengers.",
+        "ne": "‘L’autocarro’ सामान ढुवानी गर्न बनाइएको ट्रक हो, यात्रु बोक्ने बस होइन।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_autobus_meaning",
+      "type": "choice",
+      "concept_id": "voc_autobus",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "l'autobus",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_autocarro",
+          "text": {
+            "en": "truck",
+            "ne": "ट्रक"
+          }
+        },
+        {
+          "id": "voc_passeggero",
+          "text": {
+            "en": "passenger",
+            "ne": "यात्रु"
+          }
+        },
+        {
+          "id": "voc_veicolo",
+          "text": {
+            "en": "vehicle",
+            "ne": "सवारी साधन"
+          }
+        },
+        {
+          "id": "voc_autobus",
+          "text": {
+            "en": "bus",
+            "ne": "बस"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_autobus"
+      },
+      "feedback": {
+        "en": "‘L’autobus’ carries many passengers; ‘l’autocarro’ carries goods.",
+        "ne": "‘L’autobus’ ले धेरै यात्रु बोक्छ, जबकि ‘l’autocarro’ ले सामान ढुवानी गर्छ।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_veicolo_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_veicolo",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il veicolo",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_veicolo",
+          "text": {
+            "it": "il veicolo"
+          }
+        },
+        {
+          "id": "voc_conducente",
+          "text": {
+            "it": "il conducente"
+          }
+        },
+        {
+          "id": "voc_autocarro",
+          "text": {
+            "it": "l'autocarro"
+          }
+        },
+        {
+          "id": "voc_autobus",
+          "text": {
+            "it": "l'autobus"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_veicolo"
+      },
+      "feedback": {
+        "en": "‘Il veicolo’ means vehicle — the general term for road vehicles.",
+        "ne": "‘Il veicolo’ को अर्थ सवारी साधन हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_conducente_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_conducente",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il conducente",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_passeggero",
+          "text": {
+            "it": "il passeggero"
+          }
+        },
+        {
+          "id": "voc_conducente",
+          "text": {
+            "it": "il conducente"
+          }
+        },
+        {
+          "id": "voc_ciclista",
+          "text": {
+            "it": "il ciclista"
+          }
+        },
+        {
+          "id": "voc_pedone",
+          "text": {
+            "it": "il pedone"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_conducente"
+      },
+      "feedback": {
+        "en": "‘Il conducente’ is the driver of a vehicle.",
+        "ne": "‘Il conducente’ भन्नाले चालक बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_pedone_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_pedone",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il pedone",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_ciclista",
+          "text": {
+            "it": "il ciclista"
+          }
+        },
+        {
+          "id": "voc_passeggero",
+          "text": {
+            "it": "il passeggero"
+          }
+        },
+        {
+          "id": "voc_pedone",
+          "text": {
+            "it": "il pedone"
+          }
+        },
+        {
+          "id": "voc_conducente",
+          "text": {
+            "it": "il conducente"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_pedone"
+      },
+      "feedback": {
+        "en": "‘Il pedone’ is a pedestrian walking on foot.",
+        "ne": "‘Il pedone’ भन्नाले पैदल यात्री बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_ciclista_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_ciclista",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il ciclista",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_motocicletta",
+          "text": {
+            "it": "la motocicletta"
+          }
+        },
+        {
+          "id": "voc_pedone",
+          "text": {
+            "it": "il pedone"
+          }
+        },
+        {
+          "id": "voc_conducente",
+          "text": {
+            "it": "il conducente"
+          }
+        },
+        {
+          "id": "voc_ciclista",
+          "text": {
+            "it": "il ciclista"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_ciclista"
+      },
+      "feedback": {
+        "en": "‘Il ciclista’ is the person riding a bicycle.",
+        "ne": "‘Il ciclista’ साइकल चालक हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_passeggero_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_passeggero",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il passeggero",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_passeggero",
+          "text": {
+            "it": "il passeggero"
+          }
+        },
+        {
+          "id": "voc_pedone",
+          "text": {
+            "it": "il pedone"
+          }
+        },
+        {
+          "id": "voc_conducente",
+          "text": {
+            "it": "il conducente"
+          }
+        },
+        {
+          "id": "voc_veicolo",
+          "text": {
+            "it": "il veicolo"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_passeggero"
+      },
+      "feedback": {
+        "en": "‘Il passeggero’ is a passenger carried in a vehicle.",
+        "ne": "‘Il passeggero’ गाडीमा यात्रा गर्ने यात्रु हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_motocicletta_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_motocicletta",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la motocicletta",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_autocarro",
+          "text": {
+            "it": "l'autocarro"
+          }
+        },
+        {
+          "id": "voc_motocicletta",
+          "text": {
+            "it": "la motocicletta"
+          }
+        },
+        {
+          "id": "voc_autobus",
+          "text": {
+            "it": "l'autobus"
+          }
+        },
+        {
+          "id": "voc_ciclista",
+          "text": {
+            "it": "il ciclista"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_motocicletta"
+      },
+      "feedback": {
+        "en": "‘La motocicletta’ is a motorcycle.",
+        "ne": "‘La motocicletta’ को अर्थ मोटरसाइकल हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_autocarro_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_autocarro",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "l'autocarro",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_autobus",
+          "text": {
+            "it": "l'autobus"
+          }
+        },
+        {
+          "id": "voc_veicolo",
+          "text": {
+            "it": "il veicolo"
+          }
+        },
+        {
+          "id": "voc_autocarro",
+          "text": {
+            "it": "l'autocarro"
+          }
+        },
+        {
+          "id": "voc_motocicletta",
+          "text": {
+            "it": "la motocicletta"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_autocarro"
+      },
+      "feedback": {
+        "en": "‘L’autocarro’ is a truck for carrying goods.",
+        "ne": "‘L’autocarro’ सामान बोक्ने ट्रक हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_autobus_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_autobus",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "l'autobus",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_autocarro",
+          "text": {
+            "it": "l'autocarro"
+          }
+        },
+        {
+          "id": "voc_veicolo",
+          "text": {
+            "it": "il veicolo"
+          }
+        },
+        {
+          "id": "voc_motocicletta",
+          "text": {
+            "it": "la motocicletta"
+          }
+        },
+        {
+          "id": "voc_autobus",
+          "text": {
+            "it": "l'autobus"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_autobus"
+      },
+      "feedback": {
+        "en": "‘L’autobus’ is a bus for carrying passengers.",
+        "ne": "‘L’autobus’ यात्रु बोक्ने बस हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_veicolo_typed",
+      "type": "typed",
+      "concept_id": "voc_veicolo",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian word for “vehicle”.",
+        "ne": "“सवारी साधन” को इटालियन शब्द लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il veicolo"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Il veicolo’ (plural: ‘i veicoli’) is any vehicle circulating on the road.",
+        "ne": "‘Il veicolo’ (बहुवचन: ‘i veicoli’) सडकमा चल्ने सवारी साधन हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_conducente_typed",
+      "type": "typed",
+      "concept_id": "voc_conducente",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian word for “driver”.",
+        "ne": "“चालक” को इटालियन शब्द लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il conducente"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Il conducente’ is the standard exam word for the driver of a vehicle.",
+        "ne": "‘Il conducente’ परीक्षामा चालकका लागि प्रयोग हुने मानक शब्द हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_pedone_typed",
+      "type": "typed",
+      "concept_id": "voc_pedone",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian word for “pedestrian”.",
+        "ne": "“पैदल यात्री” को इटालियन शब्द लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il pedone"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Il pedone’ (plural: ‘i pedoni’) is a person moving on foot.",
+        "ne": "‘Il pedone’ (बहुवचन: ‘i pedoni’) पैदल हिँड्ने व्यक्ति हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_ciclista_typed",
+      "type": "typed",
+      "concept_id": "voc_ciclista",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian word for “cyclist”.",
+        "ne": "“साइकल चालक” को इटालियन शब्द लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il ciclista"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Il ciclista’ rides a bicycle; the plural is ‘i ciclisti’.",
+        "ne": "‘Il ciclista’ साइकल चलाउने व्यक्ति हो; बहुवचन ‘i ciclisti’ हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_passeggero_typed",
+      "type": "typed",
+      "concept_id": "voc_passeggero",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian word for “passenger”.",
+        "ne": "“यात्रु” को इटालियन शब्द लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il passeggero"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘Il passeggero’ rides in a vehicle without driving it.",
+        "ne": "‘Il passeggero’ गाडी नचलाई यात्रा गर्ने यात्रु हो।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_motocicletta_typed",
+      "type": "typed",
+      "concept_id": "voc_motocicletta",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian word for “motorcycle”.",
+        "ne": "“मोटरसाइकल” को इटालियन शब्द लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la motocicletta"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘La motocicletta’ is feminine singular; plural is ‘le motociclette’.",
+        "ne": "‘La motocicletta’ स्त्रीलिङ्गी एकवचन हो; बहुवचन ‘le motociclette’ हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_autocarro_typed",
+      "type": "typed",
+      "concept_id": "voc_autocarro",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian word for “truck”.",
+        "ne": "“ट्रक” को इटालियन शब्द लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "l'autocarro"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘L’autocarro’ uses the elided article l’ before a vowel and carries goods.",
+        "ne": "‘L’autocarro’ स्वर वर्णअगाडि l’ सँग प्रयोग हुन्छ र सामान बोक्ने ट्रक जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l2_voc_autobus_typed",
+      "type": "typed",
+      "concept_id": "voc_autobus",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian word for “bus”.",
+        "ne": "“बस” को इटालियन शब्द लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "l'autobus"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "‘L’autobus’ keeps the same form in the plural: ‘gli autobus’.",
+        "ne": "‘L’autobus’ को बहुवचनमा पनि रूप उही रहन्छ: ‘gli autobus’।"
+      }
+    },
+    {
+      "id": "ex_l2_tf_conducente",
+      "type": "true_false",
+      "concept_id": "voc_conducente",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Il conducente è la persona che guida il veicolo.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: ‘il conducente’ is the person who drives the vehicle.",
+        "ne": "सही (Vero): ‘il conducente’ सवारी साधन चलाउने व्यक्ति हो।"
+      }
+    },
+    {
+      "id": "ex_l2_tf_autocarro",
+      "type": "true_false",
+      "concept_id": "voc_autocarro",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "L'autocarro è un veicolo destinato al trasporto di passeggeri.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "Falso: ‘l’autocarro’ (truck) is built to carry goods, whereas ‘l’autobus’ carries passengers.",
+        "ne": "गलत (Falso): ‘l’autocarro’ (ट्रक) सामान ढुवानीका लागि हो, यात्रुका लागि ‘l’autobus’ हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l2_tf_passeggero",
+      "type": "true_false",
+      "concept_id": "voc_passeggero",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Il passeggero è una persona trasportata che non guida.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: ‘il passeggero’ rides in the vehicle without driving it.",
+        "ne": "सही (Vero): ‘il passeggero’ गाडी नचलाई यात्रा गर्ने यात्रु हो।"
+      }
+    },
+    {
+      "id": "ex_l2_order_conducente",
+      "type": "order",
+      "concept_id": "voc_conducente",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The driver watches the road.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “चालकले सडक हेर्छ।”"
+      },
+      "tokens": [
+        "Il",
+        "conducente",
+        "guarda",
+        "la",
+        "strada"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Il",
+            "conducente",
+            "guarda",
+            "la",
+            "strada"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Il conducente guarda la strada. — subject, verb ‘guarda’ (watches), object.",
+        "ne": "Il conducente guarda la strada. — कर्ता, क्रिया ‘guarda’ (हेर्छ), कर्म।"
+      }
+    },
+    {
+      "id": "ex_l2_order_autocarro",
+      "type": "order",
+      "concept_id": "voc_autocarro",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The truck carries heavy goods.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “ट्रकले भारी सामान बोक्छ।”"
+      },
+      "tokens": [
+        "L'autocarro",
+        "trasporta",
+        "merci",
+        "pesanti"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "L'autocarro",
+            "trasporta",
+            "merci",
+            "pesanti"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "L'autocarro trasporta merci pesanti. — subject, verb ‘trasporta’ (carries), noun + adjective.",
+        "ne": "L'autocarro trasporta merci pesanti. — कर्ता, क्रिया ‘trasporta’ (बोक्छ), नाम + विशेषण।"
+      }
+    }
+  ]
+}

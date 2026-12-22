@@ -14,8 +14,8 @@ void main() {
       expect(repository.packId, 'core');
       expect(repository.version, '1.0.0-draft');
       expect(repository.isDraft, isTrue);
-      expect(repository.concepts, hasLength(8));
-      expect(repository.lessons, hasLength(1));
+      expect(repository.concepts.length, greaterThanOrEqualTo(15));
+      expect(repository.lessons.length, greaterThanOrEqualTo(2));
       expect(repository.images, hasLength(8));
 
       final lesson = repository.getLesson('les_road_01')!;
