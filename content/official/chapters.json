@@ -1,0 +1,257 @@
+{
+  "license": "CC BY 3.0",
+  "attribution": "Domande e figure: Ministero delle Infrastrutture e dei Trasporti, licenza CC BY 3.0",
+  "review": "draft",
+  "chapters": [
+    {
+      "id": "ch_01_pericolo",
+      "order": 1,
+      "group": "signs",
+      "source_name": "Segnali di pericolo",
+      "title_it": "Segnali di pericolo",
+      "title_en": "Warning signs",
+      "title_ne": "खतराका सङ्केतहरू",
+      "review": "draft"
+    },
+    {
+      "id": "ch_02_divieto",
+      "order": 2,
+      "group": "signs",
+      "source_name": "Segnali di divieto",
+      "title_it": "Segnali di divieto",
+      "title_en": "Prohibition signs",
+      "title_ne": "निषेध सङ्केतहरू",
+      "review": "draft"
+    },
+    {
+      "id": "ch_03_obbligo",
+      "order": 3,
+      "group": "signs",
+      "source_name": "Segnali di obbligo",
+      "title_it": "Segnali di obbligo",
+      "title_en": "Mandatory signs",
+      "title_ne": "अनिवार्य सङ्केतहरू",
+      "review": "draft"
+    },
+    {
+      "id": "ch_04_precedenza",
+      "order": 4,
+      "group": "signs",
+      "source_name": "Segnali di precedenza",
+      "title_it": "Segnali di precedenza",
+      "title_en": "Priority signs",
+      "title_ne": "प्राथमिकता सङ्केतहरू",
+      "review": "draft"
+    },
+    {
+      "id": "ch_05_indicazione",
+      "order": 5,
+      "group": "signs",
+      "source_name": "Segnali di indicazione",
+      "title_it": "Segnali di indicazione",
+      "title_en": "Information signs",
+      "title_ne": "सूचना सङ्केतहरू",
+      "review": "draft"
+    },
+    {
+      "id": "ch_06_complementari",
+      "order": 6,
+      "group": "signs",
+      "source_name": "Segnali complementari; segnali temporanei e di cantiere",
+      "title_it": "Segnali complementari e di cantiere",
+      "title_en": "Supplementary & roadworks signs",
+      "title_ne": "पूरक र निर्माणस्थल सङ्केतहरू",
+      "review": "draft"
+    },
+    {
+      "id": "ch_07_pannelli",
+      "order": 7,
+      "group": "signs",
+      "source_name": "Pannelli integrativi dei segnali",
+      "title_it": "Pannelli integrativi",
+      "title_en": "Additional panels",
+      "title_ne": "अतिरिक्त प्यानलहरू",
+      "review": "draft"
+    },
+    {
+      "id": "ch_08_orizzontale",
+      "order": 8,
+      "group": "signs",
+      "source_name": "Segnaletica orizzontale; segni sugli ostacoli",
+      "title_it": "Segnaletica orizzontale e ostacoli",
+      "title_en": "Road markings & obstacles",
+      "title_ne": "सडकका रेखा र अवरोध चिह्नहरू",
+      "review": "draft"
+    },
+    {
+      "id": "ch_09_semafori",
+      "order": 9,
+      "group": "signs",
+      "source_name": "Segnalazioni semaforiche; segnalazioni degli agenti del traffico",
+      "title_it": "Semafori e agenti del traffico",
+      "title_en": "Traffic lights & officers",
+      "title_ne": "ट्राफिक बत्ती र ट्राफिक प्रहरी",
+      "review": "draft"
+    },
+    {
+      "id": "ch_10_definizioni",
+      "order": 10,
+      "group": "rules",
+      "source_name": "Definizioni stradali e di traffico; definizioni e classificazione dei veicoli; doveri del conducente nell'uso della strada -",
+      "title_it": "Definizioni stradali e veicoli",
+      "title_en": "Road definitions & vehicles",
+      "title_ne": "सडक परिभाषा र सवारी वर्गीकरण",
+      "review": "draft"
+    },
+    {
+      "id": "ch_11_esempi_precedenza",
+      "order": 11,
+      "group": "rules",
+      "source_name": "Esempi di precedenza (ordine di precedenza agli incroci)",
+      "title_it": "Ordine di precedenza agli incroci",
+      "title_en": "Right-of-way intersections",
+      "title_ne": "चोकमा प्राथमिकताको क्रम",
+      "review": "draft"
+    },
+    {
+      "id": "ch_12_circolazione",
+      "order": 12,
+      "group": "rules",
+      "source_name": "Norme sulla circol. dei veicoli; pos. dei veicoli sulla carreggiata; cambio di direz. di corsia (svolta); comp. in presenza di",
+      "title_it": "Norme di circolazione e svolte",
+      "title_en": "Driving rules, lanes & turns",
+      "title_ne": "सवारी सञ्चालन, लेन र मोड नियम",
+      "review": "draft"
+    },
+    {
+      "id": "ch_13_velocita",
+      "order": 13,
+      "group": "rules",
+      "source_name": "Limiti di velocità; pericolo e intralcio alla circolazione; comportamenti ai passaggi a livello",
+      "title_it": "Limiti di velocità e passaggi a livello",
+      "title_en": "Speed limits & level crossings",
+      "title_ne": "गति सीमा र रेलवे क्रसिङ",
+      "review": "draft"
+    },
+    {
+      "id": "ch_14_distanza",
+      "order": 14,
+      "group": "rules",
+      "source_name": "Distanza di sicurezza",
+      "title_it": "Distanza di sicurezza",
+      "title_en": "Safety distance",
+      "title_ne": "सुरक्षा दूरी",
+      "review": "draft"
+    },
+    {
+      "id": "ch_15_sorpasso",
+      "order": 15,
+      "group": "rules",
+      "source_name": "Norme sul sorpasso",
+      "title_it": "Norme sul sorpasso",
+      "title_en": "Overtaking rules",
+      "title_ne": "ओभरटेक नियमहरू",
+      "review": "draft"
+    },
+    {
+      "id": "ch_16_fermata_sosta",
+      "order": 16,
+      "group": "rules",
+      "source_name": "Fermata, sosta, arresto e partenza",
+      "title_it": "Fermata, sosta e partenza",
+      "title_en": "Stopping, parking & starting",
+      "title_ne": "रोक्ने, पार्किङ र सुरु गर्ने नियम",
+      "review": "draft"
+    },
+    {
+      "id": "ch_17_autostrada",
+      "order": 17,
+      "group": "rules",
+      "source_name": "Ingombro della carreggiata; segnalazione di veicolo fermo; norme sulla circolazione in autostrada e strade extraurbane",
+      "title_it": "Ingombro carreggiata e autostrade",
+      "title_en": "Obstructions & motorways",
+      "title_ne": "सडक अवरोध र द्रुतमार्ग नियम",
+      "review": "draft"
+    },
+    {
+      "id": "ch_18_luci_spie",
+      "order": 18,
+      "group": "rules",
+      "source_name": "Uso delle luci; uso dei dispositivi acustici; spie e simboli",
+      "title_it": "Luci, dispositivi acustici e spie",
+      "title_en": "Lights, horn & dashboard symbols",
+      "title_ne": "बत्ती, हर्न र ड्यासबोर्ड सङ्केत",
+      "review": "draft"
+    },
+    {
+      "id": "ch_19_equipaggiamento",
+      "order": 19,
+      "group": "rules",
+      "source_name": "Dispositivi di equipaggiamento: funzione ed uso; cinture di sicurezza e sistemi di ritenuta per bambini; casco protettivo;",
+      "title_it": "Cinture, seggiolini e casco",
+      "title_en": "Seat belts, child seats & helmets",
+      "title_ne": "सिट बेल्ट, बाल सिट र हेलमेट",
+      "review": "draft"
+    },
+    {
+      "id": "ch_20_patenti",
+      "order": 20,
+      "group": "rules",
+      "source_name": "Patenti di guida; documenti di circolazione del veicolo; obbligo verso funzionari ed agenti; sistema sanzionatorio; patente a",
+      "title_it": "Patenti, documenti e punti",
+      "title_en": "Licences, documents & points",
+      "title_ne": "लाइसेन्स, कागजात र अङ्क प्रणाली",
+      "review": "draft"
+    },
+    {
+      "id": "ch_21_incidenti",
+      "order": 21,
+      "group": "rules",
+      "source_name": "Comportamenti per prevenire  incidenti stradali; comportamento in caso di incidente stradale; peculiarità della guida di",
+      "title_it": "Prevenzione e comportamento in incidente",
+      "title_en": "Accident prevention & response",
+      "title_ne": "दुर्घटना रोकथाम र व्यवहार",
+      "review": "draft"
+    },
+    {
+      "id": "ch_22_condizioni_psicofisiche",
+      "order": 22,
+      "group": "rules",
+      "source_name": "Guida in relazione alle qualità e condizioni fisiche e psichiche; alcool, droga e farmaci ; primo soccorso",
+      "title_it": "Alcool, farmaci e primo soccorso",
+      "title_en": "Fitness to drive, alcohol & first aid",
+      "title_ne": "शारीरिक अवस्था, मदिरा र प्राथमिक उपचार",
+      "review": "draft"
+    },
+    {
+      "id": "ch_23_responsabilita",
+      "order": 23,
+      "group": "rules",
+      "source_name": "Responsabilità civile, penale, amministrativa; assicurazione R.C.A.; altre forme assicurative legate al veicolo",
+      "title_it": "Responsabilità e assicurazione R.C.A.",
+      "title_en": "Liability & vehicle insurance",
+      "title_ne": "कानूनी दायित्व र सवारी बीमा",
+      "review": "draft"
+    },
+    {
+      "id": "ch_24_ambiente",
+      "order": 24,
+      "group": "rules",
+      "source_name": "Limitazione dei consumi; rispetto dell¿ambiente; inquinamento: atmosferico, acustico, da cattivo smaltimento dei rifiuti",
+      "title_it": "Consumi e rispetto dell'ambiente",
+      "title_en": "Fuel economy & environment",
+      "title_ne": "इन्धन बचत र वातावरण संरक्षण",
+      "review": "draft"
+    },
+    {
+      "id": "ch_25_meccanica",
+      "order": 25,
+      "group": "rules",
+      "source_name": "Elementi costitutivi del veicolo importanti per la sicurezza; manutenzione ed uso; stabilità e tenuta di strada del veicolo;",
+      "title_it": "Sicurezza e manutenzione del veicolo",
+      "title_en": "Vehicle safety & maintenance",
+      "title_ne": "सवारी सुरक्षा र मर्मतसम्भार",
+      "review": "draft"
+    }
+  ]
+}

@@ -13,6 +13,12 @@ void main(List<String> args) {
 
   final pack = buildPack(repo, version: '1.0.0-draft');
   final report = validatePack(pack);
+  final officialReport = validateOfficialQuiz(
+    repo,
+    checkBundledCopies: check || outIdx >= 0,
+  );
+  report.errors.addAll(officialReport.errors);
+  report.warnings.addAll(officialReport.warnings);
   for (final w in report.warnings) {
     stdout.writeln('warning: $w');
   }
@@ -28,4 +34,8 @@ void main(List<String> args) {
     ..createSync(recursive: true)
     ..writeAsStringSync(encodePack(pack));
   stdout.writeln('wrote $out');
+  if (outIdx < 0) {
+    syncOfficialQuizAssets(repo);
+    stdout.writeln('synced app/assets/official/{quiz_ab,chapters}.json');
+  }
 }

@@ -131,4 +131,63 @@ void main() {
       expect(validatePack(p).errors.join(), contains('feedback needs en'));
     });
   });
+
+  group('official_quiz validation', () {
+    test('bundled official A/B bank validates with 0 errors', () {
+      final r = validateOfficialQuiz(repo);
+      expect(r.errors, isEmpty, reason: r.errors.join('\n'));
+    });
+
+    test('rejects missing figure, invalid answer, and wrong chapter count', () {
+      final quiz = jsonDecode(
+        File('$repo/content/official/quiz_ab.json').readAsStringSync(),
+      ) as Map<String, Object?>;
+      final chapters = jsonDecode(
+        File('$repo/content/official/chapters.json').readAsStringSync(),
+      ) as Map<String, Object?>;
+      final figs = {
+        for (final f in Directory('$repo/app/assets/official/figures')
+            .listSync()
+            .whereType<File>())
+          f.uri.pathSegments.last,
+      };
+
+      // Missing figure
+      final missingFigQuiz = clone(quiz);
+      ((missingFigQuiz['questions'] as List).first as Map)['figure'] =
+          'does_not_exist';
+      expect(
+        validateOfficialQuizData(
+          quiz: missingFigQuiz,
+          chaptersMeta: chapters,
+          availableFigures: figs,
+        ).errors.join(),
+        contains('missing figure file does_not_exist.jpg'),
+      );
+
+      // Invalid answer (not 0/1/bool)
+      final badAnswerQuiz = clone(quiz);
+      ((badAnswerQuiz['questions'] as List).first as Map)['answer'] = 2;
+      expect(
+        validateOfficialQuizData(
+          quiz: badAnswerQuiz,
+          chaptersMeta: chapters,
+          availableFigures: figs,
+        ).errors.join(),
+        contains('answer must be 0, 1, or bool'),
+      );
+
+      // Wrong chapter count (!= 25)
+      final badChapters = clone(chapters);
+      (badChapters['chapters'] as List).removeLast();
+      expect(
+        validateOfficialQuizData(
+          quiz: quiz,
+          chaptersMeta: badChapters,
+          availableFigures: figs,
+        ).errors.join(),
+        contains('expected 25 chapters'),
+      );
+    });
+  });
 }

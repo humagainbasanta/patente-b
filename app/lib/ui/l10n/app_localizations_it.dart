@@ -375,6 +375,9 @@ class AppLocalizationsIt extends AppLocalizations {
   String get settingsContentSection => 'Contenuti e stato offline';
 
   @override
+  String get settingsAboutSection => 'Informazioni';
+
+  @override
   String get settingsOfflinePromise =>
       '100% offline — nessun account, nessun cloud, nessuna pubblicità o tracciamento.';
 

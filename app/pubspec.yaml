@@ -38,3 +38,6 @@ flutter:
   assets:
     - assets/content/pack.json
     - assets/media/lesson1/
+    - assets/official/quiz_ab.json
+    - assets/official/chapters.json
+    - assets/official/figures/

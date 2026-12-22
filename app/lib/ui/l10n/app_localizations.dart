@@ -679,6 +679,12 @@ abstract class AppLocalizations {
   /// **'Content & offline status'**
   String get settingsContentSection;
 
+  /// No description provided for @settingsAboutSection.
+  ///
+  /// In en, this message translates to:
+  /// **'About'**
+  String get settingsAboutSection;
+
   /// No description provided for @settingsOfflinePromise.
   ///
   /// In en, this message translates to:

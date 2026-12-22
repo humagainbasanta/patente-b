@@ -97,6 +97,7 @@
   "settingsReduceMotion": "एनिमेसन कम गर्नुहोस्",
   "settingsFontScaleInfo": "हालको अक्षर आकार: {percent}% (Android डिस्प्ले सेटिङबाट बदल्न सकिन्छ)",
   "settingsContentSection": "सामग्री र अफलाइन स्थिति",
+  "settingsAboutSection": "जानकारी",
   "settingsOfflinePromise": "१००% अफलाइन — खाता आवश्यक छैन, क्लाउड अपलोड छैन, विज्ञापन वा ट्र्याकिङ छैन।",
   "settingsDataSection": "डेटा र गोपनीयता",
   "settingsExportButton": "प्रगति निर्यात गर्नुहोस्",

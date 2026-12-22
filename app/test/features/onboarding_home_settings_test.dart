@@ -166,20 +166,28 @@ void main() {
       await tester.pumpAndSettle();
       expect((await settingsStore.load()).highContrast, isTrue);
 
+      final exportBtn = find.byKey(const Key('settings_export_button'));
       await tester.scrollUntilVisible(
-        find.byKey(const Key('settings_export_button')),
+        exportBtn,
         200,
+        scrollable: find.byType(Scrollable).last,
       );
-      await tester.tap(find.byKey(const Key('settings_export_button')));
+      await tester.ensureVisible(exportBtn);
+      await tester.pumpAndSettle();
+      await tester.tap(exportBtn);
       await tester.pumpAndSettle();
       expect(transfer.exportCalls, 1);
       expect(find.text('Progress exported.'), findsOneWidget);
 
+      final resetBtn = find.byKey(const Key('settings_reset_button'));
       await tester.scrollUntilVisible(
-        find.byKey(const Key('settings_reset_button')),
+        resetBtn,
         200,
+        scrollable: find.byType(Scrollable).last,
       );
-      await tester.tap(find.byKey(const Key('settings_reset_button')));
+      await tester.ensureVisible(resetBtn);
+      await tester.pumpAndSettle();
+      await tester.tap(resetBtn);
       await tester.pumpAndSettle();
       await tester.tap(find.byKey(const Key('settings_confirm_reset_button')));
       await tester.pumpAndSettle();
