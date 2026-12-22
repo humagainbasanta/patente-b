@@ -1,0 +1,1172 @@
+{
+  "id": "les_verbs_05",
+  "order": 5,
+  "topic_id": "top_driving_verbs",
+  "title": {
+    "it": "Verbi I: azioni di guida",
+    "en": "Verbs I: driving actions",
+    "ne": "क्रिया I: सवारी चलाउने कार्यहरू"
+  },
+  "concept_ids": [
+    "voc_guidare",
+    "voc_fermarsi",
+    "voc_frenare",
+    "voc_rallentare",
+    "voc_accelerare",
+    "voc_svoltare",
+    "voc_sorpassare",
+    "voc_sostare"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex_l5_voc_guidare_discover",
+      "type": "discover",
+      "concept_id": "voc_guidare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "guidare"
+      }
+    },
+    {
+      "id": "ex_l5_voc_fermarsi_discover",
+      "type": "discover",
+      "concept_id": "voc_fermarsi",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "fermarsi"
+      }
+    },
+    {
+      "id": "ex_l5_voc_frenare_discover",
+      "type": "discover",
+      "concept_id": "voc_frenare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "frenare"
+      }
+    },
+    {
+      "id": "ex_l5_voc_rallentare_discover",
+      "type": "discover",
+      "concept_id": "voc_rallentare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "rallentare"
+      }
+    },
+    {
+      "id": "ex_l5_voc_accelerare_discover",
+      "type": "discover",
+      "concept_id": "voc_accelerare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "accelerare"
+      }
+    },
+    {
+      "id": "ex_l5_voc_svoltare_discover",
+      "type": "discover",
+      "concept_id": "voc_svoltare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "svoltare"
+      }
+    },
+    {
+      "id": "ex_l5_voc_sorpassare_discover",
+      "type": "discover",
+      "concept_id": "voc_sorpassare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "sorpassare"
+      }
+    },
+    {
+      "id": "ex_l5_voc_sostare_discover",
+      "type": "discover",
+      "concept_id": "voc_sostare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "sostare"
+      }
+    },
+    {
+      "id": "ex_l5_voc_guidare_meaning",
+      "type": "choice",
+      "concept_id": "voc_guidare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "guidare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_guidare",
+          "text": {
+            "en": "to drive",
+            "ne": "गाडी चलाउनु"
+          }
+        },
+        {
+          "id": "voc_fermarsi",
+          "text": {
+            "en": "to stop",
+            "ne": "रोकिनु"
+          }
+        },
+        {
+          "id": "voc_rallentare",
+          "text": {
+            "en": "to slow down",
+            "ne": "गति कम गर्नु"
+          }
+        },
+        {
+          "id": "voc_svoltare",
+          "text": {
+            "en": "to turn",
+            "ne": "मोडिनु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_guidare"
+      },
+      "feedback": {
+        "en": "‘Guidare’ means to drive a vehicle; in quiz sentences it often follows ‘deve’ (must).",
+        "ne": "‘Guidare’ को अर्थ सवारी चलाउनु हो; परीक्षामा प्रायः ‘deve’ सँग आउँछ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_fermarsi_meaning",
+      "type": "choice",
+      "concept_id": "voc_fermarsi",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "fermarsi",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_frenare",
+          "text": {
+            "en": "to brake",
+            "ne": "ब्रेक लगाउनु"
+          }
+        },
+        {
+          "id": "voc_fermarsi",
+          "text": {
+            "en": "to stop",
+            "ne": "रोकिनु"
+          }
+        },
+        {
+          "id": "voc_accelerare",
+          "text": {
+            "en": "to accelerate",
+            "ne": "गति बढाउनु"
+          }
+        },
+        {
+          "id": "voc_sorpassare",
+          "text": {
+            "en": "to overtake",
+            "ne": "ओभरटेक गर्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_fermarsi"
+      },
+      "feedback": {
+        "en": "‘Fermarsi’ is reflexive (-si) and means to come to a stop.",
+        "ne": "‘Fermarsi’ को अर्थ पूर्ण रूपमा रोकिनु हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_frenare_meaning",
+      "type": "choice",
+      "concept_id": "voc_frenare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "frenare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_rallentare",
+          "text": {
+            "en": "to slow down",
+            "ne": "गति कम गर्नु"
+          }
+        },
+        {
+          "id": "voc_svoltare",
+          "text": {
+            "en": "to turn",
+            "ne": "मोडिनु"
+          }
+        },
+        {
+          "id": "voc_frenare",
+          "text": {
+            "en": "to brake",
+            "ne": "ब्रेक लगाउनु"
+          }
+        },
+        {
+          "id": "voc_sostare",
+          "text": {
+            "en": "to park and remain parked",
+            "ne": "सवारी रोकेर राख्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_frenare"
+      },
+      "feedback": {
+        "en": "‘Frenare’ comes from ‘il freno’ (brake) and means to apply the brakes.",
+        "ne": "‘Frenare’ शब्द ‘il freno’ (ब्रेक) बाट बनेको हो र यसको अर्थ ब्रेक लगाउनु हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_rallentare_meaning",
+      "type": "choice",
+      "concept_id": "voc_rallentare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "rallentare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_accelerare",
+          "text": {
+            "en": "to accelerate",
+            "ne": "गति बढाउनु"
+          }
+        },
+        {
+          "id": "voc_sorpassare",
+          "text": {
+            "en": "to overtake",
+            "ne": "ओभरटेक गर्नु"
+          }
+        },
+        {
+          "id": "voc_guidare",
+          "text": {
+            "en": "to drive",
+            "ne": "गाडी चलाउनु"
+          }
+        },
+        {
+          "id": "voc_rallentare",
+          "text": {
+            "en": "to slow down",
+            "ne": "गति कम गर्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_rallentare"
+      },
+      "feedback": {
+        "en": "‘Rallentare’ means to slow down — very common before bends, intersections, and crossings.",
+        "ne": "‘Rallentare’ को अर्थ गति कम गर्नु हो — मोड र चोकअगाडि यो धेरै प्रयोग हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_accelerare_meaning",
+      "type": "choice",
+      "concept_id": "voc_accelerare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "accelerare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_accelerare",
+          "text": {
+            "en": "to accelerate",
+            "ne": "गति बढाउनु"
+          }
+        },
+        {
+          "id": "voc_svoltare",
+          "text": {
+            "en": "to turn",
+            "ne": "मोडिनु"
+          }
+        },
+        {
+          "id": "voc_sostare",
+          "text": {
+            "en": "to park and remain parked",
+            "ne": "सवारी रोकेर राख्नु"
+          }
+        },
+        {
+          "id": "voc_fermarsi",
+          "text": {
+            "en": "to stop",
+            "ne": "रोकिनु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_accelerare"
+      },
+      "feedback": {
+        "en": "‘Accelerare’ means to speed up; the opposite of ‘rallentare’.",
+        "ne": "‘Accelerare’ को अर्थ गति बढाउनु हो; यो ‘rallentare’ को विपरीत हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_svoltare_meaning",
+      "type": "choice",
+      "concept_id": "voc_svoltare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "svoltare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_sorpassare",
+          "text": {
+            "en": "to overtake",
+            "ne": "ओभरटेक गर्नु"
+          }
+        },
+        {
+          "id": "voc_svoltare",
+          "text": {
+            "en": "to turn",
+            "ne": "मोडिनु"
+          }
+        },
+        {
+          "id": "voc_guidare",
+          "text": {
+            "en": "to drive",
+            "ne": "गाडी चलाउनु"
+          }
+        },
+        {
+          "id": "voc_frenare",
+          "text": {
+            "en": "to brake",
+            "ne": "ब्रेक लगाउनु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_svoltare"
+      },
+      "feedback": {
+        "en": "‘Svoltare’ means to turn right (‘a destra’) or left (‘a sinistra’) at an intersection.",
+        "ne": "‘Svoltare’ भन्नाले चोकमा दायाँ वा बायाँ मोडिनु बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_sorpassare_meaning",
+      "type": "choice",
+      "concept_id": "voc_sorpassare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "sorpassare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_sostare",
+          "text": {
+            "en": "to park and remain parked",
+            "ne": "सवारी रोकेर राख्नु"
+          }
+        },
+        {
+          "id": "voc_fermarsi",
+          "text": {
+            "en": "to stop",
+            "ne": "रोकिनु"
+          }
+        },
+        {
+          "id": "voc_sorpassare",
+          "text": {
+            "en": "to overtake",
+            "ne": "ओभरटेक गर्नु"
+          }
+        },
+        {
+          "id": "voc_rallentare",
+          "text": {
+            "en": "to slow down",
+            "ne": "गति कम गर्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sorpassare"
+      },
+      "feedback": {
+        "en": "‘Sorpassare’ means to overtake another vehicle in traffic.",
+        "ne": "‘Sorpassare’ को अर्थ गुडिरहेको अर्को सवारीलाई उछिन्नु (ओभरटेक गर्नु) हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_sostare_meaning",
+      "type": "choice",
+      "concept_id": "voc_sostare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "sostare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_guidare",
+          "text": {
+            "en": "to drive",
+            "ne": "गाडी चलाउनु"
+          }
+        },
+        {
+          "id": "voc_frenare",
+          "text": {
+            "en": "to brake",
+            "ne": "ब्रेक लगाउनु"
+          }
+        },
+        {
+          "id": "voc_accelerare",
+          "text": {
+            "en": "to accelerate",
+            "ne": "गति बढाउनु"
+          }
+        },
+        {
+          "id": "voc_sostare",
+          "text": {
+            "en": "to park and remain parked",
+            "ne": "सवारी रोकेर राख्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sostare"
+      },
+      "feedback": {
+        "en": "In Italian road law, ‘sostare’ means leaving a vehicle parked (longer than a brief ‘fermata’).",
+        "ne": "इटालियन सडक नियममा ‘sostare’ भन्नाले सवारीलाई लामो समयसम्म रोकेर राख्नु बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_guidare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_guidare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "guidare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_frenare",
+          "text": {
+            "it": "frenare"
+          }
+        },
+        {
+          "id": "voc_accelerare",
+          "text": {
+            "it": "accelerare"
+          }
+        },
+        {
+          "id": "voc_guidare",
+          "text": {
+            "it": "guidare"
+          }
+        },
+        {
+          "id": "voc_sorpassare",
+          "text": {
+            "it": "sorpassare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_guidare"
+      },
+      "feedback": {
+        "en": "‘Guidare’ means to drive a vehicle; in quiz sentences it often follows ‘deve’ (must).",
+        "ne": "‘Guidare’ को अर्थ सवारी चलाउनु हो; परीक्षामा प्रायः ‘deve’ सँग आउँछ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_fermarsi_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_fermarsi",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "fermarsi",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_rallentare",
+          "text": {
+            "it": "rallentare"
+          }
+        },
+        {
+          "id": "voc_svoltare",
+          "text": {
+            "it": "svoltare"
+          }
+        },
+        {
+          "id": "voc_sostare",
+          "text": {
+            "it": "sostare"
+          }
+        },
+        {
+          "id": "voc_fermarsi",
+          "text": {
+            "it": "fermarsi"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_fermarsi"
+      },
+      "feedback": {
+        "en": "‘Fermarsi’ is reflexive (-si) and means to come to a stop.",
+        "ne": "‘Fermarsi’ को अर्थ पूर्ण रूपमा रोकिनु हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_frenare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_frenare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "frenare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_frenare",
+          "text": {
+            "it": "frenare"
+          }
+        },
+        {
+          "id": "voc_accelerare",
+          "text": {
+            "it": "accelerare"
+          }
+        },
+        {
+          "id": "voc_sorpassare",
+          "text": {
+            "it": "sorpassare"
+          }
+        },
+        {
+          "id": "voc_guidare",
+          "text": {
+            "it": "guidare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_frenare"
+      },
+      "feedback": {
+        "en": "‘Frenare’ comes from ‘il freno’ (brake) and means to apply the brakes.",
+        "ne": "‘Frenare’ शब्द ‘il freno’ (ब्रेक) बाट बनेको हो र यसको अर्थ ब्रेक लगाउनु हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_rallentare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_rallentare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "rallentare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_svoltare",
+          "text": {
+            "it": "svoltare"
+          }
+        },
+        {
+          "id": "voc_rallentare",
+          "text": {
+            "it": "rallentare"
+          }
+        },
+        {
+          "id": "voc_sostare",
+          "text": {
+            "it": "sostare"
+          }
+        },
+        {
+          "id": "voc_fermarsi",
+          "text": {
+            "it": "fermarsi"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_rallentare"
+      },
+      "feedback": {
+        "en": "‘Rallentare’ means to slow down — very common before bends, intersections, and crossings.",
+        "ne": "‘Rallentare’ को अर्थ गति कम गर्नु हो — मोड र चोकअगाडि यो धेरै प्रयोग हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_accelerare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_accelerare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "accelerare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_sorpassare",
+          "text": {
+            "it": "sorpassare"
+          }
+        },
+        {
+          "id": "voc_guidare",
+          "text": {
+            "it": "guidare"
+          }
+        },
+        {
+          "id": "voc_accelerare",
+          "text": {
+            "it": "accelerare"
+          }
+        },
+        {
+          "id": "voc_frenare",
+          "text": {
+            "it": "frenare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_accelerare"
+      },
+      "feedback": {
+        "en": "‘Accelerare’ means to speed up; the opposite of ‘rallentare’.",
+        "ne": "‘Accelerare’ को अर्थ गति बढाउनु हो; यो ‘rallentare’ को विपरीत हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_svoltare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_svoltare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "svoltare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_sostare",
+          "text": {
+            "it": "sostare"
+          }
+        },
+        {
+          "id": "voc_fermarsi",
+          "text": {
+            "it": "fermarsi"
+          }
+        },
+        {
+          "id": "voc_rallentare",
+          "text": {
+            "it": "rallentare"
+          }
+        },
+        {
+          "id": "voc_svoltare",
+          "text": {
+            "it": "svoltare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_svoltare"
+      },
+      "feedback": {
+        "en": "‘Svoltare’ means to turn right (‘a destra’) or left (‘a sinistra’) at an intersection.",
+        "ne": "‘Svoltare’ भन्नाले चोकमा दायाँ वा बायाँ मोडिनु बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_sorpassare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_sorpassare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "sorpassare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_sorpassare",
+          "text": {
+            "it": "sorpassare"
+          }
+        },
+        {
+          "id": "voc_guidare",
+          "text": {
+            "it": "guidare"
+          }
+        },
+        {
+          "id": "voc_frenare",
+          "text": {
+            "it": "frenare"
+          }
+        },
+        {
+          "id": "voc_accelerare",
+          "text": {
+            "it": "accelerare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sorpassare"
+      },
+      "feedback": {
+        "en": "‘Sorpassare’ means to overtake another vehicle in traffic.",
+        "ne": "‘Sorpassare’ को अर्थ गुडिरहेको अर्को सवारीलाई उछिन्नु (ओभरटेक गर्नु) हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_sostare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_sostare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "sostare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_fermarsi",
+          "text": {
+            "it": "fermarsi"
+          }
+        },
+        {
+          "id": "voc_sostare",
+          "text": {
+            "it": "sostare"
+          }
+        },
+        {
+          "id": "voc_rallentare",
+          "text": {
+            "it": "rallentare"
+          }
+        },
+        {
+          "id": "voc_svoltare",
+          "text": {
+            "it": "svoltare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sostare"
+      },
+      "feedback": {
+        "en": "In Italian road law, ‘sostare’ means leaving a vehicle parked (longer than a brief ‘fermata’).",
+        "ne": "इटालियन सडक नियममा ‘sostare’ भन्नाले सवारीलाई लामो समयसम्म रोकेर राख्नु बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_guidare_typed",
+      "type": "typed",
+      "concept_id": "voc_guidare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to drive”.",
+        "ne": "“गाडी चलाउनु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "guidare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Guidare’ means to drive a vehicle; in quiz sentences it often follows ‘deve’ (must).",
+        "ne": "‘Guidare’ को अर्थ सवारी चलाउनु हो; परीक्षामा प्रायः ‘deve’ सँग आउँछ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_fermarsi_typed",
+      "type": "typed",
+      "concept_id": "voc_fermarsi",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to stop”.",
+        "ne": "“रोकिनु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "fermarsi"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Fermarsi’ is reflexive (-si) and means to come to a stop.",
+        "ne": "‘Fermarsi’ को अर्थ पूर्ण रूपमा रोकिनु हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_frenare_typed",
+      "type": "typed",
+      "concept_id": "voc_frenare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to brake”.",
+        "ne": "“ब्रेक लगाउनु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "frenare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Frenare’ comes from ‘il freno’ (brake) and means to apply the brakes.",
+        "ne": "‘Frenare’ शब्द ‘il freno’ (ब्रेक) बाट बनेको हो र यसको अर्थ ब्रेक लगाउनु हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_rallentare_typed",
+      "type": "typed",
+      "concept_id": "voc_rallentare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to slow down”.",
+        "ne": "“गति कम गर्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "rallentare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Rallentare’ means to slow down — very common before bends, intersections, and crossings.",
+        "ne": "‘Rallentare’ को अर्थ गति कम गर्नु हो — मोड र चोकअगाडि यो धेरै प्रयोग हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_accelerare_typed",
+      "type": "typed",
+      "concept_id": "voc_accelerare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to accelerate”.",
+        "ne": "“गति बढाउनु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "accelerare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Accelerare’ means to speed up; the opposite of ‘rallentare’.",
+        "ne": "‘Accelerare’ को अर्थ गति बढाउनु हो; यो ‘rallentare’ को विपरीत हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_svoltare_typed",
+      "type": "typed",
+      "concept_id": "voc_svoltare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to turn”.",
+        "ne": "“मोडिनु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "svoltare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Svoltare’ means to turn right (‘a destra’) or left (‘a sinistra’) at an intersection.",
+        "ne": "‘Svoltare’ भन्नाले चोकमा दायाँ वा बायाँ मोडिनु बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_sorpassare_typed",
+      "type": "typed",
+      "concept_id": "voc_sorpassare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to overtake”.",
+        "ne": "“ओभरटेक गर्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "sorpassare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Sorpassare’ means to overtake another vehicle in traffic.",
+        "ne": "‘Sorpassare’ को अर्थ गुडिरहेको अर्को सवारीलाई उछिन्नु (ओभरटेक गर्नु) हो।"
+      }
+    },
+    {
+      "id": "ex_l5_voc_sostare_typed",
+      "type": "typed",
+      "concept_id": "voc_sostare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to park and remain parked”.",
+        "ne": "“सवारी रोकेर राख्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "sostare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "In Italian road law, ‘sostare’ means leaving a vehicle parked (longer than a brief ‘fermata’).",
+        "ne": "इटालियन सडक नियममा ‘sostare’ भन्नाले सवारीलाई लामो समयसम्म रोकेर राख्नु बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l5_tf_fermarsi",
+      "type": "true_false",
+      "concept_id": "voc_fermarsi",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Con il semaforo rosso il conducente deve fermarsi.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: at a red light, the driver must stop (‘deve fermarsi’).",
+        "ne": "सही (Vero): रातो बत्तीमा चालक रोकिनैपर्छ (‘deve fermarsi’)।"
+      }
+    },
+    {
+      "id": "ex_l5_tf_accelerare",
+      "type": "true_false",
+      "concept_id": "voc_accelerare",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Quando un altro veicolo sorpassa, il conducente deve accelerare.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "Falso: when being overtaken, you must not accelerate (‘non si deve accelerare’).",
+        "ne": "गलत (Falso): अर्को गाडीले ओभरटेक गर्दा गति बढाउनु हुँदैन।"
+      }
+    },
+    {
+      "id": "ex_l5_tf_sostare",
+      "type": "true_false",
+      "concept_id": "voc_sostare",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "È vietato sostare in curva e in galleria.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: parking (‘sostare’) is forbidden on bends and inside tunnels.",
+        "ne": "सही (Vero): मोड र सुरुङभित्र सवारी रोकेर राख्न (‘sostare’) निषेध छ।"
+      }
+    },
+    {
+      "id": "ex_l5_order_fermarsi",
+      "type": "order",
+      "concept_id": "voc_fermarsi",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The driver must stop at the traffic light.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “चालक ट्राफिक बत्तीमा रोकिनुपर्छ।”"
+      },
+      "tokens": [
+        "Il",
+        "conducente",
+        "deve",
+        "fermarsi",
+        "al",
+        "semaforo"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Il",
+            "conducente",
+            "deve",
+            "fermarsi",
+            "al",
+            "semaforo"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Il conducente deve fermarsi al semaforo. — ‘deve’ + infinitive ‘fermarsi’.",
+        "ne": "Il conducente deve fermarsi al semaforo. — ‘deve’ + क्रिया ‘fermarsi’।"
+      }
+    },
+    {
+      "id": "ex_l5_order_rallentare",
+      "type": "order",
+      "concept_id": "voc_rallentare",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “One must slow down before turning.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “मोडिनुअघि गति कम गर्नुपर्छ।”"
+      },
+      "tokens": [
+        "Bisogna",
+        "rallentare",
+        "prima",
+        "di",
+        "svoltare"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Bisogna",
+            "rallentare",
+            "prima",
+            "di",
+            "svoltare"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Bisogna rallentare prima di svoltare. — ‘prima di’ + infinitive means ‘before ...-ing’.",
+        "ne": "Bisogna rallentare prima di svoltare. — ‘prima di’ + क्रियाले ‘...गर्नुअघि’ जनाउँछ।"
+      }
+    }
+  ]
+}
