@@ -975,4 +975,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get examAboutThisSign => 'About this sign';
+
+  @override
+  String get audioListenAgainLabel => 'Listen again';
+
+  @override
+  String get settingsAutoPlayWords => 'Play words automatically';
 }

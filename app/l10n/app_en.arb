@@ -575,5 +575,7 @@
     }
   },
   "examWhyHeading": "Why?",
-  "examAboutThisSign": "About this sign"
+  "examAboutThisSign": "About this sign",
+  "audioListenAgainLabel": "Listen again",
+  "settingsAutoPlayWords": "Play words automatically"
 }

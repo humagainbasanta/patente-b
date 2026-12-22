@@ -972,4 +972,10 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get examAboutThisSign => 'यस सङ्केतको बारेमा';
+
+  @override
+  String get audioListenAgainLabel => 'फेरि सुन्नुहोस्';
+
+  @override
+  String get settingsAutoPlayWords => 'शब्दहरू स्वतः सुनाउनुहोस्';
 }

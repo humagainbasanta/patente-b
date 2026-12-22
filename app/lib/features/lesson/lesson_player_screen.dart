@@ -86,6 +86,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
   static const _accentChars = ['à', 'è', 'é', 'ì', 'ò', 'ù', "'"];
 
   final _typedController = TextEditingController();
+  final Set<String> _autoPlayedCardKeys = {};
 
   bool _initialized = false;
   late String _sessionId;
@@ -1005,6 +1006,9 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
               controller: speech,
               italianText: concept.displayIt,
               normalRate: settings.defaultSpeechRate,
+              autoPlay: settings.autoPlayAudio,
+              autoPlayKey: 'discover:${concept.id}',
+              playedKeys: _autoPlayedCardKeys,
             ),
             const SizedBox(height: AppSpacing.space3),
             LocalizedFallbackText(

@@ -158,11 +158,15 @@ void main() {
       await tester.tap(find.byKey(const Key('app_shell_settings_button')));
       await tester.pumpAndSettle();
 
+      final hcSwitch = find.byKey(const Key('settings_high_contrast_switch'));
       await tester.scrollUntilVisible(
-        find.byKey(const Key('settings_high_contrast_switch')),
+        hcSwitch,
         200,
+        scrollable: find.byType(Scrollable).last,
       );
-      await tester.tap(find.byKey(const Key('settings_high_contrast_switch')));
+      await tester.ensureVisible(hcSwitch);
+      await tester.pumpAndSettle();
+      await tester.tap(hcSwitch);
       await tester.pumpAndSettle();
       expect((await settingsStore.load()).highContrast, isTrue);
 

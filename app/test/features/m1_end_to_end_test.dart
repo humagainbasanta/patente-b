@@ -83,9 +83,14 @@ void main() {
             expect(find.byType(Image), findsOneWidget);
             picturesVerified++;
             if (picturesVerified == 1) {
-              await tester.ensureVisible(find.text('Listen'));
+              // Auto-play pronunciation speaks the new discover word automatically once.
+              expect(speech.spokenHistory.last.text, 'la strada');
+              await tester.ensureVisible(find.text('Stop'));
               await tester.pumpAndSettle();
-              await tester.tap(find.text('Listen'));
+              await tester.tap(find.text('Stop'));
+              await tester.pump();
+              expect(find.text('Listen again'), findsOneWidget);
+              await tester.tap(find.text('Listen again'));
               await tester.pump();
               expect(speech.spokenHistory.last.text, 'la strada');
               await tester.tap(find.text('Stop'));
