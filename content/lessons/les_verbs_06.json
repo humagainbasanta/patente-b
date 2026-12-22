@@ -1,0 +1,1174 @@
+{
+  "id": "les_verbs_06",
+  "order": 6,
+  "topic_id": "top_traffic_verbs",
+  "title": {
+    "it": "Verbi II: regole e traffico",
+    "en": "Verbs II: rules and traffic",
+    "ne": "क्रिया II: नियम र ट्राफिक"
+  },
+  "concept_ids": [
+    "voc_dare_la_precedenza",
+    "voc_attraversare",
+    "voc_parcheggiare",
+    "voc_segnalare",
+    "voc_procedere",
+    "voc_circolare",
+    "voc_mantenere",
+    "voc_superare"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex_l6_voc_dare_la_precedenza_discover",
+      "type": "discover",
+      "concept_id": "voc_dare_la_precedenza",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "dare la precedenza"
+      }
+    },
+    {
+      "id": "ex_l6_voc_attraversare_discover",
+      "type": "discover",
+      "concept_id": "voc_attraversare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "attraversare"
+      }
+    },
+    {
+      "id": "ex_l6_voc_parcheggiare_discover",
+      "type": "discover",
+      "concept_id": "voc_parcheggiare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "parcheggiare"
+      }
+    },
+    {
+      "id": "ex_l6_voc_segnalare_discover",
+      "type": "discover",
+      "concept_id": "voc_segnalare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "segnalare"
+      }
+    },
+    {
+      "id": "ex_l6_voc_procedere_discover",
+      "type": "discover",
+      "concept_id": "voc_procedere",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "procedere"
+      }
+    },
+    {
+      "id": "ex_l6_voc_circolare_discover",
+      "type": "discover",
+      "concept_id": "voc_circolare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "circolare"
+      }
+    },
+    {
+      "id": "ex_l6_voc_mantenere_discover",
+      "type": "discover",
+      "concept_id": "voc_mantenere",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "mantenere"
+      }
+    },
+    {
+      "id": "ex_l6_voc_superare_discover",
+      "type": "discover",
+      "concept_id": "voc_superare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "superare"
+      }
+    },
+    {
+      "id": "ex_l6_voc_dare_la_precedenza_meaning",
+      "type": "choice",
+      "concept_id": "voc_dare_la_precedenza",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "dare la precedenza",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_dare_la_precedenza",
+          "text": {
+            "en": "to give way",
+            "ne": "प्राथमिकता दिनु"
+          }
+        },
+        {
+          "id": "voc_attraversare",
+          "text": {
+            "en": "to cross",
+            "ne": "पार गर्नु"
+          }
+        },
+        {
+          "id": "voc_segnalare",
+          "text": {
+            "en": "to signal",
+            "ne": "सङ्केत दिनु"
+          }
+        },
+        {
+          "id": "voc_circolare",
+          "text": {
+            "en": "to travel on the road",
+            "ne": "सडकमा गुड्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_dare_la_precedenza"
+      },
+      "feedback": {
+        "en": "‘Dare la precedenza’ means to yield / give right of way to another road user.",
+        "ne": "‘Dare la precedenza’ को अर्थ अर्को सवारी वा पैदल यात्रीलाई पहिले जाने प्राथमिकता दिनु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_attraversare_meaning",
+      "type": "choice",
+      "concept_id": "voc_attraversare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "attraversare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_parcheggiare",
+          "text": {
+            "en": "to park",
+            "ne": "पार्किङ गर्नु"
+          }
+        },
+        {
+          "id": "voc_attraversare",
+          "text": {
+            "en": "to cross",
+            "ne": "पार गर्नु"
+          }
+        },
+        {
+          "id": "voc_procedere",
+          "text": {
+            "en": "to proceed",
+            "ne": "अगाडि बढ्नु"
+          }
+        },
+        {
+          "id": "voc_mantenere",
+          "text": {
+            "en": "to maintain",
+            "ne": "कायम राख्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_attraversare"
+      },
+      "feedback": {
+        "en": "‘Attraversare’ means to cross from one side to the other (a road, intersection, or crossing).",
+        "ne": "‘Attraversare’ भन्नाले सडक वा चोकको एक छेउबाट अर्को छेउ पार गर्नु बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_parcheggiare_meaning",
+      "type": "choice",
+      "concept_id": "voc_parcheggiare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "parcheggiare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_segnalare",
+          "text": {
+            "en": "to signal",
+            "ne": "सङ्केत दिनु"
+          }
+        },
+        {
+          "id": "voc_circolare",
+          "text": {
+            "en": "to travel on the road",
+            "ne": "सडकमा गुड्नु"
+          }
+        },
+        {
+          "id": "voc_parcheggiare",
+          "text": {
+            "en": "to park",
+            "ne": "पार्किङ गर्नु"
+          }
+        },
+        {
+          "id": "voc_superare",
+          "text": {
+            "en": "to exceed",
+            "ne": "नाघ्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_parcheggiare"
+      },
+      "feedback": {
+        "en": "‘Parcheggiare’ comes from ‘il parcheggio’ and means to park in a designated bay.",
+        "ne": "‘Parcheggiare’ शब्द ‘il parcheggio’ बाट बनेको हो र यसको अर्थ पार्किङ गर्नु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_segnalare_meaning",
+      "type": "choice",
+      "concept_id": "voc_segnalare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "segnalare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_procedere",
+          "text": {
+            "en": "to proceed",
+            "ne": "अगाडि बढ्नु"
+          }
+        },
+        {
+          "id": "voc_mantenere",
+          "text": {
+            "en": "to maintain",
+            "ne": "कायम राख्नु"
+          }
+        },
+        {
+          "id": "voc_dare_la_precedenza",
+          "text": {
+            "en": "to give way",
+            "ne": "प्राथमिकता दिनु"
+          }
+        },
+        {
+          "id": "voc_segnalare",
+          "text": {
+            "en": "to signal",
+            "ne": "सङ्केत दिनु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_segnalare"
+      },
+      "feedback": {
+        "en": "‘Segnalare’ means to signal or indicate a manoeuvre or hazard in advance.",
+        "ne": "‘Segnalare’ को अर्थ मोडिने वा खतराको जानकारी पहिले नै सङ्केत दिनु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_procedere_meaning",
+      "type": "choice",
+      "concept_id": "voc_procedere",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "procedere",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_procedere",
+          "text": {
+            "en": "to proceed",
+            "ne": "अगाडि बढ्नु"
+          }
+        },
+        {
+          "id": "voc_circolare",
+          "text": {
+            "en": "to travel on the road",
+            "ne": "सडकमा गुड्नु"
+          }
+        },
+        {
+          "id": "voc_superare",
+          "text": {
+            "en": "to exceed",
+            "ne": "नाघ्नु"
+          }
+        },
+        {
+          "id": "voc_attraversare",
+          "text": {
+            "en": "to cross",
+            "ne": "पार गर्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_procedere"
+      },
+      "feedback": {
+        "en": "‘Procedere’ is the formal traffic verb for continuing forward along the road.",
+        "ne": "‘Procedere’ सडकमा अगाडि बढिरहनु जनाउने औपचारिक ट्राफिक क्रिया हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_circolare_meaning",
+      "type": "choice",
+      "concept_id": "voc_circolare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "circolare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_mantenere",
+          "text": {
+            "en": "to maintain",
+            "ne": "कायम राख्नु"
+          }
+        },
+        {
+          "id": "voc_circolare",
+          "text": {
+            "en": "to travel on the road",
+            "ne": "सडकमा गुड्नु"
+          }
+        },
+        {
+          "id": "voc_dare_la_precedenza",
+          "text": {
+            "en": "to give way",
+            "ne": "प्राथमिकता दिनु"
+          }
+        },
+        {
+          "id": "voc_parcheggiare",
+          "text": {
+            "en": "to park",
+            "ne": "पार्किङ गर्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_circolare"
+      },
+      "feedback": {
+        "en": "‘Circolare’ means to circulate / travel on public roads.",
+        "ne": "‘Circolare’ को अर्थ सार्वजनिक सडकमा सवारी गुड्नु वा चल्नु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_mantenere_meaning",
+      "type": "choice",
+      "concept_id": "voc_mantenere",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "mantenere",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_superare",
+          "text": {
+            "en": "to exceed",
+            "ne": "नाघ्नु"
+          }
+        },
+        {
+          "id": "voc_attraversare",
+          "text": {
+            "en": "to cross",
+            "ne": "पार गर्नु"
+          }
+        },
+        {
+          "id": "voc_mantenere",
+          "text": {
+            "en": "to maintain",
+            "ne": "कायम राख्नु"
+          }
+        },
+        {
+          "id": "voc_segnalare",
+          "text": {
+            "en": "to signal",
+            "ne": "सङ्केत दिनु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_mantenere"
+      },
+      "feedback": {
+        "en": "‘Mantenere’ is heavily tested in ‘mantenere la distanza di sicurezza’ (keep safety distance).",
+        "ne": "‘Mantenere’ प्रायः ‘mantenere la distanza di sicurezza’ (सुरक्षा दूरी कायम राख्नु) मा प्रयोग हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_superare_meaning",
+      "type": "choice",
+      "concept_id": "voc_superare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "superare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_dare_la_precedenza",
+          "text": {
+            "en": "to give way",
+            "ne": "प्राथमिकता दिनु"
+          }
+        },
+        {
+          "id": "voc_parcheggiare",
+          "text": {
+            "en": "to park",
+            "ne": "पार्किङ गर्नु"
+          }
+        },
+        {
+          "id": "voc_procedere",
+          "text": {
+            "en": "to proceed",
+            "ne": "अगाडि बढ्नु"
+          }
+        },
+        {
+          "id": "voc_superare",
+          "text": {
+            "en": "to exceed",
+            "ne": "नाघ्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_superare"
+      },
+      "feedback": {
+        "en": "‘Superare’ often means to exceed a limit (e.g. ‘superare il limite di velocità’).",
+        "ne": "‘Superare’ को अर्थ तोकिएको सीमा (जस्तै गति सीमा) नाघ्नु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_dare_la_precedenza_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_dare_la_precedenza",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "dare la precedenza",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_parcheggiare",
+          "text": {
+            "it": "parcheggiare"
+          }
+        },
+        {
+          "id": "voc_procedere",
+          "text": {
+            "it": "procedere"
+          }
+        },
+        {
+          "id": "voc_dare_la_precedenza",
+          "text": {
+            "it": "dare la precedenza"
+          }
+        },
+        {
+          "id": "voc_mantenere",
+          "text": {
+            "it": "mantenere"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_dare_la_precedenza"
+      },
+      "feedback": {
+        "en": "‘Dare la precedenza’ means to yield / give right of way to another road user.",
+        "ne": "‘Dare la precedenza’ को अर्थ अर्को सवारी वा पैदल यात्रीलाई पहिले जाने प्राथमिकता दिनु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_attraversare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_attraversare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "attraversare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_segnalare",
+          "text": {
+            "it": "segnalare"
+          }
+        },
+        {
+          "id": "voc_circolare",
+          "text": {
+            "it": "circolare"
+          }
+        },
+        {
+          "id": "voc_superare",
+          "text": {
+            "it": "superare"
+          }
+        },
+        {
+          "id": "voc_attraversare",
+          "text": {
+            "it": "attraversare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_attraversare"
+      },
+      "feedback": {
+        "en": "‘Attraversare’ means to cross from one side to the other (a road, intersection, or crossing).",
+        "ne": "‘Attraversare’ भन्नाले सडक वा चोकको एक छेउबाट अर्को छेउ पार गर्नु बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_parcheggiare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_parcheggiare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "parcheggiare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_parcheggiare",
+          "text": {
+            "it": "parcheggiare"
+          }
+        },
+        {
+          "id": "voc_procedere",
+          "text": {
+            "it": "procedere"
+          }
+        },
+        {
+          "id": "voc_mantenere",
+          "text": {
+            "it": "mantenere"
+          }
+        },
+        {
+          "id": "voc_dare_la_precedenza",
+          "text": {
+            "it": "dare la precedenza"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_parcheggiare"
+      },
+      "feedback": {
+        "en": "‘Parcheggiare’ comes from ‘il parcheggio’ and means to park in a designated bay.",
+        "ne": "‘Parcheggiare’ शब्द ‘il parcheggio’ बाट बनेको हो र यसको अर्थ पार्किङ गर्नु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_segnalare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_segnalare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "segnalare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_circolare",
+          "text": {
+            "it": "circolare"
+          }
+        },
+        {
+          "id": "voc_segnalare",
+          "text": {
+            "it": "segnalare"
+          }
+        },
+        {
+          "id": "voc_superare",
+          "text": {
+            "it": "superare"
+          }
+        },
+        {
+          "id": "voc_attraversare",
+          "text": {
+            "it": "attraversare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_segnalare"
+      },
+      "feedback": {
+        "en": "‘Segnalare’ means to signal or indicate a manoeuvre or hazard in advance.",
+        "ne": "‘Segnalare’ को अर्थ मोडिने वा खतराको जानकारी पहिले नै सङ्केत दिनु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_procedere_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_procedere",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "procedere",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_mantenere",
+          "text": {
+            "it": "mantenere"
+          }
+        },
+        {
+          "id": "voc_dare_la_precedenza",
+          "text": {
+            "it": "dare la precedenza"
+          }
+        },
+        {
+          "id": "voc_procedere",
+          "text": {
+            "it": "procedere"
+          }
+        },
+        {
+          "id": "voc_parcheggiare",
+          "text": {
+            "it": "parcheggiare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_procedere"
+      },
+      "feedback": {
+        "en": "‘Procedere’ is the formal traffic verb for continuing forward along the road.",
+        "ne": "‘Procedere’ सडकमा अगाडि बढिरहनु जनाउने औपचारिक ट्राफिक क्रिया हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_circolare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_circolare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "circolare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_superare",
+          "text": {
+            "it": "superare"
+          }
+        },
+        {
+          "id": "voc_attraversare",
+          "text": {
+            "it": "attraversare"
+          }
+        },
+        {
+          "id": "voc_segnalare",
+          "text": {
+            "it": "segnalare"
+          }
+        },
+        {
+          "id": "voc_circolare",
+          "text": {
+            "it": "circolare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_circolare"
+      },
+      "feedback": {
+        "en": "‘Circolare’ means to circulate / travel on public roads.",
+        "ne": "‘Circolare’ को अर्थ सार्वजनिक सडकमा सवारी गुड्नु वा चल्नु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_mantenere_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_mantenere",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "mantenere",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_mantenere",
+          "text": {
+            "it": "mantenere"
+          }
+        },
+        {
+          "id": "voc_dare_la_precedenza",
+          "text": {
+            "it": "dare la precedenza"
+          }
+        },
+        {
+          "id": "voc_parcheggiare",
+          "text": {
+            "it": "parcheggiare"
+          }
+        },
+        {
+          "id": "voc_procedere",
+          "text": {
+            "it": "procedere"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_mantenere"
+      },
+      "feedback": {
+        "en": "‘Mantenere’ is heavily tested in ‘mantenere la distanza di sicurezza’ (keep safety distance).",
+        "ne": "‘Mantenere’ प्रायः ‘mantenere la distanza di sicurezza’ (सुरक्षा दूरी कायम राख्नु) मा प्रयोग हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_superare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_superare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "superare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_attraversare",
+          "text": {
+            "it": "attraversare"
+          }
+        },
+        {
+          "id": "voc_superare",
+          "text": {
+            "it": "superare"
+          }
+        },
+        {
+          "id": "voc_segnalare",
+          "text": {
+            "it": "segnalare"
+          }
+        },
+        {
+          "id": "voc_circolare",
+          "text": {
+            "it": "circolare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_superare"
+      },
+      "feedback": {
+        "en": "‘Superare’ often means to exceed a limit (e.g. ‘superare il limite di velocità’).",
+        "ne": "‘Superare’ को अर्थ तोकिएको सीमा (जस्तै गति सीमा) नाघ्नु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_dare_la_precedenza_typed",
+      "type": "typed",
+      "concept_id": "voc_dare_la_precedenza",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to give way”.",
+        "ne": "“प्राथमिकता दिनु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "dare la precedenza"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Dare la precedenza’ means to yield / give right of way to another road user.",
+        "ne": "‘Dare la precedenza’ को अर्थ अर्को सवारी वा पैदल यात्रीलाई पहिले जाने प्राथमिकता दिनु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_attraversare_typed",
+      "type": "typed",
+      "concept_id": "voc_attraversare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to cross”.",
+        "ne": "“पार गर्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "attraversare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Attraversare’ means to cross from one side to the other (a road, intersection, or crossing).",
+        "ne": "‘Attraversare’ भन्नाले सडक वा चोकको एक छेउबाट अर्को छेउ पार गर्नु बुझिन्छ।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_parcheggiare_typed",
+      "type": "typed",
+      "concept_id": "voc_parcheggiare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to park”.",
+        "ne": "“पार्किङ गर्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "parcheggiare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Parcheggiare’ comes from ‘il parcheggio’ and means to park in a designated bay.",
+        "ne": "‘Parcheggiare’ शब्द ‘il parcheggio’ बाट बनेको हो र यसको अर्थ पार्किङ गर्नु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_segnalare_typed",
+      "type": "typed",
+      "concept_id": "voc_segnalare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to signal”.",
+        "ne": "“सङ्केत दिनु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "segnalare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Segnalare’ means to signal or indicate a manoeuvre or hazard in advance.",
+        "ne": "‘Segnalare’ को अर्थ मोडिने वा खतराको जानकारी पहिले नै सङ्केत दिनु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_procedere_typed",
+      "type": "typed",
+      "concept_id": "voc_procedere",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to proceed”.",
+        "ne": "“अगाडि बढ्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "procedere"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Procedere’ is the formal traffic verb for continuing forward along the road.",
+        "ne": "‘Procedere’ सडकमा अगाडि बढिरहनु जनाउने औपचारिक ट्राफिक क्रिया हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_circolare_typed",
+      "type": "typed",
+      "concept_id": "voc_circolare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to travel on the road”.",
+        "ne": "“सडकमा गुड्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "circolare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Circolare’ means to circulate / travel on public roads.",
+        "ne": "‘Circolare’ को अर्थ सार्वजनिक सडकमा सवारी गुड्नु वा चल्नु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_mantenere_typed",
+      "type": "typed",
+      "concept_id": "voc_mantenere",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to maintain”.",
+        "ne": "“कायम राख्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "mantenere"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Mantenere’ is heavily tested in ‘mantenere la distanza di sicurezza’ (keep safety distance).",
+        "ne": "‘Mantenere’ प्रायः ‘mantenere la distanza di sicurezza’ (सुरक्षा दूरी कायम राख्नु) मा प्रयोग हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l6_voc_superare_typed",
+      "type": "typed",
+      "concept_id": "voc_superare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to exceed”.",
+        "ne": "“नाघ्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "superare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Superare’ often means to exceed a limit (e.g. ‘superare il limite di velocità’).",
+        "ne": "‘Superare’ को अर्थ तोकिएको सीमा (जस्तै गति सीमा) नाघ्नु हो।"
+      }
+    },
+    {
+      "id": "ex_l6_tf_segnalare",
+      "type": "true_false",
+      "concept_id": "voc_segnalare",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Il conducente deve segnalare in anticipo la svolta.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: drivers must always signal turns in advance (‘segnalare in anticipo’).",
+        "ne": "सही (Vero): चालकले मोडिनुअघि नै सङ्केत दिनुपर्छ।"
+      }
+    },
+    {
+      "id": "ex_l6_tf_superare",
+      "type": "true_false",
+      "concept_id": "voc_superare",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "In autostrada è consentito superare il limite massimo di velocità.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "Falso: exceeding the maximum speed limit (‘superare il limite’) is never permitted.",
+        "ne": "गलत (Falso): द्रुतमार्गमा पनि अधिकतम गति सीमा नाघ्न अनुमति हुँदैन।"
+      }
+    },
+    {
+      "id": "ex_l6_tf_mantenere",
+      "type": "true_false",
+      "concept_id": "voc_mantenere",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Il conducente deve mantenere la distanza di sicurezza.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: keeping a safe following distance (‘mantenere la distanza di sicurezza’) is mandatory.",
+        "ne": "सही (Vero): चालकले सधैँ सुरक्षा दूरी कायम राख्नुपर्छ।"
+      }
+    },
+    {
+      "id": "ex_l6_order_precedenza",
+      "type": "order",
+      "concept_id": "voc_dare_la_precedenza",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The driver must give way.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “चालकले प्राथमिकता दिनुपर्छ।”"
+      },
+      "tokens": [
+        "Il",
+        "conducente",
+        "deve",
+        "dare",
+        "la",
+        "precedenza"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Il",
+            "conducente",
+            "deve",
+            "dare",
+            "la",
+            "precedenza"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Il conducente deve dare la precedenza. — ‘deve’ + ‘dare la precedenza’.",
+        "ne": "Il conducente deve dare la precedenza. — ‘deve’ + ‘dare la precedenza’।"
+      }
+    },
+    {
+      "id": "ex_l6_order_mantenere",
+      "type": "order",
+      "concept_id": "voc_mantenere",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “One must keep the safety distance.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “सुरक्षा दूरी कायम राख्नुपर्छ।”"
+      },
+      "tokens": [
+        "Bisogna",
+        "mantenere",
+        "la",
+        "distanza",
+        "di",
+        "sicurezza"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Bisogna",
+            "mantenere",
+            "la",
+            "distanza",
+            "di",
+            "sicurezza"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Bisogna mantenere la distanza di sicurezza. — ‘distanza di sicurezza’ = safety distance.",
+        "ne": "Bisogna mantenere la distanza di sicurezza. — ‘distanza di sicurezza’ = सुरक्षा दूरी।"
+      }
+    }
+  ]
+}
