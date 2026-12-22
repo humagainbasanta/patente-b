@@ -437,5 +437,45 @@
         "type": "int"
       }
     }
-  }
+  },
+  "signsScreenTitle": "Road signs",
+  "signsOpenFromDictionary": "Italian road signs",
+  "signsOpenFromDictionarySubtitle": "Browse real road signs grouped by type",
+  "signsOpenFromExam": "Browse real road signs",
+  "signsEmptyTitle": "No road signs bundled yet",
+  "signsEmptyBody": "Real Italian road signs from Wikimedia Commons appear here once approved in the review queue.",
+  "signsQuizCount": "{count, plural, =1{1 exam question} other{{count} exam questions}}",
+  "@signsQuizCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "signsPractiseQuestions": "Practise questions with this sign ({count})",
+  "@signsPractiseQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "signsNoLinkedQuestions": "No official questions match this sign name yet.",
+  "signsAddToReview": "Add to review",
+  "signsAddedToReview": "Added to your review queue.",
+  "signsAlreadyInReview": "In your review queue",
+  "signsAttributionHeading": "Road sign images",
+  "signsAttributionButton": "Road sign images ({count})",
+  "@signsAttributionButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "signsAttributionEmpty": "No Wikimedia Commons road sign images are bundled yet.",
+  "signsLicenseLabel": "Licence",
+  "signsAuthorLabel": "Author",
+  "signsSourceLabel": "Source",
+  "signsReviewPrompt": "What does this road sign mean?"
 }

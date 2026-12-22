@@ -10,6 +10,7 @@ import '../../app/learner_progress_snapshot.dart';
 import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
 import '../../core/content/official_quiz_repository.dart';
+import '../../core/content/signs_repository.dart';
 import '../../ui/ui.dart';
 import '../exam/exam_word_helper.dart';
 import '../exam/official_figure_view.dart';
@@ -21,17 +22,22 @@ class _PlayableStep {
     required this.cardId,
     this.exercise,
     this.officialQuestion,
+    this.roadSign,
+    this.signDistractors = const [],
     this.isRepair = false,
     this.queueReason,
-  }) : assert(exercise != null || officialQuestion != null);
+  }) : assert(exercise != null || officialQuestion != null || roadSign != null);
 
   final ContentExercise? exercise;
   final OfficialQuizQuestion? officialQuestion;
+  final RoadSign? roadSign;
+  final List<RoadSign> signDistractors;
   final String cardId;
   final bool isRepair;
   final QueueReason? queueReason;
 
   bool get isOfficial => officialQuestion != null;
+  bool get isSign => roadSign != null;
 }
 
 class _PendingFeedback {
@@ -251,7 +257,27 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           ),
           service.scheduler,
         );
+        final signsRepo = ref.read(signsRepositoryProvider).value;
         for (final item in queueItems) {
+          final signId = SignsRepository.signIdFromCardId(item.cardId);
+          if (signId != null && signsRepo != null) {
+            final sign = signsRepo.getSign(signId);
+            if (sign != null) {
+              final distractors = signsRepo.signs
+                  .where((s) => s.id != sign.id)
+                  .take(3)
+                  .toList();
+              built.add(
+                _PlayableStep(
+                  roadSign: sign,
+                  signDistractors: distractors,
+                  cardId: item.cardId,
+                  queueReason: item.reason,
+                ),
+              );
+              continue;
+            }
+          }
           final ex =
               stepByCardId[item.cardId] ?? stepByConceptId[item.conceptId];
           if (ex != null) {
@@ -414,6 +440,37 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
       });
       return;
     }
+    if (playable.isSign) {
+      final sign = playable.roadSign!;
+      final options = [sign, ...playable.signDistractors];
+      final AttemptResponse response;
+      String? userDisplay;
+      if (options.length >= 2) {
+        final key = ChoiceKey(
+          optionIds: {for (final s in options) s.id},
+          correctOptionId: sign.id,
+        );
+        response = ChoiceResponse(key, revealAnswer ? null : _selectedOptionId);
+        if (!revealAnswer && _selectedOptionId != null) {
+          final chosen = options.firstWhere(
+            (s) => s.id == _selectedOptionId,
+            orElse: () => sign,
+          );
+          userDisplay = chosen.nameIt;
+        }
+      } else {
+        response = SelfReportResponse(recalled: !revealAnswer);
+      }
+      setState(() {
+        _pendingFeedback = _PendingFeedback(
+          response: response,
+          gradeResult: response.grade(),
+          revealedBeforeRecall: revealAnswer,
+          userAnswerDisplay: userDisplay,
+        );
+      });
+      return;
+    }
     final ex = playable.exercise!;
     final response = revealAnswer
         ? LessonStepHelpers.buildResponse(ex)
@@ -518,6 +575,8 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           _PlayableStep(
             exercise: playable.exercise,
             officialQuestion: playable.officialQuestion,
+            roadSign: playable.roadSign,
+            signDistractors: playable.signDistractors,
             cardId: playable.cardId,
             isRepair: true,
           ),
@@ -606,6 +665,9 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
 
   bool _canCheckPlayable(_PlayableStep playable) {
     if (playable.isOfficial) return _selectedTrueFalse != null;
+    if (playable.isSign) {
+      return playable.signDistractors.isEmpty || _selectedOptionId != null;
+    }
     final ex = playable.exercise!;
     return switch (ex.type) {
       'choice' ||
@@ -734,6 +796,13 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                                     playable.officialQuestion!,
                                     speech,
                                   )
+                                else if (playable.isSign)
+                                  _buildSignReviewBody(
+                                    context,
+                                    l10n,
+                                    playable,
+                                    settings,
+                                  )
                                 else
                                   _buildExerciseBody(
                                     context,
@@ -777,6 +846,64 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           ),
         );
       },
+    );
+  }
+
+  Widget _buildSignReviewBody(
+    BuildContext context,
+    AppLocalizations l10n,
+    _PlayableStep playable,
+    AppSettings settings,
+  ) {
+    final sign = playable.roadSign!;
+    final locked = _pendingFeedback != null;
+    final options = [sign, ...playable.signDistractors]
+      ..sort((a, b) => a.id.compareTo(b.id));
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(
+          l10n.signsReviewPrompt,
+          style: context.appTypography.title,
+          textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
+        ),
+        const SizedBox(height: AppSpacing.space3),
+        OfficialFigureView(
+          assetPath: sign.assetPath,
+          semanticLabel: l10n.signsScreenTitle,
+          maxHeight: 190,
+        ),
+        const SizedBox(height: AppSpacing.space4),
+        if (options.length >= 2)
+          for (var i = 0; i < options.length; i++) ...[
+            _ChoiceOptionTile(
+              key: Key('option_${options[i].id}'),
+              letter: String.fromCharCode(65 + i),
+              content: LocalizedString(
+                en: '${options[i].nameIt} — ${options[i].meaningEn}',
+                ne: options[i].meaningNe.isEmpty
+                    ? null
+                    : '${options[i].nameIt} — ${options[i].meaningNe}',
+              ),
+              selected: _selectedOptionId == options[i].id,
+              enabled: !locked,
+              onTap: () => setState(() => _selectedOptionId = options[i].id),
+            ),
+            const SizedBox(height: AppSpacing.space2),
+          ]
+        else
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(AppSpacing.space3),
+              child: Text(
+                sign.meaning(settings.supportLocaleCode),
+                style: context.appTypography.bodyLarge,
+                textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
+              ),
+            ),
+          ),
+      ],
     );
   }
 
@@ -1246,6 +1373,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     final colors = Theme.of(context).colorScheme;
     final ex = playable.exercise;
     final official = playable.officialQuestion;
+    final roadSign = playable.roadSign;
     final verdict = pending.revealedBeforeRecall
         ? FeedbackVerdict.skipped
         : pending.gradeResult.grade == Grade.correct
@@ -1255,6 +1383,8 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
         : FeedbackVerdict.incorrect;
     final acceptedDisplay = official != null
         ? (official.answer ? 'Vero' : 'Falso')
+        : roadSign != null
+        ? '${roadSign.nameIt} — ${roadSign.meaning(settings.supportLocaleCode)}'
         : LessonStepHelpers.acceptedAnswerDisplay(
             ex!,
             content,

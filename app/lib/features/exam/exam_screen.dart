@@ -2,15 +2,18 @@ import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:learning/learning.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:uuid/uuid.dart';
 
+import '../../app/app_router.dart';
 import '../../app/app_settings.dart';
 import '../../app/learner_progress_snapshot.dart';
 import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
 import '../../core/content/official_quiz_repository.dart';
+import '../../core/content/signs_repository.dart';
 import '../../ui/ui.dart';
 import 'exam_word_helper.dart';
 import 'official_figure_view.dart';
@@ -481,6 +484,13 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
               textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
             ),
             const SizedBox(height: AppSpacing.space2),
+            OutlinedButton.icon(
+              key: const Key('exam_open_signs_button'),
+              onPressed: () => context.push(AppRoutes.signs),
+              icon: const Icon(Icons.signpost_outlined, size: 18),
+              label: Text(l10n.signsOpenFromExam),
+            ),
+            const SizedBox(height: AppSpacing.space2),
             for (final chapter in signsChapters) ...[
               _ChapterCard(
                 chapter: chapter,
@@ -597,6 +607,17 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                       context.appTypography.labelLarge,
                     ),
                   ),
+                  if (chapter.isSigns)
+                    IconButton(
+                      key: const Key('exam_chapter_open_signs_button'),
+                      tooltip: l10n.signsOpenFromExam,
+                      onPressed: () => context.push(
+                        AppRoutes.signsForKind(
+                          signKindForOfficialChapter(chapter.id),
+                        ),
+                      ),
+                      icon: const Icon(Icons.signpost_outlined),
+                    ),
                 ],
               ),
             ),

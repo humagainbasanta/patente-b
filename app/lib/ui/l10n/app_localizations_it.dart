@@ -790,4 +790,77 @@ class AppLocalizationsIt extends AppLocalizations {
   String homeChapterProgress(int done, int total) {
     return '$done/$total completate';
   }
+
+  @override
+  String get signsScreenTitle => 'Segnali stradali';
+
+  @override
+  String get signsOpenFromDictionary => 'Segnali stradali italiani';
+
+  @override
+  String get signsOpenFromDictionarySubtitle =>
+      'Esplora i veri segnali stradali per categoria';
+
+  @override
+  String get signsOpenFromExam => 'Esplora i veri segnali stradali';
+
+  @override
+  String get signsEmptyTitle => 'Nessun segnale approvato al momento';
+
+  @override
+  String get signsEmptyBody =>
+      'I segnali stradali reali da Wikimedia Commons appariranno qui una volta approvati.';
+
+  @override
+  String signsQuizCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count domande d\'esame',
+      one: '1 domanda d\'esame',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String signsPractiseQuestions(int count) {
+    return 'Esercitati con questo segnale ($count)';
+  }
+
+  @override
+  String get signsNoLinkedQuestions =>
+      'Nessuna domanda ufficiale corrisponde ancora al nome di questo segnale.';
+
+  @override
+  String get signsAddToReview => 'Aggiungi al ripasso';
+
+  @override
+  String get signsAddedToReview => 'Aggiunto alla coda di ripasso.';
+
+  @override
+  String get signsAlreadyInReview => 'Nella coda di ripasso';
+
+  @override
+  String get signsAttributionHeading => 'Immagini dei segnali stradali';
+
+  @override
+  String signsAttributionButton(int count) {
+    return 'Immagini dei segnali stradali ($count)';
+  }
+
+  @override
+  String get signsAttributionEmpty =>
+      'Nessuna immagine di segnali da Wikimedia Commons è ancora inclusa.';
+
+  @override
+  String get signsLicenseLabel => 'Licenza';
+
+  @override
+  String get signsAuthorLabel => 'Autore';
+
+  @override
+  String get signsSourceLabel => 'Fonte';
+
+  @override
+  String get signsReviewPrompt => 'Che cosa indica questo segnale stradale?';
 }

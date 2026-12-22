@@ -3,6 +3,7 @@
 import 'dart:io';
 
 import 'package:content_tools/pack_builder.dart';
+import 'package:content_tools/signs_importer.dart';
 
 void main(List<String> args) {
   final repo = Directory.current.parent.parent.path;
@@ -19,6 +20,12 @@ void main(List<String> args) {
   );
   report.errors.addAll(officialReport.errors);
   report.warnings.addAll(officialReport.warnings);
+  final signsReport = validateSigns(
+    repo,
+    checkBundledCopies: check || outIdx >= 0,
+  );
+  report.errors.addAll(signsReport.errors);
+  report.warnings.addAll(signsReport.warnings);
   for (final w in report.warnings) {
     stdout.writeln('warning: $w');
   }
@@ -36,6 +43,8 @@ void main(List<String> args) {
   stdout.writeln('wrote $out');
   if (outIdx < 0) {
     syncOfficialQuizAssets(repo);
-    stdout.writeln('synced app/assets/official/{quiz_ab,chapters}.json');
+    syncSignsAssets(repo);
+    stdout.writeln(
+        'synced app/assets/official/{quiz_ab,chapters}.json and app/assets/signs/signs.json');
   }
 }
