@@ -725,4 +725,59 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get examShowStudyExplanation => 'Nota di studio non ufficiale';
+
+  @override
+  String get examSimulationTitle => 'Simulazione esame ufficiale';
+
+  @override
+  String get examSimulationStart => 'Avvia esame da 30 domande';
+
+  @override
+  String examSignsGroupHeading(int count) {
+    return 'Segnaletica e semafori · $count capitoli';
+  }
+
+  @override
+  String examRulesGroupHeading(int count) {
+    return 'Norme, veicoli e sicurezza · $count capitoli';
+  }
+
+  @override
+  String examChapterMeta(int count, int percent) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count domande',
+      one: '1 domanda',
+    );
+    return '$_temp0 · $percent% corrette';
+  }
+
+  @override
+  String get examTapToZoom => 'Tocca l\'immagine per ingrandire';
+
+  @override
+  String get examWordHelpTitle => 'Aiuto parole (tocca una parola)';
+
+  @override
+  String examCorrectAnswerLabel(String answer) {
+    return 'Risposta corretta: $answer';
+  }
+
+  @override
+  String get examNextQuestion => 'Prossima domanda';
+
+  @override
+  String get examBackToChapters => 'Torna ai capitoli';
+
+  @override
+  String examMistakesHeading(int count) {
+    return 'Errori ($count)';
+  }
+
+  @override
+  String get examNoMistakes => 'Zero errori — ottimo lavoro!';
+
+  @override
+  String get examHistoryHeading => 'Simulazioni recenti';
 }

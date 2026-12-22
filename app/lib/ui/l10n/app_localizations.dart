@@ -1218,6 +1218,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Unofficial study note'**
   String get examShowStudyExplanation;
+
+  /// No description provided for @examSimulationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Official Exam Simulation'**
+  String get examSimulationTitle;
+
+  /// No description provided for @examSimulationStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start 30-question exam'**
+  String get examSimulationStart;
+
+  /// No description provided for @examSignsGroupHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Traffic signs & signals · {count} chapters'**
+  String examSignsGroupHeading(int count);
+
+  /// No description provided for @examRulesGroupHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Rules, vehicles & safety · {count} chapters'**
+  String examRulesGroupHeading(int count);
+
+  /// No description provided for @examChapterMeta.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 question} other{{count} questions}} · {percent}% correct'**
+  String examChapterMeta(int count, int percent);
+
+  /// No description provided for @examTapToZoom.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap image to zoom'**
+  String get examTapToZoom;
+
+  /// No description provided for @examWordHelpTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Word help (tap a word)'**
+  String get examWordHelpTitle;
+
+  /// No description provided for @examCorrectAnswerLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct answer: {answer}'**
+  String examCorrectAnswerLabel(String answer);
+
+  /// No description provided for @examNextQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Next question'**
+  String get examNextQuestion;
+
+  /// No description provided for @examBackToChapters.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to chapters'**
+  String get examBackToChapters;
+
+  /// No description provided for @examMistakesHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Mistakes ({count})'**
+  String examMistakesHeading(int count);
+
+  /// No description provided for @examNoMistakes.
+  ///
+  /// In en, this message translates to:
+  /// **'Zero mistakes — great job!'**
+  String get examNoMistakes;
+
+  /// No description provided for @examHistoryHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent simulations'**
+  String get examHistoryHeading;
 }
 
 class _AppLocalizationsDelegate

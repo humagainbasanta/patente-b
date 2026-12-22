@@ -186,5 +186,18 @@
   "examPassed": "उत्तीर्ण",
   "examNotPassed": "अनुत्तीर्ण",
   "examReviewHeading": "बुझाएपछि समीक्षा",
-  "examShowStudyExplanation": "अनौपचारिक अध्ययन व्याख्या"
+  "examShowStudyExplanation": "अनौपचारिक अध्ययन व्याख्या",
+  "examSimulationTitle": "आधिकारिक परीक्षा नमुना",
+  "examSimulationStart": "३० प्रश्नको परीक्षा सुरु गर्नुहोस्",
+  "examSignsGroupHeading": "ट्राफिक सङ्केत र बत्तीहरू · {count} अध्याय",
+  "examRulesGroupHeading": "नियम, सवारी र सुरक्षा · {count} अध्याय",
+  "examChapterMeta": "{count, plural, =1{1 प्रश्न} other{{count} प्रश्नहरू}} · {percent}% सही",
+  "examTapToZoom": "ठूलो हेर्न चित्रमा ट्याप गर्नुहोस्",
+  "examWordHelpTitle": "शब्द सहायता (शब्दमा ट्याप गर्नुहोस्)",
+  "examCorrectAnswerLabel": "सही उत्तर: {answer}",
+  "examNextQuestion": "अर्को प्रश्न",
+  "examBackToChapters": "अध्यायहरूमा फर्कनुहोस्",
+  "examMistakesHeading": "गल्तीहरू ({count})",
+  "examNoMistakes": "कुनै गल्ती छैन — उत्कृष्ट!",
+  "examHistoryHeading": "हालका परीक्षा नतिजाहरू"
 }

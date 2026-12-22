@@ -5,15 +5,18 @@ import 'package:learning/testing.dart';
 import 'package:patente_italiano/app/app_settings.dart';
 import 'package:patente_italiano/app/providers.dart';
 import 'package:patente_italiano/core/content/content_repository.dart';
+import 'package:patente_italiano/core/content/official_quiz_repository.dart';
 import 'package:patente_italiano/main.dart';
 import 'package:patente_italiano/ui/ui.dart';
 
 void main() {
   late ContentRepository content;
+  late OfficialQuizRepository officialQuiz;
 
   setUpAll(() async {
     TestWidgetsFlutterBinding.ensureInitialized();
     content = await ContentRepository.load();
+    officialQuiz = await OfficialQuizRepository.load();
   });
 
   testWidgets(
@@ -126,7 +129,7 @@ void main() {
   });
 
   testWidgets(
-    'Exam UI shell shows draft practice banner, runs Vero/Falso with timer, and displays post-submit review',
+    'Exam tab shows 25 chapters, runs 30-question Vero/Falso simulation with timer, and displays post-submit report',
     (tester) async {
       final store = InMemoryLearnerStore();
       final clock = FakeClock(DateTime.utc(2026, 12, 21, 14));
@@ -140,6 +143,9 @@ void main() {
             learnerStoreProvider.overrideWithValue(store),
             clockProvider.overrideWithValue(clock),
             contentRepositoryProvider.overrideWith((ref) async => content),
+            officialQuizRepositoryProvider.overrideWith(
+              (ref) async => officialQuiz,
+            ),
             appSettingsStoreProvider.overrideWithValue(settingsStore),
             uiSpeechControllerProvider.overrideWithValue(
               FakeUiSpeechController(),
@@ -153,38 +159,25 @@ void main() {
       await tester.tap(find.text('Exam'));
       await tester.pumpAndSettle();
 
-      expect(
-        find.textContaining('does not yet include the 30-question official'),
-        findsOneWidget,
-      );
-      await tester.tap(find.byKey(const Key('exam_start_preview_button')));
+      expect(find.byKey(const Key('exam_signs_group_heading')), findsOneWidget);
+      await tester.tap(find.byKey(const Key('exam_start_simulation_button')));
       await tester.pumpAndSettle();
 
-      // Timer visible, Italian statement shown, answer all preview Vero/Falso questions
+      // Timer visible at 20:00 for the 30-question simulation.
       expect(find.byKey(const Key('exam_timer_text')), findsOneWidget);
+      expect(find.text('20:00'), findsOneWidget);
+      expect(find.text('Question 1 of 30'), findsOneWidget);
 
-      final tfSteps = [
-        for (final lesson in content.lessons)
-          for (final step in lesson.steps)
-            if (step.type == 'true_false') step,
-      ];
-      expect(tfSteps.length, greaterThanOrEqualTo(3));
-
-      for (final step in tfSteps) {
-        final expected = step.answer['value'] as bool;
-        await tester.tap(
-          find.byKey(Key(expected ? 'exam_vero_button' : 'exam_falso_button')),
-        );
-        await tester.pumpAndSettle();
-        await tester.tap(find.byKey(const Key('exam_next_or_finish_button')));
-        await tester.pumpAndSettle();
-      }
-
+      // Jump via Overview -> Finish to submit cleanly and verify report + history.
+      await tester.tap(find.text('Overview'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Finish'));
+      await tester.pumpAndSettle();
       await tester.tap(find.byKey(const Key('exam_confirm_submit_button')));
       await tester.pumpAndSettle();
 
-      expect(find.text('Passed'), findsOneWidget);
-      expect(find.text('Post-submit review'), findsOneWidget);
+      expect(find.text('Not passed'), findsOneWidget);
+      expect(find.text('Mistakes (30)'), findsOneWidget);
       expect((await settingsStore.load()).examHistory, hasLength(1));
     },
   );
@@ -207,6 +200,9 @@ void main() {
             overrides: [
               learnerStoreProvider.overrideWithValue(store),
               contentRepositoryProvider.overrideWith((ref) async => content),
+              officialQuizRepositoryProvider.overrideWith(
+                (ref) async => officialQuiz,
+              ),
               appSettingsStoreProvider.overrideWithValue(
                 InMemoryAppSettingsStore(
                   const AppSettings(onboardingCompleted: true),

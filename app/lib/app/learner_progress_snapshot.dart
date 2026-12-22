@@ -216,6 +216,23 @@ abstract final class LearnerProgressQueries {
       lastByCard[e.cardId] = e.at;
     }
 
+    final vocabEvents = <String, List<ReviewEvent>>{};
+    final officialEvents = <String, List<ReviewEvent>>{};
+    for (final entry in eventsByCard.entries) {
+      if (OfficialQuizRepository.questionIdFromCardId(entry.key) != null) {
+        officialEvents[entry.key] = entry.value;
+      } else {
+        vocabEvents[entry.key] = entry.value;
+      }
+    }
+    final combinedStruggling = [
+      ...strugglingCardIds(vocabEvents),
+      ...strugglingCardIds(
+        officialEvents,
+        rule: const StruggleRule(minMistakes: 1, recoveryStreak: 2),
+      ),
+    ];
+
     return LearnerProgressSnapshot(
       generatedAtUtc: nowUtc,
       cardsById: Map.unmodifiable(cardsById),
@@ -235,9 +252,7 @@ abstract final class LearnerProgressQueries {
       todayScoredCount: todayScoredCount,
       delayedRecallAttempts: delayedAttempts,
       delayedRecallCorrect: delayedCorrect,
-      strugglingCards: List<String>.unmodifiable(
-        strugglingCardIds(eventsByCard),
-      ),
+      strugglingCards: List<String>.unmodifiable(combinedStruggling),
     );
   }
 
