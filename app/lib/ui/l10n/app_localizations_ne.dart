@@ -373,6 +373,9 @@ class AppLocalizationsNe extends AppLocalizations {
   String get settingsContentSection => 'सामग्री र अफलाइन स्थिति';
 
   @override
+  String get settingsAboutSection => 'जानकारी';
+
+  @override
   String get settingsOfflinePromise =>
       '१००% अफलाइन — खाता आवश्यक छैन, क्लाउड अपलोड छैन, विज्ञापन वा ट्र्याकिङ छैन।';
 

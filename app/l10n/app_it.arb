@@ -97,6 +97,7 @@
   "settingsReduceMotion": "Riduci animazioni",
   "settingsFontScaleInfo": "Scala testo attuale: {percent}% (regolabile nelle impostazioni Android)",
   "settingsContentSection": "Contenuti e stato offline",
+  "settingsAboutSection": "Informazioni",
   "settingsOfflinePromise": "100% offline — nessun account, nessun cloud, nessuna pubblicità o tracciamento.",
   "settingsDataSection": "Dati e privacy",
   "settingsExportButton": "Esporta progressi",

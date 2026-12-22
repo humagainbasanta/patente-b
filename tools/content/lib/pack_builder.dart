@@ -276,3 +276,172 @@ Map<String, Object?> buildPack(String repoRoot, {required String version}) {
 
 String encodePack(Map<String, Object?> pack) =>
     '${const JsonEncoder.withIndent('  ').convert(pack)}\n';
+
+const officialChapterCount = 25;
+
+/// Validates the official Ministry A/B quiz bank data in memory.
+/// Checks:
+/// - exactly [officialChapterCount] (25) chapters in both chapters and quiz;
+/// - every question has unique int id, non-empty text, answer in {0, 1, bool};
+/// - every non-null figure exists in [availableFigures];
+/// - every chapter has it/en/ne titles and review status.
+ValidationReport validateOfficialQuizData({
+  required Map<String, Object?> quiz,
+  required Map<String, Object?> chaptersMeta,
+  required Set<String> availableFigures,
+}) {
+  final r = ValidationReport();
+  final chaptersList = (chaptersMeta['chapters'] as List?) ?? const [];
+  if (chaptersList.length != officialChapterCount) {
+    r.errors.add(
+      'official_quiz: expected $officialChapterCount chapters in chapters.json, '
+      'found ${chaptersList.length}',
+    );
+  }
+
+  final chapterBySource = <String, Map<String, Object?>>{};
+  final chapterIds = <String>{};
+  for (final raw in chaptersList) {
+    final c = _obj(raw, 'official_quiz chapter', r);
+    final id = c['id'] as String?;
+    final source = c['source_name'] as String?;
+    if (id == null || id.trim().isEmpty) {
+      r.errors.add('official_quiz chapter: missing id');
+    } else if (!chapterIds.add(id)) {
+      r.errors.add('official_quiz chapter $id: duplicate id');
+    }
+    if (source == null || source.trim().isEmpty) {
+      r.errors.add('official_quiz chapter $id: missing source_name');
+    } else if (chapterBySource.containsKey(source)) {
+      r.errors.add('official_quiz chapter: duplicate source_name "$source"');
+    } else {
+      chapterBySource[source] = c;
+    }
+    for (final f in ['title_it', 'title_en', 'title_ne']) {
+      if ((c[f] as String?)?.trim().isEmpty ?? true) {
+        r.errors.add('official_quiz chapter $id: missing $f');
+      }
+    }
+    if (c['review'] == 'draft') {
+      r.warnings.add('official_quiz chapter $id: ne title review draft');
+    }
+  }
+
+  final questions = (quiz['questions'] as List?) ?? const [];
+  if (questions.isEmpty) {
+    r.errors.add('official_quiz: no questions');
+    return r;
+  }
+
+  final seenQuestionIds = <int>{};
+  final seenChapters = <String>{};
+  for (var i = 0; i < questions.length; i++) {
+    final q = _obj(questions[i], 'official_quiz question[$i]', r);
+    final id = q['id'];
+    if (id is! int) {
+      r.errors.add('official_quiz question[$i]: id must be int');
+    } else if (!seenQuestionIds.add(id)) {
+      r.errors.add('official_quiz question $id: duplicate id');
+    }
+    final at = 'official_quiz question ${id ?? i}';
+    final text = q['text'];
+    if (text is! String || text.trim().isEmpty) {
+      r.errors.add('$at: missing text');
+    }
+    final answer = q['answer'];
+    final validAnswer = answer is bool || answer == 0 || answer == 1;
+    if (!validAnswer) {
+      r.errors.add('$at: answer must be 0, 1, or bool (got $answer)');
+    }
+    final chapter = q['chapter'];
+    if (chapter is! String || !chapterBySource.containsKey(chapter)) {
+      r.errors.add('$at: unknown chapter "$chapter"');
+    } else {
+      seenChapters.add(chapter);
+    }
+    final figure = q['figure'];
+    if (figure != null) {
+      if (figure is! String || figure.trim().isEmpty) {
+        r.errors.add('$at: invalid figure "$figure"');
+      } else {
+        final stem = figure.endsWith('.jpg')
+            ? figure.substring(0, figure.length - 4)
+            : figure;
+        if (!availableFigures.contains('$stem.jpg')) {
+          r.errors.add('$at: missing figure file $stem.jpg');
+        }
+      }
+    }
+  }
+
+  if (seenChapters.length != officialChapterCount) {
+    r.errors.add(
+      'official_quiz: expected $officialChapterCount chapters in quiz_ab.json, '
+      'found ${seenChapters.length}',
+    );
+  }
+  return r;
+}
+
+/// Validates `content/official/{quiz_ab,chapters}.json`, all bundled figures in
+/// `app/assets/official/figures/`, and byte-identity of bundled JSON assets.
+ValidationReport validateOfficialQuiz(String repoRoot,
+    {bool checkBundledCopies = true}) {
+  final quizFile = File('$repoRoot/content/official/quiz_ab.json');
+  final chaptersFile = File('$repoRoot/content/official/chapters.json');
+  final figuresDir = Directory('$repoRoot/app/assets/official/figures');
+  final r = ValidationReport();
+  if (!quizFile.existsSync()) {
+    r.errors.add('official_quiz: missing content/official/quiz_ab.json');
+  }
+  if (!chaptersFile.existsSync()) {
+    r.errors.add('official_quiz: missing content/official/chapters.json');
+  }
+  if (!figuresDir.existsSync()) {
+    r.errors.add('official_quiz: missing app/assets/official/figures/');
+  }
+  if (!r.ok) return r;
+
+  final availableFigures = {
+    for (final f in figuresDir.listSync().whereType<File>())
+      f.uri.pathSegments.last,
+  };
+  final quiz = jsonDecode(quizFile.readAsStringSync()) as Map<String, Object?>;
+  final chaptersMeta =
+      jsonDecode(chaptersFile.readAsStringSync()) as Map<String, Object?>;
+
+  final dataReport = validateOfficialQuizData(
+    quiz: quiz,
+    chaptersMeta: chaptersMeta,
+    availableFigures: availableFigures,
+  );
+  r.errors.addAll(dataReport.errors);
+  r.warnings.addAll(dataReport.warnings);
+
+  if (checkBundledCopies) {
+    for (final name in ['quiz_ab.json', 'chapters.json']) {
+      final src = File('$repoRoot/content/official/$name');
+      final dst = File('$repoRoot/app/assets/official/$name');
+      if (!dst.existsSync()) {
+        r.errors
+            .add('official_quiz: missing bundled app/assets/official/$name');
+      } else if (sha256Hex(src.readAsBytesSync()) !=
+          sha256Hex(dst.readAsBytesSync())) {
+        r.errors.add(
+          'official_quiz: app/assets/official/$name differs from content/official/$name',
+        );
+      }
+    }
+  }
+  return r;
+}
+
+void syncOfficialQuizAssets(String repoRoot) {
+  for (final name in ['quiz_ab.json', 'chapters.json']) {
+    final src = File('$repoRoot/content/official/$name');
+    final dst = File('$repoRoot/app/assets/official/$name');
+    dst
+      ..createSync(recursive: true)
+      ..writeAsBytesSync(src.readAsBytesSync());
+  }
+}

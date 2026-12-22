@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:learning/learning.dart';
 
 import '../core/content/content_repository.dart';
+import '../core/content/official_quiz_repository.dart';
 import '../core/db/drift_learner_store.dart';
 import '../core/db/learner_database.dart';
 import '../core/db/learner_progress_transfer.dart';
@@ -57,6 +58,10 @@ final learningServiceProvider = Provider<LearningService>(
 
 final contentRepositoryProvider = FutureProvider<ContentRepository>(
   (ref) => ContentRepository.load(),
+);
+
+final officialQuizRepositoryProvider = FutureProvider<OfficialQuizRepository>(
+  (ref) => OfficialQuizRepository.load(),
 );
 
 final speechServiceProvider = Provider<SpeechService>(
@@ -168,11 +173,15 @@ final learnerProgressProvider = FutureProvider<LearnerProgressSnapshot>((
   final store = ref.watch(learnerStoreProvider);
   final service = ref.watch(learningServiceProvider);
   final clock = ref.watch(clockProvider);
+  final officialQuiz = store is DriftLearnerStore
+      ? null
+      : ref.read(officialQuizRepositoryProvider).value;
   return LearnerProgressQueries.load(
     store: store,
     content: content,
     learningService: service,
     nowUtc: clock.nowUtc(),
     localOffset: DateTime.now().timeZoneOffset,
+    officialQuiz: officialQuiz,
   );
 });

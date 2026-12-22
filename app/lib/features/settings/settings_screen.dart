@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../app/app_settings.dart';
 import '../../app/providers.dart';
+import '../../core/content/official_quiz_repository.dart';
 import '../../ui/ui.dart';
 
 /// Offline Settings screen (`docs/ui/DESIGN.md` S8, AG-005b): language, daily
@@ -301,6 +302,30 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                         Text(
                           l10n.settingsOfflinePromise,
                           style: context.appTypography.bodyMedium,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+                const SizedBox(height: AppSpacing.space4),
+                _SectionHeader(title: l10n.settingsAboutSection),
+                Card(
+                  key: const Key('settings_about_card'),
+                  child: Padding(
+                    padding: const EdgeInsets.all(AppSpacing.space4),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          OfficialQuizRepository.attribution,
+                          style: context.appTypography.bodyMedium,
+                        ),
+                        const SizedBox(height: AppSpacing.space2),
+                        Text(
+                          l10n.onboardingScopeNotice,
+                          style: context.appTypography.caption,
+                          textHeightBehavior:
+                              AppTypography.devanagariTextHeightBehavior,
                         ),
                       ],
                     ),

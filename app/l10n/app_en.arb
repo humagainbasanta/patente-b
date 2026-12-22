@@ -203,6 +203,7 @@
     }
   },
   "settingsContentSection": "Content & offline status",
+  "settingsAboutSection": "About",
   "settingsOfflinePromise": "100% offline — no account, no cloud upload, no ads or tracking.",
   "settingsDataSection": "Data & privacy",
   "settingsExportButton": "Export progress",
