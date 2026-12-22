@@ -253,5 +253,141 @@
       "draft_general_language"
     ],
     "status": "draft"
+  },
+  {
+    "id": "voc_curva",
+    "lemma_it": "curva",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le curve",
+    "meaning_en": "bend",
+    "meaning_ne": "मोड",
+    "definition_it": "Tratto di strada che cambia direzione e riduce la visibilità.",
+    "example_it": "Prima della curva il conducente rallenta.",
+    "example_en": "Before the bend the driver slows down.",
+    "image_brief": "Curved rural road turning around trees with reduced visibility ahead",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_dosso",
+    "lemma_it": "dosso",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i dossi",
+    "meaning_en": "hill crest",
+    "meaning_ne": "उकालो थुम्को",
+    "definition_it": "Tratto di strada in salita seguito da una discesa con visibilità limitata.",
+    "example_it": "Sul dosso non si vede la strada davanti.",
+    "example_en": "On the hill crest you cannot see the road ahead.",
+    "image_brief": "Road rising over a steep crest hiding oncoming vehicles",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_galleria",
+    "lemma_it": "galleria",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le gallerie",
+    "meaning_en": "tunnel",
+    "meaning_ne": "सुरुङ",
+    "definition_it": "Passaggio stradale coperto scavato attraverso un rilievo o sotto un ostacolo.",
+    "example_it": "In galleria il conducente accende le luci.",
+    "example_en": "In the tunnel the driver turns on the lights.",
+    "image_brief": "Road entering a lit motorway tunnel through a hillside",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_passaggio_a_livello",
+    "lemma_it": "passaggio a livello",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i passaggi a livello",
+    "meaning_en": "level crossing",
+    "meaning_ne": "रेलवे क्रसिङ",
+    "definition_it": "Incrocio sullo stesso piano tra una strada e una linea ferroviaria.",
+    "example_it": "Il passaggio a livello ha sbarre e luci rosse.",
+    "example_en": "The level crossing has barriers and red lights.",
+    "image_brief": "Road crossing railway tracks at grade with red-and-white barriers",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_autostrada",
+    "lemma_it": "autostrada",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "le autostrade",
+    "meaning_en": "motorway",
+    "meaning_ne": "द्रुतमार्ग",
+    "definition_it": "Strada a carreggiate separate riservata a veicoli a motore, senza incroci a raso.",
+    "example_it": "Sull'autostrada i pedoni non possono entrare.",
+    "example_en": "Pedestrians cannot enter the motorway.",
+    "image_brief": "Multi-lane divided Italian motorway with central barrier and green signs",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_banchina",
+    "lemma_it": "banchina",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le banchine",
+    "meaning_en": "road shoulder",
+    "meaning_ne": "सडक किनारा",
+    "definition_it": "Parte della strada situata fuori dalla carreggiata, lungo il margine.",
+    "example_it": "La banchina si trova fuori dalla carreggiata.",
+    "example_en": "The road shoulder lies outside the carriageway.",
+    "image_brief": "Unpaved shoulder strip running alongside the white edge line of a carriageway",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_parcheggio",
+    "lemma_it": "parcheggio",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i parcheggi",
+    "meaning_en": "parking area",
+    "meaning_ne": "पार्किङ स्थल",
+    "definition_it": "Area organizzata fuori dalla carreggiata destinata alla sosta dei veicoli.",
+    "example_it": "Il conducente lascia il veicolo nel parcheggio.",
+    "example_en": "The driver leaves the vehicle in the parking area.",
+    "image_brief": "Marked off-road parking bay area with parked cars",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_piazzola_di_sosta",
+    "lemma_it": "piazzola di sosta",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le piazzole di sosta",
+    "meaning_en": "lay-by",
+    "meaning_ne": "विश्राम स्थल",
+    "definition_it": "Spazio laterale fuori dalla carreggiata dove i veicoli possono fermarsi in sicurezza.",
+    "example_it": "Il veicolo si ferma nella piazzola di sosta.",
+    "example_en": "The vehicle stops in the lay-by.",
+    "image_brief": "Dedicated paved pull-off bay beside a rural road outside the main lanes",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
   }
 ]
