@@ -3,72 +3,103 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/app_settings.dart';
-import '../../app/learner_progress_snapshot.dart';
 import '../../app/providers.dart';
 import '../../ui/ui.dart';
 
-/// Offline Settings screen (`docs/ui/DESIGN.md` S8): language, daily goal,
-/// audio speed & offline voice check, accessibility, content status, export,
-/// and two-step reset confirmation.
-class SettingsScreen extends ConsumerWidget {
+/// Offline Settings screen (`docs/ui/DESIGN.md` S8, AG-005b): language, daily
+/// goal, audio speed & offline voice check, accessibility, content status,
+/// local file export/import, and two-step reset confirmation.
+class SettingsScreen extends ConsumerStatefulWidget {
   const SettingsScreen({super.key});
 
-  Future<void> _showExportDialog(
-    BuildContext context,
-    WidgetRef ref,
-    AppSettings settings,
-  ) async {
+  @override
+  ConsumerState<SettingsScreen> createState() => _SettingsScreenState();
+}
+
+class _SettingsScreenState extends ConsumerState<SettingsScreen> {
+  bool _transferBusy = false;
+
+  void _showMessage(String message) {
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(message)));
+  }
+
+  Future<void> _exportProgress() async {
+    if (_transferBusy) return;
     final l10n = AppLocalizations.of(context);
-    final cached = ref.read(learnerProgressProvider).value;
-    final LearnerProgressSnapshot progress =
-        cached ?? await ref.read(learnerProgressProvider.future);
-    final json = LearnerProgressQueries.exportProgressJson(
-      snapshot: progress,
-      settingsJson: settings.toJson(),
-    );
-    if (!context.mounted) return;
-    await showDialog<void>(
+    setState(() => _transferBusy = true);
+    try {
+      final exported = await ref
+          .read(learnerProgressTransferProvider)
+          .exportToUserFile();
+      if (!mounted) return;
+      if (exported) _showMessage(l10n.settingsExportSuccess);
+    } on PlatformException {
+      if (!mounted) return;
+      _showMessage(l10n.settingsExportError);
+    } catch (_) {
+      if (!mounted) return;
+      _showMessage(l10n.settingsExportError);
+    } finally {
+      if (mounted) setState(() => _transferBusy = false);
+    }
+  }
+
+  Future<void> _confirmAndImport() async {
+    if (_transferBusy) return;
+    final l10n = AppLocalizations.of(context);
+    final confirmed = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        title: Text(l10n.settingsExportButton),
-        content: SizedBox(
-          width: double.maxFinite,
-          child: SingleChildScrollView(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  l10n.settingsExportWarning,
-                  style: dialogContext.appTypography.bodyMedium,
-                ),
-                const SizedBox(height: AppSpacing.space3),
-                SelectableText(
-                  json,
-                  style: dialogContext.appTypography.caption,
-                ),
-              ],
-            ),
-          ),
+        title: Text(l10n.settingsImportTitle),
+        content: Text(
+          l10n.settingsImportBody,
+          textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
         ),
         actions: [
-          TextButton(
-            onPressed: () async {
-              await Clipboard.setData(ClipboardData(text: json));
-              if (dialogContext.mounted) Navigator.of(dialogContext).pop();
-            },
-            child: const Text('Copy JSON'),
+          OutlinedButton(
+            onPressed: () => Navigator.of(dialogContext).pop(false),
+            child: Text(l10n.actionCancel),
           ),
           FilledButton(
-            onPressed: () => Navigator.of(dialogContext).pop(),
-            child: Text(l10n.draftDialogClose),
+            key: const Key('settings_confirm_import_button'),
+            onPressed: () => Navigator.of(dialogContext).pop(true),
+            child: Text(l10n.settingsImportConfirm),
           ),
         ],
       ),
     );
+    if (confirmed != true || !mounted) return;
+
+    setState(() => _transferBusy = true);
+    try {
+      final imported = await ref
+          .read(learnerProgressTransferProvider)
+          .importFromUserFile();
+      if (!mounted) return;
+      if (imported) {
+        ref.read(progressRevisionProvider.notifier).bump();
+        _showMessage(l10n.settingsImportSuccess);
+      }
+    } on FormatException {
+      if (!mounted) return;
+      _showMessage(l10n.settingsImportInvalidFile);
+    } on ArgumentError {
+      if (!mounted) return;
+      _showMessage(l10n.settingsImportInvalidFile);
+    } on TypeError {
+      if (!mounted) return;
+      _showMessage(l10n.settingsImportInvalidFile);
+    } catch (_) {
+      if (!mounted) return;
+      _showMessage(l10n.settingsImportError);
+    } finally {
+      if (mounted) setState(() => _transferBusy = false);
+    }
   }
 
-  Future<void> _confirmReset(BuildContext context, WidgetRef ref) async {
+  Future<void> _confirmReset() async {
     final l10n = AppLocalizations.of(context);
     final confirmed = await showDialog<bool>(
       context: context,
@@ -90,15 +121,12 @@ class SettingsScreen extends ConsumerWidget {
     );
     if (confirmed == true) {
       await ref.read(appSettingsProvider.notifier).resetAllProgressAndReports();
-      if (context.mounted) {
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text(l10n.settingsResetDone)));
-      }
+      if (mounted) _showMessage(l10n.settingsResetDone);
     }
   }
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final settings =
         ref.watch(appSettingsProvider).value ?? const AppSettings();
@@ -286,16 +314,28 @@ class SettingsScreen extends ConsumerWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
+                        Text(
+                          l10n.settingsExportWarning,
+                          style: context.appTypography.caption,
+                          textHeightBehavior:
+                              AppTypography.devanagariTextHeightBehavior,
+                        ),
+                        const SizedBox(height: AppSpacing.space3),
                         OutlinedButton(
                           key: const Key('settings_export_button'),
-                          onPressed: () =>
-                              _showExportDialog(context, ref, settings),
+                          onPressed: _transferBusy ? null : _exportProgress,
                           child: Text(l10n.settingsExportButton),
                         ),
                         const SizedBox(height: AppSpacing.space2),
                         OutlinedButton(
+                          key: const Key('settings_import_button'),
+                          onPressed: _transferBusy ? null : _confirmAndImport,
+                          child: Text(l10n.settingsImportButton),
+                        ),
+                        const SizedBox(height: AppSpacing.space2),
+                        OutlinedButton(
                           key: const Key('settings_reset_button'),
-                          onPressed: () => _confirmReset(context, ref),
+                          onPressed: _transferBusy ? null : _confirmReset,
                           child: Text(l10n.settingsResetButton),
                         ),
                       ],

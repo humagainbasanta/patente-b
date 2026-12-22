@@ -382,11 +382,42 @@ class AppLocalizationsIt extends AppLocalizations {
   String get settingsDataSection => 'Dati e privacy';
 
   @override
-  String get settingsExportButton => 'Esporta progressi (JSON)';
+  String get settingsExportButton => 'Esporta progressi';
 
   @override
   String get settingsExportWarning =>
       'Questa esportazione locale contiene la cronologia di studio e può includere risposte digitate.';
+
+  @override
+  String get settingsExportSuccess => 'Progressi esportati.';
+
+  @override
+  String get settingsExportError =>
+      'Impossibile esportare i progressi. Riprova.';
+
+  @override
+  String get settingsImportButton => 'Importa progressi';
+
+  @override
+  String get settingsImportTitle => 'Importare i progressi?';
+
+  @override
+  String get settingsImportBody =>
+      'Questo sostituisce i tuoi progressi attuali su questo dispositivo con il file di backup selezionato.';
+
+  @override
+  String get settingsImportConfirm => 'Importa progressi';
+
+  @override
+  String get settingsImportSuccess => 'Progressi importati.';
+
+  @override
+  String get settingsImportInvalidFile =>
+      'Impossibile importare: questo file non è un backup valido di Patente Italiano.';
+
+  @override
+  String get settingsImportError =>
+      'Impossibile importare i progressi. Prova un altro file.';
 
   @override
   String get settingsResetButton => 'Azzera progressi';

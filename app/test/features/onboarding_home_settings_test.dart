@@ -10,6 +10,19 @@ import 'package:patente_italiano/core/content/content_repository.dart';
 import 'package:patente_italiano/main.dart';
 import 'package:patente_italiano/ui/ui.dart';
 
+class _StubProgressTransfer implements ProgressTransferService {
+  int exportCalls = 0;
+
+  @override
+  Future<bool> exportToUserFile() async {
+    exportCalls++;
+    return true;
+  }
+
+  @override
+  Future<bool> importFromUserFile() async => true;
+}
+
 void main() {
   late ContentRepository content;
 
@@ -124,11 +137,13 @@ void main() {
       final settingsStore = InMemoryAppSettingsStore(
         const AppSettings(onboardingCompleted: true),
       );
+      final transfer = _StubProgressTransfer();
 
       await tester.pumpWidget(
         ProviderScope(
           overrides: [
             learnerStoreProvider.overrideWithValue(store),
+            learnerProgressTransferProvider.overrideWithValue(transfer),
             contentRepositoryProvider.overrideWith((ref) async => content),
             appSettingsStoreProvider.overrideWithValue(settingsStore),
             uiSpeechControllerProvider.overrideWithValue(
@@ -157,10 +172,13 @@ void main() {
       );
       await tester.tap(find.byKey(const Key('settings_export_button')));
       await tester.pumpAndSettle();
-      expect(find.textContaining('export_format'), findsOneWidget);
-      await tester.tap(find.text('Close'));
-      await tester.pumpAndSettle();
+      expect(transfer.exportCalls, 1);
+      expect(find.text('Progress exported.'), findsOneWidget);
 
+      await tester.scrollUntilVisible(
+        find.byKey(const Key('settings_reset_button')),
+        200,
+      );
       await tester.tap(find.byKey(const Key('settings_reset_button')));
       await tester.pumpAndSettle();
       await tester.tap(find.byKey(const Key('settings_confirm_reset_button')));

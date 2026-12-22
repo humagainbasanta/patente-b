@@ -4,6 +4,7 @@ import 'package:learning/learning.dart';
 import '../core/content/content_repository.dart';
 import '../core/db/drift_learner_store.dart';
 import '../core/db/learner_database.dart';
+import '../core/db/learner_progress_transfer.dart';
 import '../core/speech/speech_service.dart';
 import '../ui/contracts/ui_speech_controller.dart';
 import 'app_settings.dart';
@@ -20,6 +21,31 @@ final learnerDatabaseProvider = Provider<LearnerDatabase>((ref) {
 
 final learnerStoreProvider = Provider<LearnerStore>(
   (ref) => DriftLearnerStore(ref.watch(learnerDatabaseProvider)),
+);
+
+/// Minimal transfer interface backed by [LearnerProgressTransfer] in production
+/// and fakeable in widget tests without invoking Android platform channels.
+abstract interface class ProgressTransferService {
+  Future<bool> exportToUserFile();
+  Future<bool> importFromUserFile();
+}
+
+class _DriftProgressTransferService implements ProgressTransferService {
+  _DriftProgressTransferService(this._transfer);
+
+  final LearnerProgressTransfer _transfer;
+
+  @override
+  Future<bool> exportToUserFile() => _transfer.exportToUserFile();
+
+  @override
+  Future<bool> importFromUserFile() => _transfer.importFromUserFile();
+}
+
+final learnerProgressTransferProvider = Provider<ProgressTransferService>(
+  (ref) => _DriftProgressTransferService(
+    LearnerProgressTransfer(ref.watch(learnerDatabaseProvider)),
+  ),
 );
 
 final learningServiceProvider = Provider<LearningService>(

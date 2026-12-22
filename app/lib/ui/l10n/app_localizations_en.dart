@@ -383,11 +383,42 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsDataSection => 'Data & privacy';
 
   @override
-  String get settingsExportButton => 'Export progress (JSON)';
+  String get settingsExportButton => 'Export progress';
 
   @override
   String get settingsExportWarning =>
       'This local export contains your learning history and may include typed Italian answers.';
+
+  @override
+  String get settingsExportSuccess => 'Progress exported.';
+
+  @override
+  String get settingsExportError =>
+      'Could not export progress. Please try again.';
+
+  @override
+  String get settingsImportButton => 'Import progress';
+
+  @override
+  String get settingsImportTitle => 'Import progress?';
+
+  @override
+  String get settingsImportBody =>
+      'This replaces your current progress on this device with the selected backup file.';
+
+  @override
+  String get settingsImportConfirm => 'Import progress';
+
+  @override
+  String get settingsImportSuccess => 'Progress imported.';
+
+  @override
+  String get settingsImportInvalidFile =>
+      'Could not import: this file is not a valid Patente Italiano progress backup.';
+
+  @override
+  String get settingsImportError =>
+      'Could not import progress. Please try another file.';
 
   @override
   String get settingsResetButton => 'Reset progress';
