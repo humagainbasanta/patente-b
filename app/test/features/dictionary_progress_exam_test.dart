@@ -160,26 +160,25 @@ void main() {
       await tester.tap(find.byKey(const Key('exam_start_preview_button')));
       await tester.pumpAndSettle();
 
-      // Timer visible, Italian statement shown, answer all 3 preview questions
+      // Timer visible, Italian statement shown, answer all preview Vero/Falso questions
       expect(find.byKey(const Key('exam_timer_text')), findsOneWidget);
 
-      // Q1: Il semaforo regola il traffico. -> Vero
-      await tester.tap(find.byKey(const Key('exam_vero_button')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const Key('exam_next_or_finish_button')));
-      await tester.pumpAndSettle();
+      final tfSteps = [
+        for (final lesson in content.lessons)
+          for (final step in lesson.steps)
+            if (step.type == 'true_false') step,
+      ];
+      expect(tfSteps.length, greaterThanOrEqualTo(3));
 
-      // Q2: La corsia è tutta la strada. -> Falso
-      await tester.tap(find.byKey(const Key('exam_falso_button')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const Key('exam_next_or_finish_button')));
-      await tester.pumpAndSettle();
-
-      // Q3: Il pedone cammina sul marciapiede. -> Vero
-      await tester.tap(find.byKey(const Key('exam_vero_button')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const Key('exam_next_or_finish_button')));
-      await tester.pumpAndSettle();
+      for (final step in tfSteps) {
+        final expected = step.answer['value'] as bool;
+        await tester.tap(
+          find.byKey(Key(expected ? 'exam_vero_button' : 'exam_falso_button')),
+        );
+        await tester.pumpAndSettle();
+        await tester.tap(find.byKey(const Key('exam_next_or_finish_button')));
+        await tester.pumpAndSettle();
+      }
 
       await tester.tap(find.byKey(const Key('exam_confirm_submit_button')));
       await tester.pumpAndSettle();

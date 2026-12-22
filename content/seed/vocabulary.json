@@ -134,5 +134,124 @@
       "draft_general_language"
     ],
     "status": "draft"
+  },
+  {
+    "id": "voc_veicolo",
+    "lemma_it": "veicolo",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i veicoli",
+    "meaning_en": "vehicle",
+    "meaning_ne": "सवारी साधन",
+    "definition_it": "Mezzo di trasporto che circola su strada, guidato dall'uomo.",
+    "example_it": "Ogni veicolo deve rispettare il semaforo.",
+    "example_en": "Every vehicle must obey the traffic light.",
+    "image_brief": "Simple diagram showing several road vehicles (car, bicycle, bus) on a road",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_conducente",
+    "lemma_it": "conducente",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i conducenti",
+    "meaning_en": "driver",
+    "meaning_ne": "चालक",
+    "definition_it": "Persona che guida un veicolo.",
+    "example_it": "Il conducente guarda la strada con attenzione.",
+    "example_en": "The driver watches the road carefully.",
+    "image_brief": "Person seated behind a steering wheel driving a car",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_ciclista",
+    "lemma_it": "ciclista",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i ciclisti",
+    "meaning_en": "cyclist",
+    "meaning_ne": "साइकल चालक",
+    "definition_it": "Persona che guida una bicicletta.",
+    "example_it": "Il ciclista usa il casco e le luci di sera.",
+    "example_en": "The cyclist uses a helmet and lights in the evening.",
+    "image_brief": "Person riding a bicycle on the right side of a road",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_passeggero",
+    "lemma_it": "passeggero",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i passeggeri",
+    "meaning_en": "passenger",
+    "meaning_ne": "यात्रु",
+    "definition_it": "Persona trasportata su un veicolo che non guida.",
+    "example_it": "Il passeggero siede accanto al conducente.",
+    "example_en": "The passenger sits next to the driver.",
+    "image_brief": "Person seated in the passenger seat of a car next to the driver",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_motocicletta",
+    "lemma_it": "motocicletta",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le motociclette",
+    "meaning_en": "motorcycle",
+    "meaning_ne": "मोटरसाइकल",
+    "definition_it": "Veicolo a motore a due ruote.",
+    "example_it": "La motocicletta ha due ruote e un motore.",
+    "example_en": "The motorcycle has two wheels and an engine.",
+    "image_brief": "Two-wheeled motorcycle travelling on a clear road",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_autocarro",
+    "lemma_it": "autocarro",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "gli autocarri",
+    "meaning_en": "truck",
+    "meaning_ne": "ट्रक",
+    "definition_it": "Veicolo a motore destinato al trasporto di cose.",
+    "example_it": "L'autocarro trasporta merci pesanti.",
+    "example_en": "The truck carries heavy goods.",
+    "image_brief": "Commercial cargo truck on a road",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_autobus",
+    "lemma_it": "autobus",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "gli autobus",
+    "meaning_en": "bus",
+    "meaning_ne": "बस",
+    "definition_it": "Veicolo a motore destinato al trasporto di molte persone.",
+    "example_it": "L'autobus si ferma per far salire i passeggeri.",
+    "example_en": "The bus stops to let passengers board.",
+    "image_brief": "City bus stopped at a roadside bus stop",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
   }
 ]

@@ -30,10 +30,16 @@ void main() {
   test('Lesson 1 images are present, hashed and used', () {
     final images = (pack['images'] as List).cast<Map<String, Object?>>();
     expect(images, hasLength(8));
+    final lesson1 = (pack['lessons'] as List).first as Map<String, Object?>;
+    final lesson1ConceptIds = (lesson1['concept_ids'] as List).toSet();
     final concepts = (pack['concepts'] as List).cast<Map<String, Object?>>();
-    expect(concepts.every((c) => c['image'] != null), isTrue);
-    final steps = ((pack['lessons'] as List).first['steps'] as List)
-        .cast<Map<String, Object?>>();
+    expect(
+      concepts
+          .where((c) => lesson1ConceptIds.contains(c['id']))
+          .every((c) => c['image'] != null),
+      isTrue,
+    );
+    final steps = (lesson1['steps'] as List).cast<Map<String, Object?>>();
     expect(steps.where((s) => s['type'] == 'image_choice'), hasLength(4));
   });
 

@@ -7,6 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:patente_italiano/app/app_settings.dart';
 import 'package:patente_italiano/app/providers.dart';
 import 'package:patente_italiano/app/speech_controller_adapter.dart';
+import 'package:patente_italiano/core/content/content_repository.dart';
 import 'package:patente_italiano/core/db/learner_database.dart';
 import 'package:patente_italiano/core/speech/speech_service.dart';
 import 'package:patente_italiano/main.dart';
@@ -76,6 +77,7 @@ void main() {
   testWidgets(
     'go_router gates onboarding, enters AppShell, switches tabs, and opens Settings',
     (tester) async {
+      final content = await tester.runAsync(ContentRepository.load);
       final db = LearnerDatabase(NativeDatabase.memory());
       addTearDown(db.close);
       final settingsStore = InMemoryAppSettingsStore();
@@ -84,6 +86,7 @@ void main() {
         ProviderScope(
           overrides: [
             learnerDatabaseProvider.overrideWithValue(db),
+            contentRepositoryProvider.overrideWith((ref) async => content!),
             appSettingsStoreProvider.overrideWithValue(settingsStore),
             uiSpeechControllerProvider.overrideWithValue(
               FakeUiSpeechController(),
