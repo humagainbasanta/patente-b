@@ -1296,6 +1296,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Recent simulations'**
   String get examHistoryHeading;
+
+  /// No description provided for @homeChapterLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Chapter {number}'**
+  String homeChapterLabel(int number);
+
+  /// No description provided for @homeChapterProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{done}/{total} done'**
+  String homeChapterProgress(int done, int total);
 }
 
 class _AppLocalizationsDelegate

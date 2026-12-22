@@ -1,0 +1,1170 @@
+{
+  "id": "les_priority_11",
+  "order": 11,
+  "topic_id": "top_priority",
+  "title": {
+    "it": "Precedenza e incroci",
+    "en": "Right of way and intersections",
+    "ne": "प्राथमिकता र चोकहरू"
+  },
+  "concept_ids": [
+    "voc_precedenza",
+    "voc_destra",
+    "voc_sinistra",
+    "voc_senso",
+    "voc_transito",
+    "voc_direzione",
+    "voc_passare",
+    "voc_attendere"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex11_voc_precedenza_discover",
+      "type": "discover",
+      "concept_id": "voc_precedenza",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la precedenza"
+      }
+    },
+    {
+      "id": "ex11_voc_destra_discover",
+      "type": "discover",
+      "concept_id": "voc_destra",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la destra"
+      }
+    },
+    {
+      "id": "ex11_voc_sinistra_discover",
+      "type": "discover",
+      "concept_id": "voc_sinistra",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la sinistra"
+      }
+    },
+    {
+      "id": "ex11_voc_senso_discover",
+      "type": "discover",
+      "concept_id": "voc_senso",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il senso"
+      }
+    },
+    {
+      "id": "ex11_voc_transito_discover",
+      "type": "discover",
+      "concept_id": "voc_transito",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il transito"
+      }
+    },
+    {
+      "id": "ex11_voc_direzione_discover",
+      "type": "discover",
+      "concept_id": "voc_direzione",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la direzione"
+      }
+    },
+    {
+      "id": "ex11_voc_passare_discover",
+      "type": "discover",
+      "concept_id": "voc_passare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "passare"
+      }
+    },
+    {
+      "id": "ex11_voc_attendere_discover",
+      "type": "discover",
+      "concept_id": "voc_attendere",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "attendere"
+      }
+    },
+    {
+      "id": "ex11_voc_precedenza_meaning",
+      "type": "choice",
+      "concept_id": "voc_precedenza",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la precedenza",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_precedenza",
+          "text": {
+            "en": "right of way / priority",
+            "ne": "प्राथमिकता"
+          }
+        },
+        {
+          "id": "voc_destra",
+          "text": {
+            "en": "right side / right",
+            "ne": "दायाँ"
+          }
+        },
+        {
+          "id": "voc_senso",
+          "text": {
+            "en": "direction of travel",
+            "ne": "यात्राको दिशा"
+          }
+        },
+        {
+          "id": "voc_direzione",
+          "text": {
+            "en": "direction",
+            "ne": "दिशा"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_precedenza"
+      },
+      "feedback": {
+        "en": "La precedenza means right of way or priority at intersections.",
+        "ne": "La precedenza भनेको चोकमा पहिले जाने प्राथमिकता हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_destra_meaning",
+      "type": "choice",
+      "concept_id": "voc_destra",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la destra",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_sinistra",
+          "text": {
+            "en": "left side / left",
+            "ne": "बायाँ"
+          }
+        },
+        {
+          "id": "voc_destra",
+          "text": {
+            "en": "right side / right",
+            "ne": "दायाँ"
+          }
+        },
+        {
+          "id": "voc_transito",
+          "text": {
+            "en": "passage / transit",
+            "ne": "आवागमन"
+          }
+        },
+        {
+          "id": "voc_passare",
+          "text": {
+            "en": "to pass / go through",
+            "ne": "पार गर्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_destra"
+      },
+      "feedback": {
+        "en": "La destra means the right side.",
+        "ne": "La destra भनेको दायाँ भाग हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_sinistra_meaning",
+      "type": "choice",
+      "concept_id": "voc_sinistra",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la sinistra",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_senso",
+          "text": {
+            "en": "direction of travel",
+            "ne": "यात्राको दिशा"
+          }
+        },
+        {
+          "id": "voc_direzione",
+          "text": {
+            "en": "direction",
+            "ne": "दिशा"
+          }
+        },
+        {
+          "id": "voc_sinistra",
+          "text": {
+            "en": "left side / left",
+            "ne": "बायाँ"
+          }
+        },
+        {
+          "id": "voc_attendere",
+          "text": {
+            "en": "to wait",
+            "ne": "पर्खनु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sinistra"
+      },
+      "feedback": {
+        "en": "La sinistra means the left side.",
+        "ne": "La sinistra भनेको बायाँ भाग हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_senso_meaning",
+      "type": "choice",
+      "concept_id": "voc_senso",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il senso",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_transito",
+          "text": {
+            "en": "passage / transit",
+            "ne": "आवागमन"
+          }
+        },
+        {
+          "id": "voc_passare",
+          "text": {
+            "en": "to pass / go through",
+            "ne": "पार गर्नु"
+          }
+        },
+        {
+          "id": "voc_precedenza",
+          "text": {
+            "en": "right of way / priority",
+            "ne": "प्राथमिकता"
+          }
+        },
+        {
+          "id": "voc_senso",
+          "text": {
+            "en": "direction of travel",
+            "ne": "यात्राको दिशा"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_senso"
+      },
+      "feedback": {
+        "en": "Il senso means direction of travel (senso unico = one-way; doppio senso = two-way).",
+        "ne": "Il senso भनेको सवारी चल्ने दिशा हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_transito_meaning",
+      "type": "choice",
+      "concept_id": "voc_transito",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il transito",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_transito",
+          "text": {
+            "en": "passage / transit",
+            "ne": "आवागमन"
+          }
+        },
+        {
+          "id": "voc_direzione",
+          "text": {
+            "en": "direction",
+            "ne": "दिशा"
+          }
+        },
+        {
+          "id": "voc_attendere",
+          "text": {
+            "en": "to wait",
+            "ne": "पर्खनु"
+          }
+        },
+        {
+          "id": "voc_destra",
+          "text": {
+            "en": "right side / right",
+            "ne": "दायाँ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_transito"
+      },
+      "feedback": {
+        "en": "Il transito means traffic passage or transit.",
+        "ne": "Il transito भनेको सवारी वा पैदलयात्रीको आवागमन हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_direzione_meaning",
+      "type": "choice",
+      "concept_id": "voc_direzione",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la direzione",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_passare",
+          "text": {
+            "en": "to pass / go through",
+            "ne": "पार गर्नु"
+          }
+        },
+        {
+          "id": "voc_direzione",
+          "text": {
+            "en": "direction",
+            "ne": "दिशा"
+          }
+        },
+        {
+          "id": "voc_precedenza",
+          "text": {
+            "en": "right of way / priority",
+            "ne": "प्राथमिकता"
+          }
+        },
+        {
+          "id": "voc_sinistra",
+          "text": {
+            "en": "left side / left",
+            "ne": "बायाँ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_direzione"
+      },
+      "feedback": {
+        "en": "La direzione means direction.",
+        "ne": "La direzione भनेको दिशा हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_passare_meaning",
+      "type": "choice",
+      "concept_id": "voc_passare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "passare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_attendere",
+          "text": {
+            "en": "to wait",
+            "ne": "पर्खनु"
+          }
+        },
+        {
+          "id": "voc_destra",
+          "text": {
+            "en": "right side / right",
+            "ne": "दायाँ"
+          }
+        },
+        {
+          "id": "voc_passare",
+          "text": {
+            "en": "to pass / go through",
+            "ne": "पार गर्नु"
+          }
+        },
+        {
+          "id": "voc_senso",
+          "text": {
+            "en": "direction of travel",
+            "ne": "यात्राको दिशा"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_passare"
+      },
+      "feedback": {
+        "en": "Passare means to pass or go through an intersection.",
+        "ne": "Passare भनेको पार गर्नु वा अघि बढ्नु हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_attendere_meaning",
+      "type": "choice",
+      "concept_id": "voc_attendere",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "attendere",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_precedenza",
+          "text": {
+            "en": "right of way / priority",
+            "ne": "प्राथमिकता"
+          }
+        },
+        {
+          "id": "voc_sinistra",
+          "text": {
+            "en": "left side / left",
+            "ne": "बायाँ"
+          }
+        },
+        {
+          "id": "voc_transito",
+          "text": {
+            "en": "passage / transit",
+            "ne": "आवागमन"
+          }
+        },
+        {
+          "id": "voc_attendere",
+          "text": {
+            "en": "to wait",
+            "ne": "पर्खनु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_attendere"
+      },
+      "feedback": {
+        "en": "Attendere means to wait (a formal exam verb for aspettare).",
+        "ne": "Attendere भनेको पर्खनु हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_precedenza_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_precedenza",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la precedenza",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_sinistra",
+          "text": {
+            "it": "la sinistra"
+          }
+        },
+        {
+          "id": "voc_transito",
+          "text": {
+            "it": "il transito"
+          }
+        },
+        {
+          "id": "voc_precedenza",
+          "text": {
+            "it": "la precedenza"
+          }
+        },
+        {
+          "id": "voc_passare",
+          "text": {
+            "it": "passare"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_precedenza"
+      },
+      "feedback": {
+        "en": "La precedenza means right of way or priority at intersections.",
+        "ne": "La precedenza भनेको चोकमा पहिले जाने प्राथमिकता हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_destra_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_destra",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la destra",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_senso",
+          "text": {
+            "it": "il senso"
+          }
+        },
+        {
+          "id": "voc_direzione",
+          "text": {
+            "it": "la direzione"
+          }
+        },
+        {
+          "id": "voc_attendere",
+          "text": {
+            "it": "attendere"
+          }
+        },
+        {
+          "id": "voc_destra",
+          "text": {
+            "it": "la destra"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_destra"
+      },
+      "feedback": {
+        "en": "La destra means the right side.",
+        "ne": "La destra भनेको दायाँ भाग हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_sinistra_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_sinistra",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la sinistra",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_sinistra",
+          "text": {
+            "it": "la sinistra"
+          }
+        },
+        {
+          "id": "voc_transito",
+          "text": {
+            "it": "il transito"
+          }
+        },
+        {
+          "id": "voc_passare",
+          "text": {
+            "it": "passare"
+          }
+        },
+        {
+          "id": "voc_precedenza",
+          "text": {
+            "it": "la precedenza"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sinistra"
+      },
+      "feedback": {
+        "en": "La sinistra means the left side.",
+        "ne": "La sinistra भनेको बायाँ भाग हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_senso_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_senso",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il senso",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_direzione",
+          "text": {
+            "it": "la direzione"
+          }
+        },
+        {
+          "id": "voc_senso",
+          "text": {
+            "it": "il senso"
+          }
+        },
+        {
+          "id": "voc_attendere",
+          "text": {
+            "it": "attendere"
+          }
+        },
+        {
+          "id": "voc_destra",
+          "text": {
+            "it": "la destra"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_senso"
+      },
+      "feedback": {
+        "en": "Il senso means direction of travel (senso unico = one-way; doppio senso = two-way).",
+        "ne": "Il senso भनेको सवारी चल्ने दिशा हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_transito_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_transito",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il transito",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_passare",
+          "text": {
+            "it": "passare"
+          }
+        },
+        {
+          "id": "voc_precedenza",
+          "text": {
+            "it": "la precedenza"
+          }
+        },
+        {
+          "id": "voc_transito",
+          "text": {
+            "it": "il transito"
+          }
+        },
+        {
+          "id": "voc_sinistra",
+          "text": {
+            "it": "la sinistra"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_transito"
+      },
+      "feedback": {
+        "en": "Il transito means traffic passage or transit.",
+        "ne": "Il transito भनेको सवारी वा पैदलयात्रीको आवागमन हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_direzione_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_direzione",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la direzione",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_attendere",
+          "text": {
+            "it": "attendere"
+          }
+        },
+        {
+          "id": "voc_destra",
+          "text": {
+            "it": "la destra"
+          }
+        },
+        {
+          "id": "voc_senso",
+          "text": {
+            "it": "il senso"
+          }
+        },
+        {
+          "id": "voc_direzione",
+          "text": {
+            "it": "la direzione"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_direzione"
+      },
+      "feedback": {
+        "en": "La direzione means direction.",
+        "ne": "La direzione भनेको दिशा हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_passare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_passare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "passare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_passare",
+          "text": {
+            "it": "passare"
+          }
+        },
+        {
+          "id": "voc_precedenza",
+          "text": {
+            "it": "la precedenza"
+          }
+        },
+        {
+          "id": "voc_sinistra",
+          "text": {
+            "it": "la sinistra"
+          }
+        },
+        {
+          "id": "voc_transito",
+          "text": {
+            "it": "il transito"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_passare"
+      },
+      "feedback": {
+        "en": "Passare means to pass or go through an intersection.",
+        "ne": "Passare भनेको पार गर्नु वा अघि बढ्नु हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_attendere_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_attendere",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "attendere",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_destra",
+          "text": {
+            "it": "la destra"
+          }
+        },
+        {
+          "id": "voc_attendere",
+          "text": {
+            "it": "attendere"
+          }
+        },
+        {
+          "id": "voc_senso",
+          "text": {
+            "it": "il senso"
+          }
+        },
+        {
+          "id": "voc_direzione",
+          "text": {
+            "it": "la direzione"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_attendere"
+      },
+      "feedback": {
+        "en": "Attendere means to wait (a formal exam verb for aspettare).",
+        "ne": "Attendere भनेको पर्खनु हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_precedenza_typed",
+      "type": "typed",
+      "concept_id": "voc_precedenza",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “right of way / priority”.",
+        "ne": "“प्राथमिकता” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la precedenza"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La precedenza means right of way or priority at intersections.",
+        "ne": "La precedenza भनेको चोकमा पहिले जाने प्राथमिकता हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_destra_typed",
+      "type": "typed",
+      "concept_id": "voc_destra",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “right side / right”.",
+        "ne": "“दायाँ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la destra"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La destra means the right side.",
+        "ne": "La destra भनेको दायाँ भाग हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_sinistra_typed",
+      "type": "typed",
+      "concept_id": "voc_sinistra",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “left side / left”.",
+        "ne": "“बायाँ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la sinistra"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La sinistra means the left side.",
+        "ne": "La sinistra भनेको बायाँ भाग हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_senso_typed",
+      "type": "typed",
+      "concept_id": "voc_senso",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “direction of travel”.",
+        "ne": "“यात्राको दिशा” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il senso"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il senso means direction of travel (senso unico = one-way; doppio senso = two-way).",
+        "ne": "Il senso भनेको सवारी चल्ने दिशा हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_transito_typed",
+      "type": "typed",
+      "concept_id": "voc_transito",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “passage / transit”.",
+        "ne": "“आवागमन” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il transito"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il transito means traffic passage or transit.",
+        "ne": "Il transito भनेको सवारी वा पैदलयात्रीको आवागमन हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_direzione_typed",
+      "type": "typed",
+      "concept_id": "voc_direzione",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “direction”.",
+        "ne": "“दिशा” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la direzione"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La direzione means direction.",
+        "ne": "La direzione भनेको दिशा हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_passare_typed",
+      "type": "typed",
+      "concept_id": "voc_passare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to pass / go through”.",
+        "ne": "“पार गर्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "passare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "Passare means to pass or go through an intersection.",
+        "ne": "Passare भनेको पार गर्नु वा अघि बढ्नु हो।"
+      }
+    },
+    {
+      "id": "ex11_voc_attendere_typed",
+      "type": "typed",
+      "concept_id": "voc_attendere",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to wait”.",
+        "ne": "“पर्खनु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "attendere"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "Attendere means to wait (a formal exam verb for aspettare).",
+        "ne": "Attendere भनेको पर्खनु हो।"
+      }
+    },
+    {
+      "id": "ex11_tf_destra_libera",
+      "type": "true_false",
+      "concept_id": "voc_precedenza",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "A un incrocio senza segnali, passa per primo chi ha la destra libera.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: at unsigned intersections, vehicles yield to traffic coming from the right.",
+        "ne": "सही: सङ्केत नभएको चोकमा दायाँ खाली भएको सवारी पहिले जान्छ।"
+      }
+    },
+    {
+      "id": "ex11_tf_attendere_pedoni",
+      "type": "true_false",
+      "concept_id": "voc_attendere",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Quando un pedone attraversa sulle strisce, il conducente non deve attendere.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "False: drivers must stop and wait (attendere) for pedestrians on a crossing.",
+        "ne": "गलत: जेब्रा क्रसिङमा पैदलयात्री पार गर्दा चालकले पर्खनु पर्छ।"
+      }
+    },
+    {
+      "id": "ex11_tf_transito_vietato",
+      "type": "true_false",
+      "concept_id": "voc_transito",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Se il transito è vietato ai camion, le automobili possono entrare se non c'è altro divieto.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: a ban limited to trucks restricts trucks, not passenger cars unless another sign applies.",
+        "ne": "सही: ट्रकको आवागमन मात्र निषेध हुँदा अन्य निषेध नभए कार जान पाउँछ।"
+      }
+    },
+    {
+      "id": "ex11_order_precedenza_destra",
+      "type": "order",
+      "concept_id": "voc_destra",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “Give right of way to the right.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “दायाँबाट आउनेलाई प्राथमिकता दिनुहोस्।”"
+      },
+      "tokens": [
+        "Dai",
+        "la",
+        "precedenza",
+        "a",
+        "destra"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Dai",
+            "la",
+            "precedenza",
+            "a",
+            "destra"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Dai la precedenza a destra.",
+        "ne": "Dai la precedenza a destra — दायाँतिर प्राथमिकता दिनुहोस्।"
+      }
+    },
+    {
+      "id": "ex11_order_attendere_incrocio",
+      "type": "order",
+      "concept_id": "voc_attendere",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The driver must wait at the intersection.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “चालकले चोकमा पर्खनु पर्छ।”"
+      },
+      "tokens": [
+        "Il",
+        "conducente",
+        "deve",
+        "attendere",
+        "all'incrocio"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Il",
+            "conducente",
+            "deve",
+            "attendere",
+            "all'incrocio"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Il conducente deve attendere all'incrocio.",
+        "ne": "Il conducente deve attendere all'incrocio — चालकले चोकमा पर्खनु पर्छ।"
+      }
+    }
+  ]
+}

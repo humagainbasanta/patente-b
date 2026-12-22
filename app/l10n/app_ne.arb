@@ -199,5 +199,7 @@
   "examBackToChapters": "अध्यायहरूमा फर्कनुहोस्",
   "examMistakesHeading": "गल्तीहरू ({count})",
   "examNoMistakes": "कुनै गल्ती छैन — उत्कृष्ट!",
-  "examHistoryHeading": "हालका परीक्षा नतिजाहरू"
+  "examHistoryHeading": "हालका परीक्षा नतिजाहरू",
+  "homeChapterLabel": "अध्याय {number}",
+  "homeChapterProgress": "{done}/{total} पूरा"
 }

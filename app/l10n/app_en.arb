@@ -418,5 +418,24 @@
     }
   },
   "examNoMistakes": "Zero mistakes — great job!",
-  "examHistoryHeading": "Recent simulations"
+  "examHistoryHeading": "Recent simulations",
+  "homeChapterLabel": "Chapter {number}",
+  "@homeChapterLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "homeChapterProgress": "{done}/{total} done",
+  "@homeChapterProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
 }

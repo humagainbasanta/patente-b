@@ -1,0 +1,1170 @@
+{
+  "id": "les_speed_distance_12",
+  "order": 12,
+  "topic_id": "top_speed_distance",
+  "title": {
+    "it": "Velocità, distanza e limiti",
+    "en": "Speed, distance and limits",
+    "ne": "गति, दूरी र सीमाहरू"
+  },
+  "concept_ids": [
+    "voc_velocita",
+    "voc_distanza",
+    "voc_limite",
+    "voc_chilometro",
+    "voc_spazio",
+    "voc_frenatura",
+    "voc_ridurre",
+    "voc_aumentare"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex12_voc_velocita_discover",
+      "type": "discover",
+      "concept_id": "voc_velocita",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la velocità"
+      }
+    },
+    {
+      "id": "ex12_voc_distanza_discover",
+      "type": "discover",
+      "concept_id": "voc_distanza",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la distanza"
+      }
+    },
+    {
+      "id": "ex12_voc_limite_discover",
+      "type": "discover",
+      "concept_id": "voc_limite",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il limite"
+      }
+    },
+    {
+      "id": "ex12_voc_chilometro_discover",
+      "type": "discover",
+      "concept_id": "voc_chilometro",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il chilometro"
+      }
+    },
+    {
+      "id": "ex12_voc_spazio_discover",
+      "type": "discover",
+      "concept_id": "voc_spazio",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "lo spazio"
+      }
+    },
+    {
+      "id": "ex12_voc_frenatura_discover",
+      "type": "discover",
+      "concept_id": "voc_frenatura",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la frenatura"
+      }
+    },
+    {
+      "id": "ex12_voc_ridurre_discover",
+      "type": "discover",
+      "concept_id": "voc_ridurre",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "ridurre"
+      }
+    },
+    {
+      "id": "ex12_voc_aumentare_discover",
+      "type": "discover",
+      "concept_id": "voc_aumentare",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "aumentare"
+      }
+    },
+    {
+      "id": "ex12_voc_velocita_meaning",
+      "type": "choice",
+      "concept_id": "voc_velocita",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la velocità",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_velocita",
+          "text": {
+            "en": "speed",
+            "ne": "गति"
+          }
+        },
+        {
+          "id": "voc_distanza",
+          "text": {
+            "en": "distance",
+            "ne": "दूरी"
+          }
+        },
+        {
+          "id": "voc_chilometro",
+          "text": {
+            "en": "kilometre",
+            "ne": "किलोमिटर"
+          }
+        },
+        {
+          "id": "voc_frenatura",
+          "text": {
+            "en": "braking",
+            "ne": "ब्रेक लगाउने प्रक्रिया"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_velocita"
+      },
+      "feedback": {
+        "en": "La velocità means speed (plural is invariable: le velocità).",
+        "ne": "La velocità भनेको गति हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_distanza_meaning",
+      "type": "choice",
+      "concept_id": "voc_distanza",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la distanza",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_limite",
+          "text": {
+            "en": "limit",
+            "ne": "सीमा"
+          }
+        },
+        {
+          "id": "voc_distanza",
+          "text": {
+            "en": "distance",
+            "ne": "दूरी"
+          }
+        },
+        {
+          "id": "voc_spazio",
+          "text": {
+            "en": "space / stopping distance",
+            "ne": "खाली ठाउँ / रोकिने दूरी"
+          }
+        },
+        {
+          "id": "voc_ridurre",
+          "text": {
+            "en": "to reduce / lower",
+            "ne": "घटाउनु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_distanza"
+      },
+      "feedback": {
+        "en": "La distanza means distance (distanza di sicurezza = safe following distance).",
+        "ne": "La distanza भनेको दूरी हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_limite_meaning",
+      "type": "choice",
+      "concept_id": "voc_limite",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il limite",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_chilometro",
+          "text": {
+            "en": "kilometre",
+            "ne": "किलोमिटर"
+          }
+        },
+        {
+          "id": "voc_frenatura",
+          "text": {
+            "en": "braking",
+            "ne": "ब्रेक लगाउने प्रक्रिया"
+          }
+        },
+        {
+          "id": "voc_limite",
+          "text": {
+            "en": "limit",
+            "ne": "सीमा"
+          }
+        },
+        {
+          "id": "voc_aumentare",
+          "text": {
+            "en": "to increase",
+            "ne": "बढाउनु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_limite"
+      },
+      "feedback": {
+        "en": "Il limite means limit (limite massimo di velocità = maximum speed limit).",
+        "ne": "Il limite भनेको सीमा हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_chilometro_meaning",
+      "type": "choice",
+      "concept_id": "voc_chilometro",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il chilometro",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_spazio",
+          "text": {
+            "en": "space / stopping distance",
+            "ne": "खाली ठाउँ / रोकिने दूरी"
+          }
+        },
+        {
+          "id": "voc_ridurre",
+          "text": {
+            "en": "to reduce / lower",
+            "ne": "घटाउनु"
+          }
+        },
+        {
+          "id": "voc_velocita",
+          "text": {
+            "en": "speed",
+            "ne": "गति"
+          }
+        },
+        {
+          "id": "voc_chilometro",
+          "text": {
+            "en": "kilometre",
+            "ne": "किलोमिटर"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_chilometro"
+      },
+      "feedback": {
+        "en": "Il chilometro means kilometre (abbreviated km).",
+        "ne": "Il chilometro भनेको किलोमिटर हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_spazio_meaning",
+      "type": "choice",
+      "concept_id": "voc_spazio",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "lo spazio",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_spazio",
+          "text": {
+            "en": "space / stopping distance",
+            "ne": "खाली ठाउँ / रोकिने दूरी"
+          }
+        },
+        {
+          "id": "voc_frenatura",
+          "text": {
+            "en": "braking",
+            "ne": "ब्रेक लगाउने प्रक्रिया"
+          }
+        },
+        {
+          "id": "voc_aumentare",
+          "text": {
+            "en": "to increase",
+            "ne": "बढाउनु"
+          }
+        },
+        {
+          "id": "voc_distanza",
+          "text": {
+            "en": "distance",
+            "ne": "दूरी"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_spazio"
+      },
+      "feedback": {
+        "en": "Lo spazio means space or stopping distance (spazio di arresto).",
+        "ne": "Lo spazio भनेको खाली ठाउँ वा रोकिन चाहिने दूरी हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_frenatura_meaning",
+      "type": "choice",
+      "concept_id": "voc_frenatura",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la frenatura",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_ridurre",
+          "text": {
+            "en": "to reduce / lower",
+            "ne": "घटाउनु"
+          }
+        },
+        {
+          "id": "voc_frenatura",
+          "text": {
+            "en": "braking",
+            "ne": "ब्रेक लगाउने प्रक्रिया"
+          }
+        },
+        {
+          "id": "voc_velocita",
+          "text": {
+            "en": "speed",
+            "ne": "गति"
+          }
+        },
+        {
+          "id": "voc_limite",
+          "text": {
+            "en": "limit",
+            "ne": "सीमा"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_frenatura"
+      },
+      "feedback": {
+        "en": "La frenatura means braking (spazio di frenatura = braking distance).",
+        "ne": "La frenatura भनेको ब्रेक लगाउने प्रक्रिया हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_ridurre_meaning",
+      "type": "choice",
+      "concept_id": "voc_ridurre",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "ridurre",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_aumentare",
+          "text": {
+            "en": "to increase",
+            "ne": "बढाउनु"
+          }
+        },
+        {
+          "id": "voc_distanza",
+          "text": {
+            "en": "distance",
+            "ne": "दूरी"
+          }
+        },
+        {
+          "id": "voc_ridurre",
+          "text": {
+            "en": "to reduce / lower",
+            "ne": "घटाउनु"
+          }
+        },
+        {
+          "id": "voc_chilometro",
+          "text": {
+            "en": "kilometre",
+            "ne": "किलोमिटर"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_ridurre"
+      },
+      "feedback": {
+        "en": "Ridurre means to reduce or lower.",
+        "ne": "Ridurre भनेको घटाउनु हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_aumentare_meaning",
+      "type": "choice",
+      "concept_id": "voc_aumentare",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "aumentare",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_velocita",
+          "text": {
+            "en": "speed",
+            "ne": "गति"
+          }
+        },
+        {
+          "id": "voc_limite",
+          "text": {
+            "en": "limit",
+            "ne": "सीमा"
+          }
+        },
+        {
+          "id": "voc_spazio",
+          "text": {
+            "en": "space / stopping distance",
+            "ne": "खाली ठाउँ / रोकिने दूरी"
+          }
+        },
+        {
+          "id": "voc_aumentare",
+          "text": {
+            "en": "to increase",
+            "ne": "बढाउनु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_aumentare"
+      },
+      "feedback": {
+        "en": "Aumentare means to increase.",
+        "ne": "Aumentare भनेको बढाउनु हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_velocita_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_velocita",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la velocità",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_limite",
+          "text": {
+            "it": "il limite"
+          }
+        },
+        {
+          "id": "voc_spazio",
+          "text": {
+            "it": "lo spazio"
+          }
+        },
+        {
+          "id": "voc_velocita",
+          "text": {
+            "it": "la velocità"
+          }
+        },
+        {
+          "id": "voc_ridurre",
+          "text": {
+            "it": "ridurre"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_velocita"
+      },
+      "feedback": {
+        "en": "La velocità means speed (plural is invariable: le velocità).",
+        "ne": "La velocità भनेको गति हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_distanza_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_distanza",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la distanza",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_chilometro",
+          "text": {
+            "it": "il chilometro"
+          }
+        },
+        {
+          "id": "voc_frenatura",
+          "text": {
+            "it": "la frenatura"
+          }
+        },
+        {
+          "id": "voc_aumentare",
+          "text": {
+            "it": "aumentare"
+          }
+        },
+        {
+          "id": "voc_distanza",
+          "text": {
+            "it": "la distanza"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_distanza"
+      },
+      "feedback": {
+        "en": "La distanza means distance (distanza di sicurezza = safe following distance).",
+        "ne": "La distanza भनेको दूरी हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_limite_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_limite",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il limite",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_limite",
+          "text": {
+            "it": "il limite"
+          }
+        },
+        {
+          "id": "voc_spazio",
+          "text": {
+            "it": "lo spazio"
+          }
+        },
+        {
+          "id": "voc_ridurre",
+          "text": {
+            "it": "ridurre"
+          }
+        },
+        {
+          "id": "voc_velocita",
+          "text": {
+            "it": "la velocità"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_limite"
+      },
+      "feedback": {
+        "en": "Il limite means limit (limite massimo di velocità = maximum speed limit).",
+        "ne": "Il limite भनेको सीमा हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_chilometro_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_chilometro",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il chilometro",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_frenatura",
+          "text": {
+            "it": "la frenatura"
+          }
+        },
+        {
+          "id": "voc_chilometro",
+          "text": {
+            "it": "il chilometro"
+          }
+        },
+        {
+          "id": "voc_aumentare",
+          "text": {
+            "it": "aumentare"
+          }
+        },
+        {
+          "id": "voc_distanza",
+          "text": {
+            "it": "la distanza"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_chilometro"
+      },
+      "feedback": {
+        "en": "Il chilometro means kilometre (abbreviated km).",
+        "ne": "Il chilometro भनेको किलोमिटर हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_spazio_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_spazio",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "lo spazio",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_ridurre",
+          "text": {
+            "it": "ridurre"
+          }
+        },
+        {
+          "id": "voc_velocita",
+          "text": {
+            "it": "la velocità"
+          }
+        },
+        {
+          "id": "voc_spazio",
+          "text": {
+            "it": "lo spazio"
+          }
+        },
+        {
+          "id": "voc_limite",
+          "text": {
+            "it": "il limite"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_spazio"
+      },
+      "feedback": {
+        "en": "Lo spazio means space or stopping distance (spazio di arresto).",
+        "ne": "Lo spazio भनेको खाली ठाउँ वा रोकिन चाहिने दूरी हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_frenatura_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_frenatura",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la frenatura",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_aumentare",
+          "text": {
+            "it": "aumentare"
+          }
+        },
+        {
+          "id": "voc_distanza",
+          "text": {
+            "it": "la distanza"
+          }
+        },
+        {
+          "id": "voc_chilometro",
+          "text": {
+            "it": "il chilometro"
+          }
+        },
+        {
+          "id": "voc_frenatura",
+          "text": {
+            "it": "la frenatura"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_frenatura"
+      },
+      "feedback": {
+        "en": "La frenatura means braking (spazio di frenatura = braking distance).",
+        "ne": "La frenatura भनेको ब्रेक लगाउने प्रक्रिया हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_ridurre_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_ridurre",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "ridurre",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_ridurre",
+          "text": {
+            "it": "ridurre"
+          }
+        },
+        {
+          "id": "voc_velocita",
+          "text": {
+            "it": "la velocità"
+          }
+        },
+        {
+          "id": "voc_limite",
+          "text": {
+            "it": "il limite"
+          }
+        },
+        {
+          "id": "voc_spazio",
+          "text": {
+            "it": "lo spazio"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_ridurre"
+      },
+      "feedback": {
+        "en": "Ridurre means to reduce or lower.",
+        "ne": "Ridurre भनेको घटाउनु हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_aumentare_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_aumentare",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "aumentare",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_distanza",
+          "text": {
+            "it": "la distanza"
+          }
+        },
+        {
+          "id": "voc_aumentare",
+          "text": {
+            "it": "aumentare"
+          }
+        },
+        {
+          "id": "voc_chilometro",
+          "text": {
+            "it": "il chilometro"
+          }
+        },
+        {
+          "id": "voc_frenatura",
+          "text": {
+            "it": "la frenatura"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_aumentare"
+      },
+      "feedback": {
+        "en": "Aumentare means to increase.",
+        "ne": "Aumentare भनेको बढाउनु हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_velocita_typed",
+      "type": "typed",
+      "concept_id": "voc_velocita",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “speed”.",
+        "ne": "“गति” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la velocità"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La velocità means speed (plural is invariable: le velocità).",
+        "ne": "La velocità भनेको गति हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_distanza_typed",
+      "type": "typed",
+      "concept_id": "voc_distanza",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “distance”.",
+        "ne": "“दूरी” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la distanza"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La distanza means distance (distanza di sicurezza = safe following distance).",
+        "ne": "La distanza भनेको दूरी हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_limite_typed",
+      "type": "typed",
+      "concept_id": "voc_limite",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “limit”.",
+        "ne": "“सीमा” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il limite"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il limite means limit (limite massimo di velocità = maximum speed limit).",
+        "ne": "Il limite भनेको सीमा हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_chilometro_typed",
+      "type": "typed",
+      "concept_id": "voc_chilometro",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “kilometre”.",
+        "ne": "“किलोमिटर” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il chilometro"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il chilometro means kilometre (abbreviated km).",
+        "ne": "Il chilometro भनेको किलोमिटर हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_spazio_typed",
+      "type": "typed",
+      "concept_id": "voc_spazio",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “space / stopping distance”.",
+        "ne": "“खाली ठाउँ / रोकिने दूरी” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "lo spazio"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Lo spazio means space or stopping distance (spazio di arresto).",
+        "ne": "Lo spazio भनेको खाली ठाउँ वा रोकिन चाहिने दूरी हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_frenatura_typed",
+      "type": "typed",
+      "concept_id": "voc_frenatura",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “braking”.",
+        "ne": "“ब्रेक लगाउने प्रक्रिया” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la frenatura"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La frenatura means braking (spazio di frenatura = braking distance).",
+        "ne": "La frenatura भनेको ब्रेक लगाउने प्रक्रिया हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_ridurre_typed",
+      "type": "typed",
+      "concept_id": "voc_ridurre",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to reduce / lower”.",
+        "ne": "“घटाउनु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "ridurre"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "Ridurre means to reduce or lower.",
+        "ne": "Ridurre भनेको घटाउनु हो।"
+      }
+    },
+    {
+      "id": "ex12_voc_aumentare_typed",
+      "type": "typed",
+      "concept_id": "voc_aumentare",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to increase”.",
+        "ne": "“बढाउनु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "aumentare"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "Aumentare means to increase.",
+        "ne": "Aumentare भनेको बढाउनु हो।"
+      }
+    },
+    {
+      "id": "ex12_tf_nebbia_distanza",
+      "type": "true_false",
+      "concept_id": "voc_aumentare",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "In caso di pioggia forte bisogna aumentare la distanza dal veicolo davanti.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: wet roads lengthen braking distance, so you must increase following distance.",
+        "ne": "सही: भारी वर्षामा अघिल्लो सवारीसँगको दूरी बढाउनु पर्छ।"
+      }
+    },
+    {
+      "id": "ex12_tf_velocita_curva",
+      "type": "true_false",
+      "concept_id": "voc_ridurre",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Prima di una curva stretta è utile aumentare la velocità.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "False: before a tight bend you must reduce (ridurre) speed, not increase it.",
+        "ne": "गलत: साँघुरो मोडअगाडि गति बढाउने होइन, घटाउनु पर्छ।"
+      }
+    },
+    {
+      "id": "ex12_tf_frenatura_bagnato",
+      "type": "true_false",
+      "concept_id": "voc_frenatura",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Sull'asfalto bagnato lo spazio di frenatura aumenta.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: less grip on wet asphalt increases the braking distance.",
+        "ne": "सही: भिजेको सडकमा ब्रेक लगाउँदा रोकिने दूरी बढ्छ।"
+      }
+    },
+    {
+      "id": "ex12_order_ridurre_velocita",
+      "type": "order",
+      "concept_id": "voc_velocita",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “Reduce your speed when it rains.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “पानी पर्दा गति घटाउनुहोस्।”"
+      },
+      "tokens": [
+        "Riduci",
+        "la",
+        "velocità",
+        "quando",
+        "piove"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Riduci",
+            "la",
+            "velocità",
+            "quando",
+            "piove"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Riduci la velocità quando piove.",
+        "ne": "Riduci la velocità quando piove — पानी पर्दा गति घटाउनुहोस्।"
+      }
+    },
+    {
+      "id": "ex12_order_rispetta_limite",
+      "type": "order",
+      "concept_id": "voc_limite",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “Always respect the maximum limit.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “सधैँ अधिकतम सीमाको पालना गर्नुहोस्।”"
+      },
+      "tokens": [
+        "Rispetta",
+        "sempre",
+        "il",
+        "limite",
+        "massimo"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Rispetta",
+            "sempre",
+            "il",
+            "limite",
+            "massimo"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Rispetta sempre il limite massimo.",
+        "ne": "Rispetta sempre il limite massimo — सधैँ अधिकतम सीमा मान्नुहोस्।"
+      }
+    }
+  ]
+}

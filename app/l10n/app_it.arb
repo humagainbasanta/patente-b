@@ -199,5 +199,7 @@
   "examBackToChapters": "Torna ai capitoli",
   "examMistakesHeading": "Errori ({count})",
   "examNoMistakes": "Zero errori — ottimo lavoro!",
-  "examHistoryHeading": "Simulazioni recenti"
+  "examHistoryHeading": "Simulazioni recenti",
+  "homeChapterLabel": "Capitolo {number}",
+  "homeChapterProgress": "{done}/{total} completate"
 }

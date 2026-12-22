@@ -780,4 +780,14 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get examHistoryHeading => 'Simulazioni recenti';
+
+  @override
+  String homeChapterLabel(int number) {
+    return 'Capitolo $number';
+  }
+
+  @override
+  String homeChapterProgress(int done, int total) {
+    return '$done/$total completate';
+  }
 }

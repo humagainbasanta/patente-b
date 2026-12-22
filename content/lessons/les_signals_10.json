@@ -1,0 +1,1170 @@
+{
+  "id": "les_signals_10",
+  "order": 10,
+  "topic_id": "top_signals",
+  "title": {
+    "it": "I segnali stradali",
+    "en": "Traffic signs and markings",
+    "ne": "ट्राफिक सङ्केत र रेखाहरू"
+  },
+  "concept_ids": [
+    "voc_segnale",
+    "voc_figura",
+    "voc_raffigurato",
+    "voc_pannello",
+    "voc_striscia",
+    "voc_pericolo",
+    "voc_obbligo",
+    "voc_divieto"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex10_voc_segnale_discover",
+      "type": "discover",
+      "concept_id": "voc_segnale",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il segnale"
+      }
+    },
+    {
+      "id": "ex10_voc_figura_discover",
+      "type": "discover",
+      "concept_id": "voc_figura",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la figura"
+      }
+    },
+    {
+      "id": "ex10_voc_raffigurato_discover",
+      "type": "discover",
+      "concept_id": "voc_raffigurato",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "raffigurato"
+      }
+    },
+    {
+      "id": "ex10_voc_pannello_discover",
+      "type": "discover",
+      "concept_id": "voc_pannello",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il pannello"
+      }
+    },
+    {
+      "id": "ex10_voc_striscia_discover",
+      "type": "discover",
+      "concept_id": "voc_striscia",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la striscia"
+      }
+    },
+    {
+      "id": "ex10_voc_pericolo_discover",
+      "type": "discover",
+      "concept_id": "voc_pericolo",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il pericolo"
+      }
+    },
+    {
+      "id": "ex10_voc_obbligo_discover",
+      "type": "discover",
+      "concept_id": "voc_obbligo",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "l'obbligo"
+      }
+    },
+    {
+      "id": "ex10_voc_divieto_discover",
+      "type": "discover",
+      "concept_id": "voc_divieto",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "il divieto"
+      }
+    },
+    {
+      "id": "ex10_voc_segnale_meaning",
+      "type": "choice",
+      "concept_id": "voc_segnale",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il segnale",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_segnale",
+          "text": {
+            "en": "traffic sign",
+            "ne": "ट्राफिक सङ्केत"
+          }
+        },
+        {
+          "id": "voc_figura",
+          "text": {
+            "en": "figure / illustration",
+            "ne": "चित्र"
+          }
+        },
+        {
+          "id": "voc_pannello",
+          "text": {
+            "en": "supplementary panel",
+            "ne": "थप सूचना पाटी"
+          }
+        },
+        {
+          "id": "voc_pericolo",
+          "text": {
+            "en": "danger / hazard",
+            "ne": "खतरा"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_segnale"
+      },
+      "feedback": {
+        "en": "Il segnale means traffic sign — the single most frequent noun in Patente B questions.",
+        "ne": "Il segnale भनेको ट्राफिक सङ्केत हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_figura_meaning",
+      "type": "choice",
+      "concept_id": "voc_figura",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la figura",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_raffigurato",
+          "text": {
+            "en": "shown / depicted",
+            "ne": "चित्रमा देखाइएको"
+          }
+        },
+        {
+          "id": "voc_figura",
+          "text": {
+            "en": "figure / illustration",
+            "ne": "चित्र"
+          }
+        },
+        {
+          "id": "voc_striscia",
+          "text": {
+            "en": "road marking line",
+            "ne": "सडकको रेखा"
+          }
+        },
+        {
+          "id": "voc_obbligo",
+          "text": {
+            "en": "obligation / mandatory rule",
+            "ne": "अनिवार्य नियम"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_figura"
+      },
+      "feedback": {
+        "en": "La figura means figure or illustration shown beside an exam question.",
+        "ne": "La figura भनेको प्रश्नसँगै देखाइएको चित्र हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_raffigurato_meaning",
+      "type": "choice",
+      "concept_id": "voc_raffigurato",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "raffigurato",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_pannello",
+          "text": {
+            "en": "supplementary panel",
+            "ne": "थप सूचना पाटी"
+          }
+        },
+        {
+          "id": "voc_pericolo",
+          "text": {
+            "en": "danger / hazard",
+            "ne": "खतरा"
+          }
+        },
+        {
+          "id": "voc_raffigurato",
+          "text": {
+            "en": "shown / depicted",
+            "ne": "चित्रमा देखाइएको"
+          }
+        },
+        {
+          "id": "voc_divieto",
+          "text": {
+            "en": "prohibition / ban",
+            "ne": "निषेध"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_raffigurato"
+      },
+      "feedback": {
+        "en": "Raffigurato means shown or depicted (feminine: raffigurata).",
+        "ne": "Raffigurato भनेको चित्रमा देखाइएको हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_pannello_meaning",
+      "type": "choice",
+      "concept_id": "voc_pannello",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il pannello",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_striscia",
+          "text": {
+            "en": "road marking line",
+            "ne": "सडकको रेखा"
+          }
+        },
+        {
+          "id": "voc_obbligo",
+          "text": {
+            "en": "obligation / mandatory rule",
+            "ne": "अनिवार्य नियम"
+          }
+        },
+        {
+          "id": "voc_segnale",
+          "text": {
+            "en": "traffic sign",
+            "ne": "ट्राफिक सङ्केत"
+          }
+        },
+        {
+          "id": "voc_pannello",
+          "text": {
+            "en": "supplementary panel",
+            "ne": "थप सूचना पाटी"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_pannello"
+      },
+      "feedback": {
+        "en": "Il pannello is a supplementary panel placed beneath a road sign.",
+        "ne": "Il pannello भनेको मुख्य सङ्केतमुनि राखिने थप सूचना पाटी हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_striscia_meaning",
+      "type": "choice",
+      "concept_id": "voc_striscia",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la striscia",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_striscia",
+          "text": {
+            "en": "road marking line",
+            "ne": "सडकको रेखा"
+          }
+        },
+        {
+          "id": "voc_pericolo",
+          "text": {
+            "en": "danger / hazard",
+            "ne": "खतरा"
+          }
+        },
+        {
+          "id": "voc_divieto",
+          "text": {
+            "en": "prohibition / ban",
+            "ne": "निषेध"
+          }
+        },
+        {
+          "id": "voc_figura",
+          "text": {
+            "en": "figure / illustration",
+            "ne": "चित्र"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_striscia"
+      },
+      "feedback": {
+        "en": "La striscia means a painted road marking line (plural: le strisce).",
+        "ne": "La striscia भनेको सडकमा कोरिएको रेखा हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_pericolo_meaning",
+      "type": "choice",
+      "concept_id": "voc_pericolo",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il pericolo",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_obbligo",
+          "text": {
+            "en": "obligation / mandatory rule",
+            "ne": "अनिवार्य नियम"
+          }
+        },
+        {
+          "id": "voc_pericolo",
+          "text": {
+            "en": "danger / hazard",
+            "ne": "खतरा"
+          }
+        },
+        {
+          "id": "voc_segnale",
+          "text": {
+            "en": "traffic sign",
+            "ne": "ट्राफिक सङ्केत"
+          }
+        },
+        {
+          "id": "voc_raffigurato",
+          "text": {
+            "en": "shown / depicted",
+            "ne": "चित्रमा देखाइएको"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_pericolo"
+      },
+      "feedback": {
+        "en": "Il pericolo means danger or hazard.",
+        "ne": "Il pericolo भनेको खतरा हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_obbligo_meaning",
+      "type": "choice",
+      "concept_id": "voc_obbligo",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "l'obbligo",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_divieto",
+          "text": {
+            "en": "prohibition / ban",
+            "ne": "निषेध"
+          }
+        },
+        {
+          "id": "voc_figura",
+          "text": {
+            "en": "figure / illustration",
+            "ne": "चित्र"
+          }
+        },
+        {
+          "id": "voc_obbligo",
+          "text": {
+            "en": "obligation / mandatory rule",
+            "ne": "अनिवार्य नियम"
+          }
+        },
+        {
+          "id": "voc_pannello",
+          "text": {
+            "en": "supplementary panel",
+            "ne": "थप सूचना पाटी"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_obbligo"
+      },
+      "feedback": {
+        "en": "L'obbligo means obligation or mandatory rule.",
+        "ne": "L'obbligo भनेको अनिवार्य नियम हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_divieto_meaning",
+      "type": "choice",
+      "concept_id": "voc_divieto",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "il divieto",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_segnale",
+          "text": {
+            "en": "traffic sign",
+            "ne": "ट्राफिक सङ्केत"
+          }
+        },
+        {
+          "id": "voc_raffigurato",
+          "text": {
+            "en": "shown / depicted",
+            "ne": "चित्रमा देखाइएको"
+          }
+        },
+        {
+          "id": "voc_striscia",
+          "text": {
+            "en": "road marking line",
+            "ne": "सडकको रेखा"
+          }
+        },
+        {
+          "id": "voc_divieto",
+          "text": {
+            "en": "prohibition / ban",
+            "ne": "निषेध"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_divieto"
+      },
+      "feedback": {
+        "en": "Il divieto means prohibition or ban.",
+        "ne": "Il divieto भनेको निषेध हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_segnale_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_segnale",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il segnale",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_raffigurato",
+          "text": {
+            "it": "raffigurato"
+          }
+        },
+        {
+          "id": "voc_striscia",
+          "text": {
+            "it": "la striscia"
+          }
+        },
+        {
+          "id": "voc_segnale",
+          "text": {
+            "it": "il segnale"
+          }
+        },
+        {
+          "id": "voc_obbligo",
+          "text": {
+            "it": "l'obbligo"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_segnale"
+      },
+      "feedback": {
+        "en": "Il segnale means traffic sign — the single most frequent noun in Patente B questions.",
+        "ne": "Il segnale भनेको ट्राफिक सङ्केत हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_figura_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_figura",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la figura",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_pannello",
+          "text": {
+            "it": "il pannello"
+          }
+        },
+        {
+          "id": "voc_pericolo",
+          "text": {
+            "it": "il pericolo"
+          }
+        },
+        {
+          "id": "voc_divieto",
+          "text": {
+            "it": "il divieto"
+          }
+        },
+        {
+          "id": "voc_figura",
+          "text": {
+            "it": "la figura"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_figura"
+      },
+      "feedback": {
+        "en": "La figura means figure or illustration shown beside an exam question.",
+        "ne": "La figura भनेको प्रश्नसँगै देखाइएको चित्र हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_raffigurato_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_raffigurato",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "raffigurato",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_raffigurato",
+          "text": {
+            "it": "raffigurato"
+          }
+        },
+        {
+          "id": "voc_striscia",
+          "text": {
+            "it": "la striscia"
+          }
+        },
+        {
+          "id": "voc_obbligo",
+          "text": {
+            "it": "l'obbligo"
+          }
+        },
+        {
+          "id": "voc_segnale",
+          "text": {
+            "it": "il segnale"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_raffigurato"
+      },
+      "feedback": {
+        "en": "Raffigurato means shown or depicted (feminine: raffigurata).",
+        "ne": "Raffigurato भनेको चित्रमा देखाइएको हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_pannello_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_pannello",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il pannello",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_pericolo",
+          "text": {
+            "it": "il pericolo"
+          }
+        },
+        {
+          "id": "voc_pannello",
+          "text": {
+            "it": "il pannello"
+          }
+        },
+        {
+          "id": "voc_divieto",
+          "text": {
+            "it": "il divieto"
+          }
+        },
+        {
+          "id": "voc_figura",
+          "text": {
+            "it": "la figura"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_pannello"
+      },
+      "feedback": {
+        "en": "Il pannello is a supplementary panel placed beneath a road sign.",
+        "ne": "Il pannello भनेको मुख्य सङ्केतमुनि राखिने थप सूचना पाटी हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_striscia_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_striscia",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la striscia",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_obbligo",
+          "text": {
+            "it": "l'obbligo"
+          }
+        },
+        {
+          "id": "voc_segnale",
+          "text": {
+            "it": "il segnale"
+          }
+        },
+        {
+          "id": "voc_striscia",
+          "text": {
+            "it": "la striscia"
+          }
+        },
+        {
+          "id": "voc_raffigurato",
+          "text": {
+            "it": "raffigurato"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_striscia"
+      },
+      "feedback": {
+        "en": "La striscia means a painted road marking line (plural: le strisce).",
+        "ne": "La striscia भनेको सडकमा कोरिएको रेखा हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_pericolo_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_pericolo",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il pericolo",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_divieto",
+          "text": {
+            "it": "il divieto"
+          }
+        },
+        {
+          "id": "voc_figura",
+          "text": {
+            "it": "la figura"
+          }
+        },
+        {
+          "id": "voc_pannello",
+          "text": {
+            "it": "il pannello"
+          }
+        },
+        {
+          "id": "voc_pericolo",
+          "text": {
+            "it": "il pericolo"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_pericolo"
+      },
+      "feedback": {
+        "en": "Il pericolo means danger or hazard.",
+        "ne": "Il pericolo भनेको खतरा हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_obbligo_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_obbligo",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "l'obbligo",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_obbligo",
+          "text": {
+            "it": "l'obbligo"
+          }
+        },
+        {
+          "id": "voc_segnale",
+          "text": {
+            "it": "il segnale"
+          }
+        },
+        {
+          "id": "voc_raffigurato",
+          "text": {
+            "it": "raffigurato"
+          }
+        },
+        {
+          "id": "voc_striscia",
+          "text": {
+            "it": "la striscia"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_obbligo"
+      },
+      "feedback": {
+        "en": "L'obbligo means obligation or mandatory rule.",
+        "ne": "L'obbligo भनेको अनिवार्य नियम हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_divieto_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_divieto",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "il divieto",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_figura",
+          "text": {
+            "it": "la figura"
+          }
+        },
+        {
+          "id": "voc_divieto",
+          "text": {
+            "it": "il divieto"
+          }
+        },
+        {
+          "id": "voc_pannello",
+          "text": {
+            "it": "il pannello"
+          }
+        },
+        {
+          "id": "voc_pericolo",
+          "text": {
+            "it": "il pericolo"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_divieto"
+      },
+      "feedback": {
+        "en": "Il divieto means prohibition or ban.",
+        "ne": "Il divieto भनेको निषेध हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_segnale_typed",
+      "type": "typed",
+      "concept_id": "voc_segnale",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “traffic sign”.",
+        "ne": "“ट्राफिक सङ्केत” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il segnale"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il segnale means traffic sign — the single most frequent noun in Patente B questions.",
+        "ne": "Il segnale भनेको ट्राफिक सङ्केत हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_figura_typed",
+      "type": "typed",
+      "concept_id": "voc_figura",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “figure / illustration”.",
+        "ne": "“चित्र” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la figura"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La figura means figure or illustration shown beside an exam question.",
+        "ne": "La figura भनेको प्रश्नसँगै देखाइएको चित्र हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_raffigurato_typed",
+      "type": "typed",
+      "concept_id": "voc_raffigurato",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “shown / depicted”.",
+        "ne": "“चित्रमा देखाइएको” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "raffigurato"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "Raffigurato means shown or depicted (feminine: raffigurata).",
+        "ne": "Raffigurato भनेको चित्रमा देखाइएको हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_pannello_typed",
+      "type": "typed",
+      "concept_id": "voc_pannello",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “supplementary panel”.",
+        "ne": "“थप सूचना पाटी” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il pannello"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il pannello is a supplementary panel placed beneath a road sign.",
+        "ne": "Il pannello भनेको मुख्य सङ्केतमुनि राखिने थप सूचना पाटी हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_striscia_typed",
+      "type": "typed",
+      "concept_id": "voc_striscia",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “road marking line”.",
+        "ne": "“सडकको रेखा” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la striscia"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La striscia means a painted road marking line (plural: le strisce).",
+        "ne": "La striscia भनेको सडकमा कोरिएको रेखा हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_pericolo_typed",
+      "type": "typed",
+      "concept_id": "voc_pericolo",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “danger / hazard”.",
+        "ne": "“खतरा” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il pericolo"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il pericolo means danger or hazard.",
+        "ne": "Il pericolo भनेको खतरा हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_obbligo_typed",
+      "type": "typed",
+      "concept_id": "voc_obbligo",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “obligation / mandatory rule”.",
+        "ne": "“अनिवार्य नियम” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "l'obbligo"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "L'obbligo means obligation or mandatory rule.",
+        "ne": "L'obbligo भनेको अनिवार्य नियम हो।"
+      }
+    },
+    {
+      "id": "ex10_voc_divieto_typed",
+      "type": "typed",
+      "concept_id": "voc_divieto",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “prohibition / ban”.",
+        "ne": "“निषेध” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "il divieto"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "Il divieto means prohibition or ban.",
+        "ne": "Il divieto भनेको निषेध हो।"
+      }
+    },
+    {
+      "id": "ex10_tf_pannello",
+      "type": "true_false",
+      "concept_id": "voc_pannello",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Un pannello posto sotto un segnale può aggiungere informazioni sulla distanza.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: supplementary panels add details such as distance, length, or hours.",
+        "ne": "सही: थप सूचना पाटीले दूरी वा समयजस्ता विवरण थप्छ।"
+      }
+    },
+    {
+      "id": "ex10_tf_divieto_obbligo",
+      "type": "true_false",
+      "concept_id": "voc_divieto",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Un segnale di divieto permette sempre di fare la manovra vietata.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "False: il divieto means prohibition — it forbids the indicated action.",
+        "ne": "गलत: il divieto को अर्थ निषेध हो, अनुमति होइन।"
+      }
+    },
+    {
+      "id": "ex10_tf_striscia",
+      "type": "true_false",
+      "concept_id": "voc_striscia",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "La striscia sull'asfalto aiuta a separare le corsie della carreggiata.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: painted lines (strisce) separate lanes and guide traffic.",
+        "ne": "सही: सडकमा कोरिएको रेखाले लेन छुट्याउन मद्दत गर्छ।"
+      }
+    },
+    {
+      "id": "ex10_order_segnale_pericolo",
+      "type": "order",
+      "concept_id": "voc_segnale",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The sign shown warns of danger.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “देखाइएको सङ्केतले खतराको चेतावनी दिन्छ।”"
+      },
+      "tokens": [
+        "Il",
+        "segnale",
+        "raffigurato",
+        "indica",
+        "un",
+        "pericolo"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Il",
+            "segnale",
+            "raffigurato",
+            "indica",
+            "un",
+            "pericolo"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Il segnale raffigurato indica un pericolo.",
+        "ne": "Il segnale raffigurato indica un pericolo — देखाइएको सङ्केतले खतरा देखाउँछ।"
+      }
+    },
+    {
+      "id": "ex10_order_guarda_figura",
+      "type": "order",
+      "concept_id": "voc_figura",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “Look carefully at the figure.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “चित्र ध्यानपूर्वक हेर्नुहोस्।”"
+      },
+      "tokens": [
+        "Guarda",
+        "bene",
+        "la",
+        "figura"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Guarda",
+            "bene",
+            "la",
+            "figura"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Guarda bene la figura.",
+        "ne": "Guarda bene la figura — चित्र राम्ररी हेर्नुहोस्।"
+      }
+    }
+  ]
+}

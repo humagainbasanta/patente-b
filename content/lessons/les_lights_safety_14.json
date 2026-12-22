@@ -1,0 +1,1168 @@
+{
+  "id": "les_lights_safety_14",
+  "order": 14,
+  "topic_id": "top_lights_safety",
+  "title": {
+    "it": "Luci, dispositivi e sicurezza",
+    "en": "Lights, devices and road safety",
+    "ne": "बत्ती, उपकरण र सडक सुरक्षा"
+  },
+  "concept_ids": [
+    "voc_luce",
+    "voc_spia",
+    "voc_indicatore",
+    "voc_accendere",
+    "voc_sicurezza",
+    "voc_incidente",
+    "voc_prudenza",
+    "voc_emergenza"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex14_voc_luce_discover",
+      "type": "discover",
+      "concept_id": "voc_luce",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la luce"
+      }
+    },
+    {
+      "id": "ex14_voc_spia_discover",
+      "type": "discover",
+      "concept_id": "voc_spia",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la spia"
+      }
+    },
+    {
+      "id": "ex14_voc_indicatore_discover",
+      "type": "discover",
+      "concept_id": "voc_indicatore",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "l'indicatore"
+      }
+    },
+    {
+      "id": "ex14_voc_accendere_discover",
+      "type": "discover",
+      "concept_id": "voc_accendere",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "accendere"
+      }
+    },
+    {
+      "id": "ex14_voc_sicurezza_discover",
+      "type": "discover",
+      "concept_id": "voc_sicurezza",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la sicurezza"
+      }
+    },
+    {
+      "id": "ex14_voc_incidente_discover",
+      "type": "discover",
+      "concept_id": "voc_incidente",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "l'incidente"
+      }
+    },
+    {
+      "id": "ex14_voc_prudenza_discover",
+      "type": "discover",
+      "concept_id": "voc_prudenza",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "la prudenza"
+      }
+    },
+    {
+      "id": "ex14_voc_emergenza_discover",
+      "type": "discover",
+      "concept_id": "voc_emergenza",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "l'emergenza"
+      }
+    },
+    {
+      "id": "ex14_voc_luce_meaning",
+      "type": "choice",
+      "concept_id": "voc_luce",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la luce",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_luce",
+          "text": {
+            "en": "light",
+            "ne": "बत्ती"
+          }
+        },
+        {
+          "id": "voc_spia",
+          "text": {
+            "en": "dashboard warning light",
+            "ne": "चेतावनी बत्ती"
+          }
+        },
+        {
+          "id": "voc_accendere",
+          "text": {
+            "en": "to switch on / turn on",
+            "ne": "बाल्नु"
+          }
+        },
+        {
+          "id": "voc_incidente",
+          "text": {
+            "en": "accident / crash",
+            "ne": "दुर्घटना"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_luce"
+      },
+      "feedback": {
+        "en": "La luce means light (plural: le luci).",
+        "ne": "La luce भनेको बत्ती हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_spia_meaning",
+      "type": "choice",
+      "concept_id": "voc_spia",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la spia",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_indicatore",
+          "text": {
+            "en": "turn signal / indicator",
+            "ne": "सङ्केत बत्ती (इन्डिकेटर)"
+          }
+        },
+        {
+          "id": "voc_spia",
+          "text": {
+            "en": "dashboard warning light",
+            "ne": "चेतावनी बत्ती"
+          }
+        },
+        {
+          "id": "voc_sicurezza",
+          "text": {
+            "en": "safety",
+            "ne": "सुरक्षा"
+          }
+        },
+        {
+          "id": "voc_prudenza",
+          "text": {
+            "en": "caution / prudence",
+            "ne": "सावधानी"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_spia"
+      },
+      "feedback": {
+        "en": "La spia is a dashboard indicator or warning light.",
+        "ne": "La spia भनेको ड्यासबोर्डको चेतावनी बत्ती हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_indicatore_meaning",
+      "type": "choice",
+      "concept_id": "voc_indicatore",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "l'indicatore",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_accendere",
+          "text": {
+            "en": "to switch on / turn on",
+            "ne": "बाल्नु"
+          }
+        },
+        {
+          "id": "voc_incidente",
+          "text": {
+            "en": "accident / crash",
+            "ne": "दुर्घटना"
+          }
+        },
+        {
+          "id": "voc_indicatore",
+          "text": {
+            "en": "turn signal / indicator",
+            "ne": "सङ्केत बत्ती (इन्डिकेटर)"
+          }
+        },
+        {
+          "id": "voc_emergenza",
+          "text": {
+            "en": "emergency",
+            "ne": "आपतकालीन अवस्था"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_indicatore"
+      },
+      "feedback": {
+        "en": "L'indicatore (di direzione) means turn signal or indicator.",
+        "ne": "L'indicatore भनेको मोडिने दिशा देखाउने सङ्केत बत्ती हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_accendere_meaning",
+      "type": "choice",
+      "concept_id": "voc_accendere",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "accendere",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_sicurezza",
+          "text": {
+            "en": "safety",
+            "ne": "सुरक्षा"
+          }
+        },
+        {
+          "id": "voc_prudenza",
+          "text": {
+            "en": "caution / prudence",
+            "ne": "सावधानी"
+          }
+        },
+        {
+          "id": "voc_luce",
+          "text": {
+            "en": "light",
+            "ne": "बत्ती"
+          }
+        },
+        {
+          "id": "voc_accendere",
+          "text": {
+            "en": "to switch on / turn on",
+            "ne": "बाल्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_accendere"
+      },
+      "feedback": {
+        "en": "Accendere means to switch on or turn on (lights, engine, hazard flashers).",
+        "ne": "Accendere भनेको बत्ती वा इन्जिन बाल्नु हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_sicurezza_meaning",
+      "type": "choice",
+      "concept_id": "voc_sicurezza",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la sicurezza",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_sicurezza",
+          "text": {
+            "en": "safety",
+            "ne": "सुरक्षा"
+          }
+        },
+        {
+          "id": "voc_incidente",
+          "text": {
+            "en": "accident / crash",
+            "ne": "दुर्घटना"
+          }
+        },
+        {
+          "id": "voc_emergenza",
+          "text": {
+            "en": "emergency",
+            "ne": "आपतकालीन अवस्था"
+          }
+        },
+        {
+          "id": "voc_spia",
+          "text": {
+            "en": "dashboard warning light",
+            "ne": "चेतावनी बत्ती"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sicurezza"
+      },
+      "feedback": {
+        "en": "La sicurezza means safety.",
+        "ne": "La sicurezza भनेको सुरक्षा हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_incidente_meaning",
+      "type": "choice",
+      "concept_id": "voc_incidente",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "l'incidente",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_prudenza",
+          "text": {
+            "en": "caution / prudence",
+            "ne": "सावधानी"
+          }
+        },
+        {
+          "id": "voc_incidente",
+          "text": {
+            "en": "accident / crash",
+            "ne": "दुर्घटना"
+          }
+        },
+        {
+          "id": "voc_luce",
+          "text": {
+            "en": "light",
+            "ne": "बत्ती"
+          }
+        },
+        {
+          "id": "voc_indicatore",
+          "text": {
+            "en": "turn signal / indicator",
+            "ne": "सङ्केत बत्ती (इन्डिकेटर)"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_incidente"
+      },
+      "feedback": {
+        "en": "L'incidente means accident or road crash.",
+        "ne": "L'incidente भनेको सडक दुर्घटना हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_prudenza_meaning",
+      "type": "choice",
+      "concept_id": "voc_prudenza",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "la prudenza",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_emergenza",
+          "text": {
+            "en": "emergency",
+            "ne": "आपतकालीन अवस्था"
+          }
+        },
+        {
+          "id": "voc_spia",
+          "text": {
+            "en": "dashboard warning light",
+            "ne": "चेतावनी बत्ती"
+          }
+        },
+        {
+          "id": "voc_prudenza",
+          "text": {
+            "en": "caution / prudence",
+            "ne": "सावधानी"
+          }
+        },
+        {
+          "id": "voc_accendere",
+          "text": {
+            "en": "to switch on / turn on",
+            "ne": "बाल्नु"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_prudenza"
+      },
+      "feedback": {
+        "en": "La prudenza means caution or prudence.",
+        "ne": "La prudenza भनेको सावधानी हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_emergenza_meaning",
+      "type": "choice",
+      "concept_id": "voc_emergenza",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "l'emergenza",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_luce",
+          "text": {
+            "en": "light",
+            "ne": "बत्ती"
+          }
+        },
+        {
+          "id": "voc_indicatore",
+          "text": {
+            "en": "turn signal / indicator",
+            "ne": "सङ्केत बत्ती (इन्डिकेटर)"
+          }
+        },
+        {
+          "id": "voc_sicurezza",
+          "text": {
+            "en": "safety",
+            "ne": "सुरक्षा"
+          }
+        },
+        {
+          "id": "voc_emergenza",
+          "text": {
+            "en": "emergency",
+            "ne": "आपतकालीन अवस्था"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_emergenza"
+      },
+      "feedback": {
+        "en": "L'emergenza means emergency (corsia di emergenza = hard shoulder).",
+        "ne": "L'emergenza भनेको आपतकालीन अवस्था हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_luce_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_luce",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la luce",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_indicatore",
+          "text": {
+            "it": "l'indicatore"
+          }
+        },
+        {
+          "id": "voc_sicurezza",
+          "text": {
+            "it": "la sicurezza"
+          }
+        },
+        {
+          "id": "voc_luce",
+          "text": {
+            "it": "la luce"
+          }
+        },
+        {
+          "id": "voc_prudenza",
+          "text": {
+            "it": "la prudenza"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_luce"
+      },
+      "feedback": {
+        "en": "La luce means light (plural: le luci).",
+        "ne": "La luce भनेको बत्ती हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_spia_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_spia",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la spia",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_accendere",
+          "text": {
+            "it": "accendere"
+          }
+        },
+        {
+          "id": "voc_incidente",
+          "text": {
+            "it": "l'incidente"
+          }
+        },
+        {
+          "id": "voc_emergenza",
+          "text": {
+            "it": "l'emergenza"
+          }
+        },
+        {
+          "id": "voc_spia",
+          "text": {
+            "it": "la spia"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_spia"
+      },
+      "feedback": {
+        "en": "La spia is a dashboard indicator or warning light.",
+        "ne": "La spia भनेको ड्यासबोर्डको चेतावनी बत्ती हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_indicatore_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_indicatore",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "l'indicatore",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_indicatore",
+          "text": {
+            "it": "l'indicatore"
+          }
+        },
+        {
+          "id": "voc_sicurezza",
+          "text": {
+            "it": "la sicurezza"
+          }
+        },
+        {
+          "id": "voc_prudenza",
+          "text": {
+            "it": "la prudenza"
+          }
+        },
+        {
+          "id": "voc_luce",
+          "text": {
+            "it": "la luce"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_indicatore"
+      },
+      "feedback": {
+        "en": "L'indicatore (di direzione) means turn signal or indicator.",
+        "ne": "L'indicatore भनेको मोडिने दिशा देखाउने सङ्केत बत्ती हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_accendere_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_accendere",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "accendere",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_incidente",
+          "text": {
+            "it": "l'incidente"
+          }
+        },
+        {
+          "id": "voc_accendere",
+          "text": {
+            "it": "accendere"
+          }
+        },
+        {
+          "id": "voc_emergenza",
+          "text": {
+            "it": "l'emergenza"
+          }
+        },
+        {
+          "id": "voc_spia",
+          "text": {
+            "it": "la spia"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_accendere"
+      },
+      "feedback": {
+        "en": "Accendere means to switch on or turn on (lights, engine, hazard flashers).",
+        "ne": "Accendere भनेको बत्ती वा इन्जिन बाल्नु हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_sicurezza_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_sicurezza",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la sicurezza",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_prudenza",
+          "text": {
+            "it": "la prudenza"
+          }
+        },
+        {
+          "id": "voc_luce",
+          "text": {
+            "it": "la luce"
+          }
+        },
+        {
+          "id": "voc_sicurezza",
+          "text": {
+            "it": "la sicurezza"
+          }
+        },
+        {
+          "id": "voc_indicatore",
+          "text": {
+            "it": "l'indicatore"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_sicurezza"
+      },
+      "feedback": {
+        "en": "La sicurezza means safety.",
+        "ne": "La sicurezza भनेको सुरक्षा हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_incidente_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_incidente",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "l'incidente",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_emergenza",
+          "text": {
+            "it": "l'emergenza"
+          }
+        },
+        {
+          "id": "voc_spia",
+          "text": {
+            "it": "la spia"
+          }
+        },
+        {
+          "id": "voc_accendere",
+          "text": {
+            "it": "accendere"
+          }
+        },
+        {
+          "id": "voc_incidente",
+          "text": {
+            "it": "l'incidente"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_incidente"
+      },
+      "feedback": {
+        "en": "L'incidente means accident or road crash.",
+        "ne": "L'incidente भनेको सडक दुर्घटना हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_prudenza_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_prudenza",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "la prudenza",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_prudenza",
+          "text": {
+            "it": "la prudenza"
+          }
+        },
+        {
+          "id": "voc_luce",
+          "text": {
+            "it": "la luce"
+          }
+        },
+        {
+          "id": "voc_indicatore",
+          "text": {
+            "it": "l'indicatore"
+          }
+        },
+        {
+          "id": "voc_sicurezza",
+          "text": {
+            "it": "la sicurezza"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_prudenza"
+      },
+      "feedback": {
+        "en": "La prudenza means caution or prudence.",
+        "ne": "La prudenza भनेको सावधानी हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_emergenza_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_emergenza",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "l'emergenza",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_spia",
+          "text": {
+            "it": "la spia"
+          }
+        },
+        {
+          "id": "voc_emergenza",
+          "text": {
+            "it": "l'emergenza"
+          }
+        },
+        {
+          "id": "voc_accendere",
+          "text": {
+            "it": "accendere"
+          }
+        },
+        {
+          "id": "voc_incidente",
+          "text": {
+            "it": "l'incidente"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_emergenza"
+      },
+      "feedback": {
+        "en": "L'emergenza means emergency (corsia di emergenza = hard shoulder).",
+        "ne": "L'emergenza भनेको आपतकालीन अवस्था हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_luce_typed",
+      "type": "typed",
+      "concept_id": "voc_luce",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “light”.",
+        "ne": "“बत्ती” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la luce"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La luce means light (plural: le luci).",
+        "ne": "La luce भनेको बत्ती हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_spia_typed",
+      "type": "typed",
+      "concept_id": "voc_spia",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “dashboard warning light”.",
+        "ne": "“चेतावनी बत्ती” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la spia"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La spia is a dashboard indicator or warning light.",
+        "ne": "La spia भनेको ड्यासबोर्डको चेतावनी बत्ती हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_indicatore_typed",
+      "type": "typed",
+      "concept_id": "voc_indicatore",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “turn signal / indicator”.",
+        "ne": "“सङ्केत बत्ती (इन्डिकेटर)” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "l'indicatore"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "L'indicatore (di direzione) means turn signal or indicator.",
+        "ne": "L'indicatore भनेको मोडिने दिशा देखाउने सङ्केत बत्ती हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_accendere_typed",
+      "type": "typed",
+      "concept_id": "voc_accendere",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “to switch on / turn on”.",
+        "ne": "“बाल्नु” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "accendere"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "Accendere means to switch on or turn on (lights, engine, hazard flashers).",
+        "ne": "Accendere भनेको बत्ती वा इन्जिन बाल्नु हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_sicurezza_typed",
+      "type": "typed",
+      "concept_id": "voc_sicurezza",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “safety”.",
+        "ne": "“सुरक्षा” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la sicurezza"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La sicurezza means safety.",
+        "ne": "La sicurezza भनेको सुरक्षा हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_incidente_typed",
+      "type": "typed",
+      "concept_id": "voc_incidente",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “accident / crash”.",
+        "ne": "“दुर्घटना” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "l'incidente"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "L'incidente means accident or road crash.",
+        "ne": "L'incidente भनेको सडक दुर्घटना हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_prudenza_typed",
+      "type": "typed",
+      "concept_id": "voc_prudenza",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “caution / prudence”.",
+        "ne": "“सावधानी” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "la prudenza"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "La prudenza means caution or prudence.",
+        "ne": "La prudenza भनेको सावधानी हो।"
+      }
+    },
+    {
+      "id": "ex14_voc_emergenza_typed",
+      "type": "typed",
+      "concept_id": "voc_emergenza",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “emergency”.",
+        "ne": "“आपतकालीन अवस्था” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "l'emergenza"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": true
+      },
+      "feedback": {
+        "en": "L'emergenza means emergency (corsia di emergenza = hard shoulder).",
+        "ne": "L'emergenza भनेको आपतकालीन अवस्था हो।"
+      }
+    },
+    {
+      "id": "ex14_tf_spia_rossa",
+      "type": "true_false",
+      "concept_id": "voc_spia",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Una spia rossa accesa sul cruscotto indica un problema importante da controllare.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: red dashboard warning lights signal urgent faults that must be checked.",
+        "ne": "सही: ड्यासबोर्डमा रातो चेतावनी बत्ती बल्नु गम्भीर समस्याको सङ्केत हो।"
+      }
+    },
+    {
+      "id": "ex14_tf_galleria_luci",
+      "type": "true_false",
+      "concept_id": "voc_accendere",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "In galleria non serve accendere le luci se il traffico è scarso.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "False: you must always turn on dipped-beam lights inside tunnels.",
+        "ne": "गलत: सुरुङभित्र सधैँ बत्ती बाल्नु पर्छ।"
+      }
+    },
+    {
+      "id": "ex14_tf_emergenza_corsia",
+      "type": "true_false",
+      "concept_id": "voc_emergenza",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "La corsia di emergenza in autostrada serve solo in caso di guasto o malessere.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "True: the motorway emergency lane is reserved for breakdowns and genuine emergencies.",
+        "ne": "सही: आपतकालीन लेन सवारी बिग्रँदा वा आपत पर्दा मात्र प्रयोग गरिन्छ।"
+      }
+    },
+    {
+      "id": "ex14_order_accendi_luci",
+      "type": "order",
+      "concept_id": "voc_luce",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “Switch on the lights in the tunnel.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “सुरुङमा बत्ती बाल्नुहोस्।”"
+      },
+      "tokens": [
+        "Accendi",
+        "le",
+        "luci",
+        "in",
+        "galleria"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Accendi",
+            "le",
+            "luci",
+            "in",
+            "galleria"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Accendi le luci in galleria.",
+        "ne": "Accendi le luci in galleria — सुरुङमा बत्ती बाल्नुहोस्।"
+      }
+    },
+    {
+      "id": "ex14_order_guida_prudenza",
+      "type": "order",
+      "concept_id": "voc_prudenza",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “Always drive with caution.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “सधैँ सावधानीपूर्वक गाडी चलाउनुहोस्।”"
+      },
+      "tokens": [
+        "Guida",
+        "sempre",
+        "con",
+        "prudenza"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Guida",
+            "sempre",
+            "con",
+            "prudenza"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Guida sempre con prudenza.",
+        "ne": "Guida sempre con prudenza — सधैँ सावधानीपूर्वक चलाउनुहोस्।"
+      }
+    }
+  ]
+}
