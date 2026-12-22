@@ -279,6 +279,33 @@ class AppLocalizationsNe extends AppLocalizations {
   String get homePathHeading => 'मोड्युल ०१ · सडक शब्दावली';
 
   @override
+  String homePathCountHeading(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'अध्ययन मार्ग · $count पाठहरू',
+      one: 'अध्ययन मार्ग · 1 पाठ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String homeLessonNumber(int number) {
+    return 'पाठ $number';
+  }
+
+  @override
+  String get homeLessonLocked => 'बन्द';
+
+  @override
+  String get homeLessonCompletedBadge => 'पूरा भयो';
+
+  @override
+  String homeLessonPrerequisiteHint(String lessonTitle) {
+    return 'खोल्नका लागि “$lessonTitle” पूरा गर्नुहोस्';
+  }
+
+  @override
   String homeConceptsPractised(int count, int total) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -453,17 +480,37 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get reviewAllCaughtUpBody =>
-      'अर्को तालिका नआएसम्म पाठ १ पूरा गर्नुहोस् वा तल अतिरिक्त अभ्यास गर्नुहोस्।';
+      'अर्को तालिका नआएसम्म कुनै पाठ पूरा गर्नुहोस् वा तल अतिरिक्त अभ्यास गर्नुहोस्।';
 
   @override
   String get reviewExtraPracticeTitle => 'स्वैच्छिक अतिरिक्त अभ्यास';
 
   @override
   String get reviewExtraPracticeDesc =>
-      'तपाईँको दोहोर्‍याउने तालिका नबदली पाठ १ का ८ शब्द अभ्यास गर्नुहोस्।';
+      'तपाईँको दोहोर्‍याउने तालिका नबदली पाठका शब्दहरू अभ्यास गर्नुहोस्।';
 
   @override
-  String get reviewStartExtraPractice => 'पाठ १ का शब्द अभ्यास गर्नुहोस्';
+  String get reviewStartExtraPractice => 'शब्दावली अभ्यास गर्नुहोस्';
+
+  @override
+  String reviewQueueBreakdown(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'तपाईँका पाठहरूबाट $count कार्डहरू तयार छन्',
+      one: 'तपाईँका पाठहरूबाट 1 कार्ड तयार छ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reviewReasonLearning => 'सिक्ने चरण';
+
+  @override
+  String get reviewReasonMisconception => 'प्राथमिकता पुनरावलोकन';
+
+  @override
+  String get reviewReasonScheduled => 'निर्धारित पुनरावलोकन';
 
   @override
   String reviewBookmarkedTitle(int count) {

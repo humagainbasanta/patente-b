@@ -9,8 +9,10 @@ import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
 import '../../ui/ui.dart';
 
-/// Home & Learn Path screen showing today's goal, due review CTA, Lesson 1
-/// start/resume card, and concept mastery preview (`docs/ui/DESIGN.md` S2).
+/// Home & Multi-Lesson Learn Path screen (`docs/ui/DESIGN.md` S2, AG-006):
+/// renders every lesson in the pack sorted by `order`, tracks prerequisites
+/// (locked/unlocked), supports independent resume per lesson, and shows the
+/// live due review banner.
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
 
@@ -37,21 +39,10 @@ class HomeScreen extends ConsumerWidget {
         final dueCount = progress?.dueCount ?? 0;
         final todayScored = progress?.todayScoredCount ?? 0;
         final lessons = content.lessons.toList()
-          ..sort((a, b) => a.order.compareTo(b.order));
-        final firstLesson = lessons.first;
-        final session = progress?.lessonSessions[firstLesson.id];
-        final cursor = (session?.cursor ?? 0).clamp(
-          0,
-          firstLesson.steps.length,
-        );
-        final isCompleted = cursor >= firstLesson.steps.length;
-        final isInProgress = cursor > 0 && !isCompleted;
-
-        final practicedConcepts = firstLesson.conceptIds.where((id) {
-          final label = progress?.masteryByConcept[id] ?? MasteryLabel.newItem;
-          return label != MasteryLabel.newItem;
-        }).length;
-
+          ..sort((a, b) {
+            final byOrder = a.order.compareTo(b.order);
+            return byOrder != 0 ? byOrder : a.id.compareTo(b.id);
+          });
         final supportCode = settings.supportLocaleCode;
 
         return Align(
@@ -105,26 +96,73 @@ class HomeScreen extends ConsumerWidget {
                     onReviewNow: () => context.push(AppRoutes.reviewSession),
                   ),
                 ],
-                const SizedBox(height: AppSpacing.space4),
+                const SizedBox(height: AppSpacing.space3),
                 Text(
-                  l10n.homePathHeading,
+                  l10n.homePathCountHeading(lessons.length),
                   style: context.appTypography.title,
                   textHeightBehavior:
                       AppTypography.devanagariTextHeightBehavior,
                 ),
-                const SizedBox(height: AppSpacing.space3),
-                _LessonCard(
-                  lesson: firstLesson,
-                  content: content,
-                  supportLocaleCode: supportCode,
-                  cursor: cursor,
-                  isInProgress: isInProgress,
-                  isCompleted: isCompleted,
-                  practicedConcepts: practicedConcepts,
-                  masteryByConcept: progress?.masteryByConcept ?? const {},
-                  onStartOrResume: () =>
-                      context.push(AppRoutes.lesson(firstLesson.id)),
-                ),
+                const SizedBox(height: AppSpacing.space2),
+                for (var i = 0; i < lessons.length; i++) ...[
+                  Builder(
+                    builder: (context) {
+                      final lesson = lessons[i];
+                      final session = progress?.lessonSessions[lesson.id];
+                      final cursor = (session?.cursor ?? 0).clamp(
+                        0,
+                        lesson.steps.length,
+                      );
+                      final isCompleted =
+                          lesson.steps.isNotEmpty &&
+                          cursor >= lesson.steps.length;
+                      final isInProgress = cursor > 0 && !isCompleted;
+
+                      ContentLesson? prerequisite;
+                      var isUnlocked = true;
+                      if (i > 0) {
+                        prerequisite = lessons[i - 1];
+                        final prevCursor =
+                            (progress
+                                        ?.lessonSessions[prerequisite.id]
+                                        ?.cursor ??
+                                    0)
+                                .clamp(0, prerequisite.steps.length);
+                        final prevDone =
+                            prerequisite.steps.isNotEmpty &&
+                            prevCursor >= prerequisite.steps.length;
+                        isUnlocked = prevDone || cursor > 0;
+                      }
+
+                      final practicedConcepts = lesson.conceptIds.where((id) {
+                        final label =
+                            progress?.masteryByConcept[id] ??
+                            MasteryLabel.newItem;
+                        return label != MasteryLabel.newItem;
+                      }).length;
+
+                      return _LessonCard(
+                        lessonNumber: i + 1,
+                        lesson: lesson,
+                        content: content,
+                        supportLocaleCode: supportCode,
+                        cursor: cursor,
+                        isUnlocked: isUnlocked,
+                        prerequisiteTitle: prerequisite?.title('it').text,
+                        isInProgress: isInProgress,
+                        isCompleted: isCompleted,
+                        practicedConcepts: practicedConcepts,
+                        masteryByConcept:
+                            progress?.masteryByConcept ?? const {},
+                        onStartOrResume: isUnlocked
+                            ? () => context.push(AppRoutes.lesson(lesson.id))
+                            : null,
+                      );
+                    },
+                  ),
+                  if (i + 1 < lessons.length)
+                    const SizedBox(height: AppSpacing.space3),
+                ],
               ],
             ),
           ),
@@ -189,10 +227,13 @@ class _DueReviewBannerCard extends StatelessWidget {
 
 class _LessonCard extends StatelessWidget {
   const _LessonCard({
+    required this.lessonNumber,
     required this.lesson,
     required this.content,
     required this.supportLocaleCode,
     required this.cursor,
+    required this.isUnlocked,
+    required this.prerequisiteTitle,
     required this.isInProgress,
     required this.isCompleted,
     required this.practicedConcepts,
@@ -200,34 +241,73 @@ class _LessonCard extends StatelessWidget {
     required this.onStartOrResume,
   });
 
+  final int lessonNumber;
   final ContentLesson lesson;
   final ContentRepository content;
   final String supportLocaleCode;
   final int cursor;
+  final bool isUnlocked;
+  final String? prerequisiteTitle;
   final bool isInProgress;
   final bool isCompleted;
   final int practicedConcepts;
   final Map<String, MasteryLabel> masteryByConcept;
-  final VoidCallback onStartOrResume;
+  final VoidCallback? onStartOrResume;
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final colors = Theme.of(context).colorScheme;
+    final semantic = context.semanticColors;
     final itTitle = lesson.title('it').text;
     final supportTitle = lesson.title(supportLocaleCode);
-    final ctaLabel = isInProgress
+    final ctaLabel = !isUnlocked
+        ? l10n.homeLessonLocked
+        : isInProgress
         ? l10n.homeResumeLesson
         : isCompleted
         ? l10n.homePractiseAgain
         : l10n.homeStartLesson;
 
     return Card(
+      key: Key('home_lesson_card_${lesson.id}'),
+      color: isUnlocked ? colors.surfaceContainerLow : colors.surfaceContainer,
       child: Padding(
         padding: const EdgeInsets.all(AppSpacing.space4),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            Wrap(
+              spacing: AppSpacing.space2,
+              runSpacing: AppSpacing.space1,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                Text(
+                  l10n.homeLessonNumber(lessonNumber),
+                  style: context.appTypography.caption.copyWith(
+                    color: colors.primary,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+                if (!isUnlocked)
+                  _StatusBadge(
+                    icon: Icons.lock_outline_rounded,
+                    label: l10n.homeLessonLocked,
+                    fill: semantic.skipped.fill,
+                    ink: semantic.skipped.ink,
+                    border: semantic.skipped.border,
+                  )
+                else if (isCompleted)
+                  _StatusBadge(
+                    icon: Icons.check_circle_rounded,
+                    label: l10n.homeLessonCompletedBadge,
+                    fill: semantic.correct.fill,
+                    ink: semantic.correct.ink,
+                    border: semantic.correct.border,
+                  ),
+              ],
+            ),
+            const SizedBox(height: AppSpacing.space1),
             Text(itTitle, style: context.appTypography.headline),
             const SizedBox(height: AppSpacing.space1),
             Text(
@@ -240,7 +320,32 @@ class _LessonCard extends StatelessWidget {
               ),
               textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
             ),
-            const SizedBox(height: AppSpacing.space3),
+            if (!isUnlocked && prerequisiteTitle != null) ...[
+              const SizedBox(height: AppSpacing.space2),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(
+                    Icons.lock_outline_rounded,
+                    size: 16,
+                    color: colors.onSurfaceVariant,
+                  ),
+                  const SizedBox(width: AppSpacing.space1),
+                  Expanded(
+                    child: Text(
+                      l10n.homeLessonPrerequisiteHint(prerequisiteTitle!),
+                      style: AppTypography.forText(
+                        context.appTypography.caption,
+                        l10n.homeLessonPrerequisiteHint(prerequisiteTitle!),
+                      ),
+                      textHeightBehavior:
+                          AppTypography.devanagariTextHeightBehavior,
+                    ),
+                  ),
+                ],
+              ),
+            ],
+            const SizedBox(height: AppSpacing.space2),
             LinearProgressIndicator(
               value: lesson.steps.isEmpty ? 0 : cursor / lesson.steps.length,
               minHeight: 6,
@@ -253,30 +358,97 @@ class _LessonCard extends StatelessWidget {
               style: AppTypography.tabular(context.appTypography.caption),
               textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
             ),
-            const SizedBox(height: AppSpacing.space3),
+            const SizedBox(height: AppSpacing.space2),
             Wrap(
               spacing: AppSpacing.space2,
               runSpacing: AppSpacing.space2,
               children: [
                 for (final conceptId in lesson.conceptIds)
-                  _ConceptPreviewPill(
-                    concept: content.getConcept(conceptId)!,
-                    mastery:
-                        masteryByConcept[conceptId] ?? MasteryLabel.newItem,
-                  ),
+                  if (content.getConcept(conceptId) != null)
+                    _ConceptPreviewPill(
+                      concept: content.getConcept(conceptId)!,
+                      mastery:
+                          masteryByConcept[conceptId] ?? MasteryLabel.newItem,
+                    ),
               ],
             ),
-            const SizedBox(height: AppSpacing.space4),
+            const SizedBox(height: AppSpacing.space3),
             SizedBox(
               width: double.infinity,
               child: FilledButton(
                 key: Key('home_lesson_cta_${lesson.id}'),
                 onPressed: onStartOrResume,
-                child: Text(ctaLabel),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    if (!isUnlocked) ...[
+                      const Icon(Icons.lock_outline_rounded, size: 18),
+                      const SizedBox(width: AppSpacing.space2),
+                    ],
+                    Flexible(
+                      child: Text(
+                        ctaLabel,
+                        softWrap: true,
+                        textHeightBehavior:
+                            AppTypography.devanagariTextHeightBehavior,
+                      ),
+                    ),
+                  ],
+                ),
               ),
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+class _StatusBadge extends StatelessWidget {
+  const _StatusBadge({
+    required this.icon,
+    required this.label,
+    required this.fill,
+    required this.ink,
+    required this.border,
+  });
+
+  final IconData icon;
+  final String label;
+  final Color fill;
+  final Color ink;
+  final Color border;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(
+        horizontal: AppSpacing.space2,
+        vertical: 2,
+      ),
+      decoration: BoxDecoration(
+        color: fill,
+        borderRadius: AppRadii.pillBorder,
+        border: Border.all(color: border),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(icon, size: 14, color: ink),
+          const SizedBox(width: AppSpacing.space1),
+          Text(
+            label,
+            style: AppTypography.forText(
+              context.appTypography.caption.copyWith(
+                color: ink,
+                fontWeight: FontWeight.w600,
+              ),
+              label,
+            ),
+            textHeightBehavior: AppTypography.devanagariTextHeightBehavior,
+          ),
+        ],
       ),
     );
   }

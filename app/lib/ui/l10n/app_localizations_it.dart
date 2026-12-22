@@ -281,6 +281,33 @@ class AppLocalizationsIt extends AppLocalizations {
   String get homePathHeading => 'Modulo 01 · Vocabolario della strada';
 
   @override
+  String homePathCountHeading(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Percorso · $count lezioni',
+      one: 'Percorso · 1 lezione',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String homeLessonNumber(int number) {
+    return 'Lezione $number';
+  }
+
+  @override
+  String get homeLessonLocked => 'Bloccata';
+
+  @override
+  String get homeLessonCompletedBadge => 'Completata';
+
+  @override
+  String homeLessonPrerequisiteHint(String lessonTitle) {
+    return 'Completa “$lessonTitle” per sbloccare';
+  }
+
+  @override
   String homeConceptsPractised(int count, int total) {
     String _temp0 = intl.Intl.pluralLogic(
       total,
@@ -455,17 +482,37 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get reviewAllCaughtUpBody =>
-      'Completa la Lezione 1 oppure fai pratica volontaria qui sotto in attesa dei prossimi ripassi.';
+      'Completa una lezione oppure fai pratica volontaria qui sotto in attesa dei prossimi ripassi.';
 
   @override
   String get reviewExtraPracticeTitle => 'Pratica extra volontaria';
 
   @override
   String get reviewExtraPracticeDesc =>
-      'Esercita le 8 parole della Lezione 1 senza alterare il calendario dei ripassi.';
+      'Esercita il vocabolario delle tue lezioni senza alterare il calendario dei ripassi.';
 
   @override
-  String get reviewStartExtraPractice => 'Esercita parole Lezione 1';
+  String get reviewStartExtraPractice => 'Esercita il vocabolario';
+
+  @override
+  String reviewQueueBreakdown(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count schede pronte dalle tue lezioni',
+      one: '1 scheda pronta dalle tue lezioni',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reviewReasonLearning => 'Fase di apprendimento';
+
+  @override
+  String get reviewReasonMisconception => 'Ripasso prioritario';
+
+  @override
+  String get reviewReasonScheduled => 'Ripasso programmato';
 
   @override
   String reviewBookmarkedTitle(int count) {
