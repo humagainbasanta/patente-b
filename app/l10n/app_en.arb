@@ -613,5 +613,17 @@
     }
   },
   "vocabQuizSavedToHistory": "Saved to quiz history.",
-  "vocabQuizPlayAgain": "New 20-question quiz"
+  "vocabQuizPlayAgain": "New 20-question quiz",
+  "signLessonPickNamePrompt": "Pick the Italian name for this sign",
+  "signLessonPickSignPrompt": "Pick the matching road sign",
+  "signLessonListenPickPrompt": "Listen and pick the road sign",
+  "signLessonOfficialTfPrompt": "Official exam check (Vero / Falso)",
+  "signLessonSignsCount": "{count, plural, =1{1 sign} other{{count} signs}}",
+  "@signLessonSignsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

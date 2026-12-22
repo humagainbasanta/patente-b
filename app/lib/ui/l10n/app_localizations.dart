@@ -1661,6 +1661,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'New 20-question quiz'**
   String get vocabQuizPlayAgain;
+
+  /// No description provided for @signLessonPickNamePrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick the Italian name for this sign'**
+  String get signLessonPickNamePrompt;
+
+  /// No description provided for @signLessonPickSignPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick the matching road sign'**
+  String get signLessonPickSignPrompt;
+
+  /// No description provided for @signLessonListenPickPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen and pick the road sign'**
+  String get signLessonListenPickPrompt;
+
+  /// No description provided for @signLessonOfficialTfPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Official exam check (Vero / Falso)'**
+  String get signLessonOfficialTfPrompt;
+
+  /// No description provided for @signLessonSignsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 sign} other{{count} signs}}'**
+  String signLessonSignsCount(int count);
 }
 
 class _AppLocalizationsDelegate

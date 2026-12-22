@@ -259,5 +259,10 @@
   "vocabQuizPickPicture": "Scegli l'immagine corretta",
   "vocabQuizScoreSummary": "Punteggio: {correct}/{total} ({percent}%)",
   "vocabQuizSavedToHistory": "Salvato nello storico dei quiz.",
-  "vocabQuizPlayAgain": "Nuovo quiz da 20 domande"
+  "vocabQuizPlayAgain": "Nuovo quiz da 20 domande",
+  "signLessonPickNamePrompt": "Scegli il nome di questo segnale",
+  "signLessonPickSignPrompt": "Scegli il segnale corrispondente",
+  "signLessonListenPickPrompt": "Ascolta e scegli il segnale",
+  "signLessonOfficialTfPrompt": "Verifica d'esame (Vero / Falso)",
+  "signLessonSignsCount": "{count, plural, =1{1 segnale} other{{count} segnali}}"
 }

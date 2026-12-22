@@ -259,5 +259,10 @@
   "vocabQuizPickPicture": "मिल्ने चित्र छान्नुहोस्",
   "vocabQuizScoreSummary": "अङ्क: {correct}/{total} ({percent}%)",
   "vocabQuizSavedToHistory": "क्विज इतिहासमा बचत गरियो।",
-  "vocabQuizPlayAgain": "नयाँ २० प्रश्नको क्विज"
+  "vocabQuizPlayAgain": "नयाँ २० प्रश्नको क्विज",
+  "signLessonPickNamePrompt": "यो सङ्केतको इटालियन नाम छान्नुहोस्",
+  "signLessonPickSignPrompt": "मिल्ने सडक सङ्केत छान्नुहोस्",
+  "signLessonListenPickPrompt": "सुन्नुहोस् र सडक सङ्केत छान्नुहोस्",
+  "signLessonOfficialTfPrompt": "आधिकारिक परीक्षा प्रश्न (Vero / Falso)",
+  "signLessonSignsCount": "{count, plural, =1{1 सङ्केत} other{{count} सङ्केतहरू}}"
 }

@@ -1039,4 +1039,27 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get vocabQuizPlayAgain => 'New 20-question quiz';
+
+  @override
+  String get signLessonPickNamePrompt => 'Pick the Italian name for this sign';
+
+  @override
+  String get signLessonPickSignPrompt => 'Pick the matching road sign';
+
+  @override
+  String get signLessonListenPickPrompt => 'Listen and pick the road sign';
+
+  @override
+  String get signLessonOfficialTfPrompt => 'Official exam check (Vero / Falso)';
+
+  @override
+  String signLessonSignsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count signs',
+      one: '1 sign',
+    );
+    return '$_temp0';
+  }
 }

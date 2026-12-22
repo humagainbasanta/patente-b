@@ -12,6 +12,7 @@ import '../features/progress/progress_screen.dart';
 import '../features/review/review_screen.dart';
 import '../features/settings/settings_screen.dart';
 import '../features/signs/sign_detail_screen.dart';
+import '../features/signs/sign_lesson_player_screen.dart';
 import '../features/signs/signs_attribution_screen.dart';
 import '../features/signs/signs_screen.dart';
 import '../ui/ui.dart';
@@ -30,6 +31,7 @@ abstract final class AppRoutes {
   static const reviewSession = '/review-session';
 
   static String lesson(String lessonId) => '/lesson/$lessonId';
+  static String signLesson(String lessonId) => '/sign-lesson/$lessonId';
   static String conceptDetail(String conceptId) => '/dictionary/$conceptId';
   static String signDetail(String signId) => '/signs/$signId';
   static String signsForKind(String? kind) =>
@@ -84,6 +86,12 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         path: '/lesson/:lessonId',
         builder: (context, state) =>
             LessonPlayerScreen(lessonId: state.pathParameters['lessonId']),
+      ),
+      GoRoute(
+        path: '/sign-lesson/:lessonId',
+        builder: (context, state) => SignLessonPlayerScreen(
+          lessonId: state.pathParameters['lessonId'] ?? '',
+        ),
       ),
       GoRoute(
         path: AppRoutes.reviewSession,

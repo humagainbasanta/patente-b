@@ -4,6 +4,7 @@ import 'package:learning/learning.dart';
 import '../core/content/content_repository.dart';
 import '../core/content/official_explanations_repository.dart';
 import '../core/content/official_quiz_repository.dart';
+import '../core/content/sign_lessons_repository.dart';
 import '../core/content/signs_repository.dart';
 import '../core/db/drift_learner_store.dart';
 import '../core/db/exam_history_store.dart';
@@ -118,6 +119,26 @@ final officialExplanationsRepositoryProvider =
 final signsRepositoryProvider = FutureProvider<SignsRepository>(
   (ref) => SignsRepository.load(),
 );
+
+final signLessonsRepositoryProvider = FutureProvider<SignLessonsRepository>(
+  (ref) => SignLessonsRepository.load(),
+);
+
+final signLessonSessionsProvider = FutureProvider<Map<String, SessionState>>((
+  ref,
+) async {
+  ref.watch(progressRevisionProvider);
+  final repo = await ref.watch(signLessonsRepositoryProvider.future);
+  final store = ref.watch(learnerStoreProvider);
+  final map = <String, SessionState>{};
+  for (final lesson in repo.lessons) {
+    final session = await store.session(
+      SignLessonsRepository.sessionIdFor(lesson.id),
+    );
+    if (session != null) map[lesson.id] = session;
+  }
+  return Map<String, SessionState>.unmodifiable(map);
+});
 
 final speechServiceProvider = Provider<SpeechService>(
   (ref) => FlutterSpeechService(),

@@ -1038,4 +1038,27 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get vocabQuizPlayAgain => 'Nuovo quiz da 20 domande';
+
+  @override
+  String get signLessonPickNamePrompt => 'Scegli il nome di questo segnale';
+
+  @override
+  String get signLessonPickSignPrompt => 'Scegli il segnale corrispondente';
+
+  @override
+  String get signLessonListenPickPrompt => 'Ascolta e scegli il segnale';
+
+  @override
+  String get signLessonOfficialTfPrompt => 'Verifica d\'esame (Vero / Falso)';
+
+  @override
+  String signLessonSignsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count segnali',
+      one: '1 segnale',
+    );
+    return '$_temp0';
+  }
 }
