@@ -53,12 +53,14 @@ class LessonPlayerScreen extends ConsumerStatefulWidget {
     this.lessonId,
     this.reviewMode = false,
     this.voluntaryExtraPractice = false,
+    this.strugglingPractice = false,
     this.conceptFilterId,
   });
 
   final String? lessonId;
   final bool reviewMode;
   final bool voluntaryExtraPractice;
+  final bool strugglingPractice;
   final String? conceptFilterId;
 
   @override
@@ -136,7 +138,31 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
       }
 
       List<_PlayableStep> built = [];
-      if (widget.voluntaryExtraPractice) {
+      if (widget.strugglingPractice) {
+        final eventsByCard = <String, List<ReviewEvent>>{};
+        final knownIds = <String>{
+          for (final step in allSteps)
+            LearnerProgressQueries.cardKeyForExercise(step).id,
+        };
+        for (final cardId in knownIds) {
+          final events = await store.eventsForCard(cardId);
+          if (events.isNotEmpty) eventsByCard[cardId] = events;
+        }
+        final ids = strugglingCardIds(eventsByCard);
+        for (final cardId in ids) {
+          final conceptId = cardId.split('|').first;
+          final ex = stepByCardId[cardId] ?? stepByConceptId[conceptId];
+          if (ex != null) {
+            built.add(
+              _PlayableStep(
+                exercise: ex,
+                cardId: cardId,
+                queueReason: QueueReason.misconception,
+              ),
+            );
+          }
+        }
+      } else if (widget.voluntaryExtraPractice) {
         final List<ContentExercise> filtered;
         if (widget.conceptFilterId != null) {
           filtered = allSteps
@@ -410,7 +436,8 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
       _completedSteps++;
       if (result.event.independentCorrect) {
         _independentCorrectCount++;
-      } else if (!playable.isRepair && !widget.reviewMode) {
+      } else if (!playable.isRepair &&
+          (!widget.reviewMode || widget.strugglingPractice)) {
         // Re-insert a repair copy after 3 intervening steps using learning's
         // insertRepair semantics.
         final queueProxy = [

@@ -68,6 +68,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         builder: (context, state) => LessonPlayerScreen(
           reviewMode: true,
           voluntaryExtraPractice: state.uri.queryParameters['extra'] == 'true',
+          strugglingPractice: state.uri.queryParameters['struggling'] == 'true',
           conceptFilterId: state.uri.queryParameters['concept'],
         ),
       ),

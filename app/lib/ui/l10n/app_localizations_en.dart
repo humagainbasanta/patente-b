@@ -547,6 +547,27 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reviewReasonScheduled => 'Scheduled review';
 
   @override
+  String get reviewNeedsPracticeTitle => 'Needs practice';
+
+  @override
+  String reviewNeedsPracticeCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count cards need extra practice',
+      one: '1 card needs extra practice',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reviewNeedsPracticeDesc =>
+      'Words missed twice recently or missed when marked “I know this well”. Get two right in a row to clear them.';
+
+  @override
+  String get reviewStartNeedsPractice => 'Practise tricky cards';
+
+  @override
   String reviewBookmarkedTitle(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
