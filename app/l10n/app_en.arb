@@ -532,5 +532,46 @@
       }
     }
   },
-  "examUnansweredLabel": "Unanswered"
+  "examUnansweredLabel": "Unanswered",
+  "examHistoryCardTitle": "History",
+  "examTrendChartTitle": "Score trend (% correct)",
+  "examTrendPassLineLabel": "90% pass line",
+  "examTrendFirstVsLast": "First {window} avg: {firstAvg}% · Last {window} avg: {lastAvg}% ({delta})",
+  "@examTrendFirstVsLast": {
+    "placeholders": {
+      "window": {
+        "type": "int"
+      },
+      "firstAvg": {
+        "type": "int"
+      },
+      "lastAvg": {
+        "type": "int"
+      },
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "examHistoryTapToReview": "Tap to review mistakes",
+  "examHistoryReviewTitle": "Simulation review",
+  "examHistoryDurationLabel": "Duration: {duration}",
+  "@examHistoryDurationLabel": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "examChapterSessionsTrend": "{count, plural, =1{1 session} other{{count} sessions}}: {trend}",
+  "@examChapterSessionsTrend": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "trend": {
+        "type": "String"
+      }
+    }
+  }
 }

@@ -925,4 +925,45 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get examUnansweredLabel => 'उत्तर नदिइएको';
+
+  @override
+  String get examHistoryCardTitle => 'इतिहास';
+
+  @override
+  String get examTrendChartTitle => 'अङ्क प्रवृत्ति (% सही)';
+
+  @override
+  String get examTrendPassLineLabel => '९०% उत्तीर्ण रेखा';
+
+  @override
+  String examTrendFirstVsLast(
+    int window,
+    int firstAvg,
+    int lastAvg,
+    String delta,
+  ) {
+    return 'पहिला $window औसत: $firstAvg% · पछिल्ला $window औसत: $lastAvg% ($delta)';
+  }
+
+  @override
+  String get examHistoryTapToReview => 'गल्तीहरू समीक्षा गर्न ट्याप गर्नुहोस्';
+
+  @override
+  String get examHistoryReviewTitle => 'परीक्षा समीक्षा';
+
+  @override
+  String examHistoryDurationLabel(String duration) {
+    return 'अवधि: $duration';
+  }
+
+  @override
+  String examChapterSessionsTrend(int count, String trend) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count सत्रहरू',
+      one: '1 सत्र',
+    );
+    return '$_temp0: $trend';
+  }
 }

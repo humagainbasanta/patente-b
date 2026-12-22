@@ -5,6 +5,7 @@ import '../core/content/content_repository.dart';
 import '../core/content/official_quiz_repository.dart';
 import '../core/content/signs_repository.dart';
 import '../core/db/drift_learner_store.dart';
+import '../core/db/exam_history_store.dart';
 import '../core/db/learner_database.dart';
 import '../core/db/learner_progress_transfer.dart';
 import '../core/speech/speech_service.dart';
@@ -24,6 +25,40 @@ final learnerDatabaseProvider = Provider<LearnerDatabase>((ref) {
 final learnerStoreProvider = Provider<LearnerStore>(
   (ref) => DriftLearnerStore(ref.watch(learnerDatabaseProvider)),
 );
+
+final examHistoryStoreProvider = Provider<ExamHistoryStore>((ref) {
+  final store = ref.watch(learnerStoreProvider);
+  if (store is DriftLearnerStore) {
+    return DriftExamHistoryStore(store.database);
+  }
+  return InMemoryExamHistoryStore();
+});
+
+final examHistoryProvider = FutureProvider<List<ExamSimulationRecord>>((
+  ref,
+) async {
+  ref.watch(progressRevisionProvider);
+  return ref
+      .watch(examHistoryStoreProvider)
+      .listSimulations(kind: ExamSimulationRecord.kindOfficialSim);
+});
+
+final chapterPracticeHistoryProvider =
+    FutureProvider<Map<String, List<ChapterPracticeRecord>>>((ref) async {
+      ref.watch(progressRevisionProvider);
+      final sessions = await ref
+          .watch(examHistoryStoreProvider)
+          .listChapterSessions();
+      final byChapter = <String, List<ChapterPracticeRecord>>{};
+      for (final s in sessions) {
+        (byChapter[s.chapterId] ??= []).add(s);
+      }
+      return Map<String, List<ChapterPracticeRecord>>.unmodifiable(
+        byChapter.map(
+          (k, v) => MapEntry(k, List<ChapterPracticeRecord>.unmodifiable(v)),
+        ),
+      );
+    });
 
 /// Minimal transfer interface backed by [LearnerProgressTransfer] in production
 /// and fakeable in widget tests without invoking Android platform channels.
@@ -146,6 +181,7 @@ class AppSettingsNotifier extends AsyncNotifier<AppSettings> {
     await LearnerProgressQueries.clearAllLearnerData(
       ref.read(learnerStoreProvider),
     );
+    await ref.read(examHistoryStoreProvider).clearAll();
     await _update(
       (s) => s.copyWith(bookmarkedConceptIds: const {}, examHistory: const []),
     );

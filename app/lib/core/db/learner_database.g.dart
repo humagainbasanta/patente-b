@@ -1357,6 +1357,1141 @@ class LearnerSessionsCompanion extends UpdateCompanion<LearnerSession> {
   }
 }
 
+class $ExamSimulationsTable extends ExamSimulations
+    with TableInfo<$ExamSimulationsTable, ExamSimulation> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $ExamSimulationsTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _idMeta = const VerificationMeta('id');
+  @override
+  late final GeneratedColumn<int> id = GeneratedColumn<int>(
+    'id',
+    aliasedName,
+    false,
+    hasAutoIncrement: true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultConstraints: GeneratedColumn.constraintIsAlways(
+      'PRIMARY KEY AUTOINCREMENT',
+    ),
+  );
+  static const VerificationMeta _kindMeta = const VerificationMeta('kind');
+  @override
+  late final GeneratedColumn<String> kind = GeneratedColumn<String>(
+    'kind',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultValue: const Constant('official_sim'),
+  );
+  static const VerificationMeta _completedAtUtcUsMeta = const VerificationMeta(
+    'completedAtUtcUs',
+  );
+  @override
+  late final GeneratedColumn<int> completedAtUtcUs = GeneratedColumn<int>(
+    'completed_at_utc_us',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _durationSecondsMeta = const VerificationMeta(
+    'durationSeconds',
+  );
+  @override
+  late final GeneratedColumn<int> durationSeconds = GeneratedColumn<int>(
+    'duration_seconds',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _totalQuestionsMeta = const VerificationMeta(
+    'totalQuestions',
+  );
+  @override
+  late final GeneratedColumn<int> totalQuestions = GeneratedColumn<int>(
+    'total_questions',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _correctMeta = const VerificationMeta(
+    'correct',
+  );
+  @override
+  late final GeneratedColumn<int> correct = GeneratedColumn<int>(
+    'correct',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _wrongMeta = const VerificationMeta('wrong');
+  @override
+  late final GeneratedColumn<int> wrong = GeneratedColumn<int>(
+    'wrong',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _unansweredMeta = const VerificationMeta(
+    'unanswered',
+  );
+  @override
+  late final GeneratedColumn<int> unanswered = GeneratedColumn<int>(
+    'unanswered',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _errorsMeta = const VerificationMeta('errors');
+  @override
+  late final GeneratedColumn<int> errors = GeneratedColumn<int>(
+    'errors',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _passedMeta = const VerificationMeta('passed');
+  @override
+  late final GeneratedColumn<bool> passed = GeneratedColumn<bool>(
+    'passed',
+    aliasedName,
+    false,
+    type: DriftSqlType.bool,
+    requiredDuringInsert: true,
+    defaultConstraints: GeneratedColumn.constraintIsAlways(
+      'CHECK ("passed" IN (0, 1))',
+    ),
+  );
+  static const VerificationMeta _wrongQuestionIdsJsonMeta =
+      const VerificationMeta('wrongQuestionIdsJson');
+  @override
+  late final GeneratedColumn<String> wrongQuestionIdsJson =
+      GeneratedColumn<String>(
+        'wrong_question_ids_json',
+        aliasedName,
+        false,
+        type: DriftSqlType.string,
+        requiredDuringInsert: true,
+      );
+  static const VerificationMeta _unansweredQuestionIdsJsonMeta =
+      const VerificationMeta('unansweredQuestionIdsJson');
+  @override
+  late final GeneratedColumn<String> unansweredQuestionIdsJson =
+      GeneratedColumn<String>(
+        'unanswered_question_ids_json',
+        aliasedName,
+        false,
+        type: DriftSqlType.string,
+        requiredDuringInsert: false,
+        defaultValue: const Constant('[]'),
+      );
+  @override
+  List<GeneratedColumn> get $columns => [
+    id,
+    kind,
+    completedAtUtcUs,
+    durationSeconds,
+    totalQuestions,
+    correct,
+    wrong,
+    unanswered,
+    errors,
+    passed,
+    wrongQuestionIdsJson,
+    unansweredQuestionIdsJson,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'exam_simulations';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<ExamSimulation> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('id')) {
+      context.handle(_idMeta, id.isAcceptableOrUnknown(data['id']!, _idMeta));
+    }
+    if (data.containsKey('kind')) {
+      context.handle(
+        _kindMeta,
+        kind.isAcceptableOrUnknown(data['kind']!, _kindMeta),
+      );
+    }
+    if (data.containsKey('completed_at_utc_us')) {
+      context.handle(
+        _completedAtUtcUsMeta,
+        completedAtUtcUs.isAcceptableOrUnknown(
+          data['completed_at_utc_us']!,
+          _completedAtUtcUsMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_completedAtUtcUsMeta);
+    }
+    if (data.containsKey('duration_seconds')) {
+      context.handle(
+        _durationSecondsMeta,
+        durationSeconds.isAcceptableOrUnknown(
+          data['duration_seconds']!,
+          _durationSecondsMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_durationSecondsMeta);
+    }
+    if (data.containsKey('total_questions')) {
+      context.handle(
+        _totalQuestionsMeta,
+        totalQuestions.isAcceptableOrUnknown(
+          data['total_questions']!,
+          _totalQuestionsMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_totalQuestionsMeta);
+    }
+    if (data.containsKey('correct')) {
+      context.handle(
+        _correctMeta,
+        correct.isAcceptableOrUnknown(data['correct']!, _correctMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_correctMeta);
+    }
+    if (data.containsKey('wrong')) {
+      context.handle(
+        _wrongMeta,
+        wrong.isAcceptableOrUnknown(data['wrong']!, _wrongMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_wrongMeta);
+    }
+    if (data.containsKey('unanswered')) {
+      context.handle(
+        _unansweredMeta,
+        unanswered.isAcceptableOrUnknown(data['unanswered']!, _unansweredMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_unansweredMeta);
+    }
+    if (data.containsKey('errors')) {
+      context.handle(
+        _errorsMeta,
+        errors.isAcceptableOrUnknown(data['errors']!, _errorsMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_errorsMeta);
+    }
+    if (data.containsKey('passed')) {
+      context.handle(
+        _passedMeta,
+        passed.isAcceptableOrUnknown(data['passed']!, _passedMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_passedMeta);
+    }
+    if (data.containsKey('wrong_question_ids_json')) {
+      context.handle(
+        _wrongQuestionIdsJsonMeta,
+        wrongQuestionIdsJson.isAcceptableOrUnknown(
+          data['wrong_question_ids_json']!,
+          _wrongQuestionIdsJsonMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_wrongQuestionIdsJsonMeta);
+    }
+    if (data.containsKey('unanswered_question_ids_json')) {
+      context.handle(
+        _unansweredQuestionIdsJsonMeta,
+        unansweredQuestionIdsJson.isAcceptableOrUnknown(
+          data['unanswered_question_ids_json']!,
+          _unansweredQuestionIdsJsonMeta,
+        ),
+      );
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {id};
+  @override
+  ExamSimulation map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return ExamSimulation(
+      id: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}id'],
+      )!,
+      kind: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}kind'],
+      )!,
+      completedAtUtcUs: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}completed_at_utc_us'],
+      )!,
+      durationSeconds: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}duration_seconds'],
+      )!,
+      totalQuestions: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}total_questions'],
+      )!,
+      correct: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}correct'],
+      )!,
+      wrong: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}wrong'],
+      )!,
+      unanswered: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}unanswered'],
+      )!,
+      errors: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}errors'],
+      )!,
+      passed: attachedDatabase.typeMapping.read(
+        DriftSqlType.bool,
+        data['${effectivePrefix}passed'],
+      )!,
+      wrongQuestionIdsJson: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}wrong_question_ids_json'],
+      )!,
+      unansweredQuestionIdsJson: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}unanswered_question_ids_json'],
+      )!,
+    );
+  }
+
+  @override
+  $ExamSimulationsTable createAlias(String alias) {
+    return $ExamSimulationsTable(attachedDatabase, alias);
+  }
+}
+
+class ExamSimulation extends DataClass implements Insertable<ExamSimulation> {
+  final int id;
+  final String kind;
+  final int completedAtUtcUs;
+  final int durationSeconds;
+  final int totalQuestions;
+  final int correct;
+  final int wrong;
+  final int unanswered;
+  final int errors;
+  final bool passed;
+  final String wrongQuestionIdsJson;
+  final String unansweredQuestionIdsJson;
+  const ExamSimulation({
+    required this.id,
+    required this.kind,
+    required this.completedAtUtcUs,
+    required this.durationSeconds,
+    required this.totalQuestions,
+    required this.correct,
+    required this.wrong,
+    required this.unanswered,
+    required this.errors,
+    required this.passed,
+    required this.wrongQuestionIdsJson,
+    required this.unansweredQuestionIdsJson,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['id'] = Variable<int>(id);
+    map['kind'] = Variable<String>(kind);
+    map['completed_at_utc_us'] = Variable<int>(completedAtUtcUs);
+    map['duration_seconds'] = Variable<int>(durationSeconds);
+    map['total_questions'] = Variable<int>(totalQuestions);
+    map['correct'] = Variable<int>(correct);
+    map['wrong'] = Variable<int>(wrong);
+    map['unanswered'] = Variable<int>(unanswered);
+    map['errors'] = Variable<int>(errors);
+    map['passed'] = Variable<bool>(passed);
+    map['wrong_question_ids_json'] = Variable<String>(wrongQuestionIdsJson);
+    map['unanswered_question_ids_json'] = Variable<String>(
+      unansweredQuestionIdsJson,
+    );
+    return map;
+  }
+
+  ExamSimulationsCompanion toCompanion(bool nullToAbsent) {
+    return ExamSimulationsCompanion(
+      id: Value(id),
+      kind: Value(kind),
+      completedAtUtcUs: Value(completedAtUtcUs),
+      durationSeconds: Value(durationSeconds),
+      totalQuestions: Value(totalQuestions),
+      correct: Value(correct),
+      wrong: Value(wrong),
+      unanswered: Value(unanswered),
+      errors: Value(errors),
+      passed: Value(passed),
+      wrongQuestionIdsJson: Value(wrongQuestionIdsJson),
+      unansweredQuestionIdsJson: Value(unansweredQuestionIdsJson),
+    );
+  }
+
+  factory ExamSimulation.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return ExamSimulation(
+      id: serializer.fromJson<int>(json['id']),
+      kind: serializer.fromJson<String>(json['kind']),
+      completedAtUtcUs: serializer.fromJson<int>(json['completedAtUtcUs']),
+      durationSeconds: serializer.fromJson<int>(json['durationSeconds']),
+      totalQuestions: serializer.fromJson<int>(json['totalQuestions']),
+      correct: serializer.fromJson<int>(json['correct']),
+      wrong: serializer.fromJson<int>(json['wrong']),
+      unanswered: serializer.fromJson<int>(json['unanswered']),
+      errors: serializer.fromJson<int>(json['errors']),
+      passed: serializer.fromJson<bool>(json['passed']),
+      wrongQuestionIdsJson: serializer.fromJson<String>(
+        json['wrongQuestionIdsJson'],
+      ),
+      unansweredQuestionIdsJson: serializer.fromJson<String>(
+        json['unansweredQuestionIdsJson'],
+      ),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'id': serializer.toJson<int>(id),
+      'kind': serializer.toJson<String>(kind),
+      'completedAtUtcUs': serializer.toJson<int>(completedAtUtcUs),
+      'durationSeconds': serializer.toJson<int>(durationSeconds),
+      'totalQuestions': serializer.toJson<int>(totalQuestions),
+      'correct': serializer.toJson<int>(correct),
+      'wrong': serializer.toJson<int>(wrong),
+      'unanswered': serializer.toJson<int>(unanswered),
+      'errors': serializer.toJson<int>(errors),
+      'passed': serializer.toJson<bool>(passed),
+      'wrongQuestionIdsJson': serializer.toJson<String>(wrongQuestionIdsJson),
+      'unansweredQuestionIdsJson': serializer.toJson<String>(
+        unansweredQuestionIdsJson,
+      ),
+    };
+  }
+
+  ExamSimulation copyWith({
+    int? id,
+    String? kind,
+    int? completedAtUtcUs,
+    int? durationSeconds,
+    int? totalQuestions,
+    int? correct,
+    int? wrong,
+    int? unanswered,
+    int? errors,
+    bool? passed,
+    String? wrongQuestionIdsJson,
+    String? unansweredQuestionIdsJson,
+  }) => ExamSimulation(
+    id: id ?? this.id,
+    kind: kind ?? this.kind,
+    completedAtUtcUs: completedAtUtcUs ?? this.completedAtUtcUs,
+    durationSeconds: durationSeconds ?? this.durationSeconds,
+    totalQuestions: totalQuestions ?? this.totalQuestions,
+    correct: correct ?? this.correct,
+    wrong: wrong ?? this.wrong,
+    unanswered: unanswered ?? this.unanswered,
+    errors: errors ?? this.errors,
+    passed: passed ?? this.passed,
+    wrongQuestionIdsJson: wrongQuestionIdsJson ?? this.wrongQuestionIdsJson,
+    unansweredQuestionIdsJson:
+        unansweredQuestionIdsJson ?? this.unansweredQuestionIdsJson,
+  );
+  ExamSimulation copyWithCompanion(ExamSimulationsCompanion data) {
+    return ExamSimulation(
+      id: data.id.present ? data.id.value : this.id,
+      kind: data.kind.present ? data.kind.value : this.kind,
+      completedAtUtcUs: data.completedAtUtcUs.present
+          ? data.completedAtUtcUs.value
+          : this.completedAtUtcUs,
+      durationSeconds: data.durationSeconds.present
+          ? data.durationSeconds.value
+          : this.durationSeconds,
+      totalQuestions: data.totalQuestions.present
+          ? data.totalQuestions.value
+          : this.totalQuestions,
+      correct: data.correct.present ? data.correct.value : this.correct,
+      wrong: data.wrong.present ? data.wrong.value : this.wrong,
+      unanswered: data.unanswered.present
+          ? data.unanswered.value
+          : this.unanswered,
+      errors: data.errors.present ? data.errors.value : this.errors,
+      passed: data.passed.present ? data.passed.value : this.passed,
+      wrongQuestionIdsJson: data.wrongQuestionIdsJson.present
+          ? data.wrongQuestionIdsJson.value
+          : this.wrongQuestionIdsJson,
+      unansweredQuestionIdsJson: data.unansweredQuestionIdsJson.present
+          ? data.unansweredQuestionIdsJson.value
+          : this.unansweredQuestionIdsJson,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('ExamSimulation(')
+          ..write('id: $id, ')
+          ..write('kind: $kind, ')
+          ..write('completedAtUtcUs: $completedAtUtcUs, ')
+          ..write('durationSeconds: $durationSeconds, ')
+          ..write('totalQuestions: $totalQuestions, ')
+          ..write('correct: $correct, ')
+          ..write('wrong: $wrong, ')
+          ..write('unanswered: $unanswered, ')
+          ..write('errors: $errors, ')
+          ..write('passed: $passed, ')
+          ..write('wrongQuestionIdsJson: $wrongQuestionIdsJson, ')
+          ..write('unansweredQuestionIdsJson: $unansweredQuestionIdsJson')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode => Object.hash(
+    id,
+    kind,
+    completedAtUtcUs,
+    durationSeconds,
+    totalQuestions,
+    correct,
+    wrong,
+    unanswered,
+    errors,
+    passed,
+    wrongQuestionIdsJson,
+    unansweredQuestionIdsJson,
+  );
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is ExamSimulation &&
+          other.id == this.id &&
+          other.kind == this.kind &&
+          other.completedAtUtcUs == this.completedAtUtcUs &&
+          other.durationSeconds == this.durationSeconds &&
+          other.totalQuestions == this.totalQuestions &&
+          other.correct == this.correct &&
+          other.wrong == this.wrong &&
+          other.unanswered == this.unanswered &&
+          other.errors == this.errors &&
+          other.passed == this.passed &&
+          other.wrongQuestionIdsJson == this.wrongQuestionIdsJson &&
+          other.unansweredQuestionIdsJson == this.unansweredQuestionIdsJson);
+}
+
+class ExamSimulationsCompanion extends UpdateCompanion<ExamSimulation> {
+  final Value<int> id;
+  final Value<String> kind;
+  final Value<int> completedAtUtcUs;
+  final Value<int> durationSeconds;
+  final Value<int> totalQuestions;
+  final Value<int> correct;
+  final Value<int> wrong;
+  final Value<int> unanswered;
+  final Value<int> errors;
+  final Value<bool> passed;
+  final Value<String> wrongQuestionIdsJson;
+  final Value<String> unansweredQuestionIdsJson;
+  const ExamSimulationsCompanion({
+    this.id = const Value.absent(),
+    this.kind = const Value.absent(),
+    this.completedAtUtcUs = const Value.absent(),
+    this.durationSeconds = const Value.absent(),
+    this.totalQuestions = const Value.absent(),
+    this.correct = const Value.absent(),
+    this.wrong = const Value.absent(),
+    this.unanswered = const Value.absent(),
+    this.errors = const Value.absent(),
+    this.passed = const Value.absent(),
+    this.wrongQuestionIdsJson = const Value.absent(),
+    this.unansweredQuestionIdsJson = const Value.absent(),
+  });
+  ExamSimulationsCompanion.insert({
+    this.id = const Value.absent(),
+    this.kind = const Value.absent(),
+    required int completedAtUtcUs,
+    required int durationSeconds,
+    required int totalQuestions,
+    required int correct,
+    required int wrong,
+    required int unanswered,
+    required int errors,
+    required bool passed,
+    required String wrongQuestionIdsJson,
+    this.unansweredQuestionIdsJson = const Value.absent(),
+  }) : completedAtUtcUs = Value(completedAtUtcUs),
+       durationSeconds = Value(durationSeconds),
+       totalQuestions = Value(totalQuestions),
+       correct = Value(correct),
+       wrong = Value(wrong),
+       unanswered = Value(unanswered),
+       errors = Value(errors),
+       passed = Value(passed),
+       wrongQuestionIdsJson = Value(wrongQuestionIdsJson);
+  static Insertable<ExamSimulation> custom({
+    Expression<int>? id,
+    Expression<String>? kind,
+    Expression<int>? completedAtUtcUs,
+    Expression<int>? durationSeconds,
+    Expression<int>? totalQuestions,
+    Expression<int>? correct,
+    Expression<int>? wrong,
+    Expression<int>? unanswered,
+    Expression<int>? errors,
+    Expression<bool>? passed,
+    Expression<String>? wrongQuestionIdsJson,
+    Expression<String>? unansweredQuestionIdsJson,
+  }) {
+    return RawValuesInsertable({
+      if (id != null) 'id': id,
+      if (kind != null) 'kind': kind,
+      if (completedAtUtcUs != null) 'completed_at_utc_us': completedAtUtcUs,
+      if (durationSeconds != null) 'duration_seconds': durationSeconds,
+      if (totalQuestions != null) 'total_questions': totalQuestions,
+      if (correct != null) 'correct': correct,
+      if (wrong != null) 'wrong': wrong,
+      if (unanswered != null) 'unanswered': unanswered,
+      if (errors != null) 'errors': errors,
+      if (passed != null) 'passed': passed,
+      if (wrongQuestionIdsJson != null)
+        'wrong_question_ids_json': wrongQuestionIdsJson,
+      if (unansweredQuestionIdsJson != null)
+        'unanswered_question_ids_json': unansweredQuestionIdsJson,
+    });
+  }
+
+  ExamSimulationsCompanion copyWith({
+    Value<int>? id,
+    Value<String>? kind,
+    Value<int>? completedAtUtcUs,
+    Value<int>? durationSeconds,
+    Value<int>? totalQuestions,
+    Value<int>? correct,
+    Value<int>? wrong,
+    Value<int>? unanswered,
+    Value<int>? errors,
+    Value<bool>? passed,
+    Value<String>? wrongQuestionIdsJson,
+    Value<String>? unansweredQuestionIdsJson,
+  }) {
+    return ExamSimulationsCompanion(
+      id: id ?? this.id,
+      kind: kind ?? this.kind,
+      completedAtUtcUs: completedAtUtcUs ?? this.completedAtUtcUs,
+      durationSeconds: durationSeconds ?? this.durationSeconds,
+      totalQuestions: totalQuestions ?? this.totalQuestions,
+      correct: correct ?? this.correct,
+      wrong: wrong ?? this.wrong,
+      unanswered: unanswered ?? this.unanswered,
+      errors: errors ?? this.errors,
+      passed: passed ?? this.passed,
+      wrongQuestionIdsJson: wrongQuestionIdsJson ?? this.wrongQuestionIdsJson,
+      unansweredQuestionIdsJson:
+          unansweredQuestionIdsJson ?? this.unansweredQuestionIdsJson,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (id.present) {
+      map['id'] = Variable<int>(id.value);
+    }
+    if (kind.present) {
+      map['kind'] = Variable<String>(kind.value);
+    }
+    if (completedAtUtcUs.present) {
+      map['completed_at_utc_us'] = Variable<int>(completedAtUtcUs.value);
+    }
+    if (durationSeconds.present) {
+      map['duration_seconds'] = Variable<int>(durationSeconds.value);
+    }
+    if (totalQuestions.present) {
+      map['total_questions'] = Variable<int>(totalQuestions.value);
+    }
+    if (correct.present) {
+      map['correct'] = Variable<int>(correct.value);
+    }
+    if (wrong.present) {
+      map['wrong'] = Variable<int>(wrong.value);
+    }
+    if (unanswered.present) {
+      map['unanswered'] = Variable<int>(unanswered.value);
+    }
+    if (errors.present) {
+      map['errors'] = Variable<int>(errors.value);
+    }
+    if (passed.present) {
+      map['passed'] = Variable<bool>(passed.value);
+    }
+    if (wrongQuestionIdsJson.present) {
+      map['wrong_question_ids_json'] = Variable<String>(
+        wrongQuestionIdsJson.value,
+      );
+    }
+    if (unansweredQuestionIdsJson.present) {
+      map['unanswered_question_ids_json'] = Variable<String>(
+        unansweredQuestionIdsJson.value,
+      );
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('ExamSimulationsCompanion(')
+          ..write('id: $id, ')
+          ..write('kind: $kind, ')
+          ..write('completedAtUtcUs: $completedAtUtcUs, ')
+          ..write('durationSeconds: $durationSeconds, ')
+          ..write('totalQuestions: $totalQuestions, ')
+          ..write('correct: $correct, ')
+          ..write('wrong: $wrong, ')
+          ..write('unanswered: $unanswered, ')
+          ..write('errors: $errors, ')
+          ..write('passed: $passed, ')
+          ..write('wrongQuestionIdsJson: $wrongQuestionIdsJson, ')
+          ..write('unansweredQuestionIdsJson: $unansweredQuestionIdsJson')
+          ..write(')'))
+        .toString();
+  }
+}
+
+class $ChapterPracticeSessionsTable extends ChapterPracticeSessions
+    with TableInfo<$ChapterPracticeSessionsTable, ChapterPracticeSession> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $ChapterPracticeSessionsTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _idMeta = const VerificationMeta('id');
+  @override
+  late final GeneratedColumn<int> id = GeneratedColumn<int>(
+    'id',
+    aliasedName,
+    false,
+    hasAutoIncrement: true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultConstraints: GeneratedColumn.constraintIsAlways(
+      'PRIMARY KEY AUTOINCREMENT',
+    ),
+  );
+  static const VerificationMeta _chapterIdMeta = const VerificationMeta(
+    'chapterId',
+  );
+  @override
+  late final GeneratedColumn<String> chapterId = GeneratedColumn<String>(
+    'chapter_id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _completedAtUtcUsMeta = const VerificationMeta(
+    'completedAtUtcUs',
+  );
+  @override
+  late final GeneratedColumn<int> completedAtUtcUs = GeneratedColumn<int>(
+    'completed_at_utc_us',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _answeredMeta = const VerificationMeta(
+    'answered',
+  );
+  @override
+  late final GeneratedColumn<int> answered = GeneratedColumn<int>(
+    'answered',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _correctMeta = const VerificationMeta(
+    'correct',
+  );
+  @override
+  late final GeneratedColumn<int> correct = GeneratedColumn<int>(
+    'correct',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _wrongMeta = const VerificationMeta('wrong');
+  @override
+  late final GeneratedColumn<int> wrong = GeneratedColumn<int>(
+    'wrong',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [
+    id,
+    chapterId,
+    completedAtUtcUs,
+    answered,
+    correct,
+    wrong,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'chapter_practice_sessions';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<ChapterPracticeSession> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('id')) {
+      context.handle(_idMeta, id.isAcceptableOrUnknown(data['id']!, _idMeta));
+    }
+    if (data.containsKey('chapter_id')) {
+      context.handle(
+        _chapterIdMeta,
+        chapterId.isAcceptableOrUnknown(data['chapter_id']!, _chapterIdMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_chapterIdMeta);
+    }
+    if (data.containsKey('completed_at_utc_us')) {
+      context.handle(
+        _completedAtUtcUsMeta,
+        completedAtUtcUs.isAcceptableOrUnknown(
+          data['completed_at_utc_us']!,
+          _completedAtUtcUsMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_completedAtUtcUsMeta);
+    }
+    if (data.containsKey('answered')) {
+      context.handle(
+        _answeredMeta,
+        answered.isAcceptableOrUnknown(data['answered']!, _answeredMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_answeredMeta);
+    }
+    if (data.containsKey('correct')) {
+      context.handle(
+        _correctMeta,
+        correct.isAcceptableOrUnknown(data['correct']!, _correctMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_correctMeta);
+    }
+    if (data.containsKey('wrong')) {
+      context.handle(
+        _wrongMeta,
+        wrong.isAcceptableOrUnknown(data['wrong']!, _wrongMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_wrongMeta);
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {id};
+  @override
+  ChapterPracticeSession map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return ChapterPracticeSession(
+      id: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}id'],
+      )!,
+      chapterId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}chapter_id'],
+      )!,
+      completedAtUtcUs: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}completed_at_utc_us'],
+      )!,
+      answered: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}answered'],
+      )!,
+      correct: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}correct'],
+      )!,
+      wrong: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}wrong'],
+      )!,
+    );
+  }
+
+  @override
+  $ChapterPracticeSessionsTable createAlias(String alias) {
+    return $ChapterPracticeSessionsTable(attachedDatabase, alias);
+  }
+}
+
+class ChapterPracticeSession extends DataClass
+    implements Insertable<ChapterPracticeSession> {
+  final int id;
+  final String chapterId;
+  final int completedAtUtcUs;
+  final int answered;
+  final int correct;
+  final int wrong;
+  const ChapterPracticeSession({
+    required this.id,
+    required this.chapterId,
+    required this.completedAtUtcUs,
+    required this.answered,
+    required this.correct,
+    required this.wrong,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['id'] = Variable<int>(id);
+    map['chapter_id'] = Variable<String>(chapterId);
+    map['completed_at_utc_us'] = Variable<int>(completedAtUtcUs);
+    map['answered'] = Variable<int>(answered);
+    map['correct'] = Variable<int>(correct);
+    map['wrong'] = Variable<int>(wrong);
+    return map;
+  }
+
+  ChapterPracticeSessionsCompanion toCompanion(bool nullToAbsent) {
+    return ChapterPracticeSessionsCompanion(
+      id: Value(id),
+      chapterId: Value(chapterId),
+      completedAtUtcUs: Value(completedAtUtcUs),
+      answered: Value(answered),
+      correct: Value(correct),
+      wrong: Value(wrong),
+    );
+  }
+
+  factory ChapterPracticeSession.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return ChapterPracticeSession(
+      id: serializer.fromJson<int>(json['id']),
+      chapterId: serializer.fromJson<String>(json['chapterId']),
+      completedAtUtcUs: serializer.fromJson<int>(json['completedAtUtcUs']),
+      answered: serializer.fromJson<int>(json['answered']),
+      correct: serializer.fromJson<int>(json['correct']),
+      wrong: serializer.fromJson<int>(json['wrong']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'id': serializer.toJson<int>(id),
+      'chapterId': serializer.toJson<String>(chapterId),
+      'completedAtUtcUs': serializer.toJson<int>(completedAtUtcUs),
+      'answered': serializer.toJson<int>(answered),
+      'correct': serializer.toJson<int>(correct),
+      'wrong': serializer.toJson<int>(wrong),
+    };
+  }
+
+  ChapterPracticeSession copyWith({
+    int? id,
+    String? chapterId,
+    int? completedAtUtcUs,
+    int? answered,
+    int? correct,
+    int? wrong,
+  }) => ChapterPracticeSession(
+    id: id ?? this.id,
+    chapterId: chapterId ?? this.chapterId,
+    completedAtUtcUs: completedAtUtcUs ?? this.completedAtUtcUs,
+    answered: answered ?? this.answered,
+    correct: correct ?? this.correct,
+    wrong: wrong ?? this.wrong,
+  );
+  ChapterPracticeSession copyWithCompanion(
+    ChapterPracticeSessionsCompanion data,
+  ) {
+    return ChapterPracticeSession(
+      id: data.id.present ? data.id.value : this.id,
+      chapterId: data.chapterId.present ? data.chapterId.value : this.chapterId,
+      completedAtUtcUs: data.completedAtUtcUs.present
+          ? data.completedAtUtcUs.value
+          : this.completedAtUtcUs,
+      answered: data.answered.present ? data.answered.value : this.answered,
+      correct: data.correct.present ? data.correct.value : this.correct,
+      wrong: data.wrong.present ? data.wrong.value : this.wrong,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('ChapterPracticeSession(')
+          ..write('id: $id, ')
+          ..write('chapterId: $chapterId, ')
+          ..write('completedAtUtcUs: $completedAtUtcUs, ')
+          ..write('answered: $answered, ')
+          ..write('correct: $correct, ')
+          ..write('wrong: $wrong')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode =>
+      Object.hash(id, chapterId, completedAtUtcUs, answered, correct, wrong);
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is ChapterPracticeSession &&
+          other.id == this.id &&
+          other.chapterId == this.chapterId &&
+          other.completedAtUtcUs == this.completedAtUtcUs &&
+          other.answered == this.answered &&
+          other.correct == this.correct &&
+          other.wrong == this.wrong);
+}
+
+class ChapterPracticeSessionsCompanion
+    extends UpdateCompanion<ChapterPracticeSession> {
+  final Value<int> id;
+  final Value<String> chapterId;
+  final Value<int> completedAtUtcUs;
+  final Value<int> answered;
+  final Value<int> correct;
+  final Value<int> wrong;
+  const ChapterPracticeSessionsCompanion({
+    this.id = const Value.absent(),
+    this.chapterId = const Value.absent(),
+    this.completedAtUtcUs = const Value.absent(),
+    this.answered = const Value.absent(),
+    this.correct = const Value.absent(),
+    this.wrong = const Value.absent(),
+  });
+  ChapterPracticeSessionsCompanion.insert({
+    this.id = const Value.absent(),
+    required String chapterId,
+    required int completedAtUtcUs,
+    required int answered,
+    required int correct,
+    required int wrong,
+  }) : chapterId = Value(chapterId),
+       completedAtUtcUs = Value(completedAtUtcUs),
+       answered = Value(answered),
+       correct = Value(correct),
+       wrong = Value(wrong);
+  static Insertable<ChapterPracticeSession> custom({
+    Expression<int>? id,
+    Expression<String>? chapterId,
+    Expression<int>? completedAtUtcUs,
+    Expression<int>? answered,
+    Expression<int>? correct,
+    Expression<int>? wrong,
+  }) {
+    return RawValuesInsertable({
+      if (id != null) 'id': id,
+      if (chapterId != null) 'chapter_id': chapterId,
+      if (completedAtUtcUs != null) 'completed_at_utc_us': completedAtUtcUs,
+      if (answered != null) 'answered': answered,
+      if (correct != null) 'correct': correct,
+      if (wrong != null) 'wrong': wrong,
+    });
+  }
+
+  ChapterPracticeSessionsCompanion copyWith({
+    Value<int>? id,
+    Value<String>? chapterId,
+    Value<int>? completedAtUtcUs,
+    Value<int>? answered,
+    Value<int>? correct,
+    Value<int>? wrong,
+  }) {
+    return ChapterPracticeSessionsCompanion(
+      id: id ?? this.id,
+      chapterId: chapterId ?? this.chapterId,
+      completedAtUtcUs: completedAtUtcUs ?? this.completedAtUtcUs,
+      answered: answered ?? this.answered,
+      correct: correct ?? this.correct,
+      wrong: wrong ?? this.wrong,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (id.present) {
+      map['id'] = Variable<int>(id.value);
+    }
+    if (chapterId.present) {
+      map['chapter_id'] = Variable<String>(chapterId.value);
+    }
+    if (completedAtUtcUs.present) {
+      map['completed_at_utc_us'] = Variable<int>(completedAtUtcUs.value);
+    }
+    if (answered.present) {
+      map['answered'] = Variable<int>(answered.value);
+    }
+    if (correct.present) {
+      map['correct'] = Variable<int>(correct.value);
+    }
+    if (wrong.present) {
+      map['wrong'] = Variable<int>(wrong.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('ChapterPracticeSessionsCompanion(')
+          ..write('id: $id, ')
+          ..write('chapterId: $chapterId, ')
+          ..write('completedAtUtcUs: $completedAtUtcUs, ')
+          ..write('answered: $answered, ')
+          ..write('correct: $correct, ')
+          ..write('wrong: $wrong')
+          ..write(')'))
+        .toString();
+  }
+}
+
 abstract class _$LearnerDatabase extends GeneratedDatabase {
   _$LearnerDatabase(QueryExecutor e) : super(e);
   $LearnerDatabaseManager get managers => $LearnerDatabaseManager(this);
@@ -1365,6 +2500,11 @@ abstract class _$LearnerDatabase extends GeneratedDatabase {
   late final $LearnerSessionsTable learnerSessions = $LearnerSessionsTable(
     this,
   );
+  late final $ExamSimulationsTable examSimulations = $ExamSimulationsTable(
+    this,
+  );
+  late final $ChapterPracticeSessionsTable chapterPracticeSessions =
+      $ChapterPracticeSessionsTable(this);
   @override
   Iterable<TableInfo<Table, Object?>> get allTables =>
       allSchemaEntities.whereType<TableInfo<Table, Object?>>();
@@ -1373,6 +2513,8 @@ abstract class _$LearnerDatabase extends GeneratedDatabase {
     learnerCards,
     learnerEvents,
     learnerSessions,
+    examSimulations,
+    chapterPracticeSessions,
   ];
 }
 
@@ -2120,6 +3262,610 @@ typedef $$LearnerSessionsTableProcessedTableManager =
       LearnerSession,
       PrefetchHooks Function()
     >;
+typedef $$ExamSimulationsTableCreateCompanionBuilder =
+    ExamSimulationsCompanion Function({
+      Value<int> id,
+      Value<String> kind,
+      required int completedAtUtcUs,
+      required int durationSeconds,
+      required int totalQuestions,
+      required int correct,
+      required int wrong,
+      required int unanswered,
+      required int errors,
+      required bool passed,
+      required String wrongQuestionIdsJson,
+      Value<String> unansweredQuestionIdsJson,
+    });
+typedef $$ExamSimulationsTableUpdateCompanionBuilder =
+    ExamSimulationsCompanion Function({
+      Value<int> id,
+      Value<String> kind,
+      Value<int> completedAtUtcUs,
+      Value<int> durationSeconds,
+      Value<int> totalQuestions,
+      Value<int> correct,
+      Value<int> wrong,
+      Value<int> unanswered,
+      Value<int> errors,
+      Value<bool> passed,
+      Value<String> wrongQuestionIdsJson,
+      Value<String> unansweredQuestionIdsJson,
+    });
+
+class $$ExamSimulationsTableFilterComposer
+    extends Composer<_$LearnerDatabase, $ExamSimulationsTable> {
+  $$ExamSimulationsTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<int> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get kind => $composableBuilder(
+    column: $table.kind,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get completedAtUtcUs => $composableBuilder(
+    column: $table.completedAtUtcUs,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get durationSeconds => $composableBuilder(
+    column: $table.durationSeconds,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get totalQuestions => $composableBuilder(
+    column: $table.totalQuestions,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get correct => $composableBuilder(
+    column: $table.correct,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get wrong => $composableBuilder(
+    column: $table.wrong,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get unanswered => $composableBuilder(
+    column: $table.unanswered,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get errors => $composableBuilder(
+    column: $table.errors,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<bool> get passed => $composableBuilder(
+    column: $table.passed,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get wrongQuestionIdsJson => $composableBuilder(
+    column: $table.wrongQuestionIdsJson,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get unansweredQuestionIdsJson => $composableBuilder(
+    column: $table.unansweredQuestionIdsJson,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$ExamSimulationsTableOrderingComposer
+    extends Composer<_$LearnerDatabase, $ExamSimulationsTable> {
+  $$ExamSimulationsTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<int> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get kind => $composableBuilder(
+    column: $table.kind,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get completedAtUtcUs => $composableBuilder(
+    column: $table.completedAtUtcUs,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get durationSeconds => $composableBuilder(
+    column: $table.durationSeconds,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get totalQuestions => $composableBuilder(
+    column: $table.totalQuestions,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get correct => $composableBuilder(
+    column: $table.correct,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get wrong => $composableBuilder(
+    column: $table.wrong,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get unanswered => $composableBuilder(
+    column: $table.unanswered,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get errors => $composableBuilder(
+    column: $table.errors,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<bool> get passed => $composableBuilder(
+    column: $table.passed,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get wrongQuestionIdsJson => $composableBuilder(
+    column: $table.wrongQuestionIdsJson,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get unansweredQuestionIdsJson => $composableBuilder(
+    column: $table.unansweredQuestionIdsJson,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$ExamSimulationsTableAnnotationComposer
+    extends Composer<_$LearnerDatabase, $ExamSimulationsTable> {
+  $$ExamSimulationsTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<int> get id =>
+      $composableBuilder(column: $table.id, builder: (column) => column);
+
+  GeneratedColumn<String> get kind =>
+      $composableBuilder(column: $table.kind, builder: (column) => column);
+
+  GeneratedColumn<int> get completedAtUtcUs => $composableBuilder(
+    column: $table.completedAtUtcUs,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<int> get durationSeconds => $composableBuilder(
+    column: $table.durationSeconds,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<int> get totalQuestions => $composableBuilder(
+    column: $table.totalQuestions,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<int> get correct =>
+      $composableBuilder(column: $table.correct, builder: (column) => column);
+
+  GeneratedColumn<int> get wrong =>
+      $composableBuilder(column: $table.wrong, builder: (column) => column);
+
+  GeneratedColumn<int> get unanswered => $composableBuilder(
+    column: $table.unanswered,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<int> get errors =>
+      $composableBuilder(column: $table.errors, builder: (column) => column);
+
+  GeneratedColumn<bool> get passed =>
+      $composableBuilder(column: $table.passed, builder: (column) => column);
+
+  GeneratedColumn<String> get wrongQuestionIdsJson => $composableBuilder(
+    column: $table.wrongQuestionIdsJson,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get unansweredQuestionIdsJson => $composableBuilder(
+    column: $table.unansweredQuestionIdsJson,
+    builder: (column) => column,
+  );
+}
+
+class $$ExamSimulationsTableTableManager
+    extends
+        RootTableManager<
+          _$LearnerDatabase,
+          $ExamSimulationsTable,
+          ExamSimulation,
+          $$ExamSimulationsTableFilterComposer,
+          $$ExamSimulationsTableOrderingComposer,
+          $$ExamSimulationsTableAnnotationComposer,
+          $$ExamSimulationsTableCreateCompanionBuilder,
+          $$ExamSimulationsTableUpdateCompanionBuilder,
+          (
+            ExamSimulation,
+            BaseReferences<
+              _$LearnerDatabase,
+              $ExamSimulationsTable,
+              ExamSimulation
+            >,
+          ),
+          ExamSimulation,
+          PrefetchHooks Function()
+        > {
+  $$ExamSimulationsTableTableManager(
+    _$LearnerDatabase db,
+    $ExamSimulationsTable table,
+  ) : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$ExamSimulationsTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () =>
+              $$ExamSimulationsTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () =>
+              $$ExamSimulationsTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<int> id = const Value.absent(),
+                Value<String> kind = const Value.absent(),
+                Value<int> completedAtUtcUs = const Value.absent(),
+                Value<int> durationSeconds = const Value.absent(),
+                Value<int> totalQuestions = const Value.absent(),
+                Value<int> correct = const Value.absent(),
+                Value<int> wrong = const Value.absent(),
+                Value<int> unanswered = const Value.absent(),
+                Value<int> errors = const Value.absent(),
+                Value<bool> passed = const Value.absent(),
+                Value<String> wrongQuestionIdsJson = const Value.absent(),
+                Value<String> unansweredQuestionIdsJson = const Value.absent(),
+              }) => ExamSimulationsCompanion(
+                id: id,
+                kind: kind,
+                completedAtUtcUs: completedAtUtcUs,
+                durationSeconds: durationSeconds,
+                totalQuestions: totalQuestions,
+                correct: correct,
+                wrong: wrong,
+                unanswered: unanswered,
+                errors: errors,
+                passed: passed,
+                wrongQuestionIdsJson: wrongQuestionIdsJson,
+                unansweredQuestionIdsJson: unansweredQuestionIdsJson,
+              ),
+          createCompanionCallback:
+              ({
+                Value<int> id = const Value.absent(),
+                Value<String> kind = const Value.absent(),
+                required int completedAtUtcUs,
+                required int durationSeconds,
+                required int totalQuestions,
+                required int correct,
+                required int wrong,
+                required int unanswered,
+                required int errors,
+                required bool passed,
+                required String wrongQuestionIdsJson,
+                Value<String> unansweredQuestionIdsJson = const Value.absent(),
+              }) => ExamSimulationsCompanion.insert(
+                id: id,
+                kind: kind,
+                completedAtUtcUs: completedAtUtcUs,
+                durationSeconds: durationSeconds,
+                totalQuestions: totalQuestions,
+                correct: correct,
+                wrong: wrong,
+                unanswered: unanswered,
+                errors: errors,
+                passed: passed,
+                wrongQuestionIdsJson: wrongQuestionIdsJson,
+                unansweredQuestionIdsJson: unansweredQuestionIdsJson,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$ExamSimulationsTable, ExamSimulation>(table),
+                  BaseReferences<
+                    _$LearnerDatabase,
+                    $ExamSimulationsTable,
+                    ExamSimulation
+                  >(db, table, e),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$ExamSimulationsTableProcessedTableManager =
+    ProcessedTableManager<
+      _$LearnerDatabase,
+      $ExamSimulationsTable,
+      ExamSimulation,
+      $$ExamSimulationsTableFilterComposer,
+      $$ExamSimulationsTableOrderingComposer,
+      $$ExamSimulationsTableAnnotationComposer,
+      $$ExamSimulationsTableCreateCompanionBuilder,
+      $$ExamSimulationsTableUpdateCompanionBuilder,
+      (
+        ExamSimulation,
+        BaseReferences<
+          _$LearnerDatabase,
+          $ExamSimulationsTable,
+          ExamSimulation
+        >,
+      ),
+      ExamSimulation,
+      PrefetchHooks Function()
+    >;
+typedef $$ChapterPracticeSessionsTableCreateCompanionBuilder =
+    ChapterPracticeSessionsCompanion Function({
+      Value<int> id,
+      required String chapterId,
+      required int completedAtUtcUs,
+      required int answered,
+      required int correct,
+      required int wrong,
+    });
+typedef $$ChapterPracticeSessionsTableUpdateCompanionBuilder =
+    ChapterPracticeSessionsCompanion Function({
+      Value<int> id,
+      Value<String> chapterId,
+      Value<int> completedAtUtcUs,
+      Value<int> answered,
+      Value<int> correct,
+      Value<int> wrong,
+    });
+
+class $$ChapterPracticeSessionsTableFilterComposer
+    extends Composer<_$LearnerDatabase, $ChapterPracticeSessionsTable> {
+  $$ChapterPracticeSessionsTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<int> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get chapterId => $composableBuilder(
+    column: $table.chapterId,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get completedAtUtcUs => $composableBuilder(
+    column: $table.completedAtUtcUs,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get answered => $composableBuilder(
+    column: $table.answered,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get correct => $composableBuilder(
+    column: $table.correct,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get wrong => $composableBuilder(
+    column: $table.wrong,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$ChapterPracticeSessionsTableOrderingComposer
+    extends Composer<_$LearnerDatabase, $ChapterPracticeSessionsTable> {
+  $$ChapterPracticeSessionsTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<int> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get chapterId => $composableBuilder(
+    column: $table.chapterId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get completedAtUtcUs => $composableBuilder(
+    column: $table.completedAtUtcUs,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get answered => $composableBuilder(
+    column: $table.answered,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get correct => $composableBuilder(
+    column: $table.correct,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get wrong => $composableBuilder(
+    column: $table.wrong,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$ChapterPracticeSessionsTableAnnotationComposer
+    extends Composer<_$LearnerDatabase, $ChapterPracticeSessionsTable> {
+  $$ChapterPracticeSessionsTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<int> get id =>
+      $composableBuilder(column: $table.id, builder: (column) => column);
+
+  GeneratedColumn<String> get chapterId =>
+      $composableBuilder(column: $table.chapterId, builder: (column) => column);
+
+  GeneratedColumn<int> get completedAtUtcUs => $composableBuilder(
+    column: $table.completedAtUtcUs,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<int> get answered =>
+      $composableBuilder(column: $table.answered, builder: (column) => column);
+
+  GeneratedColumn<int> get correct =>
+      $composableBuilder(column: $table.correct, builder: (column) => column);
+
+  GeneratedColumn<int> get wrong =>
+      $composableBuilder(column: $table.wrong, builder: (column) => column);
+}
+
+class $$ChapterPracticeSessionsTableTableManager
+    extends
+        RootTableManager<
+          _$LearnerDatabase,
+          $ChapterPracticeSessionsTable,
+          ChapterPracticeSession,
+          $$ChapterPracticeSessionsTableFilterComposer,
+          $$ChapterPracticeSessionsTableOrderingComposer,
+          $$ChapterPracticeSessionsTableAnnotationComposer,
+          $$ChapterPracticeSessionsTableCreateCompanionBuilder,
+          $$ChapterPracticeSessionsTableUpdateCompanionBuilder,
+          (
+            ChapterPracticeSession,
+            BaseReferences<
+              _$LearnerDatabase,
+              $ChapterPracticeSessionsTable,
+              ChapterPracticeSession
+            >,
+          ),
+          ChapterPracticeSession,
+          PrefetchHooks Function()
+        > {
+  $$ChapterPracticeSessionsTableTableManager(
+    _$LearnerDatabase db,
+    $ChapterPracticeSessionsTable table,
+  ) : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$ChapterPracticeSessionsTableFilterComposer(
+                $db: db,
+                $table: table,
+              ),
+          createOrderingComposer: () =>
+              $$ChapterPracticeSessionsTableOrderingComposer(
+                $db: db,
+                $table: table,
+              ),
+          createComputedFieldComposer: () =>
+              $$ChapterPracticeSessionsTableAnnotationComposer(
+                $db: db,
+                $table: table,
+              ),
+          updateCompanionCallback:
+              ({
+                Value<int> id = const Value.absent(),
+                Value<String> chapterId = const Value.absent(),
+                Value<int> completedAtUtcUs = const Value.absent(),
+                Value<int> answered = const Value.absent(),
+                Value<int> correct = const Value.absent(),
+                Value<int> wrong = const Value.absent(),
+              }) => ChapterPracticeSessionsCompanion(
+                id: id,
+                chapterId: chapterId,
+                completedAtUtcUs: completedAtUtcUs,
+                answered: answered,
+                correct: correct,
+                wrong: wrong,
+              ),
+          createCompanionCallback:
+              ({
+                Value<int> id = const Value.absent(),
+                required String chapterId,
+                required int completedAtUtcUs,
+                required int answered,
+                required int correct,
+                required int wrong,
+              }) => ChapterPracticeSessionsCompanion.insert(
+                id: id,
+                chapterId: chapterId,
+                completedAtUtcUs: completedAtUtcUs,
+                answered: answered,
+                correct: correct,
+                wrong: wrong,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<
+                    $ChapterPracticeSessionsTable,
+                    ChapterPracticeSession
+                  >(table),
+                  BaseReferences<
+                    _$LearnerDatabase,
+                    $ChapterPracticeSessionsTable,
+                    ChapterPracticeSession
+                  >(db, table, e),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$ChapterPracticeSessionsTableProcessedTableManager =
+    ProcessedTableManager<
+      _$LearnerDatabase,
+      $ChapterPracticeSessionsTable,
+      ChapterPracticeSession,
+      $$ChapterPracticeSessionsTableFilterComposer,
+      $$ChapterPracticeSessionsTableOrderingComposer,
+      $$ChapterPracticeSessionsTableAnnotationComposer,
+      $$ChapterPracticeSessionsTableCreateCompanionBuilder,
+      $$ChapterPracticeSessionsTableUpdateCompanionBuilder,
+      (
+        ChapterPracticeSession,
+        BaseReferences<
+          _$LearnerDatabase,
+          $ChapterPracticeSessionsTable,
+          ChapterPracticeSession
+        >,
+      ),
+      ChapterPracticeSession,
+      PrefetchHooks Function()
+    >;
 
 class $LearnerDatabaseManager {
   final _$LearnerDatabase _db;
@@ -2130,4 +3876,11 @@ class $LearnerDatabaseManager {
       $$LearnerEventsTableTableManager(_db, _db.learnerEvents);
   $$LearnerSessionsTableTableManager get learnerSessions =>
       $$LearnerSessionsTableTableManager(_db, _db.learnerSessions);
+  $$ExamSimulationsTableTableManager get examSimulations =>
+      $$ExamSimulationsTableTableManager(_db, _db.examSimulations);
+  $$ChapterPracticeSessionsTableTableManager get chapterPracticeSessions =>
+      $$ChapterPracticeSessionsTableTableManager(
+        _db,
+        _db.chapterPracticeSessions,
+      );
 }
