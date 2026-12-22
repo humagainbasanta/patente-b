@@ -9,21 +9,29 @@ import '../../app/app_settings.dart';
 import '../../app/learner_progress_snapshot.dart';
 import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
+import '../../core/content/official_quiz_repository.dart';
 import '../../ui/ui.dart';
+import '../exam/exam_word_helper.dart';
+import '../exam/official_figure_view.dart';
+import '../exam/word_help_row.dart';
 import 'lesson_step_helpers.dart';
 
 class _PlayableStep {
   const _PlayableStep({
-    required this.exercise,
     required this.cardId,
+    this.exercise,
+    this.officialQuestion,
     this.isRepair = false,
     this.queueReason,
-  });
+  }) : assert(exercise != null || officialQuestion != null);
 
-  final ContentExercise exercise;
+  final ContentExercise? exercise;
+  final OfficialQuizQuestion? officialQuestion;
   final String cardId;
   final bool isRepair;
   final QueueReason? queueReason;
+
+  bool get isOfficial => officialQuestion != null;
 }
 
 class _PendingFeedback {
@@ -148,8 +156,8 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           final events = await store.eventsForCard(cardId);
           if (events.isNotEmpty) eventsByCard[cardId] = events;
         }
-        final ids = strugglingCardIds(eventsByCard);
-        for (final cardId in ids) {
+        final vocabIds = strugglingCardIds(eventsByCard);
+        for (final cardId in vocabIds) {
           final conceptId = cardId.split('|').first;
           final ex = stepByCardId[cardId] ?? stepByConceptId[conceptId];
           if (ex != null) {
@@ -160,6 +168,29 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                 queueReason: QueueReason.misconception,
               ),
             );
+          }
+        }
+        // Also include any struggling official Ministry quiz questions.
+        final snapshot = ref.read(learnerProgressProvider).value;
+        final strugglingOfficialIds = (snapshot?.strugglingCards ?? const [])
+            .map(OfficialQuizRepository.questionIdFromCardId)
+            .whereType<int>()
+            .toList();
+        if (strugglingOfficialIds.isNotEmpty) {
+          final officialQuiz = await ref.read(
+            officialQuizRepositoryProvider.future,
+          );
+          for (final qid in strugglingOfficialIds) {
+            final q = officialQuiz.getQuestion(qid);
+            if (q != null) {
+              built.add(
+                _PlayableStep(
+                  officialQuestion: q,
+                  cardId: q.cardId,
+                  queueReason: QueueReason.misconception,
+                ),
+              );
+            }
           }
         }
       } else if (widget.voluntaryExtraPractice) {
@@ -328,7 +359,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     _pendingFeedback = null;
     if (_currentIndex < _steps.length) {
       final ex = _steps[_currentIndex].exercise;
-      if (ex.type == 'order') {
+      if (ex != null && ex.type == 'order') {
         _availableTokens = LessonStepHelpers.shuffledTokens(ex);
         _placedTokens = [];
       } else {
@@ -362,7 +393,28 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
   }
 
   void _evaluateCurrentStep({bool revealAnswer = false}) {
-    final ex = _steps[_currentIndex].exercise;
+    final playable = _steps[_currentIndex];
+    if (playable.isOfficial) {
+      final q = playable.officialQuestion!;
+      final response = TrueFalseResponse(
+        expected: q.answer,
+        answer: revealAnswer ? null : _selectedTrueFalse,
+      );
+      final gradeResult = response.grade();
+      final userDisplay = revealAnswer || _selectedTrueFalse == null
+          ? null
+          : (_selectedTrueFalse! ? 'Vero' : 'Falso');
+      setState(() {
+        _pendingFeedback = _PendingFeedback(
+          response: response,
+          gradeResult: gradeResult,
+          revealedBeforeRecall: revealAnswer,
+          userAnswerDisplay: userDisplay,
+        );
+      });
+      return;
+    }
+    final ex = playable.exercise!;
     final response = revealAnswer
         ? LessonStepHelpers.buildResponse(ex)
         : LessonStepHelpers.buildResponse(
@@ -444,7 +496,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           for (var i = 0; i < _steps.length; i++)
             QueueItem(
               _steps[i].cardId,
-              _steps[i].exercise.conceptId,
+              _steps[i].exercise?.conceptId ?? _steps[i].cardId,
               QueueReason.review,
             ),
         ];
@@ -453,7 +505,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           _currentIndex,
           QueueItem(
             playable.cardId,
-            playable.exercise.conceptId,
+            playable.exercise?.conceptId ?? playable.cardId,
             QueueReason.learningStep,
           ),
           gap: 3,
@@ -465,6 +517,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           ..._steps.take(insertAt),
           _PlayableStep(
             exercise: playable.exercise,
+            officialQuestion: playable.officialQuestion,
             cardId: playable.cardId,
             isRepair: true,
           ),
@@ -551,13 +604,19 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     setState(() {});
   }
 
-  bool _canCheckCurrent(ContentExercise ex) => switch (ex.type) {
-    'choice' || 'image_choice' || 'listen_choice' => _selectedOptionId != null,
-    'typed' => _typedController.text.trim().isNotEmpty,
-    'true_false' => _selectedTrueFalse != null,
-    'order' => _placedTokens.isNotEmpty,
-    _ => true,
-  };
+  bool _canCheckPlayable(_PlayableStep playable) {
+    if (playable.isOfficial) return _selectedTrueFalse != null;
+    final ex = playable.exercise!;
+    return switch (ex.type) {
+      'choice' ||
+      'image_choice' ||
+      'listen_choice' => _selectedOptionId != null,
+      'typed' => _typedController.text.trim().isNotEmpty,
+      'true_false' => _selectedTrueFalse != null,
+      'order' => _placedTokens.isNotEmpty,
+      _ => true,
+    };
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -593,7 +652,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
 
         final playable = _steps[_currentIndex];
         final ex = playable.exercise;
-        final concept = content.getConcept(ex.conceptId)!;
+        final concept = ex == null ? null : content.getConcept(ex.conceptId);
         final colors = Theme.of(context).colorScheme;
 
         return Scaffold(
@@ -668,15 +727,23 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                                   ],
                                 ),
                                 const SizedBox(height: AppSpacing.space3),
-                                _buildExerciseBody(
-                                  context,
-                                  l10n,
-                                  ex,
-                                  concept,
-                                  content,
-                                  speech,
-                                  settings,
-                                ),
+                                if (playable.isOfficial)
+                                  _buildOfficialQuestionBody(
+                                    context,
+                                    l10n,
+                                    playable.officialQuestion!,
+                                    speech,
+                                  )
+                                else
+                                  _buildExerciseBody(
+                                    context,
+                                    l10n,
+                                    ex!,
+                                    concept!,
+                                    content,
+                                    speech,
+                                    settings,
+                                  ),
                               ],
                             ),
                           ),
@@ -685,7 +752,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                           _buildDockedFeedbackSheet(
                             context,
                             l10n,
-                            ex,
+                            playable,
                             concept,
                             content,
                             speech,
@@ -697,7 +764,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                           _buildBottomActionBar(
                             context,
                             l10n,
-                            ex,
+                            playable,
                             content,
                             speech,
                           ),
@@ -710,6 +777,66 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           ),
         );
       },
+    );
+  }
+
+  Widget _buildOfficialQuestionBody(
+    BuildContext context,
+    AppLocalizations l10n,
+    OfficialQuizQuestion question,
+    UiSpeechController speech,
+  ) {
+    final locked = _pendingFeedback != null;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (question.figureAssetPath != null) ...[
+          OfficialFigureView(
+            assetPath: question.figureAssetPath!,
+            semanticLabel: 'Quiz #${question.id}',
+          ),
+          const SizedBox(height: AppSpacing.space3),
+        ],
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(AppSpacing.space4),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  question.text,
+                  style: context.appTypography.italianSentence,
+                ),
+                const SizedBox(height: AppSpacing.space3),
+                AudioControlBar(controller: speech, italianText: question.text),
+              ],
+            ),
+          ),
+        ),
+        const SizedBox(height: AppSpacing.space4),
+        Wrap(
+          spacing: AppSpacing.space3,
+          runSpacing: AppSpacing.space3,
+          children: [
+            _TrueFalseButton(
+              key: const Key('lesson_tf_true'),
+              label: l10n.examTrueLabel,
+              icon: Icons.check_circle_outline_rounded,
+              selected: _selectedTrueFalse == true,
+              enabled: !locked,
+              onTap: () => setState(() => _selectedTrueFalse = true),
+            ),
+            _TrueFalseButton(
+              key: const Key('lesson_tf_false'),
+              label: l10n.examFalseLabel,
+              icon: Icons.cancel_outlined,
+              selected: _selectedTrueFalse == false,
+              enabled: !locked,
+              onTap: () => setState(() => _selectedTrueFalse = false),
+            ),
+          ],
+        ),
+      ],
     );
   }
 
@@ -942,7 +1069,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
               decoration: InputDecoration(labelText: l10n.lessonTypeHint),
               onChanged: (_) => setState(() {}),
               onSubmitted: (_) {
-                if (!locked && _canCheckCurrent(ex)) {
+                if (!locked && _canCheckPlayable(_steps[_currentIndex])) {
                   _evaluateCurrentStep();
                 }
               },
@@ -1108,8 +1235,8 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
   Widget _buildDockedFeedbackSheet(
     BuildContext context,
     AppLocalizations l10n,
-    ContentExercise ex,
-    ContentConcept concept,
+    _PlayableStep playable,
+    ContentConcept? concept,
     ContentRepository content,
     UiSpeechController speech,
     AppSettings settings,
@@ -1117,6 +1244,8 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     required double maxHeight,
   }) {
     final colors = Theme.of(context).colorScheme;
+    final ex = playable.exercise;
+    final official = playable.officialQuestion;
     final verdict = pending.revealedBeforeRecall
         ? FeedbackVerdict.skipped
         : pending.gradeResult.grade == Grade.correct
@@ -1124,12 +1253,19 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
               ? FeedbackVerdict.correctWithWarning
               : FeedbackVerdict.correct)
         : FeedbackVerdict.incorrect;
-    final acceptedDisplay = LessonStepHelpers.acceptedAnswerDisplay(
-      ex,
-      content,
-      settings.supportLocaleCode,
-    );
-    final feedbackStr = LessonStepHelpers.feedbackString(ex);
+    final acceptedDisplay = official != null
+        ? (official.answer ? 'Vero' : 'Falso')
+        : LessonStepHelpers.acceptedAnswerDisplay(
+            ex!,
+            content,
+            settings.supportLocaleCode,
+          );
+    final feedbackStr = ex == null
+        ? null
+        : LessonStepHelpers.feedbackString(ex);
+    final wordHelpMatches = official == null
+        ? const <ContentConcept>[]
+        : ExamWordHelper.findKnownWords(official.text, content.concepts);
 
     return ConstrainedBox(
       constraints: BoxConstraints(maxHeight: maxHeight),
@@ -1184,11 +1320,21 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                         style: context.appTypography.bodyLarge,
                       ),
                     ],
-                    const SizedBox(height: AppSpacing.space3),
-                    AudioControlBar(
-                      controller: speech,
-                      italianText: concept.displayIt,
-                    ),
+                    if (wordHelpMatches.isNotEmpty) ...[
+                      const SizedBox(height: AppSpacing.space3),
+                      WordHelpRow(
+                        words: wordHelpMatches,
+                        supportLocaleCode: settings.supportLocaleCode,
+                        speech: speech,
+                      ),
+                    ],
+                    if (concept != null) ...[
+                      const SizedBox(height: AppSpacing.space3),
+                      AudioControlBar(
+                        controller: speech,
+                        italianText: concept.displayIt,
+                      ),
+                    ],
                     const SizedBox(height: AppSpacing.space3),
                     ConfidenceRatingBar(
                       showSchedulerOverrideNotice:
@@ -1204,8 +1350,9 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
                           await ref
                               .read(appSettingsProvider.notifier)
                               .addIssueReport({
-                                'exercise_id': ex.id,
-                                'concept_id': ex.conceptId,
+                                'exercise_id':
+                                    ex?.id ?? 'quiz_ab_${official?.id}',
+                                'concept_id': ex?.conceptId ?? playable.cardId,
                                 'at_utc': ref
                                     .read(clockProvider)
                                     .nowUtc()
@@ -1252,12 +1399,13 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
   Widget _buildBottomActionBar(
     BuildContext context,
     AppLocalizations l10n,
-    ContentExercise ex,
+    _PlayableStep playable,
     ContentRepository content,
     UiSpeechController speech,
   ) {
     final colors = Theme.of(context).colorScheme;
-    if (ex.type == 'discover') {
+    final ex = playable.exercise;
+    if (ex != null && ex.type == 'discover') {
       return DecoratedBox(
         decoration: BoxDecoration(
           color: colors.surface,
@@ -1280,6 +1428,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
     }
 
     final voiceMissing =
+        ex != null &&
         ex.type == 'listen_choice' &&
         (speech.status == UiSpeechStatus.noOfflineItalianVoice ||
             speech.status == UiSpeechStatus.unavailable);
@@ -1302,7 +1451,9 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
           children: [
             FilledButton(
               key: const Key('lesson_check_button'),
-              onPressed: _canCheckCurrent(ex) ? _evaluateCurrentStep : null,
+              onPressed: _canCheckPlayable(playable)
+                  ? _evaluateCurrentStep
+                  : null,
               child: Text(l10n.lessonCheckAnswer),
             ),
             Wrap(

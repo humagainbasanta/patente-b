@@ -6,6 +6,7 @@ import '../../app/app_router.dart';
 import '../../app/app_settings.dart';
 import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
+import '../../core/content/official_quiz_repository.dart';
 import '../../ui/ui.dart';
 
 /// Review Hub tab (`docs/ui/DESIGN.md` S3, AG-006): live due queue across ALL
@@ -25,14 +26,23 @@ class ReviewScreen extends ConsumerWidget {
     final dueCards = progress?.dueCards ?? const [];
     final dueCount = dueCards.length;
     final strugglingCards = progress?.strugglingCards ?? const [];
-    final strugglingConcepts = <ContentConcept>[];
-    if (content != null && strugglingCards.isNotEmpty) {
+    final strugglingLabels = <(String, String)>[];
+    if (strugglingCards.isNotEmpty) {
       final seen = <String>{};
       for (final cardId in strugglingCards) {
+        final officialId = OfficialQuizRepository.questionIdFromCardId(cardId);
+        if (officialId != null) {
+          if (seen.add(cardId)) {
+            strugglingLabels.add(('official_$officialId', 'Quiz #$officialId'));
+          }
+          continue;
+        }
         final cid = cardId.split('|').first;
         if (!seen.add(cid)) continue;
-        final concept = content.getConcept(cid);
-        if (concept != null) strugglingConcepts.add(concept);
+        final concept = content?.getConcept(cid);
+        if (concept != null) {
+          strugglingLabels.add((concept.id, concept.displayIt));
+        }
       }
     }
 
@@ -161,18 +171,18 @@ class ReviewScreen extends ConsumerWidget {
                         textHeightBehavior:
                             AppTypography.devanagariTextHeightBehavior,
                       ),
-                      if (strugglingConcepts.isNotEmpty) ...[
+                      if (strugglingLabels.isNotEmpty) ...[
                         const SizedBox(height: AppSpacing.space3),
                         Wrap(
                           spacing: AppSpacing.space2,
                           runSpacing: AppSpacing.space2,
                           children: [
-                            for (final concept in strugglingConcepts)
+                            for (final item in strugglingLabels.take(12))
                               Chip(
                                 key: Key(
-                                  'review_struggling_concept_${concept.id}',
+                                  'review_struggling_concept_${item.$1}',
                                 ),
-                                label: Text(concept.displayIt),
+                                label: Text(item.$2),
                               ),
                           ],
                         ),

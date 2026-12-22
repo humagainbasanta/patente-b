@@ -723,4 +723,59 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get examShowStudyExplanation => 'अनौपचारिक अध्ययन व्याख्या';
+
+  @override
+  String get examSimulationTitle => 'आधिकारिक परीक्षा नमुना';
+
+  @override
+  String get examSimulationStart => '३० प्रश्नको परीक्षा सुरु गर्नुहोस्';
+
+  @override
+  String examSignsGroupHeading(int count) {
+    return 'ट्राफिक सङ्केत र बत्तीहरू · $count अध्याय';
+  }
+
+  @override
+  String examRulesGroupHeading(int count) {
+    return 'नियम, सवारी र सुरक्षा · $count अध्याय';
+  }
+
+  @override
+  String examChapterMeta(int count, int percent) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count प्रश्नहरू',
+      one: '1 प्रश्न',
+    );
+    return '$_temp0 · $percent% सही';
+  }
+
+  @override
+  String get examTapToZoom => 'ठूलो हेर्न चित्रमा ट्याप गर्नुहोस्';
+
+  @override
+  String get examWordHelpTitle => 'शब्द सहायता (शब्दमा ट्याप गर्नुहोस्)';
+
+  @override
+  String examCorrectAnswerLabel(String answer) {
+    return 'सही उत्तर: $answer';
+  }
+
+  @override
+  String get examNextQuestion => 'अर्को प्रश्न';
+
+  @override
+  String get examBackToChapters => 'अध्यायहरूमा फर्कनुहोस्';
+
+  @override
+  String examMistakesHeading(int count) {
+    return 'गल्तीहरू ($count)';
+  }
+
+  @override
+  String get examNoMistakes => 'कुनै गल्ती छैन — उत्कृष्ट!';
+
+  @override
+  String get examHistoryHeading => 'हालका परीक्षा नतिजाहरू';
 }

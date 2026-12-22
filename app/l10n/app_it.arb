@@ -186,5 +186,18 @@
   "examPassed": "Idoneo",
   "examNotPassed": "Non idoneo",
   "examReviewHeading": "Revisione dopo la consegna",
-  "examShowStudyExplanation": "Nota di studio non ufficiale"
+  "examShowStudyExplanation": "Nota di studio non ufficiale",
+  "examSimulationTitle": "Simulazione esame ufficiale",
+  "examSimulationStart": "Avvia esame da 30 domande",
+  "examSignsGroupHeading": "Segnaletica e semafori · {count} capitoli",
+  "examRulesGroupHeading": "Norme, veicoli e sicurezza · {count} capitoli",
+  "examChapterMeta": "{count, plural, =1{1 domanda} other{{count} domande}} · {percent}% corrette",
+  "examTapToZoom": "Tocca l'immagine per ingrandire",
+  "examWordHelpTitle": "Aiuto parole (tocca una parola)",
+  "examCorrectAnswerLabel": "Risposta corretta: {answer}",
+  "examNextQuestion": "Prossima domanda",
+  "examBackToChapters": "Torna ai capitoli",
+  "examMistakesHeading": "Errori ({count})",
+  "examNoMistakes": "Zero errori — ottimo lavoro!",
+  "examHistoryHeading": "Simulazioni recenti"
 }

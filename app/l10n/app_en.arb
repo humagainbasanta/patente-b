@@ -367,5 +367,56 @@
   "examPassed": "Passed",
   "examNotPassed": "Not passed",
   "examReviewHeading": "Post-submit review",
-  "examShowStudyExplanation": "Unofficial study note"
+  "examShowStudyExplanation": "Unofficial study note",
+  "examSimulationTitle": "Official Exam Simulation",
+  "examSimulationStart": "Start 30-question exam",
+  "examSignsGroupHeading": "Traffic signs & signals · {count} chapters",
+  "@examSignsGroupHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examRulesGroupHeading": "Rules, vehicles & safety · {count} chapters",
+  "@examRulesGroupHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examChapterMeta": "{count, plural, =1{1 question} other{{count} questions}} · {percent}% correct",
+  "@examChapterMeta": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "examTapToZoom": "Tap image to zoom",
+  "examWordHelpTitle": "Word help (tap a word)",
+  "examCorrectAnswerLabel": "Correct answer: {answer}",
+  "@examCorrectAnswerLabel": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "examNextQuestion": "Next question",
+  "examBackToChapters": "Back to chapters",
+  "examMistakesHeading": "Mistakes ({count})",
+  "@examMistakesHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examNoMistakes": "Zero mistakes — great job!",
+  "examHistoryHeading": "Recent simulations"
 }
