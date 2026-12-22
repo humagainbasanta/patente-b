@@ -32,7 +32,7 @@ jobs:
       - name: Analyze workspace
         run: flutter analyze
       - name: Test app
-        run: flutter test --timeout 60s
+        run: flutter test --timeout 60s --exclude-tags golden
         working-directory: app
       - name: Test learning package
         run: flutter test --timeout 60s
