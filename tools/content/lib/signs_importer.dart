@@ -470,10 +470,17 @@ SignImportResult importSigns({
     final rawKind = (raw['kind'] as String?)?.trim().toLowerCase() ?? 'other';
     final kind = validSignKinds.contains(rawKind) ? rawKind : 'other';
     final rawTitle = (raw['title'] as String?)?.trim() ?? file;
-    final nameIt = cleanSignNameIt(rawTitle);
+    // Curated name and meanings in the source record win over the defaults.
+    final curatedName = (raw['name_it'] as String?)?.trim() ?? '';
+    final nameIt =
+        curatedName.isNotEmpty ? curatedName : cleanSignNameIt(rawTitle);
     final effectiveNameIt = nameIt.isEmpty ? file : nameIt;
     final id = makeSignId(effectiveNameIt, file, usedIds);
-    final (meaningEn, meaningNe) = translateSign(effectiveNameIt, kind);
+    final (defaultEn, defaultNe) = translateSign(effectiveNameIt, kind);
+    final curatedEn = (raw['meaning_en'] as String?)?.trim() ?? '';
+    final curatedNe = (raw['meaning_ne'] as String?)?.trim() ?? '';
+    final meaningEn = curatedEn.isNotEmpty ? curatedEn : defaultEn;
+    final meaningNe = curatedNe.isNotEmpty ? curatedNe : defaultNe;
 
     final license = (raw['license'] as String?)?.trim() ?? '';
     final author =
