@@ -32,7 +32,13 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String navDueBadgeSemantics(int count) {
-    return 'दोहोर्‍याउन बाँकी $count कार्डहरू';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'दोहोर्‍याउन बाँकी $count कार्डहरू',
+      one: 'दोहोर्‍याउन बाँकी 1 कार्ड',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -232,12 +238,24 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String homeGoalSummary(int minutes, int scored) {
-    return 'दैनिक लक्ष्य: $minutes मिनेट · आज $scored अभ्यास';
+    String _temp0 = intl.Intl.pluralLogic(
+      scored,
+      locale: localeName,
+      other: '$scored अभ्यासहरू',
+      one: '1 अभ्यास',
+    );
+    return 'दैनिक लक्ष्य: $minutes मिनेट · आज $_temp0';
   }
 
   @override
   String homeDueTitle(int count) {
-    return 'दोहोर्‍याउन बाँकी $count कार्डहरू';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'दोहोर्‍याउन बाँकी $count कार्डहरू',
+      one: 'दोहोर्‍याउन बाँकी 1 कार्ड',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -262,7 +280,24 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String homeConceptsPractised(int count, int total) {
-    return '$total मध्ये $count शब्द अभ्यास गरियो';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count शब्दहरू',
+      one: '1 शब्द',
+    );
+    return '$total मध्ये $_temp0 अभ्यास गरियो';
+  }
+
+  @override
+  String homeWeeklyDaysSemantics(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'यो हप्ता 7 मध्ये $count दिन अध्ययन गरियो',
+      one: 'यो हप्ता 7 मध्ये 1 दिन अध्ययन गरियो',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -325,17 +360,17 @@ class AppLocalizationsNe extends AppLocalizations {
       'यो स्थानीय निर्यातमा तपाईँको अध्ययन इतिहास र टाइप गरिएका इटालियन उत्तरहरू हुन सक्छन्।';
 
   @override
-  String get settingsResetButton => 'सबै अध्ययन प्रगति रिसेट गर्नुहोस्';
+  String get settingsResetButton => 'प्रगति रिसेट गर्नुहोस्';
 
   @override
-  String get settingsResetTitle => 'सबै अध्ययन प्रगति रिसेट गर्ने?';
+  String get settingsResetTitle => 'प्रगति रिसेट गर्ने?';
 
   @override
   String get settingsResetBody =>
       'यसले यस उपकरणका सबै कार्ड, अभ्यास इतिहास, बुकमार्क र परीक्षा नतिजाहरू स्थायी रूपमा मेटाउनेछ। यसलाई पूर्ववत गर्न सकिँदैन।';
 
   @override
-  String get settingsResetConfirm => 'हो, सबै रिसेट गर्नुहोस्';
+  String get settingsResetConfirm => 'प्रगति रिसेट गर्नुहोस्';
 
   @override
   String get settingsResetDone => 'अध्ययन प्रगति रिसेट गरियो।';
@@ -392,7 +427,19 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String lessonCompleteSummary(int steps, int correct) {
-    return '$steps चरण पूरा · $correct स्वतन्त्र सम्झना';
+    String _temp0 = intl.Intl.pluralLogic(
+      steps,
+      locale: localeName,
+      other: '$steps चरणहरू पूरा',
+      one: '1 चरण पूरा',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      correct,
+      locale: localeName,
+      other: '$correct स्वतन्त्र सम्झनाहरू',
+      one: '1 स्वतन्त्र सम्झना',
+    );
+    return '$_temp0 · $_temp1';
   }
 
   @override
@@ -420,7 +467,13 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String reviewBookmarkedTitle(int count) {
-    return 'बचत गरिएका शब्द ($count)';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count बचत गरिएका शब्दहरू',
+      one: '1 बचत गरिएको शब्द',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -523,7 +576,35 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String examFinishDialogBody(int answered, int total, int unanswered) {
-    return 'उत्तर दिइएको: $answered / $total · उत्तर नदिइएको: $unanswered (गल्ती मानिन्छ)।';
+    String _temp0 = intl.Intl.pluralLogic(
+      unanswered,
+      locale: localeName,
+      other: '$unanswered (गल्ती मानिन्छन्)',
+      one: '1 (गल्ती मानिन्छ)',
+    );
+    return 'उत्तर दिइएको: $answered / $total · उत्तर नदिइएको: $_temp0।';
+  }
+
+  @override
+  String examErrorCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count गल्तीहरू',
+      one: '1 गल्ती',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String progressMocksCompleted(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '5 मध्ये $count पूर्ण समयबद्ध परीक्षाहरू पूरा',
+      one: '5 मध्ये 1 पूर्ण समयबद्ध परीक्षा पूरा',
+    );
+    return '$_temp0';
   }
 
   @override

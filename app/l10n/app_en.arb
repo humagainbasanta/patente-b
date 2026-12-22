@@ -10,7 +10,7 @@
   "navExam": "Exam",
   "navProgress": "Progress",
   "navSettingsTooltip": "Settings",
-  "navDueBadgeSemantics": "{count} cards due for review",
+  "navDueBadgeSemantics": "{count, plural, =1{1 card due for review} other{{count} cards due for review}}",
   "@navDueBadgeSemantics": {
     "placeholders": {
       "count": {
@@ -102,7 +102,7 @@
   "onboardingStartLearning": "Start learning",
   "actionBack": "Back",
   "homeTodayTitle": "Today's study",
-  "homeGoalSummary": "Daily goal: {minutes} min · {scored} reviews today",
+  "homeGoalSummary": "Daily goal: {minutes} min · {scored, plural, =1{1 review today} other{{scored} reviews today}}",
   "@homeGoalSummary": {
     "placeholders": {
       "minutes": {
@@ -113,7 +113,7 @@
       }
     }
   },
-  "homeDueTitle": "{count} cards due for review",
+  "homeDueTitle": "{count, plural, =1{1 card due for review} other{{count} cards due for review}}",
   "@homeDueTitle": {
     "placeholders": {
       "count": {
@@ -137,13 +137,21 @@
     }
   },
   "homePathHeading": "Module 01 · Road vocabulary",
-  "homeConceptsPractised": "{count} of {total} words practised",
+  "homeConceptsPractised": "{count} of {total, plural, =1{1 word} other{{total} words}} practised",
   "@homeConceptsPractised": {
     "placeholders": {
       "count": {
         "type": "int"
       },
       "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWeeklyDaysSemantics": "{count, plural, =1{1 of 7 days studied this week} other{{count} of 7 days studied this week}}",
+  "@homeWeeklyDaysSemantics": {
+    "placeholders": {
+      "count": {
         "type": "int"
       }
     }
@@ -173,10 +181,10 @@
   "settingsDataSection": "Data & privacy",
   "settingsExportButton": "Export progress (JSON)",
   "settingsExportWarning": "This local export contains your learning history and may include typed Italian answers.",
-  "settingsResetButton": "Reset all learning progress",
-  "settingsResetTitle": "Reset all learning progress?",
+  "settingsResetButton": "Reset progress",
+  "settingsResetTitle": "Reset progress?",
   "settingsResetBody": "This permanently deletes your cards, review history, bookmarks, and mock scores on this device. This cannot be undone.",
-  "settingsResetConfirm": "Yes, reset everything",
+  "settingsResetConfirm": "Reset progress",
   "settingsResetDone": "Learning progress has been reset.",
   "actionCancel": "Cancel",
   "lessonCheckAnswer": "Check",
@@ -194,7 +202,7 @@
   "lessonReportIssue": "Report issue",
   "lessonReportSaved": "Issue saved locally for review.",
   "lessonCompleteTitle": "Session complete",
-  "lessonCompleteSummary": "Completed {steps} steps · {correct} independent recalls",
+  "lessonCompleteSummary": "Completed {steps, plural, =1{1 step} other{{steps} steps}} · {correct, plural, =1{1 independent recall} other{{correct} independent recalls}}",
   "@lessonCompleteSummary": {
     "placeholders": {
       "steps": {
@@ -212,7 +220,7 @@
   "reviewExtraPracticeTitle": "Voluntary extra practice",
   "reviewExtraPracticeDesc": "Practise all 8 Lesson 1 words without changing your review schedule.",
   "reviewStartExtraPractice": "Practise Lesson 1 words",
-  "reviewBookmarkedTitle": "Saved words ({count})",
+  "reviewBookmarkedTitle": "{count, plural, =1{1 saved word} other{{count} saved words}}",
   "@reviewBookmarkedTitle": {
     "placeholders": {
       "count": {
@@ -267,7 +275,7 @@
   "examNext": "Next",
   "examFinish": "Finish",
   "examFinishDialogTitle": "Submit practice exam?",
-  "examFinishDialogBody": "Answered: {answered} of {total} · Unanswered: {unanswered} (counted as errors).",
+  "examFinishDialogBody": "Answered: {answered} of {total} · Unanswered: {unanswered, plural, =1{1 (counts as an error)} other{{unanswered} (counted as errors)}}.",
   "@examFinishDialogBody": {
     "placeholders": {
       "answered": {
@@ -277,6 +285,22 @@
         "type": "int"
       },
       "unanswered": {
+        "type": "int"
+      }
+    }
+  },
+  "examErrorCount": "{count, plural, =1{1 error} other{{count} errors}}",
+  "@examErrorCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "progressMocksCompleted": "{count, plural, =1{1 of 5 full timed mocks completed} other{{count} of 5 full timed mocks completed}}",
+  "@progressMocksCompleted": {
+    "placeholders": {
+      "count": {
         "type": "int"
       }
     }

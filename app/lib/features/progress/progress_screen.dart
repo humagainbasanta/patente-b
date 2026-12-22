@@ -161,7 +161,7 @@ class ProgressScreen extends ConsumerWidget {
                         Text(
                           ready
                               ? '5 / 5 recent full mocks passed'
-                              : '$fullMocks / 5 full timed mocks completed',
+                              : l10n.progressMocksCompleted(fullMocks),
                           style: AppTypography.tabular(
                             context.appTypography.bodyLarge,
                           ),

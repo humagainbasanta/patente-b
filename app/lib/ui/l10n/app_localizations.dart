@@ -142,7 +142,7 @@ abstract class AppLocalizations {
   /// No description provided for @navDueBadgeSemantics.
   ///
   /// In en, this message translates to:
-  /// **'{count} cards due for review'**
+  /// **'{count, plural, =1{1 card due for review} other{{count} cards due for review}}'**
   String navDueBadgeSemantics(int count);
 
   /// No description provided for @draftBadgeLabel.
@@ -508,13 +508,13 @@ abstract class AppLocalizations {
   /// No description provided for @homeGoalSummary.
   ///
   /// In en, this message translates to:
-  /// **'Daily goal: {minutes} min · {scored} reviews today'**
+  /// **'Daily goal: {minutes} min · {scored, plural, =1{1 review today} other{{scored} reviews today}}'**
   String homeGoalSummary(int minutes, int scored);
 
   /// No description provided for @homeDueTitle.
   ///
   /// In en, this message translates to:
-  /// **'{count} cards due for review'**
+  /// **'{count, plural, =1{1 card due for review} other{{count} cards due for review}}'**
   String homeDueTitle(int count);
 
   /// No description provided for @homeReviewNow.
@@ -556,8 +556,14 @@ abstract class AppLocalizations {
   /// No description provided for @homeConceptsPractised.
   ///
   /// In en, this message translates to:
-  /// **'{count} of {total} words practised'**
+  /// **'{count} of {total, plural, =1{1 word} other{{total} words}} practised'**
   String homeConceptsPractised(int count, int total);
+
+  /// No description provided for @homeWeeklyDaysSemantics.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 of 7 days studied this week} other{{count} of 7 days studied this week}}'**
+  String homeWeeklyDaysSemantics(int count);
 
   /// No description provided for @settingsTitle.
   ///
@@ -670,13 +676,13 @@ abstract class AppLocalizations {
   /// No description provided for @settingsResetButton.
   ///
   /// In en, this message translates to:
-  /// **'Reset all learning progress'**
+  /// **'Reset progress'**
   String get settingsResetButton;
 
   /// No description provided for @settingsResetTitle.
   ///
   /// In en, this message translates to:
-  /// **'Reset all learning progress?'**
+  /// **'Reset progress?'**
   String get settingsResetTitle;
 
   /// No description provided for @settingsResetBody.
@@ -688,7 +694,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsResetConfirm.
   ///
   /// In en, this message translates to:
-  /// **'Yes, reset everything'**
+  /// **'Reset progress'**
   String get settingsResetConfirm;
 
   /// No description provided for @settingsResetDone.
@@ -796,7 +802,7 @@ abstract class AppLocalizations {
   /// No description provided for @lessonCompleteSummary.
   ///
   /// In en, this message translates to:
-  /// **'Completed {steps} steps · {correct} independent recalls'**
+  /// **'Completed {steps, plural, =1{1 step} other{{steps} steps}} · {correct, plural, =1{1 independent recall} other{{correct} independent recalls}}'**
   String lessonCompleteSummary(int steps, int correct);
 
   /// No description provided for @lessonBackToHome.
@@ -844,7 +850,7 @@ abstract class AppLocalizations {
   /// No description provided for @reviewBookmarkedTitle.
   ///
   /// In en, this message translates to:
-  /// **'Saved words ({count})'**
+  /// **'{count, plural, =1{1 saved word} other{{count} saved words}}'**
   String reviewBookmarkedTitle(int count);
 
   /// No description provided for @dictSearchHint.
@@ -1030,8 +1036,20 @@ abstract class AppLocalizations {
   /// No description provided for @examFinishDialogBody.
   ///
   /// In en, this message translates to:
-  /// **'Answered: {answered} of {total} · Unanswered: {unanswered} (counted as errors).'**
+  /// **'Answered: {answered} of {total} · Unanswered: {unanswered, plural, =1{1 (counts as an error)} other{{unanswered} (counted as errors)}}.'**
   String examFinishDialogBody(int answered, int total, int unanswered);
+
+  /// No description provided for @examErrorCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 error} other{{count} errors}}'**
+  String examErrorCount(int count);
+
+  /// No description provided for @progressMocksCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 of 5 full timed mocks completed} other{{count} of 5 full timed mocks completed}}'**
+  String progressMocksCompleted(int count);
 
   /// No description provided for @examSubmitConfirm.
   ///

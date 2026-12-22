@@ -32,7 +32,13 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String navDueBadgeSemantics(int count) {
-    return '$count schede da ripassare';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count schede da ripassare',
+      one: '1 scheda da ripassare',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -234,12 +240,24 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String homeGoalSummary(int minutes, int scored) {
-    return 'Obiettivo: $minutes min · $scored risposte oggi';
+    String _temp0 = intl.Intl.pluralLogic(
+      scored,
+      locale: localeName,
+      other: '$scored risposte oggi',
+      one: '1 risposta oggi',
+    );
+    return 'Obiettivo: $minutes min · $_temp0';
   }
 
   @override
   String homeDueTitle(int count) {
-    return '$count schede da ripassare';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count schede da ripassare',
+      one: '1 scheda da ripassare',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -264,7 +282,24 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String homeConceptsPractised(int count, int total) {
-    return '$count di $total parole esercitate';
+    String _temp0 = intl.Intl.pluralLogic(
+      total,
+      locale: localeName,
+      other: '$total parole',
+      one: '1 parola',
+    );
+    return '$count di $_temp0 esercitate';
+  }
+
+  @override
+  String homeWeeklyDaysSemantics(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count giorni su 7 di studio questa settimana',
+      one: '1 giorno su 7 di studio questa settimana',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -327,17 +362,17 @@ class AppLocalizationsIt extends AppLocalizations {
       'Questa esportazione locale contiene la cronologia di studio e può includere risposte digitate.';
 
   @override
-  String get settingsResetButton => 'Azzera tutti i progressi';
+  String get settingsResetButton => 'Azzera progressi';
 
   @override
-  String get settingsResetTitle => 'Azzerare tutti i progressi?';
+  String get settingsResetTitle => 'Azzerare i progressi?';
 
   @override
   String get settingsResetBody =>
       'Elimina definitivamente schede, cronologia dei ripassi, segnalibri e punteggi su questo dispositivo. Non può essere annullato.';
 
   @override
-  String get settingsResetConfirm => 'Sì, azzera tutto';
+  String get settingsResetConfirm => 'Azzera progressi';
 
   @override
   String get settingsResetDone => 'I progressi di studio sono stati azzerati.';
@@ -394,7 +429,19 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String lessonCompleteSummary(int steps, int correct) {
-    return '$steps passaggi completati · $correct richiami autonomi';
+    String _temp0 = intl.Intl.pluralLogic(
+      steps,
+      locale: localeName,
+      other: '$steps passaggi completati',
+      one: '1 passaggio completato',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      correct,
+      locale: localeName,
+      other: '$correct richiami autonomi',
+      one: '1 richiamo autonomo',
+    );
+    return '$_temp0 · $_temp1';
   }
 
   @override
@@ -422,7 +469,13 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String reviewBookmarkedTitle(int count) {
-    return 'Parole salvate ($count)';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count parole salvate',
+      one: '1 parola salvata',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -525,7 +578,35 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String examFinishDialogBody(int answered, int total, int unanswered) {
-    return 'Risposte: $answered di $total · Senza risposta: $unanswered (contano come errori).';
+    String _temp0 = intl.Intl.pluralLogic(
+      unanswered,
+      locale: localeName,
+      other: '$unanswered (contano come errori)',
+      one: '1 (conta come errore)',
+    );
+    return 'Risposte: $answered di $total · Senza risposta: $_temp0.';
+  }
+
+  @override
+  String examErrorCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count errori',
+      one: '1 errore',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String progressMocksCompleted(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count di 5 simulazioni complete svolte',
+      one: '1 di 5 simulazioni complete svolte',
+    );
+    return '$_temp0';
   }
 
   @override
