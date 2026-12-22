@@ -1428,6 +1428,66 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'What does this road sign mean?'**
   String get signsReviewPrompt;
+
+  /// No description provided for @examEndAction.
+  ///
+  /// In en, this message translates to:
+  /// **'End exam'**
+  String get examEndAction;
+
+  /// No description provided for @examEndDialogTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'End the exam?'**
+  String get examEndDialogTitle;
+
+  /// No description provided for @examEndDialogBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answers so far will be scored. Answered: {answered} of {total} · Unanswered: {unanswered, plural, =0{0} =1{1 (counts as wrong)} other{{unanswered} (count as wrong)}}.'**
+  String examEndDialogBody(int answered, int total, int unanswered);
+
+  /// No description provided for @examContinueAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue exam'**
+  String get examContinueAction;
+
+  /// No description provided for @examEndAndSeeResult.
+  ///
+  /// In en, this message translates to:
+  /// **'End and see result'**
+  String get examEndAndSeeResult;
+
+  /// No description provided for @examResultCorrectCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct: {correct}/{total}'**
+  String examResultCorrectCount(int correct, int total);
+
+  /// No description provided for @examResultWrongCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{0 wrong} =1{1 wrong} other{{count} wrong}}'**
+  String examResultWrongCount(int count);
+
+  /// No description provided for @examResultUnansweredCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{0 unanswered} =1{1 unanswered (counted as wrong)} other{{count} unanswered (counted as wrong)}}'**
+  String examResultUnansweredCount(int count);
+
+  /// No description provided for @examYourAnswerLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answer: {answer}'**
+  String examYourAnswerLabel(String answer);
+
+  /// No description provided for @examUnansweredLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Unanswered'**
+  String get examUnansweredLabel;
 }
 
 class _AppLocalizationsDelegate

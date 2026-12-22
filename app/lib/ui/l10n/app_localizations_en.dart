@@ -867,4 +867,65 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get signsReviewPrompt => 'What does this road sign mean?';
+
+  @override
+  String get examEndAction => 'End exam';
+
+  @override
+  String get examEndDialogTitle => 'End the exam?';
+
+  @override
+  String examEndDialogBody(int answered, int total, int unanswered) {
+    String _temp0 = intl.Intl.pluralLogic(
+      unanswered,
+      locale: localeName,
+      other: '$unanswered (count as wrong)',
+      one: '1 (counts as wrong)',
+      zero: '0',
+    );
+    return 'Your answers so far will be scored. Answered: $answered of $total · Unanswered: $_temp0.';
+  }
+
+  @override
+  String get examContinueAction => 'Continue exam';
+
+  @override
+  String get examEndAndSeeResult => 'End and see result';
+
+  @override
+  String examResultCorrectCount(int correct, int total) {
+    return 'Correct: $correct/$total';
+  }
+
+  @override
+  String examResultWrongCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count wrong',
+      one: '1 wrong',
+      zero: '0 wrong',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String examResultUnansweredCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count unanswered (counted as wrong)',
+      one: '1 unanswered (counted as wrong)',
+      zero: '0 unanswered',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String examYourAnswerLabel(String answer) {
+    return 'Your answer: $answer';
+  }
+
+  @override
+  String get examUnansweredLabel => 'Unanswered';
 }

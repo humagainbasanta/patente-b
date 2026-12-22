@@ -478,5 +478,59 @@
   "signsAuthorLabel": "Author",
   "signsSourceLabel": "Source",
   "signsOfficialRefLabel": "Official reference (DPR 495/1992)",
-  "signsReviewPrompt": "What does this road sign mean?"
+  "signsReviewPrompt": "What does this road sign mean?",
+  "examEndAction": "End exam",
+  "examEndDialogTitle": "End the exam?",
+  "examEndDialogBody": "Your answers so far will be scored. Answered: {answered} of {total} · Unanswered: {unanswered, plural, =0{0} =1{1 (counts as wrong)} other{{unanswered} (count as wrong)}}.",
+  "@examEndDialogBody": {
+    "placeholders": {
+      "answered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "unanswered": {
+        "type": "int"
+      }
+    }
+  },
+  "examContinueAction": "Continue exam",
+  "examEndAndSeeResult": "End and see result",
+  "examResultCorrectCount": "Correct: {correct}/{total}",
+  "@examResultCorrectCount": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultWrongCount": "{count, plural, =0{0 wrong} =1{1 wrong} other{{count} wrong}}",
+  "@examResultWrongCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultUnansweredCount": "{count, plural, =0{0 unanswered} =1{1 unanswered (counted as wrong)} other{{count} unanswered (counted as wrong)}}",
+  "@examResultUnansweredCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examYourAnswerLabel": "Your answer: {answer}",
+  "@examYourAnswerLabel": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "examUnansweredLabel": "Unanswered"
 }

@@ -221,5 +221,15 @@
   "signsAuthorLabel": "लेखक",
   "signsSourceLabel": "स्रोत",
   "signsOfficialRefLabel": "आधिकारिक सन्दर्भ (DPR 495/1992)",
-  "signsReviewPrompt": "यो सडक सङ्केतको अर्थ के हो?"
+  "signsReviewPrompt": "यो सडक सङ्केतको अर्थ के हो?",
+  "examEndAction": "परीक्षा समाप्त",
+  "examEndDialogTitle": "परीक्षा समाप्त गर्ने?",
+  "examEndDialogBody": "अहिलेसम्मका तपाईँका उत्तरहरूको मूल्याङ्कन गरिनेछ। उत्तर दिइएको: {answered} / {total} · उत्तर नदिइएको: {unanswered, plural, =0{0} =1{1 (गल्ती मानिन्छ)} other{{unanswered} (गल्ती मानिन्छन्)}}।",
+  "examContinueAction": "परीक्षा जारी राख्नुहोस्",
+  "examEndAndSeeResult": "समाप्त गरी नतिजा हेर्नुहोस्",
+  "examResultCorrectCount": "सही: {correct}/{total}",
+  "examResultWrongCount": "{count, plural, =0{0 गलत} =1{1 गलत} other{{count} गलत}}",
+  "examResultUnansweredCount": "{count, plural, =0{0 उत्तर नदिइएको} =1{1 उत्तर नदिइएको (गल्ती मानिन्छ)} other{{count} उत्तर नदिइएको (गल्ती मानिन्छन्)}}",
+  "examYourAnswerLabel": "तपाईँको उत्तर: {answer}",
+  "examUnansweredLabel": "उत्तर नदिइएको"
 }
