@@ -127,16 +127,20 @@ void main() {
     );
 
     final updatedVocab = jsonDecode(
-        File('${repo.path}/content/seed/vocabulary.json')
-            .readAsStringSync()) as List;
-    expect((updatedVocab.single as Map)['image'], 'img_noun_veicolo');
+      File('${repo.path}/content/seed/vocabulary.json').readAsStringSync(),
+    ) as List<dynamic>;
+    expect(
+      (updatedVocab.single as Map<String, dynamic>)['image'],
+      'img_noun_veicolo',
+    );
 
     final updatedManifest = jsonDecode(
-            File('${repo.path}/content/media/manifest.json').readAsStringSync())
-        as Map;
-    final ids = ((updatedManifest['images'] as List)
-        .cast<Map>()
-        .map((m) => m['id'])).toList();
+      File('${repo.path}/content/media/manifest.json').readAsStringSync(),
+    ) as Map<String, dynamic>;
+    final ids = (updatedManifest['images'] as List<dynamic>)
+        .cast<Map<String, dynamic>>()
+        .map((m) => m['id'])
+        .toList();
     expect(ids, ['img_voc_strada', 'img_noun_veicolo']);
 
     expect(

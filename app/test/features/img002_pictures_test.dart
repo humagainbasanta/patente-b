@@ -18,17 +18,24 @@ void main() {
     content = await ContentRepository.load();
   });
 
-  test('IMG-002 links all 25 approved word pictures to matching vocabulary concepts in pack.json', () {
+  test('IMG-002 links all 64 approved word pictures to matching vocabulary concepts in pack.json', () {
     final wordImages = content.images
         .where((img) => img.assetPath.startsWith('assets/media/words/'))
         .toList();
-    expect(wordImages.length, 25);
+    expect(wordImages.length, 64);
 
     final veicolo = content.getConcept('voc_veicolo')!;
     expect(veicolo.imageId, 'img_noun_veicolo');
     expect(
       content.getImage(veicolo.imageId!)?.assetPath,
       'assets/media/words/img_noun_veicolo.png',
+    );
+
+    final autovettura = content.getConcept('voc_autovettura')!;
+    expect(autovettura.imageId, 'img_noun_autovettura');
+    expect(
+      content.getImage(autovettura.imageId!)?.assetPath,
+      'assets/media/words/img_noun_autovettura.png',
     );
 
     // Concepts without an approved word picture cleanly remain null (fallback).

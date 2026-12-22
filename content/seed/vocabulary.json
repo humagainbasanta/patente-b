@@ -84,7 +84,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_pedone"
   },
   {
     "id": "voc_incrocio",
@@ -207,7 +208,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_passeggero"
   },
   {
     "id": "voc_motocicletta",
@@ -381,7 +383,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_parcheggio"
   },
   {
     "id": "voc_piazzola_di_sosta",
@@ -415,7 +418,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_freno"
   },
   {
     "id": "voc_volante",
@@ -1327,7 +1331,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_sinistra"
   },
   {
     "id": "voc_senso",
@@ -1644,7 +1649,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_margine"
   },
   {
     "id": "voc_arresto",
@@ -1713,7 +1719,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_spia"
   },
   {
     "id": "voc_indicatore",
@@ -1730,7 +1737,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_indicatore"
   },
   {
     "id": "voc_accendere",
@@ -1954,5 +1962,535 @@
       "draft_general_language"
     ],
     "status": "draft"
+  },
+  {
+    "id": "voc_abitato",
+    "lemma_it": "abitato",
+    "pos": "adjective",
+    "meaning_en": "built-up / inhabited",
+    "meaning_ne": "बस्ती भएको",
+    "definition_it": "Zona con case, strade e persone, come un paese o una città.",
+    "example_it": "Nel centro abitato il limite di velocità è più basso.",
+    "example_en": "In a built-up area the speed limit is lower.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_abitato"
+  },
+  {
+    "id": "voc_bianco",
+    "lemma_it": "bianco",
+    "pos": "adjective",
+    "meaning_en": "white",
+    "meaning_ne": "सेतो",
+    "definition_it": "Colore usato spesso per le strisce sull'asfalto e lo sfondo di molti cartelli.",
+    "example_it": "Le strisce bianche segnano i limiti delle corsie.",
+    "example_en": "White lines mark the boundaries of the lanes.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_bianco"
+  },
+  {
+    "id": "voc_destro",
+    "lemma_it": "destro",
+    "pos": "adjective",
+    "meaning_en": "right-hand",
+    "meaning_ne": "दायाँतिरको",
+    "definition_it": "Che si trova sul lato destro della strada o del veicolo.",
+    "example_it": "Tieni il veicolo vicino al margine destro della carreggiata.",
+    "example_en": "Keep the vehicle close to the right-hand edge of the carriageway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_destro"
+  },
+  {
+    "id": "voc_extraurbano",
+    "lemma_it": "extraurbano",
+    "pos": "adjective",
+    "meaning_en": "outside a built-up area / extra-urban",
+    "meaning_ne": "शहरबाहिरको",
+    "definition_it": "Che si trova fuori dai centri abitati, tra una città e l'altra.",
+    "example_it": "Su una strada extraurbana si accendono le luci anabbaglianti anche di giorno.",
+    "example_en": "On an extra-urban road dipped headlights are switched on even during the day.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_extraurbano"
+  },
+  {
+    "id": "voc_fermo",
+    "lemma_it": "fermo",
+    "pos": "adjective",
+    "meaning_en": "stationary / stopped",
+    "meaning_ne": "रोकिएको",
+    "definition_it": "Che non si muove sulla strada o in un parcheggio.",
+    "example_it": "Fai attenzione quando passi accanto a un autobus fermo.",
+    "example_en": "Be careful when passing next to a stationary bus.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_fermo"
+  },
+  {
+    "id": "voc_giallo",
+    "lemma_it": "giallo",
+    "pos": "adjective",
+    "meaning_en": "yellow / amber",
+    "meaning_ne": "पहेंलो",
+    "definition_it": "Colore usato per la luce di attenzione del semaforo e per i lavori stradali.",
+    "example_it": "Con la luce gialla fissa bisogna prepararsi a fermarsi in sicurezza.",
+    "example_en": "With a steady amber light you must prepare to stop safely.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_giallo"
+  },
+  {
+    "id": "voc_pedonale",
+    "lemma_it": "pedonale",
+    "pos": "adjective",
+    "meaning_en": "pedestrian / for pedestrians",
+    "meaning_ne": "पैदलयात्रीको",
+    "definition_it": "Riservato alle persone che camminano a piedi.",
+    "example_it": "Rallenta sempre vicino a un attraversamento pedonale.",
+    "example_en": "Always slow down near a pedestrian crossing.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_pedonale"
+  },
+  {
+    "id": "voc_rosso",
+    "lemma_it": "rosso",
+    "pos": "adjective",
+    "meaning_en": "red",
+    "meaning_ne": "रातो",
+    "definition_it": "Colore usato per il semaforo di arresto, i divieti e il pericolo.",
+    "example_it": "Al semaforo rosso tutti i veicoli devono fermarsi prima della linea.",
+    "example_en": "At a red traffic light all vehicles must stop before the line.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_rosso"
+  },
+  {
+    "id": "voc_urbano",
+    "lemma_it": "urbano",
+    "pos": "adjective",
+    "meaning_en": "urban / inside a town",
+    "meaning_ne": "शहरी",
+    "definition_it": "Che appartiene alla città o a un centro abitato.",
+    "example_it": "Nel traffico urbano si incontrano spesso pedoni e ciclisti.",
+    "example_en": "In urban traffic you often encounter pedestrians and cyclists.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_urbano"
+  },
+  {
+    "id": "voc_verde",
+    "lemma_it": "verde",
+    "pos": "adjective",
+    "meaning_en": "green",
+    "meaning_ne": "हरियो",
+    "definition_it": "Colore della luce del semaforo che consente di procedere e dei cartelli autostradali.",
+    "example_it": "Quando il semaforo diventa verde, controlla comunque l'incrocio prima di partire.",
+    "example_en": "When the traffic light turns green, still check the intersection before moving off.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_verde"
+  },
+  {
+    "id": "voc_autoveicolo",
+    "lemma_it": "autoveicolo",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "gli autoveicoli",
+    "meaning_en": "motor vehicle (4+ wheels)",
+    "meaning_ne": "मोटर सवारी",
+    "definition_it": "Veicolo a motore con almeno quattro ruote, come un'auto, un furgone o un autobus.",
+    "example_it": "Ogni autoveicolo in circolazione deve avere la targa ben visibile.",
+    "example_en": "Every motor vehicle on the road must have a clearly visible number plate.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_autoveicolo"
+  },
+  {
+    "id": "voc_autovettura",
+    "lemma_it": "autovettura",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "le autovetture",
+    "meaning_en": "passenger car",
+    "meaning_ne": "निजी कार",
+    "definition_it": "Veicolo a motore destinato al trasporto di persone, fino a nove posti compreso il conducente.",
+    "example_it": "Con la patente B si può guidare un'autovettura privata.",
+    "example_en": "With a category B licence you can drive a private passenger car.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_autovettura"
+  },
+  {
+    "id": "voc_bicicletta",
+    "lemma_it": "bicicletta",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le biciclette",
+    "meaning_en": "bicycle",
+    "meaning_ne": "साइकल",
+    "definition_it": "Veicolo a due ruote mosso dalla forza muscolare tramite pedali.",
+    "example_it": "Mantieni una buona distanza laterale quando sorpassi una bicicletta.",
+    "example_en": "Keep a good lateral distance when overtaking a bicycle.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_bicicletta"
+  },
+  {
+    "id": "voc_binario",
+    "lemma_it": "binario",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i binari",
+    "meaning_en": "railway or tram track",
+    "meaning_ne": "रेल वा ट्रामको लिक",
+    "definition_it": "Coppia di rotaie su cui viaggiano i treni o i tram.",
+    "example_it": "Non fermare mai il veicolo sopra un binario ferroviario.",
+    "example_en": "Never stop your vehicle on top of a railway track.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_binario"
+  },
+  {
+    "id": "voc_centro",
+    "lemma_it": "centro",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i centri",
+    "meaning_en": "centre / town centre",
+    "meaning_ne": "केन्द्र",
+    "definition_it": "Parte centrale di una città, di una carreggiata o di un incrocio.",
+    "example_it": "Nel centro della città il traffico scorre più lentamente.",
+    "example_en": "In the city centre traffic moves more slowly.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_centro"
+  },
+  {
+    "id": "voc_ciclomotore",
+    "lemma_it": "ciclomotore",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i ciclomotori",
+    "meaning_en": "moped",
+    "meaning_ne": "मोपेड",
+    "definition_it": "Veicolo a motore di piccola cilindrata con velocità massima limitata per legge.",
+    "example_it": "Il ciclomotore non può circolare in autostrada.",
+    "example_en": "A moped is not allowed to travel on a motorway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ciclomotore"
+  },
+  {
+    "id": "voc_delineatore",
+    "lemma_it": "delineatore",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i delineatori",
+    "meaning_en": "road delineator / guide post",
+    "meaning_ne": "सडक किनाराको खम्बा",
+    "definition_it": "Elemento riflettente posto ai bordi della strada per mostrare l'andamento della carreggiata.",
+    "example_it": "Di notte il delineatore riflettente aiuta a vedere bene il bordo della strada.",
+    "example_en": "At night the reflective guide post helps you clearly see the road edge.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_delineatore"
+  },
+  {
+    "id": "voc_guida",
+    "lemma_it": "guida",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le guide",
+    "meaning_en": "driving",
+    "meaning_ne": "सवारी चलाउने कार्य",
+    "definition_it": "Azione di condurre un veicolo sulla strada nel rispetto delle norme.",
+    "example_it": "La guida sicura richiede attenzione costante e rispetto delle distanze.",
+    "example_en": "Safe driving requires constant attention and respecting distances.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_guida"
+  },
+  {
+    "id": "voc_intersezione",
+    "lemma_it": "intersezione",
+    "pos": "noun",
+    "article_it": "l'",
+    "plural_it": "le intersezioni",
+    "meaning_en": "intersection / junction",
+    "meaning_ne": "चोक / जङ्क्सन",
+    "definition_it": "Area in cui due o più strade si incontrano o si incrociano.",
+    "example_it": "Avvicinandoti a un'intersezione, modera la velocità e guarda entrambi i lati.",
+    "example_en": "When approaching an intersection, moderate your speed and look both ways.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_intersezione"
+  },
+  {
+    "id": "voc_motociclo",
+    "lemma_it": "motociclo",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i motocicli",
+    "meaning_en": "motorcycle",
+    "meaning_ne": "मोटरसाइकल",
+    "definition_it": "Veicolo a due ruote con motore di cilindrata superiore a quella di un ciclomotore.",
+    "example_it": "Chi guida un motociclo deve indossare sempre il casco omologato.",
+    "example_en": "Anyone riding a motorcycle must always wear an approved helmet.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_motociclo"
+  },
+  {
+    "id": "voc_persona",
+    "lemma_it": "persona",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le persone",
+    "meaning_en": "person",
+    "meaning_ne": "व्यक्ति",
+    "definition_it": "Essere umano che circola come pedone, passeggero o conducente.",
+    "example_it": "Ogni persona in auto deve allacciare la cintura di sicurezza.",
+    "example_en": "Every person in the car must fasten their seat belt.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_persona"
+  },
+  {
+    "id": "voc_rimorchio",
+    "lemma_it": "rimorchio",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i rimorchi",
+    "meaning_en": "trailer",
+    "meaning_ne": "ट्रेलर",
+    "definition_it": "Veicolo privo di motore progettato per essere trainato da un altro veicolo.",
+    "example_it": "Un'automobile può trainare un rimorchio leggero rispettando i limiti di massa.",
+    "example_en": "A car may tow a light trailer while respecting the weight limits.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_rimorchio"
+  },
+  {
+    "id": "voc_ruota",
+    "lemma_it": "ruota",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le ruote",
+    "meaning_en": "wheel",
+    "meaning_ne": "पाङ्ग्रा",
+    "definition_it": "Organo circolare su cui poggia e scorre il veicolo lungo la strada.",
+    "example_it": "Controlla regolarmente lo stato di ogni ruota prima di un lungo viaggio.",
+    "example_en": "Check the condition of each wheel regularly before a long journey.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ruota"
+  },
+  {
+    "id": "voc_svolta",
+    "lemma_it": "svolta",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le svolte",
+    "meaning_en": "turn (at a junction)",
+    "meaning_ne": "मोडाइ",
+    "definition_it": "Cambio di direzione a destra o a sinistra presso un incrocio.",
+    "example_it": "Segnala sempre la svolta con l'indicatore di direzione prima di girare.",
+    "example_en": "Always signal your turn with the indicator before turning.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_svolta"
+  },
+  {
+    "id": "voc_traffico",
+    "lemma_it": "traffico",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i traffici",
+    "meaning_en": "traffic",
+    "meaning_ne": "ट्राफिक",
+    "definition_it": "Insieme dei veicoli e delle persone che circolano sulle strade.",
+    "example_it": "Nelle ore di punta il traffico rallenta vicino agli incroci principali.",
+    "example_en": "During rush hour traffic slows down near major intersections.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_traffico"
+  },
+  {
+    "id": "voc_tratto",
+    "lemma_it": "tratto",
+    "pos": "noun",
+    "article_it": "il",
+    "plural_it": "i tratti",
+    "meaning_en": "stretch / section of road",
+    "meaning_ne": "सडकको खण्ड",
+    "definition_it": "Parte definita di una strada tra due punti, per esempio in salita o con lavori.",
+    "example_it": "In questo tratto di strada l'asfalto può diventare scivoloso.",
+    "example_en": "Along this stretch of road the asphalt can become slippery.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_tratto"
+  },
+  {
+    "id": "voc_visibilita",
+    "lemma_it": "visibilità",
+    "pos": "noun",
+    "article_it": "la",
+    "plural_it": "le visibilità",
+    "meaning_en": "visibility",
+    "meaning_ne": "दृश्यता",
+    "definition_it": "Distanza fino alla quale il conducente riesce a vedere chiaramente la strada.",
+    "example_it": "Con la nebbia fitta la visibilità si riduce molto.",
+    "example_en": "In thick fog visibility is greatly reduced.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_visibilita"
+  },
+  {
+    "id": "voc_arrestarsi",
+    "lemma_it": "arrestarsi",
+    "pos": "verb",
+    "meaning_en": "to come to a stop",
+    "meaning_ne": "पूर्ण रूपमा रोकिनु",
+    "definition_it": "Fermare completamente il veicolo quando richiesto dal traffico o da un segnale.",
+    "example_it": "Al segnale di stop bisogna arrestarsi prima della striscia trasversale.",
+    "example_en": "At a stop sign you must come to a full stop before the stop line.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_arrestarsi"
+  },
+  {
+    "id": "voc_precedere",
+    "lemma_it": "precedere",
+    "pos": "verb",
+    "meaning_en": "to go before / be ahead of",
+    "meaning_ne": "अगाडि रहनु",
+    "definition_it": "Trovarsi davanti a un altro veicolo oppure passare prima a un incrocio.",
+    "example_it": "Mantieni la distanza di sicurezza dal veicolo che ti precede.",
+    "example_en": "Keep a safe distance from the vehicle ahead of you.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_precedere"
+  },
+  {
+    "id": "voc_trainare",
+    "lemma_it": "trainare",
+    "pos": "verb",
+    "meaning_en": "to tow",
+    "meaning_ne": "तान्नु (टो गर्नु)",
+    "definition_it": "Tirare un rimorchio o un veicolo in avaria collegato dietro al proprio.",
+    "example_it": "Per trainare un rimorchio pesante servono regole e limiti specifici.",
+    "example_en": "Towing a heavy trailer requires specific rules and limits.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_trainare"
+  },
+  {
+    "id": "voc_trasportare",
+    "lemma_it": "trasportare",
+    "pos": "verb",
+    "meaning_en": "to carry / transport",
+    "meaning_ne": "बोक्नु / ढुवानी गर्नु",
+    "definition_it": "Portare persone o merci da un luogo a un altro con un veicolo.",
+    "example_it": "Un autocarro serve soprattutto a trasportare merci e materiali.",
+    "example_en": "A truck is mainly used to transport goods and materials.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_trasportare"
   }
 ]
