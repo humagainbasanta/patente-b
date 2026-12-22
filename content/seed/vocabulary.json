@@ -1005,5 +1005,125 @@
       "draft_general_language"
     ],
     "status": "draft"
+  },
+  {
+    "id": "voc_non",
+    "lemma_it": "non",
+    "pos": "grammar",
+    "meaning_en": "not",
+    "meaning_ne": "होइन / न-",
+    "definition_it": "Parola di negazione posta prima del verbo per capovolgere il senso della frase.",
+    "example_it": "Il conducente non deve superare il limite di velocità.",
+    "example_en": "The driver must not exceed the speed limit.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_deve",
+    "lemma_it": "deve",
+    "pos": "grammar",
+    "meaning_en": "must",
+    "meaning_ne": "गर्नुपर्छ",
+    "definition_it": "Verbo modale (dovere) seguito dall'infinito che indica un obbligo preciso.",
+    "example_it": "Il conducente deve fermarsi al semaforo rosso.",
+    "example_en": "The driver must stop at the red traffic light.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_puo",
+    "lemma_it": "può",
+    "pos": "grammar",
+    "meaning_en": "may / can",
+    "meaning_ne": "सक्छ / पाउँछ",
+    "definition_it": "Verbo modale (potere) seguito dall'infinito che indica un permesso o una possibilità.",
+    "example_it": "Il pedone può attraversare la strada sulle strisce.",
+    "example_en": "The pedestrian may cross the road on the crosswalk.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_e_vietato",
+    "lemma_it": "è vietato",
+    "pos": "grammar",
+    "meaning_en": "it is forbidden to",
+    "meaning_ne": "निषेध गरिएको छ",
+    "definition_it": "Espressione impersonale seguita dall'infinito che indica un divieto assoluto.",
+    "example_it": "È vietato sorpassare in curva con scarsa visibilità.",
+    "example_en": "It is forbidden to overtake on a bend with poor visibility.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_e_obbligatorio",
+    "lemma_it": "è obbligatorio",
+    "pos": "grammar",
+    "meaning_en": "it is mandatory to",
+    "meaning_ne": "अनिवार्य छ",
+    "definition_it": "Espressione impersonale seguita dall'infinito che impone un comportamento obbligatorio.",
+    "example_it": "È obbligatorio mantenere la distanza di sicurezza.",
+    "example_en": "It is mandatory to keep the safety distance.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_bisogna",
+    "lemma_it": "bisogna",
+    "pos": "grammar",
+    "meaning_en": "one must",
+    "meaning_ne": "गर्नु आवश्यक छ",
+    "definition_it": "Verbo impersonale seguito dall'infinito che significa «è necessario».",
+    "example_it": "Bisogna rallentare prima di un passaggio a livello.",
+    "example_en": "One must slow down before a level crossing.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_si_deve",
+    "lemma_it": "si deve",
+    "pos": "grammar",
+    "meaning_en": "one has to",
+    "meaning_ne": "गर्नैपर्छ",
+    "definition_it": "Forma impersonale seguita dall'infinito che esprime un obbligo valido per tutti.",
+    "example_it": "In galleria si deve guidare con i proiettori accesi.",
+    "example_en": "In a tunnel one has to drive with the headlights on.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_e_consentito",
+    "lemma_it": "è consentito",
+    "pos": "grammar",
+    "meaning_en": "it is permitted to",
+    "meaning_ne": "अनुमति छ",
+    "definition_it": "Espressione impersonale seguita dall'infinito che indica un comportamento permesso.",
+    "example_it": "Nel parcheggio è consentito sostare negli spazi tracciati.",
+    "example_en": "In the parking area it is permitted to park in the marked spaces.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
   }
 ]

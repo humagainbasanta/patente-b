@@ -1,0 +1,1176 @@
+{
+  "id": "les_gram_09",
+  "order": 9,
+  "topic_id": "top_grammar_modality",
+  "title": {
+    "it": "Grammatica: negazione e obbligo",
+    "en": "Grammar: negation and obligation",
+    "ne": "व्याकरण: निषेध र अनिवार्यता"
+  },
+  "concept_ids": [
+    "voc_non",
+    "voc_deve",
+    "voc_puo",
+    "voc_e_vietato",
+    "voc_e_obbligatorio",
+    "voc_bisogna",
+    "voc_si_deve",
+    "voc_e_consentito"
+  ],
+  "status": "draft",
+  "steps": [
+    {
+      "id": "ex_l9_voc_non_discover",
+      "type": "discover",
+      "concept_id": "voc_non",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "non"
+      }
+    },
+    {
+      "id": "ex_l9_voc_deve_discover",
+      "type": "discover",
+      "concept_id": "voc_deve",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "deve"
+      }
+    },
+    {
+      "id": "ex_l9_voc_puo_discover",
+      "type": "discover",
+      "concept_id": "voc_puo",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "può"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_vietato_discover",
+      "type": "discover",
+      "concept_id": "voc_e_vietato",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "è vietato"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_obbligatorio_discover",
+      "type": "discover",
+      "concept_id": "voc_e_obbligatorio",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "è obbligatorio"
+      }
+    },
+    {
+      "id": "ex_l9_voc_bisogna_discover",
+      "type": "discover",
+      "concept_id": "voc_bisogna",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "bisogna"
+      }
+    },
+    {
+      "id": "ex_l9_voc_si_deve_discover",
+      "type": "discover",
+      "concept_id": "voc_si_deve",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "si deve"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_consentito_discover",
+      "type": "discover",
+      "concept_id": "voc_e_consentito",
+      "skill": "meaningRecall",
+      "direction": "none",
+      "prompt": {
+        "it": "è consentito"
+      }
+    },
+    {
+      "id": "ex_l9_voc_non_meaning",
+      "type": "choice",
+      "concept_id": "voc_non",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "non",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_non",
+          "text": {
+            "en": "not",
+            "ne": "होइन / न-"
+          }
+        },
+        {
+          "id": "voc_deve",
+          "text": {
+            "en": "must",
+            "ne": "गर्नुपर्छ"
+          }
+        },
+        {
+          "id": "voc_e_vietato",
+          "text": {
+            "en": "it is forbidden to",
+            "ne": "निषेध गरिएको छ"
+          }
+        },
+        {
+          "id": "voc_bisogna",
+          "text": {
+            "en": "one must",
+            "ne": "गर्नु आवश्यक छ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_non"
+      },
+      "feedback": {
+        "en": "‘Non’ sits right before the verb and flips the meaning (‘non deve’ = must not; ‘non è consentito’ = is not allowed).",
+        "ne": "‘Non’ क्रियाको ठिक अगाडि आउँछ र वाक्यको अर्थ उल्ट्याउँछ (‘non deve’ = गर्नु हुँदैन)।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_deve_meaning",
+      "type": "choice",
+      "concept_id": "voc_deve",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "deve",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_puo",
+          "text": {
+            "en": "may / can",
+            "ne": "सक्छ / पाउँछ"
+          }
+        },
+        {
+          "id": "voc_deve",
+          "text": {
+            "en": "must",
+            "ne": "गर्नुपर्छ"
+          }
+        },
+        {
+          "id": "voc_e_obbligatorio",
+          "text": {
+            "en": "it is mandatory to",
+            "ne": "अनिवार्य छ"
+          }
+        },
+        {
+          "id": "voc_si_deve",
+          "text": {
+            "en": "one has to",
+            "ne": "गर्नैपर्छ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_deve"
+      },
+      "feedback": {
+        "en": "‘Deve’ + infinitive expresses a strict duty (‘deve fermarsi’ = must stop; plural: ‘devono’).",
+        "ne": "‘Deve’ + मूल क्रियाले कडा दायित्व जनाउँछ (‘deve fermarsi’ = रोकिनुपर्छ)।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_puo_meaning",
+      "type": "choice",
+      "concept_id": "voc_puo",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "può",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_e_vietato",
+          "text": {
+            "en": "it is forbidden to",
+            "ne": "निषेध गरिएको छ"
+          }
+        },
+        {
+          "id": "voc_bisogna",
+          "text": {
+            "en": "one must",
+            "ne": "गर्नु आवश्यक छ"
+          }
+        },
+        {
+          "id": "voc_puo",
+          "text": {
+            "en": "may / can",
+            "ne": "सक्छ / पाउँछ"
+          }
+        },
+        {
+          "id": "voc_e_consentito",
+          "text": {
+            "en": "it is permitted to",
+            "ne": "अनुमति छ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_puo"
+      },
+      "feedback": {
+        "en": "‘Può’ + infinitive expresses permission, not obligation (contrast ‘può’ = may with ‘deve’ = must).",
+        "ne": "‘Può’ + क्रियाले अनुमति जनाउँछ, अनिवार्यता होइन (‘può’ = सक्छ/पाउँछ, ‘deve’ = पर्छ)।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_vietato_meaning",
+      "type": "choice",
+      "concept_id": "voc_e_vietato",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "è vietato",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_e_obbligatorio",
+          "text": {
+            "en": "it is mandatory to",
+            "ne": "अनिवार्य छ"
+          }
+        },
+        {
+          "id": "voc_si_deve",
+          "text": {
+            "en": "one has to",
+            "ne": "गर्नैपर्छ"
+          }
+        },
+        {
+          "id": "voc_non",
+          "text": {
+            "en": "not",
+            "ne": "होइन / न-"
+          }
+        },
+        {
+          "id": "voc_e_vietato",
+          "text": {
+            "en": "it is forbidden to",
+            "ne": "निषेध गरिएको छ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_e_vietato"
+      },
+      "feedback": {
+        "en": "‘È vietato’ + infinitive means ‘it is forbidden to ...’ — remember the grave accent on ‘è’.",
+        "ne": "‘È vietato’ + क्रिया को अर्थ ‘...गर्न निषेध छ’ हुन्छ — ‘è’ मा चिह्न नबिर्सनुहोस्।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_obbligatorio_meaning",
+      "type": "choice",
+      "concept_id": "voc_e_obbligatorio",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "è obbligatorio",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_e_obbligatorio",
+          "text": {
+            "en": "it is mandatory to",
+            "ne": "अनिवार्य छ"
+          }
+        },
+        {
+          "id": "voc_bisogna",
+          "text": {
+            "en": "one must",
+            "ne": "गर्नु आवश्यक छ"
+          }
+        },
+        {
+          "id": "voc_e_consentito",
+          "text": {
+            "en": "it is permitted to",
+            "ne": "अनुमति छ"
+          }
+        },
+        {
+          "id": "voc_deve",
+          "text": {
+            "en": "must",
+            "ne": "गर्नुपर्छ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_e_obbligatorio"
+      },
+      "feedback": {
+        "en": "‘È obbligatorio’ + infinitive means ‘it is mandatory to ...’.",
+        "ne": "‘È obbligatorio’ + क्रिया को अर्थ ‘...गर्नु अनिवार्य छ’ हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_bisogna_meaning",
+      "type": "choice",
+      "concept_id": "voc_bisogna",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "bisogna",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_si_deve",
+          "text": {
+            "en": "one has to",
+            "ne": "गर्नैपर्छ"
+          }
+        },
+        {
+          "id": "voc_bisogna",
+          "text": {
+            "en": "one must",
+            "ne": "गर्नु आवश्यक छ"
+          }
+        },
+        {
+          "id": "voc_non",
+          "text": {
+            "en": "not",
+            "ne": "होइन / न-"
+          }
+        },
+        {
+          "id": "voc_puo",
+          "text": {
+            "en": "may / can",
+            "ne": "सक्छ / पाउँछ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_bisogna"
+      },
+      "feedback": {
+        "en": "‘Bisogna’ + infinitive is an impersonal form meaning ‘it is necessary to / one must’.",
+        "ne": "‘Bisogna’ + क्रिया ले ‘...गर्नुपर्छ / आवश्यक छ’ भन्ने सामान्य नियम जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_si_deve_meaning",
+      "type": "choice",
+      "concept_id": "voc_si_deve",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "si deve",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_e_consentito",
+          "text": {
+            "en": "it is permitted to",
+            "ne": "अनुमति छ"
+          }
+        },
+        {
+          "id": "voc_deve",
+          "text": {
+            "en": "must",
+            "ne": "गर्नुपर्छ"
+          }
+        },
+        {
+          "id": "voc_si_deve",
+          "text": {
+            "en": "one has to",
+            "ne": "गर्नैपर्छ"
+          }
+        },
+        {
+          "id": "voc_e_vietato",
+          "text": {
+            "en": "it is forbidden to",
+            "ne": "निषेध गरिएको छ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_si_deve"
+      },
+      "feedback": {
+        "en": "‘Si deve’ + infinitive expresses a general rule that applies to every driver (‘non si deve’ = one must not).",
+        "ne": "‘Si deve’ + क्रिया ले सबै चालकमा लागू हुने अनिवार्य नियम जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_consentito_meaning",
+      "type": "choice",
+      "concept_id": "voc_e_consentito",
+      "skill": "meaningRecall",
+      "direction": "itToSupport",
+      "prompt": {
+        "it": "è consentito",
+        "en": "What does this mean?",
+        "ne": "यसको अर्थ के हो?"
+      },
+      "options": [
+        {
+          "id": "voc_non",
+          "text": {
+            "en": "not",
+            "ne": "होइन / न-"
+          }
+        },
+        {
+          "id": "voc_puo",
+          "text": {
+            "en": "may / can",
+            "ne": "सक्छ / पाउँछ"
+          }
+        },
+        {
+          "id": "voc_e_obbligatorio",
+          "text": {
+            "en": "it is mandatory to",
+            "ne": "अनिवार्य छ"
+          }
+        },
+        {
+          "id": "voc_e_consentito",
+          "text": {
+            "en": "it is permitted to",
+            "ne": "अनुमति छ"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_e_consentito"
+      },
+      "feedback": {
+        "en": "‘È consentito’ + infinitive means ‘it is permitted to ...’; adding ‘non’ (‘non è consentito’) makes it forbidden.",
+        "ne": "‘È consentito’ + क्रिया को अर्थ ‘...गर्न अनुमति छ’ हो; अगाडि ‘non’ थपे निषेध बन्छ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_non_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_non",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "non",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_puo",
+          "text": {
+            "it": "può"
+          }
+        },
+        {
+          "id": "voc_e_obbligatorio",
+          "text": {
+            "it": "è obbligatorio"
+          }
+        },
+        {
+          "id": "voc_non",
+          "text": {
+            "it": "non"
+          }
+        },
+        {
+          "id": "voc_si_deve",
+          "text": {
+            "it": "si deve"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_non"
+      },
+      "feedback": {
+        "en": "‘Non’ sits right before the verb and flips the meaning (‘non deve’ = must not; ‘non è consentito’ = is not allowed).",
+        "ne": "‘Non’ क्रियाको ठिक अगाडि आउँछ र वाक्यको अर्थ उल्ट्याउँछ (‘non deve’ = गर्नु हुँदैन)।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_deve_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_deve",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "deve",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_e_vietato",
+          "text": {
+            "it": "è vietato"
+          }
+        },
+        {
+          "id": "voc_bisogna",
+          "text": {
+            "it": "bisogna"
+          }
+        },
+        {
+          "id": "voc_e_consentito",
+          "text": {
+            "it": "è consentito"
+          }
+        },
+        {
+          "id": "voc_deve",
+          "text": {
+            "it": "deve"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_deve"
+      },
+      "feedback": {
+        "en": "‘Deve’ + infinitive expresses a strict duty (‘deve fermarsi’ = must stop; plural: ‘devono’).",
+        "ne": "‘Deve’ + मूल क्रियाले कडा दायित्व जनाउँछ (‘deve fermarsi’ = रोकिनुपर्छ)।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_puo_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_puo",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "può",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_puo",
+          "text": {
+            "it": "può"
+          }
+        },
+        {
+          "id": "voc_e_obbligatorio",
+          "text": {
+            "it": "è obbligatorio"
+          }
+        },
+        {
+          "id": "voc_si_deve",
+          "text": {
+            "it": "si deve"
+          }
+        },
+        {
+          "id": "voc_non",
+          "text": {
+            "it": "non"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_puo"
+      },
+      "feedback": {
+        "en": "‘Può’ + infinitive expresses permission, not obligation (contrast ‘può’ = may with ‘deve’ = must).",
+        "ne": "‘Può’ + क्रियाले अनुमति जनाउँछ, अनिवार्यता होइन (‘può’ = सक्छ/पाउँछ, ‘deve’ = पर्छ)।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_vietato_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_e_vietato",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "è vietato",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_bisogna",
+          "text": {
+            "it": "bisogna"
+          }
+        },
+        {
+          "id": "voc_e_vietato",
+          "text": {
+            "it": "è vietato"
+          }
+        },
+        {
+          "id": "voc_e_consentito",
+          "text": {
+            "it": "è consentito"
+          }
+        },
+        {
+          "id": "voc_deve",
+          "text": {
+            "it": "deve"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_e_vietato"
+      },
+      "feedback": {
+        "en": "‘È vietato’ + infinitive means ‘it is forbidden to ...’ — remember the grave accent on ‘è’.",
+        "ne": "‘È vietato’ + क्रिया को अर्थ ‘...गर्न निषेध छ’ हुन्छ — ‘è’ मा चिह्न नबिर्सनुहोस्।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_obbligatorio_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_e_obbligatorio",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "è obbligatorio",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_si_deve",
+          "text": {
+            "it": "si deve"
+          }
+        },
+        {
+          "id": "voc_non",
+          "text": {
+            "it": "non"
+          }
+        },
+        {
+          "id": "voc_e_obbligatorio",
+          "text": {
+            "it": "è obbligatorio"
+          }
+        },
+        {
+          "id": "voc_puo",
+          "text": {
+            "it": "può"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_e_obbligatorio"
+      },
+      "feedback": {
+        "en": "‘È obbligatorio’ + infinitive means ‘it is mandatory to ...’.",
+        "ne": "‘È obbligatorio’ + क्रिया को अर्थ ‘...गर्नु अनिवार्य छ’ हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_bisogna_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_bisogna",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "bisogna",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_e_consentito",
+          "text": {
+            "it": "è consentito"
+          }
+        },
+        {
+          "id": "voc_deve",
+          "text": {
+            "it": "deve"
+          }
+        },
+        {
+          "id": "voc_e_vietato",
+          "text": {
+            "it": "è vietato"
+          }
+        },
+        {
+          "id": "voc_bisogna",
+          "text": {
+            "it": "bisogna"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_bisogna"
+      },
+      "feedback": {
+        "en": "‘Bisogna’ + infinitive is an impersonal form meaning ‘it is necessary to / one must’.",
+        "ne": "‘Bisogna’ + क्रिया ले ‘...गर्नुपर्छ / आवश्यक छ’ भन्ने सामान्य नियम जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_si_deve_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_si_deve",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "si deve",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_si_deve",
+          "text": {
+            "it": "si deve"
+          }
+        },
+        {
+          "id": "voc_non",
+          "text": {
+            "it": "non"
+          }
+        },
+        {
+          "id": "voc_puo",
+          "text": {
+            "it": "può"
+          }
+        },
+        {
+          "id": "voc_e_obbligatorio",
+          "text": {
+            "it": "è obbligatorio"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_si_deve"
+      },
+      "feedback": {
+        "en": "‘Si deve’ + infinitive expresses a general rule that applies to every driver (‘non si deve’ = one must not).",
+        "ne": "‘Si deve’ + क्रिया ले सबै चालकमा लागू हुने अनिवार्य नियम जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_consentito_listen",
+      "type": "listen_choice",
+      "concept_id": "voc_e_consentito",
+      "skill": "listening",
+      "direction": "audioToIt",
+      "prompt": {
+        "audio_text_it": "è consentito",
+        "en": "Listen. Which word do you hear?",
+        "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+      },
+      "options": [
+        {
+          "id": "voc_deve",
+          "text": {
+            "it": "deve"
+          }
+        },
+        {
+          "id": "voc_e_consentito",
+          "text": {
+            "it": "è consentito"
+          }
+        },
+        {
+          "id": "voc_e_vietato",
+          "text": {
+            "it": "è vietato"
+          }
+        },
+        {
+          "id": "voc_bisogna",
+          "text": {
+            "it": "bisogna"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option_id": "voc_e_consentito"
+      },
+      "feedback": {
+        "en": "‘È consentito’ + infinitive means ‘it is permitted to ...’; adding ‘non’ (‘non è consentito’) makes it forbidden.",
+        "ne": "‘È consentito’ + क्रिया को अर्थ ‘...गर्न अनुमति छ’ हो; अगाडि ‘non’ थपे निषेध बन्छ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_non_typed",
+      "type": "typed",
+      "concept_id": "voc_non",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “not”.",
+        "ne": "“होइन / न-” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "non"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Non’ sits right before the verb and flips the meaning (‘non deve’ = must not; ‘non è consentito’ = is not allowed).",
+        "ne": "‘Non’ क्रियाको ठिक अगाडि आउँछ र वाक्यको अर्थ उल्ट्याउँछ (‘non deve’ = गर्नु हुँदैन)।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_deve_typed",
+      "type": "typed",
+      "concept_id": "voc_deve",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “must”.",
+        "ne": "“गर्नुपर्छ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "deve"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Deve’ + infinitive expresses a strict duty (‘deve fermarsi’ = must stop; plural: ‘devono’).",
+        "ne": "‘Deve’ + मूल क्रियाले कडा दायित्व जनाउँछ (‘deve fermarsi’ = रोकिनुपर्छ)।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_puo_typed",
+      "type": "typed",
+      "concept_id": "voc_puo",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “may / can”.",
+        "ne": "“सक्छ / पाउँछ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "può"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Può’ + infinitive expresses permission, not obligation (contrast ‘può’ = may with ‘deve’ = must).",
+        "ne": "‘Può’ + क्रियाले अनुमति जनाउँछ, अनिवार्यता होइन (‘può’ = सक्छ/पाउँछ, ‘deve’ = पर्छ)।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_vietato_typed",
+      "type": "typed",
+      "concept_id": "voc_e_vietato",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “it is forbidden to”.",
+        "ne": "“निषेध गरिएको छ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "è vietato"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘È vietato’ + infinitive means ‘it is forbidden to ...’ — remember the grave accent on ‘è’.",
+        "ne": "‘È vietato’ + क्रिया को अर्थ ‘...गर्न निषेध छ’ हुन्छ — ‘è’ मा चिह्न नबिर्सनुहोस्।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_obbligatorio_typed",
+      "type": "typed",
+      "concept_id": "voc_e_obbligatorio",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “it is mandatory to”.",
+        "ne": "“अनिवार्य छ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "è obbligatorio"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘È obbligatorio’ + infinitive means ‘it is mandatory to ...’.",
+        "ne": "‘È obbligatorio’ + क्रिया को अर्थ ‘...गर्नु अनिवार्य छ’ हुन्छ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_bisogna_typed",
+      "type": "typed",
+      "concept_id": "voc_bisogna",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “one must”.",
+        "ne": "“गर्नु आवश्यक छ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "bisogna"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Bisogna’ + infinitive is an impersonal form meaning ‘it is necessary to / one must’.",
+        "ne": "‘Bisogna’ + क्रिया ले ‘...गर्नुपर्छ / आवश्यक छ’ भन्ने सामान्य नियम जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_si_deve_typed",
+      "type": "typed",
+      "concept_id": "voc_si_deve",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “one has to”.",
+        "ne": "“गर्नैपर्छ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "si deve"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘Si deve’ + infinitive expresses a general rule that applies to every driver (‘non si deve’ = one must not).",
+        "ne": "‘Si deve’ + क्रिया ले सबै चालकमा लागू हुने अनिवार्य नियम जनाउँछ।"
+      }
+    },
+    {
+      "id": "ex_l9_voc_e_consentito_typed",
+      "type": "typed",
+      "concept_id": "voc_e_consentito",
+      "skill": "production",
+      "direction": "supportToIt",
+      "prompt": {
+        "en": "Write the Italian for “it is permitted to”.",
+        "ne": "“अनुमति छ” को इटालियन लेख्नुहोस्।"
+      },
+      "answer": {
+        "accepted": [
+          "è consentito"
+        ]
+      },
+      "policy": {
+        "forgive_accents": false,
+        "forgive_articles": false
+      },
+      "feedback": {
+        "en": "‘È consentito’ + infinitive means ‘it is permitted to ...’; adding ‘non’ (‘non è consentito’) makes it forbidden.",
+        "ne": "‘È consentito’ + क्रिया को अर्थ ‘...गर्न अनुमति छ’ हो; अगाडि ‘non’ थपे निषेध बन्छ।"
+      }
+    },
+    {
+      "id": "ex_l9_tf_non_consentito",
+      "type": "true_false",
+      "concept_id": "voc_non",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Non è consentito sostare in una curva pericolosa.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: ‘non è consentito’ means ‘it is not permitted’ — parking on a dangerous bend is forbidden.",
+        "ne": "सही (Vero): ‘non è consentito’ को अर्थ अनुमति छैन — खतरनाक मोडमा पार्किङ निषेध छ।"
+      }
+    },
+    {
+      "id": "ex_l9_tf_puo_rosso",
+      "type": "true_false",
+      "concept_id": "voc_puo",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "Con il semaforo rosso il conducente può procedere.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": false
+      },
+      "feedback": {
+        "en": "Falso: ‘può’ means ‘may / is allowed to’, but at a red light you must stop (‘deve fermarsi’).",
+        "ne": "गलत (Falso): ‘può’ को अर्थ अनुमति छ, तर रातो बत्तीमा चालक रोकिनैपर्छ (‘deve fermarsi’)।"
+      }
+    },
+    {
+      "id": "ex_l9_tf_vietato_cintura",
+      "type": "true_false",
+      "concept_id": "voc_e_vietato",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "it": "È vietato guidare senza cintura di sicurezza.",
+        "en": "True or false?",
+        "ne": "सही कि गलत?"
+      },
+      "answer": {
+        "value": true
+      },
+      "feedback": {
+        "en": "Vero: ‘è vietato’ + infinitive forbids driving without a seat belt.",
+        "ne": "सही (Vero): ‘è vietato’ + क्रिया ले सिट बेल्ट बिना चलाउन निषेध गर्छ।"
+      }
+    },
+    {
+      "id": "ex_l9_order_vietato",
+      "type": "order",
+      "concept_id": "voc_e_vietato",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “It is forbidden to overtake on a hill crest.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “उकालो थुम्कोमा ओभरटेक गर्न निषेध छ।”"
+      },
+      "tokens": [
+        "È",
+        "vietato",
+        "sorpassare",
+        "su",
+        "un",
+        "dosso"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "È",
+            "vietato",
+            "sorpassare",
+            "su",
+            "un",
+            "dosso"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "È vietato sorpassare su un dosso. — ‘È vietato’ + infinitive ‘sorpassare’.",
+        "ne": "È vietato sorpassare su un dosso. — ‘È vietato’ + क्रिया ‘sorpassare’।"
+      }
+    },
+    {
+      "id": "ex_l9_order_non_deve",
+      "type": "order",
+      "concept_id": "voc_non",
+      "skill": "contextUsage",
+      "direction": "none",
+      "prompt": {
+        "en": "Put the words in order: “The driver must not accelerate on a bend.”",
+        "ne": "शब्दहरू क्रममा राख्नुहोस्: “चालकले मोडमा गति बढाउनु हुँदैन।”"
+      },
+      "tokens": [
+        "Il",
+        "conducente",
+        "non",
+        "deve",
+        "accelerare",
+        "in",
+        "curva"
+      ],
+      "answer": {
+        "accepted": [
+          [
+            "Il",
+            "conducente",
+            "non",
+            "deve",
+            "accelerare",
+            "in",
+            "curva"
+          ]
+        ]
+      },
+      "feedback": {
+        "en": "Il conducente non deve accelerare in curva. — ‘non’ goes directly before ‘deve’.",
+        "ne": "Il conducente non deve accelerare in curva. — ‘non’ ठिक ‘deve’ भन्दा अगाडि आउँछ।"
+      }
+    }
+  ]
+}
