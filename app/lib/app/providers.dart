@@ -3,6 +3,7 @@ import 'package:learning/learning.dart';
 
 import '../core/content/content_repository.dart';
 import '../core/content/official_quiz_repository.dart';
+import '../core/content/signs_repository.dart';
 import '../core/db/drift_learner_store.dart';
 import '../core/db/learner_database.dart';
 import '../core/db/learner_progress_transfer.dart';
@@ -62,6 +63,10 @@ final contentRepositoryProvider = FutureProvider<ContentRepository>(
 
 final officialQuizRepositoryProvider = FutureProvider<OfficialQuizRepository>(
   (ref) => OfficialQuizRepository.load(),
+);
+
+final signsRepositoryProvider = FutureProvider<SignsRepository>(
+  (ref) => SignsRepository.load(),
 );
 
 final speechServiceProvider = Provider<SpeechService>(
@@ -176,6 +181,9 @@ final learnerProgressProvider = FutureProvider<LearnerProgressSnapshot>((
   final officialQuiz = store is DriftLearnerStore
       ? null
       : ref.read(officialQuizRepositoryProvider).value;
+  final signs = store is DriftLearnerStore
+      ? null
+      : ref.read(signsRepositoryProvider).value;
   return LearnerProgressQueries.load(
     store: store,
     content: content,
@@ -183,5 +191,6 @@ final learnerProgressProvider = FutureProvider<LearnerProgressSnapshot>((
     nowUtc: clock.nowUtc(),
     localOffset: DateTime.now().timeZoneOffset,
     officialQuiz: officialQuiz,
+    signs: signs,
   );
 });

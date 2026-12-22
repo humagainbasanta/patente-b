@@ -1,7 +1,9 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../app/app_router.dart';
 import '../../app/app_settings.dart';
 import '../../app/providers.dart';
 import '../../core/content/official_quiz_repository.dart';
@@ -132,6 +134,8 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     final settings =
         ref.watch(appSettingsProvider).value ?? const AppSettings();
     final content = ref.watch(contentRepositoryProvider).value;
+    final signsCount =
+        ref.watch(signsRepositoryProvider).value?.signs.length ?? 0;
     final speech = ref.watch(uiSpeechControllerProvider);
     final notifier = ref.read(appSettingsProvider.notifier);
     final scalePercent = (MediaQuery.textScalerOf(context).scale(100)).round();
@@ -319,6 +323,14 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                         Text(
                           OfficialQuizRepository.attribution,
                           style: context.appTypography.bodyMedium,
+                        ),
+                        const SizedBox(height: AppSpacing.space2),
+                        OutlinedButton.icon(
+                          key: const Key('settings_signs_attribution_button'),
+                          onPressed: () =>
+                              context.push(AppRoutes.signsAttribution),
+                          icon: const Icon(Icons.signpost_outlined, size: 18),
+                          label: Text(l10n.signsAttributionButton(signsCount)),
                         ),
                         const SizedBox(height: AppSpacing.space2),
                         Text(

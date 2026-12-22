@@ -788,4 +788,77 @@ class AppLocalizationsNe extends AppLocalizations {
   String homeChapterProgress(int done, int total) {
     return '$done/$total पूरा';
   }
+
+  @override
+  String get signsScreenTitle => 'ट्राफिक सङ्केतहरू';
+
+  @override
+  String get signsOpenFromDictionary => 'इटालियन ट्राफिक सङ्केतहरू';
+
+  @override
+  String get signsOpenFromDictionarySubtitle =>
+      'प्रकारअनुसार वास्तविक सडक सङ्केतहरू हेर्नुहोस्';
+
+  @override
+  String get signsOpenFromExam => 'वास्तविक सडक सङ्केतहरू हेर्नुहोस्';
+
+  @override
+  String get signsEmptyTitle => 'अहिले कुनै सडक सङ्केत समावेश गरिएको छैन';
+
+  @override
+  String get signsEmptyBody =>
+      'Wikimedia Commons का वास्तविक इटालियन सडक सङ्केतहरू स्वीकृत भएपछि यहाँ देखिनेछन्।';
+
+  @override
+  String signsQuizCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count परीक्षा प्रश्नहरू',
+      one: '1 परीक्षा प्रश्न',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String signsPractiseQuestions(int count) {
+    return 'यस सङ्केतका प्रश्न अभ्यास गर्नुहोस् ($count)';
+  }
+
+  @override
+  String get signsNoLinkedQuestions =>
+      'यस सङ्केतको नामसँग मिल्ने आधिकारिक प्रश्न फेला परेन।';
+
+  @override
+  String get signsAddToReview => 'दोहोराइमा थप्नुहोस्';
+
+  @override
+  String get signsAddedToReview => 'तपाईँको दोहोराइ सूचीमा थपियो।';
+
+  @override
+  String get signsAlreadyInReview => 'दोहोराइ सूचीमा छ';
+
+  @override
+  String get signsAttributionHeading => 'सडक सङ्केत चित्रहरू';
+
+  @override
+  String signsAttributionButton(int count) {
+    return 'सडक सङ्केत चित्रहरू ($count)';
+  }
+
+  @override
+  String get signsAttributionEmpty =>
+      'Wikimedia Commons का कुनै पनि सडक सङ्केत चित्र अझै समावेश गरिएको छैन।';
+
+  @override
+  String get signsLicenseLabel => 'इजाजतपत्र';
+
+  @override
+  String get signsAuthorLabel => 'लेखक';
+
+  @override
+  String get signsSourceLabel => 'स्रोत';
+
+  @override
+  String get signsReviewPrompt => 'यो सडक सङ्केतको अर्थ के हो?';
 }

@@ -791,4 +791,77 @@ class AppLocalizationsEn extends AppLocalizations {
   String homeChapterProgress(int done, int total) {
     return '$done/$total done';
   }
+
+  @override
+  String get signsScreenTitle => 'Road signs';
+
+  @override
+  String get signsOpenFromDictionary => 'Italian road signs';
+
+  @override
+  String get signsOpenFromDictionarySubtitle =>
+      'Browse real road signs grouped by type';
+
+  @override
+  String get signsOpenFromExam => 'Browse real road signs';
+
+  @override
+  String get signsEmptyTitle => 'No road signs bundled yet';
+
+  @override
+  String get signsEmptyBody =>
+      'Real Italian road signs from Wikimedia Commons appear here once approved in the review queue.';
+
+  @override
+  String signsQuizCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count exam questions',
+      one: '1 exam question',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String signsPractiseQuestions(int count) {
+    return 'Practise questions with this sign ($count)';
+  }
+
+  @override
+  String get signsNoLinkedQuestions =>
+      'No official questions match this sign name yet.';
+
+  @override
+  String get signsAddToReview => 'Add to review';
+
+  @override
+  String get signsAddedToReview => 'Added to your review queue.';
+
+  @override
+  String get signsAlreadyInReview => 'In your review queue';
+
+  @override
+  String get signsAttributionHeading => 'Road sign images';
+
+  @override
+  String signsAttributionButton(int count) {
+    return 'Road sign images ($count)';
+  }
+
+  @override
+  String get signsAttributionEmpty =>
+      'No Wikimedia Commons road sign images are bundled yet.';
+
+  @override
+  String get signsLicenseLabel => 'Licence';
+
+  @override
+  String get signsAuthorLabel => 'Author';
+
+  @override
+  String get signsSourceLabel => 'Source';
+
+  @override
+  String get signsReviewPrompt => 'What does this road sign mean?';
 }

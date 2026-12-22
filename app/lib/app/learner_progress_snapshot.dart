@@ -6,6 +6,7 @@ import 'package:learning/learning.dart';
 
 import '../core/content/content_repository.dart';
 import '../core/content/official_quiz_repository.dart';
+import '../core/content/signs_repository.dart';
 import '../core/db/drift_learner_store.dart';
 import '../core/db/review_event_codec.dart';
 
@@ -80,6 +81,7 @@ abstract final class LearnerProgressQueries {
     required DateTime nowUtc,
     Duration localOffset = Duration.zero,
     OfficialQuizRepository? officialQuiz,
+    SignsRepository? signs,
   }) async {
     final cardsById = <String, CardState>{};
     final allEvents = <ReviewEvent>[];
@@ -120,6 +122,8 @@ abstract final class LearnerProgressQueries {
           for (final step in lesson.steps) cardKeyForExercise(step).id,
         if (officialQuiz != null)
           for (final q in officialQuiz.questions) q.cardId,
+        if (signs != null)
+          for (final s in signs.signs) s.cardId,
       };
       for (final cardId in knownCardIds) {
         final state = await store.card(cardId);

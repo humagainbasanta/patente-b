@@ -1308,6 +1308,120 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{done}/{total} done'**
   String homeChapterProgress(int done, int total);
+
+  /// No description provided for @signsScreenTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Road signs'**
+  String get signsScreenTitle;
+
+  /// No description provided for @signsOpenFromDictionary.
+  ///
+  /// In en, this message translates to:
+  /// **'Italian road signs'**
+  String get signsOpenFromDictionary;
+
+  /// No description provided for @signsOpenFromDictionarySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Browse real road signs grouped by type'**
+  String get signsOpenFromDictionarySubtitle;
+
+  /// No description provided for @signsOpenFromExam.
+  ///
+  /// In en, this message translates to:
+  /// **'Browse real road signs'**
+  String get signsOpenFromExam;
+
+  /// No description provided for @signsEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No road signs bundled yet'**
+  String get signsEmptyTitle;
+
+  /// No description provided for @signsEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Real Italian road signs from Wikimedia Commons appear here once approved in the review queue.'**
+  String get signsEmptyBody;
+
+  /// No description provided for @signsQuizCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 exam question} other{{count} exam questions}}'**
+  String signsQuizCount(int count);
+
+  /// No description provided for @signsPractiseQuestions.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise questions with this sign ({count})'**
+  String signsPractiseQuestions(int count);
+
+  /// No description provided for @signsNoLinkedQuestions.
+  ///
+  /// In en, this message translates to:
+  /// **'No official questions match this sign name yet.'**
+  String get signsNoLinkedQuestions;
+
+  /// No description provided for @signsAddToReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to review'**
+  String get signsAddToReview;
+
+  /// No description provided for @signsAddedToReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Added to your review queue.'**
+  String get signsAddedToReview;
+
+  /// No description provided for @signsAlreadyInReview.
+  ///
+  /// In en, this message translates to:
+  /// **'In your review queue'**
+  String get signsAlreadyInReview;
+
+  /// No description provided for @signsAttributionHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Road sign images'**
+  String get signsAttributionHeading;
+
+  /// No description provided for @signsAttributionButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Road sign images ({count})'**
+  String signsAttributionButton(int count);
+
+  /// No description provided for @signsAttributionEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No Wikimedia Commons road sign images are bundled yet.'**
+  String get signsAttributionEmpty;
+
+  /// No description provided for @signsLicenseLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Licence'**
+  String get signsLicenseLabel;
+
+  /// No description provided for @signsAuthorLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Author'**
+  String get signsAuthorLabel;
+
+  /// No description provided for @signsSourceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Source'**
+  String get signsSourceLabel;
+
+  /// No description provided for @signsReviewPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'What does this road sign mean?'**
+  String get signsReviewPrompt;
 }
 
 class _AppLocalizationsDelegate

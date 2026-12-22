@@ -11,6 +11,9 @@ import '../features/onboarding/onboarding_screen.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/review/review_screen.dart';
 import '../features/settings/settings_screen.dart';
+import '../features/signs/sign_detail_screen.dart';
+import '../features/signs/signs_attribution_screen.dart';
+import '../features/signs/signs_screen.dart';
 import '../ui/ui.dart';
 import 'providers.dart';
 
@@ -22,10 +25,15 @@ abstract final class AppRoutes {
   static const exam = '/exam';
   static const progress = '/progress';
   static const settings = '/settings';
+  static const signsAttribution = '/settings/signs-attribution';
+  static const signs = '/signs';
   static const reviewSession = '/review-session';
 
   static String lesson(String lessonId) => '/lesson/$lessonId';
   static String conceptDetail(String conceptId) => '/dictionary/$conceptId';
+  static String signDetail(String signId) => '/signs/$signId';
+  static String signsForKind(String? kind) =>
+      kind == null ? signs : '$signs?kind=${Uri.encodeQueryComponent(kind)}';
 }
 
 class _RouterRefreshNotifier extends ChangeNotifier {
@@ -57,6 +65,20 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.settings,
         builder: (context, state) => const SettingsScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.signsAttribution,
+        builder: (context, state) => const SignsAttributionScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.signs,
+        builder: (context, state) =>
+            SignsScreen(initialKind: state.uri.queryParameters['kind']),
+      ),
+      GoRoute(
+        path: '/signs/:signId',
+        builder: (context, state) =>
+            SignDetailScreen(signId: state.pathParameters['signId'] ?? ''),
       ),
       GoRoute(
         path: '/lesson/:lessonId',

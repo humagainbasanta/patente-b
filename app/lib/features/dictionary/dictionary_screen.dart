@@ -151,11 +151,36 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
                     )
                   : ListView.separated(
                       padding: const EdgeInsets.all(AppSpacing.space4),
-                      itemCount: filtered.length,
+                      itemCount: filtered.length + 1,
                       separatorBuilder: (_, _) =>
                           const SizedBox(height: AppSpacing.space2),
                       itemBuilder: (context, index) {
-                        final concept = filtered[index];
+                        if (index == 0) {
+                          return Card(
+                            child: ListTile(
+                              key: const Key('dictionary_open_signs_button'),
+                              leading: Icon(
+                                Icons.signpost_outlined,
+                                color: Theme.of(context).colorScheme.primary,
+                              ),
+                              title: Text(
+                                l10n.signsOpenFromDictionary,
+                                style: context.appTypography.labelLarge,
+                                textHeightBehavior:
+                                    AppTypography.devanagariTextHeightBehavior,
+                              ),
+                              subtitle: Text(
+                                l10n.signsOpenFromDictionarySubtitle,
+                                style: context.appTypography.caption,
+                                textHeightBehavior:
+                                    AppTypography.devanagariTextHeightBehavior,
+                              ),
+                              trailing: const Icon(Icons.chevron_right_rounded),
+                              onTap: () => context.push(AppRoutes.signs),
+                            ),
+                          );
+                        }
+                        final concept = filtered[index - 1];
                         final image = concept.imageId == null
                             ? null
                             : content.getImage(concept.imageId!);
