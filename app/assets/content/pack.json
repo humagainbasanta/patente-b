@@ -464,6 +464,150 @@
       ],
       "status": "draft",
       "image": null
+    },
+    {
+      "id": "voc_curva",
+      "lemma_it": "curva",
+      "pos": "noun",
+      "article_it": "la",
+      "plural_it": "le curve",
+      "meaning_en": "bend",
+      "meaning_ne": "मोड",
+      "definition_it": "Tratto di strada che cambia direzione e riduce la visibilità.",
+      "example_it": "Prima della curva il conducente rallenta.",
+      "example_en": "Before the bend the driver slows down.",
+      "image_brief": "Curved rural road turning around trees with reduced visibility ahead",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": null
+    },
+    {
+      "id": "voc_dosso",
+      "lemma_it": "dosso",
+      "pos": "noun",
+      "article_it": "il",
+      "plural_it": "i dossi",
+      "meaning_en": "hill crest",
+      "meaning_ne": "उकालो थुम्को",
+      "definition_it": "Tratto di strada in salita seguito da una discesa con visibilità limitata.",
+      "example_it": "Sul dosso non si vede la strada davanti.",
+      "example_en": "On the hill crest you cannot see the road ahead.",
+      "image_brief": "Road rising over a steep crest hiding oncoming vehicles",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": null
+    },
+    {
+      "id": "voc_galleria",
+      "lemma_it": "galleria",
+      "pos": "noun",
+      "article_it": "la",
+      "plural_it": "le gallerie",
+      "meaning_en": "tunnel",
+      "meaning_ne": "सुरुङ",
+      "definition_it": "Passaggio stradale coperto scavato attraverso un rilievo o sotto un ostacolo.",
+      "example_it": "In galleria il conducente accende le luci.",
+      "example_en": "In the tunnel the driver turns on the lights.",
+      "image_brief": "Road entering a lit motorway tunnel through a hillside",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": null
+    },
+    {
+      "id": "voc_passaggio_a_livello",
+      "lemma_it": "passaggio a livello",
+      "pos": "noun",
+      "article_it": "il",
+      "plural_it": "i passaggi a livello",
+      "meaning_en": "level crossing",
+      "meaning_ne": "रेलवे क्रसिङ",
+      "definition_it": "Incrocio sullo stesso piano tra una strada e una linea ferroviaria.",
+      "example_it": "Il passaggio a livello ha sbarre e luci rosse.",
+      "example_en": "The level crossing has barriers and red lights.",
+      "image_brief": "Road crossing railway tracks at grade with red-and-white barriers",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": null
+    },
+    {
+      "id": "voc_autostrada",
+      "lemma_it": "autostrada",
+      "pos": "noun",
+      "article_it": "l'",
+      "plural_it": "le autostrade",
+      "meaning_en": "motorway",
+      "meaning_ne": "द्रुतमार्ग",
+      "definition_it": "Strada a carreggiate separate riservata a veicoli a motore, senza incroci a raso.",
+      "example_it": "Sull'autostrada i pedoni non possono entrare.",
+      "example_en": "Pedestrians cannot enter the motorway.",
+      "image_brief": "Multi-lane divided Italian motorway with central barrier and green signs",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": null
+    },
+    {
+      "id": "voc_banchina",
+      "lemma_it": "banchina",
+      "pos": "noun",
+      "article_it": "la",
+      "plural_it": "le banchine",
+      "meaning_en": "road shoulder",
+      "meaning_ne": "सडक किनारा",
+      "definition_it": "Parte della strada situata fuori dalla carreggiata, lungo il margine.",
+      "example_it": "La banchina si trova fuori dalla carreggiata.",
+      "example_en": "The road shoulder lies outside the carriageway.",
+      "image_brief": "Unpaved shoulder strip running alongside the white edge line of a carriageway",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": null
+    },
+    {
+      "id": "voc_parcheggio",
+      "lemma_it": "parcheggio",
+      "pos": "noun",
+      "article_it": "il",
+      "plural_it": "i parcheggi",
+      "meaning_en": "parking area",
+      "meaning_ne": "पार्किङ स्थल",
+      "definition_it": "Area organizzata fuori dalla carreggiata destinata alla sosta dei veicoli.",
+      "example_it": "Il conducente lascia il veicolo nel parcheggio.",
+      "example_en": "The driver leaves the vehicle in the parking area.",
+      "image_brief": "Marked off-road parking bay area with parked cars",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": null
+    },
+    {
+      "id": "voc_piazzola_di_sosta",
+      "lemma_it": "piazzola di sosta",
+      "pos": "noun",
+      "article_it": "la",
+      "plural_it": "le piazzole di sosta",
+      "meaning_en": "lay-by",
+      "meaning_ne": "विश्राम स्थल",
+      "definition_it": "Spazio laterale fuori dalla carreggiata dove i veicoli possono fermarsi in sicurezza.",
+      "example_it": "Il veicolo si ferma nella piazzola di sosta.",
+      "example_en": "The vehicle stops in the lay-by.",
+      "image_brief": "Dedicated paved pull-off bay beside a rural road outside the main lanes",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "image": null
     }
   ],
   "lessons": [
@@ -2610,6 +2754,1182 @@
           "feedback": {
             "en": "L'autocarro trasporta merci pesanti. — subject, verb ‘trasporta’ (carries), noun + adjective.",
             "ne": "L'autocarro trasporta merci pesanti. — कर्ता, क्रिया ‘trasporta’ (बोक्छ), नाम + विशेषण।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "les_places_03",
+      "order": 3,
+      "topic_id": "top_road_places",
+      "title": {
+        "it": "I luoghi della strada",
+        "en": "Places on the road",
+        "ne": "सडकका स्थानहरू"
+      },
+      "concept_ids": [
+        "voc_curva",
+        "voc_dosso",
+        "voc_galleria",
+        "voc_passaggio_a_livello",
+        "voc_autostrada",
+        "voc_banchina",
+        "voc_parcheggio",
+        "voc_piazzola_di_sosta"
+      ],
+      "status": "draft",
+      "steps": [
+        {
+          "id": "ex_l3_voc_curva_discover",
+          "type": "discover",
+          "concept_id": "voc_curva",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "la curva"
+          }
+        },
+        {
+          "id": "ex_l3_voc_dosso_discover",
+          "type": "discover",
+          "concept_id": "voc_dosso",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "il dosso"
+          }
+        },
+        {
+          "id": "ex_l3_voc_galleria_discover",
+          "type": "discover",
+          "concept_id": "voc_galleria",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "la galleria"
+          }
+        },
+        {
+          "id": "ex_l3_voc_passaggio_a_livello_discover",
+          "type": "discover",
+          "concept_id": "voc_passaggio_a_livello",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "il passaggio a livello"
+          }
+        },
+        {
+          "id": "ex_l3_voc_autostrada_discover",
+          "type": "discover",
+          "concept_id": "voc_autostrada",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "l'autostrada"
+          }
+        },
+        {
+          "id": "ex_l3_voc_banchina_discover",
+          "type": "discover",
+          "concept_id": "voc_banchina",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "la banchina"
+          }
+        },
+        {
+          "id": "ex_l3_voc_parcheggio_discover",
+          "type": "discover",
+          "concept_id": "voc_parcheggio",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "il parcheggio"
+          }
+        },
+        {
+          "id": "ex_l3_voc_piazzola_di_sosta_discover",
+          "type": "discover",
+          "concept_id": "voc_piazzola_di_sosta",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "la piazzola di sosta"
+          }
+        },
+        {
+          "id": "ex_l3_voc_curva_meaning",
+          "type": "choice",
+          "concept_id": "voc_curva",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la curva",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_curva",
+              "text": {
+                "en": "bend",
+                "ne": "मोड"
+              }
+            },
+            {
+              "id": "voc_dosso",
+              "text": {
+                "en": "hill crest",
+                "ne": "उकालो थुम्को"
+              }
+            },
+            {
+              "id": "voc_passaggio_a_livello",
+              "text": {
+                "en": "level crossing",
+                "ne": "रेलवे क्रसिङ"
+              }
+            },
+            {
+              "id": "voc_banchina",
+              "text": {
+                "en": "road shoulder",
+                "ne": "सडक किनारा"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_curva"
+          },
+          "feedback": {
+            "en": "‘La curva’ is a bend in the road where forward visibility is reduced.",
+            "ne": "‘La curva’ भन्नाले अगाडिको दृश्य कम हुने सडकको मोड बुझिन्छ।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_dosso_meaning",
+          "type": "choice",
+          "concept_id": "voc_dosso",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "il dosso",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_galleria",
+              "text": {
+                "en": "tunnel",
+                "ne": "सुरुङ"
+              }
+            },
+            {
+              "id": "voc_dosso",
+              "text": {
+                "en": "hill crest",
+                "ne": "उकालो थुम्को"
+              }
+            },
+            {
+              "id": "voc_autostrada",
+              "text": {
+                "en": "motorway",
+                "ne": "द्रुतमार्ग"
+              }
+            },
+            {
+              "id": "voc_parcheggio",
+              "text": {
+                "en": "parking area",
+                "ne": "पार्किङ स्थल"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_dosso"
+          },
+          "feedback": {
+            "en": "‘Il dosso’ is a hill crest (uphill then downhill) that hides approaching traffic.",
+            "ne": "‘Il dosso’ उकालो चढेर ओरालो झर्ने थुम्को हो जहाँ अगाडिको सवारी देखिँदैन।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_galleria_meaning",
+          "type": "choice",
+          "concept_id": "voc_galleria",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la galleria",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_passaggio_a_livello",
+              "text": {
+                "en": "level crossing",
+                "ne": "रेलवे क्रसिङ"
+              }
+            },
+            {
+              "id": "voc_banchina",
+              "text": {
+                "en": "road shoulder",
+                "ne": "सडक किनारा"
+              }
+            },
+            {
+              "id": "voc_galleria",
+              "text": {
+                "en": "tunnel",
+                "ne": "सुरुङ"
+              }
+            },
+            {
+              "id": "voc_piazzola_di_sosta",
+              "text": {
+                "en": "lay-by",
+                "ne": "विश्राम स्थल"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_galleria"
+          },
+          "feedback": {
+            "en": "‘La galleria’ is a road tunnel — always switch on headlights before entering.",
+            "ne": "‘La galleria’ सडक सुरुङ हो; प्रवेश गर्नुअघि बत्ती बाल्नुपर्छ।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_passaggio_a_livello_meaning",
+          "type": "choice",
+          "concept_id": "voc_passaggio_a_livello",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "il passaggio a livello",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_autostrada",
+              "text": {
+                "en": "motorway",
+                "ne": "द्रुतमार्ग"
+              }
+            },
+            {
+              "id": "voc_parcheggio",
+              "text": {
+                "en": "parking area",
+                "ne": "पार्किङ स्थल"
+              }
+            },
+            {
+              "id": "voc_curva",
+              "text": {
+                "en": "bend",
+                "ne": "मोड"
+              }
+            },
+            {
+              "id": "voc_passaggio_a_livello",
+              "text": {
+                "en": "level crossing",
+                "ne": "रेलवे क्रसिङ"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_passaggio_a_livello"
+          },
+          "feedback": {
+            "en": "‘Il passaggio a livello’ is where a road crosses railway tracks on the same level.",
+            "ne": "‘Il passaggio a livello’ सडक र रेलमार्ग एउटै सतहमा काटिने ठाउँ हो।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_autostrada_meaning",
+          "type": "choice",
+          "concept_id": "voc_autostrada",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "l'autostrada",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_autostrada",
+              "text": {
+                "en": "motorway",
+                "ne": "द्रुतमार्ग"
+              }
+            },
+            {
+              "id": "voc_banchina",
+              "text": {
+                "en": "road shoulder",
+                "ne": "सडक किनारा"
+              }
+            },
+            {
+              "id": "voc_piazzola_di_sosta",
+              "text": {
+                "en": "lay-by",
+                "ne": "विश्राम स्थल"
+              }
+            },
+            {
+              "id": "voc_dosso",
+              "text": {
+                "en": "hill crest",
+                "ne": "उकालो थुम्को"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_autostrada"
+          },
+          "feedback": {
+            "en": "‘L’autostrada’ is a divided motorway with no level intersections and no pedestrians.",
+            "ne": "‘L’autostrada’ छुट्टै लेन र बार भएको द्रुतमार्ग हो जहाँ पैदल यात्री निषेध हुन्छन्।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_banchina_meaning",
+          "type": "choice",
+          "concept_id": "voc_banchina",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la banchina",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_parcheggio",
+              "text": {
+                "en": "parking area",
+                "ne": "पार्किङ स्थल"
+              }
+            },
+            {
+              "id": "voc_banchina",
+              "text": {
+                "en": "road shoulder",
+                "ne": "सडक किनारा"
+              }
+            },
+            {
+              "id": "voc_curva",
+              "text": {
+                "en": "bend",
+                "ne": "मोड"
+              }
+            },
+            {
+              "id": "voc_galleria",
+              "text": {
+                "en": "tunnel",
+                "ne": "सुरुङ"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_banchina"
+          },
+          "feedback": {
+            "en": "‘La banchina’ is the shoulder outside the carriageway — not a driving lane.",
+            "ne": "‘La banchina’ सवारी चल्ने भागबाहिर रहेको सडक किनारा हो, सवारी लेन होइन।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_parcheggio_meaning",
+          "type": "choice",
+          "concept_id": "voc_parcheggio",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "il parcheggio",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_piazzola_di_sosta",
+              "text": {
+                "en": "lay-by",
+                "ne": "विश्राम स्थल"
+              }
+            },
+            {
+              "id": "voc_dosso",
+              "text": {
+                "en": "hill crest",
+                "ne": "उकालो थुम्को"
+              }
+            },
+            {
+              "id": "voc_parcheggio",
+              "text": {
+                "en": "parking area",
+                "ne": "पार्किङ स्थल"
+              }
+            },
+            {
+              "id": "voc_passaggio_a_livello",
+              "text": {
+                "en": "level crossing",
+                "ne": "रेलवे क्रसिङ"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_parcheggio"
+          },
+          "feedback": {
+            "en": "‘Il parcheggio’ is an organized area off the carriageway for parking vehicles.",
+            "ne": "‘Il parcheggio’ सवारी साधन पार्किङ गर्नका लागि बनाइएको छुट्टै क्षेत्र हो।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_piazzola_di_sosta_meaning",
+          "type": "choice",
+          "concept_id": "voc_piazzola_di_sosta",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "la piazzola di sosta",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_curva",
+              "text": {
+                "en": "bend",
+                "ne": "मोड"
+              }
+            },
+            {
+              "id": "voc_galleria",
+              "text": {
+                "en": "tunnel",
+                "ne": "सुरुङ"
+              }
+            },
+            {
+              "id": "voc_autostrada",
+              "text": {
+                "en": "motorway",
+                "ne": "द्रुतमार्ग"
+              }
+            },
+            {
+              "id": "voc_piazzola_di_sosta",
+              "text": {
+                "en": "lay-by",
+                "ne": "विश्राम स्थल"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_piazzola_di_sosta"
+          },
+          "feedback": {
+            "en": "‘La piazzola di sosta’ is a pull-off bay outside the carriageway for safe stops.",
+            "ne": "‘La piazzola di sosta’ सुरक्षित रूपमा रोक्नका लागि सडक छेउमा बनाइएको ठाउँ हो।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_curva_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_curva",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "la curva",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_galleria",
+              "text": {
+                "it": "la galleria"
+              }
+            },
+            {
+              "id": "voc_autostrada",
+              "text": {
+                "it": "l'autostrada"
+              }
+            },
+            {
+              "id": "voc_curva",
+              "text": {
+                "it": "la curva"
+              }
+            },
+            {
+              "id": "voc_parcheggio",
+              "text": {
+                "it": "il parcheggio"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_curva"
+          },
+          "feedback": {
+            "en": "‘La curva’ is a bend in the road where forward visibility is reduced.",
+            "ne": "‘La curva’ भन्नाले अगाडिको दृश्य कम हुने सडकको मोड बुझिन्छ।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_dosso_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_dosso",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "il dosso",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_passaggio_a_livello",
+              "text": {
+                "it": "il passaggio a livello"
+              }
+            },
+            {
+              "id": "voc_banchina",
+              "text": {
+                "it": "la banchina"
+              }
+            },
+            {
+              "id": "voc_piazzola_di_sosta",
+              "text": {
+                "it": "la piazzola di sosta"
+              }
+            },
+            {
+              "id": "voc_dosso",
+              "text": {
+                "it": "il dosso"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_dosso"
+          },
+          "feedback": {
+            "en": "‘Il dosso’ is a hill crest (uphill then downhill) that hides approaching traffic.",
+            "ne": "‘Il dosso’ उकालो चढेर ओरालो झर्ने थुम्को हो जहाँ अगाडिको सवारी देखिँदैन।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_galleria_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_galleria",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "la galleria",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_galleria",
+              "text": {
+                "it": "la galleria"
+              }
+            },
+            {
+              "id": "voc_autostrada",
+              "text": {
+                "it": "l'autostrada"
+              }
+            },
+            {
+              "id": "voc_parcheggio",
+              "text": {
+                "it": "il parcheggio"
+              }
+            },
+            {
+              "id": "voc_curva",
+              "text": {
+                "it": "la curva"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_galleria"
+          },
+          "feedback": {
+            "en": "‘La galleria’ is a road tunnel — always switch on headlights before entering.",
+            "ne": "‘La galleria’ सडक सुरुङ हो; प्रवेश गर्नुअघि बत्ती बाल्नुपर्छ।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_passaggio_a_livello_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_passaggio_a_livello",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "il passaggio a livello",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_banchina",
+              "text": {
+                "it": "la banchina"
+              }
+            },
+            {
+              "id": "voc_passaggio_a_livello",
+              "text": {
+                "it": "il passaggio a livello"
+              }
+            },
+            {
+              "id": "voc_piazzola_di_sosta",
+              "text": {
+                "it": "la piazzola di sosta"
+              }
+            },
+            {
+              "id": "voc_dosso",
+              "text": {
+                "it": "il dosso"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_passaggio_a_livello"
+          },
+          "feedback": {
+            "en": "‘Il passaggio a livello’ is where a road crosses railway tracks on the same level.",
+            "ne": "‘Il passaggio a livello’ सडक र रेलमार्ग एउटै सतहमा काटिने ठाउँ हो।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_autostrada_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_autostrada",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "l'autostrada",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_parcheggio",
+              "text": {
+                "it": "il parcheggio"
+              }
+            },
+            {
+              "id": "voc_curva",
+              "text": {
+                "it": "la curva"
+              }
+            },
+            {
+              "id": "voc_autostrada",
+              "text": {
+                "it": "l'autostrada"
+              }
+            },
+            {
+              "id": "voc_galleria",
+              "text": {
+                "it": "la galleria"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_autostrada"
+          },
+          "feedback": {
+            "en": "‘L’autostrada’ is a divided motorway with no level intersections and no pedestrians.",
+            "ne": "‘L’autostrada’ छुट्टै लेन र बार भएको द्रुतमार्ग हो जहाँ पैदल यात्री निषेध हुन्छन्।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_banchina_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_banchina",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "la banchina",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_piazzola_di_sosta",
+              "text": {
+                "it": "la piazzola di sosta"
+              }
+            },
+            {
+              "id": "voc_dosso",
+              "text": {
+                "it": "il dosso"
+              }
+            },
+            {
+              "id": "voc_passaggio_a_livello",
+              "text": {
+                "it": "il passaggio a livello"
+              }
+            },
+            {
+              "id": "voc_banchina",
+              "text": {
+                "it": "la banchina"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_banchina"
+          },
+          "feedback": {
+            "en": "‘La banchina’ is the shoulder outside the carriageway — not a driving lane.",
+            "ne": "‘La banchina’ सवारी चल्ने भागबाहिर रहेको सडक किनारा हो, सवारी लेन होइन।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_parcheggio_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_parcheggio",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "il parcheggio",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_parcheggio",
+              "text": {
+                "it": "il parcheggio"
+              }
+            },
+            {
+              "id": "voc_curva",
+              "text": {
+                "it": "la curva"
+              }
+            },
+            {
+              "id": "voc_galleria",
+              "text": {
+                "it": "la galleria"
+              }
+            },
+            {
+              "id": "voc_autostrada",
+              "text": {
+                "it": "l'autostrada"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_parcheggio"
+          },
+          "feedback": {
+            "en": "‘Il parcheggio’ is an organized area off the carriageway for parking vehicles.",
+            "ne": "‘Il parcheggio’ सवारी साधन पार्किङ गर्नका लागि बनाइएको छुट्टै क्षेत्र हो।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_piazzola_di_sosta_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_piazzola_di_sosta",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "la piazzola di sosta",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_dosso",
+              "text": {
+                "it": "il dosso"
+              }
+            },
+            {
+              "id": "voc_piazzola_di_sosta",
+              "text": {
+                "it": "la piazzola di sosta"
+              }
+            },
+            {
+              "id": "voc_passaggio_a_livello",
+              "text": {
+                "it": "il passaggio a livello"
+              }
+            },
+            {
+              "id": "voc_banchina",
+              "text": {
+                "it": "la banchina"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_piazzola_di_sosta"
+          },
+          "feedback": {
+            "en": "‘La piazzola di sosta’ is a pull-off bay outside the carriageway for safe stops.",
+            "ne": "‘La piazzola di sosta’ सुरक्षित रूपमा रोक्नका लागि सडक छेउमा बनाइएको ठाउँ हो।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_curva_typed",
+          "type": "typed",
+          "concept_id": "voc_curva",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “bend”.",
+            "ne": "“मोड” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "la curva"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘La curva’ is a bend in the road where forward visibility is reduced.",
+            "ne": "‘La curva’ भन्नाले अगाडिको दृश्य कम हुने सडकको मोड बुझिन्छ।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_dosso_typed",
+          "type": "typed",
+          "concept_id": "voc_dosso",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “hill crest”.",
+            "ne": "“उकालो थुम्को” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "il dosso"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘Il dosso’ is a hill crest (uphill then downhill) that hides approaching traffic.",
+            "ne": "‘Il dosso’ उकालो चढेर ओरालो झर्ने थुम्को हो जहाँ अगाडिको सवारी देखिँदैन।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_galleria_typed",
+          "type": "typed",
+          "concept_id": "voc_galleria",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “tunnel”.",
+            "ne": "“सुरुङ” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "la galleria"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘La galleria’ is a road tunnel — always switch on headlights before entering.",
+            "ne": "‘La galleria’ सडक सुरुङ हो; प्रवेश गर्नुअघि बत्ती बाल्नुपर्छ।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_passaggio_a_livello_typed",
+          "type": "typed",
+          "concept_id": "voc_passaggio_a_livello",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “level crossing”.",
+            "ne": "“रेलवे क्रसिङ” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "il passaggio a livello"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘Il passaggio a livello’ is where a road crosses railway tracks on the same level.",
+            "ne": "‘Il passaggio a livello’ सडक र रेलमार्ग एउटै सतहमा काटिने ठाउँ हो।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_autostrada_typed",
+          "type": "typed",
+          "concept_id": "voc_autostrada",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “motorway”.",
+            "ne": "“द्रुतमार्ग” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "l'autostrada"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘L’autostrada’ is a divided motorway with no level intersections and no pedestrians.",
+            "ne": "‘L’autostrada’ छुट्टै लेन र बार भएको द्रुतमार्ग हो जहाँ पैदल यात्री निषेध हुन्छन्।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_banchina_typed",
+          "type": "typed",
+          "concept_id": "voc_banchina",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “road shoulder”.",
+            "ne": "“सडक किनारा” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "la banchina"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘La banchina’ is the shoulder outside the carriageway — not a driving lane.",
+            "ne": "‘La banchina’ सवारी चल्ने भागबाहिर रहेको सडक किनारा हो, सवारी लेन होइन।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_parcheggio_typed",
+          "type": "typed",
+          "concept_id": "voc_parcheggio",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “parking area”.",
+            "ne": "“पार्किङ स्थल” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "il parcheggio"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘Il parcheggio’ is an organized area off the carriageway for parking vehicles.",
+            "ne": "‘Il parcheggio’ सवारी साधन पार्किङ गर्नका लागि बनाइएको छुट्टै क्षेत्र हो।"
+          }
+        },
+        {
+          "id": "ex_l3_voc_piazzola_di_sosta_typed",
+          "type": "typed",
+          "concept_id": "voc_piazzola_di_sosta",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “lay-by”.",
+            "ne": "“विश्राम स्थल” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "la piazzola di sosta"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": true
+          },
+          "feedback": {
+            "en": "‘La piazzola di sosta’ is a pull-off bay outside the carriageway for safe stops.",
+            "ne": "‘La piazzola di sosta’ सुरक्षित रूपमा रोक्नका लागि सडक छेउमा बनाइएको ठाउँ हो।"
+          }
+        },
+        {
+          "id": "ex_l3_tf_banchina",
+          "type": "true_false",
+          "concept_id": "voc_banchina",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "it": "La banchina fa parte della carreggiata.",
+            "en": "True or false?",
+            "ne": "सही कि गलत?"
+          },
+          "answer": {
+            "value": false
+          },
+          "feedback": {
+            "en": "Falso: ‘la banchina’ (road shoulder) is outside the carriageway, not part of it.",
+            "ne": "गलत (Falso): ‘la banchina’ (सडक किनारा) सवारी चल्ने भागबाहिर पर्छ।"
+          }
+        },
+        {
+          "id": "ex_l3_tf_passaggio",
+          "type": "true_false",
+          "concept_id": "voc_passaggio_a_livello",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "it": "Il passaggio a livello è un incrocio tra una strada e una linea ferroviaria.",
+            "en": "True or false?",
+            "ne": "सही कि गलत?"
+          },
+          "answer": {
+            "value": true
+          },
+          "feedback": {
+            "en": "Vero: ‘il passaggio a livello’ is where a road crosses a railway line at grade.",
+            "ne": "सही (Vero): ‘il passaggio a livello’ सडक र रेलमार्ग काटिने स्थान हो।"
+          }
+        },
+        {
+          "id": "ex_l3_tf_autostrada",
+          "type": "true_false",
+          "concept_id": "voc_autostrada",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "it": "I pedoni possono camminare sull'autostrada.",
+            "en": "True or false?",
+            "ne": "सही कि गलत?"
+          },
+          "answer": {
+            "value": false
+          },
+          "feedback": {
+            "en": "Falso: pedestrians are forbidden on ‘l’autostrada’ (the motorway).",
+            "ne": "गलत (Falso): पैदल यात्रीलाई द्रुतमार्ग (autostrada) मा हिँड्न निषेध छ।"
+          }
+        },
+        {
+          "id": "ex_l3_order_galleria",
+          "type": "order",
+          "concept_id": "voc_galleria",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "en": "Put the words in order: “In the tunnel the driver turns on the lights.”",
+            "ne": "शब्दहरू क्रममा राख्नुहोस्: “सुरुङमा चालकले बत्ती बाल्छ।”"
+          },
+          "tokens": [
+            "In",
+            "galleria",
+            "il",
+            "conducente",
+            "accende",
+            "le",
+            "luci"
+          ],
+          "answer": {
+            "accepted": [
+              [
+                "In",
+                "galleria",
+                "il",
+                "conducente",
+                "accende",
+                "le",
+                "luci"
+              ]
+            ]
+          },
+          "feedback": {
+            "en": "In galleria il conducente accende le luci. — place phrase, subject, verb, object.",
+            "ne": "In galleria il conducente accende le luci. — स्थान, कर्ता, क्रिया, कर्म।"
+          }
+        },
+        {
+          "id": "ex_l3_order_curva",
+          "type": "order",
+          "concept_id": "voc_curva",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "en": "Put the words in order: “Before the bend the driver slows down.”",
+            "ne": "शब्दहरू क्रममा राख्नुहोस्: “मोडअघि चालकले गति कम गर्छ।”"
+          },
+          "tokens": [
+            "Prima",
+            "della",
+            "curva",
+            "il",
+            "conducente",
+            "rallenta"
+          ],
+          "answer": {
+            "accepted": [
+              [
+                "Prima",
+                "della",
+                "curva",
+                "il",
+                "conducente",
+                "rallenta"
+              ]
+            ]
+          },
+          "feedback": {
+            "en": "Prima della curva il conducente rallenta. — ‘prima della’ means ‘before the’.",
+            "ne": "Prima della curva il conducente rallenta. — ‘prima della’ को अर्थ ‘अगाडि’ हो।"
           }
         }
       ]
