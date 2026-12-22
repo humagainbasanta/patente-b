@@ -577,5 +577,41 @@
   "examWhyHeading": "Why?",
   "examAboutThisSign": "About this sign",
   "audioListenAgainLabel": "Listen again",
-  "settingsAutoPlayWords": "Play words automatically"
+  "settingsAutoPlayWords": "Play words automatically",
+  "dictPracticeButton": "Practice",
+  "dictVocabQuizButton": "Vocabulary quiz",
+  "dictFilterWithPictures": "With pictures",
+  "dictPracticeTitle": "Dictionary practice",
+  "dictPracticeReveal": "Show meaning",
+  "dictPracticeDidNotKnow": "Didn't know",
+  "dictPracticeCompleted": "Practised {count, plural, =1{1 word} other{{count} words}}",
+  "@dictPracticeCompleted": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dictPracticeEmptyFilter": "No words match this filter.",
+  "dictPracticeAgain": "Practise again",
+  "vocabQuizTitle": "Vocabulary quiz",
+  "vocabQuizPickMeaning": "Pick the meaning",
+  "vocabQuizPickWordAudio": "Listen and pick the Italian word",
+  "vocabQuizPickPicture": "Pick the matching picture",
+  "vocabQuizScoreSummary": "Score: {correct}/{total} ({percent}%)",
+  "@vocabQuizScoreSummary": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "vocabQuizSavedToHistory": "Saved to quiz history.",
+  "vocabQuizPlayAgain": "New 20-question quiz"
 }

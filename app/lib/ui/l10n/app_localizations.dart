@@ -1565,6 +1565,102 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Play words automatically'**
   String get settingsAutoPlayWords;
+
+  /// No description provided for @dictPracticeButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice'**
+  String get dictPracticeButton;
+
+  /// No description provided for @dictVocabQuizButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Vocabulary quiz'**
+  String get dictVocabQuizButton;
+
+  /// No description provided for @dictFilterWithPictures.
+  ///
+  /// In en, this message translates to:
+  /// **'With pictures'**
+  String get dictFilterWithPictures;
+
+  /// No description provided for @dictPracticeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Dictionary practice'**
+  String get dictPracticeTitle;
+
+  /// No description provided for @dictPracticeReveal.
+  ///
+  /// In en, this message translates to:
+  /// **'Show meaning'**
+  String get dictPracticeReveal;
+
+  /// No description provided for @dictPracticeDidNotKnow.
+  ///
+  /// In en, this message translates to:
+  /// **'Didn\'t know'**
+  String get dictPracticeDidNotKnow;
+
+  /// No description provided for @dictPracticeCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Practised {count, plural, =1{1 word} other{{count} words}}'**
+  String dictPracticeCompleted(int count);
+
+  /// No description provided for @dictPracticeEmptyFilter.
+  ///
+  /// In en, this message translates to:
+  /// **'No words match this filter.'**
+  String get dictPracticeEmptyFilter;
+
+  /// No description provided for @dictPracticeAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise again'**
+  String get dictPracticeAgain;
+
+  /// No description provided for @vocabQuizTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Vocabulary quiz'**
+  String get vocabQuizTitle;
+
+  /// No description provided for @vocabQuizPickMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick the meaning'**
+  String get vocabQuizPickMeaning;
+
+  /// No description provided for @vocabQuizPickWordAudio.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen and pick the Italian word'**
+  String get vocabQuizPickWordAudio;
+
+  /// No description provided for @vocabQuizPickPicture.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick the matching picture'**
+  String get vocabQuizPickPicture;
+
+  /// No description provided for @vocabQuizScoreSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Score: {correct}/{total} ({percent}%)'**
+  String vocabQuizScoreSummary(int correct, int total, int percent);
+
+  /// No description provided for @vocabQuizSavedToHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved to quiz history.'**
+  String get vocabQuizSavedToHistory;
+
+  /// No description provided for @vocabQuizPlayAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'New 20-question quiz'**
+  String get vocabQuizPlayAgain;
 }
 
 class _AppLocalizationsDelegate

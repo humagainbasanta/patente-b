@@ -44,6 +44,15 @@ final examHistoryProvider = FutureProvider<List<ExamSimulationRecord>>((
       .listSimulations(kind: ExamSimulationRecord.kindOfficialSim);
 });
 
+final vocabQuizHistoryProvider = FutureProvider<List<ExamSimulationRecord>>((
+  ref,
+) async {
+  ref.watch(progressRevisionProvider);
+  return ref
+      .watch(examHistoryStoreProvider)
+      .listSimulations(kind: ExamSimulationRecord.kindVocabQuiz);
+});
+
 final chapterPracticeHistoryProvider =
     FutureProvider<Map<String, List<ChapterPracticeRecord>>>((ref) async {
       ref.watch(progressRevisionProvider);

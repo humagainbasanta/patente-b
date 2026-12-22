@@ -243,5 +243,21 @@
   "examWhyHeading": "किन?",
   "examAboutThisSign": "यस सङ्केतको बारेमा",
   "audioListenAgainLabel": "फेरि सुन्नुहोस्",
-  "settingsAutoPlayWords": "शब्दहरू स्वतः सुनाउनुहोस्"
+  "settingsAutoPlayWords": "शब्दहरू स्वतः सुनाउनुहोस्",
+  "dictPracticeButton": "अभ्यास",
+  "dictVocabQuizButton": "शब्दावली क्विज",
+  "dictFilterWithPictures": "चित्रसहित",
+  "dictPracticeTitle": "शब्दकोश अभ्यास",
+  "dictPracticeReveal": "अर्थ हेर्नुहोस्",
+  "dictPracticeDidNotKnow": "थाहा थिएन",
+  "dictPracticeCompleted": "{count, plural, =1{1 शब्द} other{{count} शब्दहरू}} अभ्यास गरियो",
+  "dictPracticeEmptyFilter": "यो फिल्टरमा कुनै शब्द छैन।",
+  "dictPracticeAgain": "फेरि अभ्यास गर्नुहोस्",
+  "vocabQuizTitle": "शब्दावली क्विज",
+  "vocabQuizPickMeaning": "सही अर्थ छान्नुहोस्",
+  "vocabQuizPickWordAudio": "सुन्नुहोस् र इटालियन शब्द छान्नुहोस्",
+  "vocabQuizPickPicture": "मिल्ने चित्र छान्नुहोस्",
+  "vocabQuizScoreSummary": "अङ्क: {correct}/{total} ({percent}%)",
+  "vocabQuizSavedToHistory": "क्विज इतिहासमा बचत गरियो।",
+  "vocabQuizPlayAgain": "नयाँ २० प्रश्नको क्विज"
 }

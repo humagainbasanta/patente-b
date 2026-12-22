@@ -243,5 +243,21 @@
   "examWhyHeading": "Perché?",
   "examAboutThisSign": "Scopri questo segnale",
   "audioListenAgainLabel": "Ascolta di nuovo",
-  "settingsAutoPlayWords": "Riproduci automaticamente le parole"
+  "settingsAutoPlayWords": "Riproduci automaticamente le parole",
+  "dictPracticeButton": "Esercitati",
+  "dictVocabQuizButton": "Quiz vocaboli",
+  "dictFilterWithPictures": "Con immagini",
+  "dictPracticeTitle": "Pratica dizionario",
+  "dictPracticeReveal": "Mostra significato",
+  "dictPracticeDidNotKnow": "Non lo sapevo",
+  "dictPracticeCompleted": "Ripassate {count, plural, =1{1 parola} other{{count} parole}}",
+  "dictPracticeEmptyFilter": "Nessuna parola per questo filtro.",
+  "dictPracticeAgain": "Esercitati di nuovo",
+  "vocabQuizTitle": "Quiz vocaboli",
+  "vocabQuizPickMeaning": "Scegli il significato",
+  "vocabQuizPickWordAudio": "Ascolta e scegli la parola italiana",
+  "vocabQuizPickPicture": "Scegli l'immagine corretta",
+  "vocabQuizScoreSummary": "Punteggio: {correct}/{total} ({percent}%)",
+  "vocabQuizSavedToHistory": "Salvato nello storico dei quiz.",
+  "vocabQuizPlayAgain": "Nuovo quiz da 20 domande"
 }
