@@ -1160,6 +1160,142 @@
       "status": "draft",
       "article_it": null,
       "image": null
+    },
+    {
+      "id": "voc_sempre",
+      "lemma_it": "sempre",
+      "pos": "adverb",
+      "meaning_en": "always",
+      "meaning_ne": "सधैँ",
+      "definition_it": "In ogni caso e in ogni momento, senza eccezioni.",
+      "example_it": "Il conducente deve mantenere sempre la distanza di sicurezza.",
+      "example_en": "The driver must always keep the safety distance.",
+      "image_brief": "",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "article_it": null,
+      "image": null
+    },
+    {
+      "id": "voc_mai",
+      "lemma_it": "mai",
+      "pos": "adverb",
+      "meaning_en": "never",
+      "meaning_ne": "कहिल्यै न-",
+      "definition_it": "In nessun caso e in nessun momento.",
+      "example_it": "Non bisogna mai sorpassare su un dosso.",
+      "example_en": "One must never overtake on a hill crest.",
+      "image_brief": "",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "article_it": null,
+      "image": null
+    },
+    {
+      "id": "voc_solo",
+      "lemma_it": "solo",
+      "pos": "adverb",
+      "meaning_en": "only",
+      "meaning_ne": "मात्र",
+      "definition_it": "Unicamente, escludendo altri casi o utenti (sinonimo: soltanto).",
+      "example_it": "In città il clacson si usa solo in caso di pericolo.",
+      "example_en": "In the city the horn is used only in case of danger.",
+      "image_brief": "",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "article_it": null,
+      "image": null
+    },
+    {
+      "id": "voc_anche",
+      "lemma_it": "anche",
+      "pos": "adverb",
+      "meaning_en": "also",
+      "meaning_ne": "पनि",
+      "definition_it": "Inoltre, includendo un altro caso o un altro utente.",
+      "example_it": "La cintura di sicurezza è obbligatoria anche per il passeggero.",
+      "example_en": "The seat belt is mandatory for the passenger as well.",
+      "image_brief": "",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "article_it": null,
+      "image": null
+    },
+    {
+      "id": "voc_subito",
+      "lemma_it": "subito",
+      "pos": "adverb",
+      "meaning_en": "immediately",
+      "meaning_ne": "तुरुन्तै",
+      "definition_it": "Immediatamente, senza attendere.",
+      "example_it": "In caso di pericolo il conducente rallenta subito.",
+      "example_en": "In case of danger the driver slows down immediately.",
+      "image_brief": "",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "article_it": null,
+      "image": null
+    },
+    {
+      "id": "voc_lentamente",
+      "lemma_it": "lentamente",
+      "pos": "adverb",
+      "meaning_en": "slowly",
+      "meaning_ne": "बिस्तारै",
+      "definition_it": "A bassa velocità e con molta cautela.",
+      "example_it": "Sulla carreggiata scivolosa bisogna procedere lentamente.",
+      "example_en": "On a slippery carriageway one must proceed slowly.",
+      "image_brief": "",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "article_it": null,
+      "image": null
+    },
+    {
+      "id": "voc_prima",
+      "lemma_it": "prima",
+      "pos": "adverb",
+      "meaning_en": "before",
+      "meaning_ne": "पहिले",
+      "definition_it": "In un momento anteriore rispetto a un'altra azione o a un luogo.",
+      "example_it": "Il conducente segnala prima di svoltare.",
+      "example_en": "The driver signals before turning.",
+      "image_brief": "",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "article_it": null,
+      "image": null
+    },
+    {
+      "id": "voc_dopo",
+      "lemma_it": "dopo",
+      "pos": "adverb",
+      "meaning_en": "after",
+      "meaning_ne": "पछि",
+      "definition_it": "In un momento successivo rispetto a un'altra azione o a un segnale.",
+      "example_it": "Il conducente procede solo dopo il passaggio del treno.",
+      "example_en": "The driver proceeds only after the train passes.",
+      "image_brief": "",
+      "source_ids": [
+        "draft_general_language"
+      ],
+      "status": "draft",
+      "article_it": null,
+      "image": null
     }
   ],
   "lessons": [
@@ -9179,6 +9315,1181 @@
           "feedback": {
             "en": "La cintura di sicurezza è obbligatoria. — ‘obbligatoria’ agrees with feminine ‘la cintura’.",
             "ne": "La cintura di sicurezza è obbligatoria. — ‘la cintura’ स्त्रीलिङ्गी भएकाले ‘obbligatoria’ प्रयोग हुन्छ।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "les_adv_08",
+      "order": 8,
+      "topic_id": "top_exam_adverbs",
+      "title": {
+        "it": "Avverbi e parole trappola d'esame",
+        "en": "Adverbs and exam trap words",
+        "ne": "क्रियाविशेषण र परीक्षाका झुक्याउने शब्दहरू"
+      },
+      "concept_ids": [
+        "voc_sempre",
+        "voc_mai",
+        "voc_solo",
+        "voc_anche",
+        "voc_subito",
+        "voc_lentamente",
+        "voc_prima",
+        "voc_dopo"
+      ],
+      "status": "draft",
+      "steps": [
+        {
+          "id": "ex_l8_voc_sempre_discover",
+          "type": "discover",
+          "concept_id": "voc_sempre",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "sempre"
+          }
+        },
+        {
+          "id": "ex_l8_voc_mai_discover",
+          "type": "discover",
+          "concept_id": "voc_mai",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "mai"
+          }
+        },
+        {
+          "id": "ex_l8_voc_solo_discover",
+          "type": "discover",
+          "concept_id": "voc_solo",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "solo"
+          }
+        },
+        {
+          "id": "ex_l8_voc_anche_discover",
+          "type": "discover",
+          "concept_id": "voc_anche",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "anche"
+          }
+        },
+        {
+          "id": "ex_l8_voc_subito_discover",
+          "type": "discover",
+          "concept_id": "voc_subito",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "subito"
+          }
+        },
+        {
+          "id": "ex_l8_voc_lentamente_discover",
+          "type": "discover",
+          "concept_id": "voc_lentamente",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "lentamente"
+          }
+        },
+        {
+          "id": "ex_l8_voc_prima_discover",
+          "type": "discover",
+          "concept_id": "voc_prima",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "prima"
+          }
+        },
+        {
+          "id": "ex_l8_voc_dopo_discover",
+          "type": "discover",
+          "concept_id": "voc_dopo",
+          "skill": "meaningRecall",
+          "direction": "none",
+          "prompt": {
+            "it": "dopo"
+          }
+        },
+        {
+          "id": "ex_l8_voc_sempre_meaning",
+          "type": "choice",
+          "concept_id": "voc_sempre",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "sempre",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_sempre",
+              "text": {
+                "en": "always",
+                "ne": "सधैँ"
+              }
+            },
+            {
+              "id": "voc_mai",
+              "text": {
+                "en": "never",
+                "ne": "कहिल्यै न-"
+              }
+            },
+            {
+              "id": "voc_anche",
+              "text": {
+                "en": "also",
+                "ne": "पनि"
+              }
+            },
+            {
+              "id": "voc_lentamente",
+              "text": {
+                "en": "slowly",
+                "ne": "बिस्तारै"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_sempre"
+          },
+          "feedback": {
+            "en": "‘Sempre’ means always (no exceptions) — a key exam word that can flip a statement from Vero to Falso.",
+            "ne": "‘Sempre’ को अर्थ सधैँ (कुनै अपवाद बिना) हो — यो परीक्षामा उत्तर बदल्ने मुख्य शब्द हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_mai_meaning",
+          "type": "choice",
+          "concept_id": "voc_mai",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "mai",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_solo",
+              "text": {
+                "en": "only",
+                "ne": "मात्र"
+              }
+            },
+            {
+              "id": "voc_mai",
+              "text": {
+                "en": "never",
+                "ne": "कहिल्यै न-"
+              }
+            },
+            {
+              "id": "voc_subito",
+              "text": {
+                "en": "immediately",
+                "ne": "तुरुन्तै"
+              }
+            },
+            {
+              "id": "voc_prima",
+              "text": {
+                "en": "before",
+                "ne": "पहिले"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_mai"
+          },
+          "feedback": {
+            "en": "‘Mai’ means never; in Italian it pairs with ‘non’ before the verb (‘non bisogna mai’).",
+            "ne": "‘Mai’ को अर्थ कहिल्यै होइन; इटालियनमा यो क्रियाअगाडि ‘non’ सँग आउँछ।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_solo_meaning",
+          "type": "choice",
+          "concept_id": "voc_solo",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "solo",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_anche",
+              "text": {
+                "en": "also",
+                "ne": "पनि"
+              }
+            },
+            {
+              "id": "voc_lentamente",
+              "text": {
+                "en": "slowly",
+                "ne": "बिस्तारै"
+              }
+            },
+            {
+              "id": "voc_solo",
+              "text": {
+                "en": "only",
+                "ne": "मात्र"
+              }
+            },
+            {
+              "id": "voc_dopo",
+              "text": {
+                "en": "after",
+                "ne": "पछि"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_solo"
+          },
+          "feedback": {
+            "en": "‘Solo’ (also ‘soltanto’) means only — watch out when a quiz restricts a general rule to ‘solo’ one group.",
+            "ne": "‘Solo’ (वा ‘soltanto’) को अर्थ मात्र हो — परीक्षामा यसले सामान्य नियमलाई सीमित बनाएर झुक्याउन सक्छ।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_anche_meaning",
+          "type": "choice",
+          "concept_id": "voc_anche",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "anche",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_subito",
+              "text": {
+                "en": "immediately",
+                "ne": "तुरुन्तै"
+              }
+            },
+            {
+              "id": "voc_prima",
+              "text": {
+                "en": "before",
+                "ne": "पहिले"
+              }
+            },
+            {
+              "id": "voc_sempre",
+              "text": {
+                "en": "always",
+                "ne": "सधैँ"
+              }
+            },
+            {
+              "id": "voc_anche",
+              "text": {
+                "en": "also",
+                "ne": "पनि"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_anche"
+          },
+          "feedback": {
+            "en": "‘Anche’ means also / as well / even — it adds another case instead of excluding it.",
+            "ne": "‘Anche’ को अर्थ पनि हो — यसले अर्को पक्ष वा प्रयोगकर्तालाई समेत समेट्छ।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_subito_meaning",
+          "type": "choice",
+          "concept_id": "voc_subito",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "subito",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_subito",
+              "text": {
+                "en": "immediately",
+                "ne": "तुरुन्तै"
+              }
+            },
+            {
+              "id": "voc_lentamente",
+              "text": {
+                "en": "slowly",
+                "ne": "बिस्तारै"
+              }
+            },
+            {
+              "id": "voc_dopo",
+              "text": {
+                "en": "after",
+                "ne": "पछि"
+              }
+            },
+            {
+              "id": "voc_mai",
+              "text": {
+                "en": "never",
+                "ne": "कहिल्यै न-"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_subito"
+          },
+          "feedback": {
+            "en": "‘Subito’ means immediately / right away.",
+            "ne": "‘Subito’ को अर्थ तुरुन्तै (पर्खाइ बिना) हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_lentamente_meaning",
+          "type": "choice",
+          "concept_id": "voc_lentamente",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "lentamente",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_prima",
+              "text": {
+                "en": "before",
+                "ne": "पहिले"
+              }
+            },
+            {
+              "id": "voc_lentamente",
+              "text": {
+                "en": "slowly",
+                "ne": "बिस्तारै"
+              }
+            },
+            {
+              "id": "voc_sempre",
+              "text": {
+                "en": "always",
+                "ne": "सधैँ"
+              }
+            },
+            {
+              "id": "voc_solo",
+              "text": {
+                "en": "only",
+                "ne": "मात्र"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_lentamente"
+          },
+          "feedback": {
+            "en": "‘Lentamente’ means slowly (from ‘lento’ + ‘-mente’, like English ‘-ly’).",
+            "ne": "‘Lentamente’ को अर्थ बिस्तारै (कम गतिमा) हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_prima_meaning",
+          "type": "choice",
+          "concept_id": "voc_prima",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "prima",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_dopo",
+              "text": {
+                "en": "after",
+                "ne": "पछि"
+              }
+            },
+            {
+              "id": "voc_mai",
+              "text": {
+                "en": "never",
+                "ne": "कहिल्यै न-"
+              }
+            },
+            {
+              "id": "voc_prima",
+              "text": {
+                "en": "before",
+                "ne": "पहिले"
+              }
+            },
+            {
+              "id": "voc_anche",
+              "text": {
+                "en": "also",
+                "ne": "पनि"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_prima"
+          },
+          "feedback": {
+            "en": "‘Prima’ means before / first (‘prima di’ + verb = before doing something).",
+            "ne": "‘Prima’ को अर्थ पहिले वा अगाडि हो (‘prima di’ = ...गर्नुअघि)।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_dopo_meaning",
+          "type": "choice",
+          "concept_id": "voc_dopo",
+          "skill": "meaningRecall",
+          "direction": "itToSupport",
+          "prompt": {
+            "it": "dopo",
+            "en": "What does this mean?",
+            "ne": "यसको अर्थ के हो?"
+          },
+          "options": [
+            {
+              "id": "voc_sempre",
+              "text": {
+                "en": "always",
+                "ne": "सधैँ"
+              }
+            },
+            {
+              "id": "voc_solo",
+              "text": {
+                "en": "only",
+                "ne": "मात्र"
+              }
+            },
+            {
+              "id": "voc_subito",
+              "text": {
+                "en": "immediately",
+                "ne": "तुरुन्तै"
+              }
+            },
+            {
+              "id": "voc_dopo",
+              "text": {
+                "en": "after",
+                "ne": "पछि"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_dopo"
+          },
+          "feedback": {
+            "en": "‘Dopo’ means after / afterwards — the opposite of ‘prima’.",
+            "ne": "‘Dopo’ को अर्थ पछि हो — यो ‘prima’ को विपरीत शब्द हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_sempre_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_sempre",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "sempre",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_solo",
+              "text": {
+                "it": "solo"
+              }
+            },
+            {
+              "id": "voc_subito",
+              "text": {
+                "it": "subito"
+              }
+            },
+            {
+              "id": "voc_sempre",
+              "text": {
+                "it": "sempre"
+              }
+            },
+            {
+              "id": "voc_prima",
+              "text": {
+                "it": "prima"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_sempre"
+          },
+          "feedback": {
+            "en": "‘Sempre’ means always (no exceptions) — a key exam word that can flip a statement from Vero to Falso.",
+            "ne": "‘Sempre’ को अर्थ सधैँ (कुनै अपवाद बिना) हो — यो परीक्षामा उत्तर बदल्ने मुख्य शब्द हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_mai_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_mai",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "mai",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_anche",
+              "text": {
+                "it": "anche"
+              }
+            },
+            {
+              "id": "voc_lentamente",
+              "text": {
+                "it": "lentamente"
+              }
+            },
+            {
+              "id": "voc_dopo",
+              "text": {
+                "it": "dopo"
+              }
+            },
+            {
+              "id": "voc_mai",
+              "text": {
+                "it": "mai"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_mai"
+          },
+          "feedback": {
+            "en": "‘Mai’ means never; in Italian it pairs with ‘non’ before the verb (‘non bisogna mai’).",
+            "ne": "‘Mai’ को अर्थ कहिल्यै होइन; इटालियनमा यो क्रियाअगाडि ‘non’ सँग आउँछ।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_solo_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_solo",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "solo",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_solo",
+              "text": {
+                "it": "solo"
+              }
+            },
+            {
+              "id": "voc_subito",
+              "text": {
+                "it": "subito"
+              }
+            },
+            {
+              "id": "voc_prima",
+              "text": {
+                "it": "prima"
+              }
+            },
+            {
+              "id": "voc_sempre",
+              "text": {
+                "it": "sempre"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_solo"
+          },
+          "feedback": {
+            "en": "‘Solo’ (also ‘soltanto’) means only — watch out when a quiz restricts a general rule to ‘solo’ one group.",
+            "ne": "‘Solo’ (वा ‘soltanto’) को अर्थ मात्र हो — परीक्षामा यसले सामान्य नियमलाई सीमित बनाएर झुक्याउन सक्छ।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_anche_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_anche",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "anche",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_lentamente",
+              "text": {
+                "it": "lentamente"
+              }
+            },
+            {
+              "id": "voc_anche",
+              "text": {
+                "it": "anche"
+              }
+            },
+            {
+              "id": "voc_dopo",
+              "text": {
+                "it": "dopo"
+              }
+            },
+            {
+              "id": "voc_mai",
+              "text": {
+                "it": "mai"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_anche"
+          },
+          "feedback": {
+            "en": "‘Anche’ means also / as well / even — it adds another case instead of excluding it.",
+            "ne": "‘Anche’ को अर्थ पनि हो — यसले अर्को पक्ष वा प्रयोगकर्तालाई समेत समेट्छ।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_subito_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_subito",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "subito",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_prima",
+              "text": {
+                "it": "prima"
+              }
+            },
+            {
+              "id": "voc_sempre",
+              "text": {
+                "it": "sempre"
+              }
+            },
+            {
+              "id": "voc_subito",
+              "text": {
+                "it": "subito"
+              }
+            },
+            {
+              "id": "voc_solo",
+              "text": {
+                "it": "solo"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_subito"
+          },
+          "feedback": {
+            "en": "‘Subito’ means immediately / right away.",
+            "ne": "‘Subito’ को अर्थ तुरुन्तै (पर्खाइ बिना) हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_lentamente_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_lentamente",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "lentamente",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_dopo",
+              "text": {
+                "it": "dopo"
+              }
+            },
+            {
+              "id": "voc_mai",
+              "text": {
+                "it": "mai"
+              }
+            },
+            {
+              "id": "voc_anche",
+              "text": {
+                "it": "anche"
+              }
+            },
+            {
+              "id": "voc_lentamente",
+              "text": {
+                "it": "lentamente"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_lentamente"
+          },
+          "feedback": {
+            "en": "‘Lentamente’ means slowly (from ‘lento’ + ‘-mente’, like English ‘-ly’).",
+            "ne": "‘Lentamente’ को अर्थ बिस्तारै (कम गतिमा) हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_prima_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_prima",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "prima",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_prima",
+              "text": {
+                "it": "prima"
+              }
+            },
+            {
+              "id": "voc_sempre",
+              "text": {
+                "it": "sempre"
+              }
+            },
+            {
+              "id": "voc_solo",
+              "text": {
+                "it": "solo"
+              }
+            },
+            {
+              "id": "voc_subito",
+              "text": {
+                "it": "subito"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_prima"
+          },
+          "feedback": {
+            "en": "‘Prima’ means before / first (‘prima di’ + verb = before doing something).",
+            "ne": "‘Prima’ को अर्थ पहिले वा अगाडि हो (‘prima di’ = ...गर्नुअघि)।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_dopo_listen",
+          "type": "listen_choice",
+          "concept_id": "voc_dopo",
+          "skill": "listening",
+          "direction": "audioToIt",
+          "prompt": {
+            "audio_text_it": "dopo",
+            "en": "Listen. Which word do you hear?",
+            "ne": "सुन्नुहोस्। कुन शब्द सुन्नुभयो?"
+          },
+          "options": [
+            {
+              "id": "voc_mai",
+              "text": {
+                "it": "mai"
+              }
+            },
+            {
+              "id": "voc_dopo",
+              "text": {
+                "it": "dopo"
+              }
+            },
+            {
+              "id": "voc_anche",
+              "text": {
+                "it": "anche"
+              }
+            },
+            {
+              "id": "voc_lentamente",
+              "text": {
+                "it": "lentamente"
+              }
+            }
+          ],
+          "answer": {
+            "correct_option_id": "voc_dopo"
+          },
+          "feedback": {
+            "en": "‘Dopo’ means after / afterwards — the opposite of ‘prima’.",
+            "ne": "‘Dopo’ को अर्थ पछि हो — यो ‘prima’ को विपरीत शब्द हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_sempre_typed",
+          "type": "typed",
+          "concept_id": "voc_sempre",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “always”.",
+            "ne": "“सधैँ” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "sempre"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": false
+          },
+          "feedback": {
+            "en": "‘Sempre’ means always (no exceptions) — a key exam word that can flip a statement from Vero to Falso.",
+            "ne": "‘Sempre’ को अर्थ सधैँ (कुनै अपवाद बिना) हो — यो परीक्षामा उत्तर बदल्ने मुख्य शब्द हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_mai_typed",
+          "type": "typed",
+          "concept_id": "voc_mai",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “never”.",
+            "ne": "“कहिल्यै न-” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "mai"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": false
+          },
+          "feedback": {
+            "en": "‘Mai’ means never; in Italian it pairs with ‘non’ before the verb (‘non bisogna mai’).",
+            "ne": "‘Mai’ को अर्थ कहिल्यै होइन; इटालियनमा यो क्रियाअगाडि ‘non’ सँग आउँछ।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_solo_typed",
+          "type": "typed",
+          "concept_id": "voc_solo",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “only”.",
+            "ne": "“मात्र” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "solo",
+              "soltanto"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": false
+          },
+          "feedback": {
+            "en": "‘Solo’ (also ‘soltanto’) means only — watch out when a quiz restricts a general rule to ‘solo’ one group.",
+            "ne": "‘Solo’ (वा ‘soltanto’) को अर्थ मात्र हो — परीक्षामा यसले सामान्य नियमलाई सीमित बनाएर झुक्याउन सक्छ।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_anche_typed",
+          "type": "typed",
+          "concept_id": "voc_anche",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “also”.",
+            "ne": "“पनि” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "anche"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": false
+          },
+          "feedback": {
+            "en": "‘Anche’ means also / as well / even — it adds another case instead of excluding it.",
+            "ne": "‘Anche’ को अर्थ पनि हो — यसले अर्को पक्ष वा प्रयोगकर्तालाई समेत समेट्छ।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_subito_typed",
+          "type": "typed",
+          "concept_id": "voc_subito",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “immediately”.",
+            "ne": "“तुरुन्तै” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "subito"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": false
+          },
+          "feedback": {
+            "en": "‘Subito’ means immediately / right away.",
+            "ne": "‘Subito’ को अर्थ तुरुन्तै (पर्खाइ बिना) हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_lentamente_typed",
+          "type": "typed",
+          "concept_id": "voc_lentamente",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “slowly”.",
+            "ne": "“बिस्तारै” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "lentamente"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": false
+          },
+          "feedback": {
+            "en": "‘Lentamente’ means slowly (from ‘lento’ + ‘-mente’, like English ‘-ly’).",
+            "ne": "‘Lentamente’ को अर्थ बिस्तारै (कम गतिमा) हो।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_prima_typed",
+          "type": "typed",
+          "concept_id": "voc_prima",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “before”.",
+            "ne": "“पहिले” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "prima"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": false
+          },
+          "feedback": {
+            "en": "‘Prima’ means before / first (‘prima di’ + verb = before doing something).",
+            "ne": "‘Prima’ को अर्थ पहिले वा अगाडि हो (‘prima di’ = ...गर्नुअघि)।"
+          }
+        },
+        {
+          "id": "ex_l8_voc_dopo_typed",
+          "type": "typed",
+          "concept_id": "voc_dopo",
+          "skill": "production",
+          "direction": "supportToIt",
+          "prompt": {
+            "en": "Write the Italian for “after”.",
+            "ne": "“पछि” को इटालियन लेख्नुहोस्।"
+          },
+          "answer": {
+            "accepted": [
+              "dopo"
+            ]
+          },
+          "policy": {
+            "forgive_accents": false,
+            "forgive_articles": false
+          },
+          "feedback": {
+            "en": "‘Dopo’ means after / afterwards — the opposite of ‘prima’.",
+            "ne": "‘Dopo’ को अर्थ पछि हो — यो ‘prima’ को विपरीत शब्द हो।"
+          }
+        },
+        {
+          "id": "ex_l8_tf_solo",
+          "type": "true_false",
+          "concept_id": "voc_solo",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "it": "La cintura di sicurezza è obbligatoria solo per il conducente.",
+            "en": "True or false?",
+            "ne": "सही कि गलत?"
+          },
+          "answer": {
+            "value": false
+          },
+          "feedback": {
+            "en": "Falso: watch the trap word ‘solo’ (only)! Seat belts are mandatory for passengers too (‘anche’).",
+            "ne": "गलत (Falso): ‘solo’ (मात्र) झुक्याउने शब्द हो — सिट बेल्ट यात्रुका लागि पनि अनिवार्य छ।"
+          }
+        },
+        {
+          "id": "ex_l8_tf_mai",
+          "type": "true_false",
+          "concept_id": "voc_mai",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "it": "Non bisogna mai superare il limite massimo di velocità.",
+            "en": "True or false?",
+            "ne": "सही कि गलत?"
+          },
+          "answer": {
+            "value": true
+          },
+          "feedback": {
+            "en": "Vero: ‘non ... mai’ (never) states the rule accurately — exceeding the maximum speed limit is never allowed.",
+            "ne": "सही (Vero): ‘non ... mai’ (कहिल्यै होइन) सही छ — अधिकतम गति सीमा कहिल्यै नाघ्नु हुँदैन।"
+          }
+        },
+        {
+          "id": "ex_l8_tf_sempre",
+          "type": "true_false",
+          "concept_id": "voc_sempre",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "it": "In curva è sempre consentito sorpassare altri veicoli.",
+            "en": "True or false?",
+            "ne": "सही कि गलत?"
+          },
+          "answer": {
+            "value": false
+          },
+          "feedback": {
+            "en": "Falso: watch ‘sempre’ (always)! Overtaking is forbidden on bends with poor visibility.",
+            "ne": "गलत (Falso): ‘sempre’ (सधैँ) गलत हो — दृश्य कम हुने मोडमा ओभरटेक निषेध हुन्छ।"
+          }
+        },
+        {
+          "id": "ex_l8_order_lentamente",
+          "type": "order",
+          "concept_id": "voc_lentamente",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "en": "Put the words in order: “On a slippery carriageway one must proceed slowly.”",
+            "ne": "शब्दहरू क्रममा राख्नुहोस्: “चिप्लो सडकमा बिस्तारै अगाडि बढ्नुपर्छ।”"
+          },
+          "tokens": [
+            "Sulla",
+            "carreggiata",
+            "scivolosa",
+            "bisogna",
+            "procedere",
+            "lentamente"
+          ],
+          "answer": {
+            "accepted": [
+              [
+                "Sulla",
+                "carreggiata",
+                "scivolosa",
+                "bisogna",
+                "procedere",
+                "lentamente"
+              ]
+            ]
+          },
+          "feedback": {
+            "en": "Sulla carreggiata scivolosa bisogna procedere lentamente. — adverb ‘lentamente’ follows the verb.",
+            "ne": "Sulla carreggiata scivolosa bisogna procedere lentamente. — ‘lentamente’ क्रियापछि आउँछ।"
+          }
+        },
+        {
+          "id": "ex_l8_order_prima",
+          "type": "order",
+          "concept_id": "voc_prima",
+          "skill": "contextUsage",
+          "direction": "none",
+          "prompt": {
+            "en": "Put the words in order: “The driver signals before turning.”",
+            "ne": "शब्दहरू क्रममा राख्नुहोस्: “चालकले मोडिनुअघि सङ्केत दिन्छ।”"
+          },
+          "tokens": [
+            "Il",
+            "conducente",
+            "segnala",
+            "prima",
+            "di",
+            "svoltare"
+          ],
+          "answer": {
+            "accepted": [
+              [
+                "Il",
+                "conducente",
+                "segnala",
+                "prima",
+                "di",
+                "svoltare"
+              ]
+            ]
+          },
+          "feedback": {
+            "en": "Il conducente segnala prima di svoltare. — ‘prima di’ + infinitive means ‘before turning’.",
+            "ne": "Il conducente segnala prima di svoltare. — ‘prima di svoltare’ = मोडिनुअघि।"
           }
         }
       ]

@@ -885,5 +885,125 @@
       "draft_general_language"
     ],
     "status": "draft"
+  },
+  {
+    "id": "voc_sempre",
+    "lemma_it": "sempre",
+    "pos": "adverb",
+    "meaning_en": "always",
+    "meaning_ne": "सधैँ",
+    "definition_it": "In ogni caso e in ogni momento, senza eccezioni.",
+    "example_it": "Il conducente deve mantenere sempre la distanza di sicurezza.",
+    "example_en": "The driver must always keep the safety distance.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_mai",
+    "lemma_it": "mai",
+    "pos": "adverb",
+    "meaning_en": "never",
+    "meaning_ne": "कहिल्यै न-",
+    "definition_it": "In nessun caso e in nessun momento.",
+    "example_it": "Non bisogna mai sorpassare su un dosso.",
+    "example_en": "One must never overtake on a hill crest.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_solo",
+    "lemma_it": "solo",
+    "pos": "adverb",
+    "meaning_en": "only",
+    "meaning_ne": "मात्र",
+    "definition_it": "Unicamente, escludendo altri casi o utenti (sinonimo: soltanto).",
+    "example_it": "In città il clacson si usa solo in caso di pericolo.",
+    "example_en": "In the city the horn is used only in case of danger.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_anche",
+    "lemma_it": "anche",
+    "pos": "adverb",
+    "meaning_en": "also",
+    "meaning_ne": "पनि",
+    "definition_it": "Inoltre, includendo un altro caso o un altro utente.",
+    "example_it": "La cintura di sicurezza è obbligatoria anche per il passeggero.",
+    "example_en": "The seat belt is mandatory for the passenger as well.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_subito",
+    "lemma_it": "subito",
+    "pos": "adverb",
+    "meaning_en": "immediately",
+    "meaning_ne": "तुरुन्तै",
+    "definition_it": "Immediatamente, senza attendere.",
+    "example_it": "In caso di pericolo il conducente rallenta subito.",
+    "example_en": "In case of danger the driver slows down immediately.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_lentamente",
+    "lemma_it": "lentamente",
+    "pos": "adverb",
+    "meaning_en": "slowly",
+    "meaning_ne": "बिस्तारै",
+    "definition_it": "A bassa velocità e con molta cautela.",
+    "example_it": "Sulla carreggiata scivolosa bisogna procedere lentamente.",
+    "example_en": "On a slippery carriageway one must proceed slowly.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_prima",
+    "lemma_it": "prima",
+    "pos": "adverb",
+    "meaning_en": "before",
+    "meaning_ne": "पहिले",
+    "definition_it": "In un momento anteriore rispetto a un'altra azione o a un luogo.",
+    "example_it": "Il conducente segnala prima di svoltare.",
+    "example_en": "The driver signals before turning.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_dopo",
+    "lemma_it": "dopo",
+    "pos": "adverb",
+    "meaning_en": "after",
+    "meaning_ne": "पछि",
+    "definition_it": "In un momento successivo rispetto a un'altra azione o a un segnale.",
+    "example_it": "Il conducente procede solo dopo il passaggio del treno.",
+    "example_en": "The driver proceeds only after the train passes.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
   }
 ]
