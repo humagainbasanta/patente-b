@@ -13,3 +13,4 @@ export 'src/rating.dart';
 export 'src/scheduler.dart';
 export 'src/service.dart';
 export 'src/store.dart';
+export 'src/struggle.dart';

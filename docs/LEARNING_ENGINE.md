@@ -66,3 +66,9 @@ Card state is not a displayed percentage guarantee. Display New / Learning / Pra
 - Repeated Easy across due dates increases interval under reference defaults, repeated lapses lower recall estimate; verify against pinned library, not hardcoded durations.
 - Crash/replay, duplicate ID, undo, content upgrade, time zone/daylight saving, no device clock advance in scheduler tests, sibling bury and backlog fairness.
 - Accuracy by skill, delayed recall metrics, missing translation fallback, question timer backgrounding and 3-vs-4 error boundary.
+
+## Struggling words (owner rule, 2026-12-22)
+A word the learner keeps getting wrong must come back to practice even when they tap "I know this well" (or mis-tap it). Implemented in `packages/learning/lib/src/struggle.dart`:
+- Struggling = at least 2 non-independent attempts (wrong, skipped, revealed or hinted) among the last 5 retrieval attempts, or any wrong answer given with "I know this well" in that window — until the learner answers independently correct 2 times in a row. Undone attempts do not count.
+- While struggling, an Easy rating is capped at Good (wrong answers are already Again). The tapped confidence is still recorded.
+- `strugglingCardIds` gives the app a "Needs practice" list, most mistakes first.
