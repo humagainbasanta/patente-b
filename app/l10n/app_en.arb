@@ -625,5 +625,63 @@
         "type": "int"
       }
     }
-  }
+  },
+  "practiceHubTitle": "Practice words",
+  "practiceHubDesc": "Pick a list and word type. Words come in random order with the meaning shown.",
+  "practiceSourceNeedsReview": "Needs review",
+  "practiceSourceMistakes": "Mistakes",
+  "practiceSourceConfusing": "Confusing words",
+  "practiceSourceLookedUp": "Looked up in questions",
+  "practiceSourceSaved": "Saved words",
+  "practiceSourceAll": "All words (random)",
+  "wordTypeAll": "All",
+  "wordTypeNouns": "Nouns",
+  "wordTypeVerbs": "Verbs",
+  "wordTypeAdjectives": "Adjectives",
+  "wordTypeOther": "Other",
+  "wordPracticeKnown": "I knew it",
+  "wordPracticeMissed": "Still learning",
+  "wordPracticeEmpty": "No words in this list yet.",
+  "wordPracticeDone": "Practised {count} words",
+  "@wordPracticeDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordPracticeMore": "Practise more",
+  "wordPracticeFinish": "Done",
+  "wordPracticeProgress": "{current} / {total}",
+  "@wordPracticeProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "dictWordCount": "{count} words",
+  "@dictWordCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dictFilterMistakes": "Mistakes",
+  "dictFilterConfusing": "Confusing",
+  "dictFilterLookedUp": "Looked up",
+  "dictClearAllFilters": "Clear filters",
+  "wordsCountShort": "{count}",
+  "@wordsCountShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceSourcePhrases": "Phrases"
 }

@@ -101,6 +101,9 @@ class GlossaryRepository {
   bool get isEmpty => _forms.isEmpty;
   Iterable<GlossaryLemma> get lemmas => _lemmas.values;
 
+  /// Multi-word expressions ("dare la precedenza").
+  Iterable<GlossaryPhrase> get phrases => _phrases.values;
+
   static String normalise(String raw) =>
       raw.toLowerCase().replaceAll('’', "'").trim();
 

@@ -1691,6 +1691,168 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count, plural, =1{1 sign} other{{count} signs}}'**
   String signLessonSignsCount(int count);
+
+  /// No description provided for @practiceHubTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice words'**
+  String get practiceHubTitle;
+
+  /// No description provided for @practiceHubDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick a list and word type. Words come in random order with the meaning shown.'**
+  String get practiceHubDesc;
+
+  /// No description provided for @practiceSourceNeedsReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs review'**
+  String get practiceSourceNeedsReview;
+
+  /// No description provided for @practiceSourceMistakes.
+  ///
+  /// In en, this message translates to:
+  /// **'Mistakes'**
+  String get practiceSourceMistakes;
+
+  /// No description provided for @practiceSourceConfusing.
+  ///
+  /// In en, this message translates to:
+  /// **'Confusing words'**
+  String get practiceSourceConfusing;
+
+  /// No description provided for @practiceSourceLookedUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Looked up in questions'**
+  String get practiceSourceLookedUp;
+
+  /// No description provided for @practiceSourceSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved words'**
+  String get practiceSourceSaved;
+
+  /// No description provided for @practiceSourceAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All words (random)'**
+  String get practiceSourceAll;
+
+  /// No description provided for @wordTypeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get wordTypeAll;
+
+  /// No description provided for @wordTypeNouns.
+  ///
+  /// In en, this message translates to:
+  /// **'Nouns'**
+  String get wordTypeNouns;
+
+  /// No description provided for @wordTypeVerbs.
+  ///
+  /// In en, this message translates to:
+  /// **'Verbs'**
+  String get wordTypeVerbs;
+
+  /// No description provided for @wordTypeAdjectives.
+  ///
+  /// In en, this message translates to:
+  /// **'Adjectives'**
+  String get wordTypeAdjectives;
+
+  /// No description provided for @wordTypeOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get wordTypeOther;
+
+  /// No description provided for @wordPracticeKnown.
+  ///
+  /// In en, this message translates to:
+  /// **'I knew it'**
+  String get wordPracticeKnown;
+
+  /// No description provided for @wordPracticeMissed.
+  ///
+  /// In en, this message translates to:
+  /// **'Still learning'**
+  String get wordPracticeMissed;
+
+  /// No description provided for @wordPracticeEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No words in this list yet.'**
+  String get wordPracticeEmpty;
+
+  /// No description provided for @wordPracticeDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Practised {count} words'**
+  String wordPracticeDone(int count);
+
+  /// No description provided for @wordPracticeMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise more'**
+  String get wordPracticeMore;
+
+  /// No description provided for @wordPracticeFinish.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get wordPracticeFinish;
+
+  /// No description provided for @wordPracticeProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{current} / {total}'**
+  String wordPracticeProgress(int current, int total);
+
+  /// No description provided for @dictWordCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} words'**
+  String dictWordCount(int count);
+
+  /// No description provided for @dictFilterMistakes.
+  ///
+  /// In en, this message translates to:
+  /// **'Mistakes'**
+  String get dictFilterMistakes;
+
+  /// No description provided for @dictFilterConfusing.
+  ///
+  /// In en, this message translates to:
+  /// **'Confusing'**
+  String get dictFilterConfusing;
+
+  /// No description provided for @dictFilterLookedUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Looked up'**
+  String get dictFilterLookedUp;
+
+  /// No description provided for @dictClearAllFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear filters'**
+  String get dictClearAllFilters;
+
+  /// No description provided for @wordsCountShort.
+  ///
+  /// In en, this message translates to:
+  /// **'{count}'**
+  String wordsCountShort(int count);
+
+  /// No description provided for @practiceSourcePhrases.
+  ///
+  /// In en, this message translates to:
+  /// **'Phrases'**
+  String get practiceSourcePhrases;
 }
 
 class _AppLocalizationsDelegate

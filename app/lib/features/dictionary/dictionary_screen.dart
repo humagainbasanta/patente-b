@@ -9,10 +9,8 @@ import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
 import '../../ui/ui.dart';
 import 'dictionary_detail_screen.dart';
-import 'dictionary_practice_screen.dart';
+import '../review/word_practice_screen.dart';
 import 'vocabulary_quiz_screen.dart';
-
-enum _DictFilter { all, needsReview, saved }
 
 /// Visual Dictionary tab (`docs/ui/DESIGN.md` S5): accent-tolerant search,
 /// filters (`All`, `Needs review`, `Saved`), list with bundled thumbnails,
@@ -26,7 +24,22 @@ class DictionaryScreen extends ConsumerStatefulWidget {
 
 class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
   final _searchController = TextEditingController();
-  _DictFilter _filter = _DictFilter.all;
+  WordPracticeSource? _list;
+  WordCategory? _category;
+
+  bool get _hasFilters =>
+      _list != null ||
+      _category != null ||
+      _searchController.text.trim().isNotEmpty;
+
+  void _clearFilters() {
+    _searchController.clear();
+    setState(() {
+      _list = null;
+      _category = null;
+    });
+  }
+
   String? _selectedConceptId;
 
   @override
@@ -53,17 +66,21 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
           _searchController.text,
           supportLocale: settings.supportLocaleCode,
         );
-        final filtered = rawMatches.where((c) {
-          final mastery =
-              progress?.masteryByConcept[c.id] ?? MasteryLabel.newItem;
-          return switch (_filter) {
-            _DictFilter.all => true,
-            _DictFilter.needsReview =>
-              mastery == MasteryLabel.needsReview ||
-                  mastery == MasteryLabel.learning,
-            _DictFilter.saved => settings.bookmarkedConceptIds.contains(c.id),
-          };
-        }).toList();
+        final allowed = _list == null
+            ? null
+            : wordPracticePool(
+                content,
+                settings,
+                progress,
+                _list!,
+              ).map((c) => c.id).toSet();
+        final filtered = rawMatches
+            .where(
+              (c) =>
+                  (allowed == null || allowed.contains(c.id)) &&
+                  (_category == null || c.category == _category),
+            )
+            .toList();
 
         final listPane = Column(
           children: [
@@ -80,21 +97,6 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
                   spacing: AppSpacing.space2,
                   runSpacing: AppSpacing.space2,
                   children: [
-                    FilledButton.tonalIcon(
-                      key: const Key('dict_practice_button'),
-                      onPressed: () =>
-                          Navigator.of(context, rootNavigator: true).push<void>(
-                            MaterialPageRoute<void>(
-                              builder: (_) => const DictionaryPracticeScreen(),
-                            ),
-                          ),
-                      icon: const Icon(Icons.style_outlined, size: 18),
-                      label: Text(
-                        l10n.dictPracticeButton,
-                        textHeightBehavior:
-                            AppTypography.devanagariTextHeightBehavior,
-                      ),
-                    ),
                     OutlinedButton.icon(
                       key: const Key('dict_vocab_quiz_button'),
                       onPressed: () =>
@@ -141,39 +143,92 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
                 onChanged: (_) => setState(() {}),
               ),
             ),
+            _ChipRow(
+              children: [
+                for (final c in <WordCategory?>[null, ...WordCategory.values])
+                  ChoiceChip(
+                    key: Key('dict_type_${c?.name ?? 'all'}'),
+                    label: Text(wordCategoryLabel(l10n, c)),
+                    selected: _category == c,
+                    showCheckmark: false,
+                    onSelected: (_) => setState(() => _category = c),
+                  ),
+              ],
+            ),
+            _ChipRow(
+              children: [
+                for (final entry in <(Key, String, WordPracticeSource?)>[
+                  (const Key('dict_filter_all'), l10n.dictFilterAll, null),
+                  (
+                    const Key('dict_filter_needs_review'),
+                    l10n.dictFilterNeedsReview,
+                    WordPracticeSource.needsReview,
+                  ),
+                  (
+                    const Key('dict_filter_saved'),
+                    l10n.dictFilterSaved,
+                    WordPracticeSource.saved,
+                  ),
+                  (
+                    const Key('dict_filter_mistakes'),
+                    l10n.dictFilterMistakes,
+                    WordPracticeSource.mistakes,
+                  ),
+                  (
+                    const Key('dict_filter_confusing'),
+                    l10n.dictFilterConfusing,
+                    WordPracticeSource.confusing,
+                  ),
+                  (
+                    const Key('dict_filter_looked_up'),
+                    l10n.dictFilterLookedUp,
+                    WordPracticeSource.lookedUp,
+                  ),
+                ])
+                  FilterChip(
+                    key: entry.$1,
+                    label: Text(entry.$2),
+                    selected: _list == entry.$3,
+                    showCheckmark: false,
+                    onSelected: (_) => setState(() => _list = entry.$3),
+                  ),
+              ],
+            ),
             Padding(
-              padding: const EdgeInsets.symmetric(
-                horizontal: AppSpacing.space4,
+              padding: const EdgeInsets.fromLTRB(
+                AppSpacing.space4,
+                0,
+                AppSpacing.space2,
+                0,
               ),
-              child: Align(
-                alignment: Alignment.centerLeft,
-                child: Wrap(
-                  spacing: AppSpacing.space2,
-                  runSpacing: AppSpacing.space1,
-                  children: [
-                    ChoiceChip(
-                      key: const Key('dict_filter_all'),
-                      label: Text(l10n.dictFilterAll),
-                      selected: _filter == _DictFilter.all,
-                      onSelected: (_) =>
-                          setState(() => _filter = _DictFilter.all),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Text(
+                      l10n.dictWordCount(filtered.length),
+                      key: const Key('dict_word_count'),
+                      overflow: TextOverflow.ellipsis,
+                      style: AppTypography.tabular(
+                        context.appTypography.caption,
+                      ),
                     ),
-                    ChoiceChip(
-                      key: const Key('dict_filter_needs_review'),
-                      label: Text(l10n.dictFilterNeedsReview),
-                      selected: _filter == _DictFilter.needsReview,
-                      onSelected: (_) =>
-                          setState(() => _filter = _DictFilter.needsReview),
+                  ),
+                  if (_hasFilters)
+                    Flexible(
+                      child: TextButton.icon(
+                        key: const Key('dict_clear_filters'),
+                        onPressed: _clearFilters,
+                        icon: const Icon(
+                          Icons.filter_alt_off_outlined,
+                          size: 18,
+                        ),
+                        label: Text(
+                          l10n.dictClearAllFilters,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
                     ),
-                    ChoiceChip(
-                      key: const Key('dict_filter_saved'),
-                      label: Text(l10n.dictFilterSaved),
-                      selected: _filter == _DictFilter.saved,
-                      onSelected: (_) =>
-                          setState(() => _filter = _DictFilter.saved),
-                    ),
-                  ],
-                ),
+                ],
               ),
             ),
             const SizedBox(height: AppSpacing.space2),
@@ -189,26 +244,19 @@ class _DictionaryScreenState extends ConsumerState<DictionaryScreen> {
                           ),
                           const SizedBox(height: AppSpacing.space2),
                           OutlinedButton(
-                            onPressed: () {
-                              _searchController.clear();
-                              setState(() => _filter = _DictFilter.all);
-                            },
-                            child: Text(l10n.dictClearFilters),
+                            onPressed: _clearFilters,
+                            child: Text(l10n.dictClearAllFilters),
                           ),
                         ],
                       ),
                     )
                   : ListView.separated(
                       padding: const EdgeInsets.all(AppSpacing.space4),
-                      itemCount:
-                          filtered.length +
-                          (_searchController.text.trim().isEmpty ? 1 : 0),
+                      itemCount: filtered.length + (_hasFilters ? 0 : 1),
                       separatorBuilder: (_, _) =>
                           const SizedBox(height: AppSpacing.space2),
                       itemBuilder: (context, index) {
-                        final showSignsBanner = _searchController.text
-                            .trim()
-                            .isEmpty;
+                        final showSignsBanner = !_hasFilters;
                         if (showSignsBanner && index == 0) {
                           return Card(
                             child: ListTile(
@@ -406,4 +454,32 @@ class _DictionaryListTile extends StatelessWidget {
       ),
     );
   }
+}
+
+/// One horizontally scrolling row of filter chips (keeps the page uncluttered
+/// on phones).
+class _ChipRow extends StatelessWidget {
+  const _ChipRow({required this.children});
+
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) => SingleChildScrollView(
+    scrollDirection: Axis.horizontal,
+    padding: const EdgeInsets.fromLTRB(
+      AppSpacing.space4,
+      0,
+      AppSpacing.space4,
+      AppSpacing.space1,
+    ),
+    child: Row(
+      children: [
+        for (final c in children)
+          Padding(
+            padding: const EdgeInsets.only(right: AppSpacing.space2),
+            child: c,
+          ),
+      ],
+    ),
+  );
 }

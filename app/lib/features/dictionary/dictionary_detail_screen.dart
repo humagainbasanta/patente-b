@@ -143,21 +143,25 @@ class DictionaryDetailPane extends ConsumerWidget {
                           'English: ${concept.meaning('en').text}',
                           style: context.appTypography.bodyLarge,
                         ),
-                        const SizedBox(height: AppSpacing.space1),
-                        Text(
-                          'नेपाली: ${concept.meaning('ne').text}',
-                          style: AppTypography.forText(
-                            context.appTypography.bodyLarge,
-                            concept.meaning('ne').text,
+                        if (!concept.meaning('ne').usedEnglishFallback) ...[
+                          const SizedBox(height: AppSpacing.space1),
+                          Text(
+                            'नेपाली: ${concept.meaning('ne').text}',
+                            style: AppTypography.forText(
+                              context.appTypography.bodyLarge,
+                              concept.meaning('ne').text,
+                            ),
+                            textHeightBehavior:
+                                AppTypography.devanagariTextHeightBehavior,
                           ),
-                          textHeightBehavior:
-                              AppTypography.devanagariTextHeightBehavior,
-                        ),
-                        const SizedBox(height: AppSpacing.space3),
-                        Text(
-                          concept.definitionIt,
-                          style: context.appTypography.bodyLarge,
-                        ),
+                        ],
+                        if (concept.definitionIt.isNotEmpty) ...[
+                          const SizedBox(height: AppSpacing.space3),
+                          Text(
+                            concept.definitionIt,
+                            style: context.appTypography.bodyLarge,
+                          ),
+                        ],
                       ],
                     ),
                   ),
