@@ -15,6 +15,7 @@ import 'package:patente_italiano/core/db/exam_history_store.dart';
 import 'package:patente_italiano/core/db/learner_database.dart';
 import 'package:patente_italiano/features/exam/exam_history_detail_screen.dart';
 import 'package:patente_italiano/features/exam/exam_screen.dart';
+import 'package:patente_italiano/features/progress/progress_screen.dart';
 import 'package:patente_italiano/ui/ui.dart';
 
 OfficialQuizRepository _fixture() {
@@ -167,8 +168,9 @@ void main() {
         );
       }
 
-      await tester.pumpWidget(
+      Future<void> pumpHome(Widget home) => tester.pumpWidget(
         ProviderScope(
+          key: UniqueKey(),
           overrides: [
             learnerDatabaseProvider.overrideWithValue(db),
             learnerStoreProvider.overrideWithValue(DriftLearnerStore(db)),
@@ -189,10 +191,12 @@ void main() {
             supportedLocales: AppLocalizations.supportedLocales,
             localizationsDelegates: AppLocalizations.localizationsDelegates,
             theme: AppTheme.light(),
-            home: Scaffold(body: ExamScreen(random: Random(7))),
+            home: Scaffold(body: home),
           ),
         ),
       );
+
+      await pumpHome(const ProgressScreen());
       await tester.pumpAndSettle();
 
       // History card, CustomPainter trend chart, and First 5 vs Last 5 summary render.
@@ -216,8 +220,10 @@ void main() {
       expect(find.byKey(const Key('exam_mistake_9301')), findsOneWidget);
       expect(find.byKey(const Key('exam_mistake_9302')), findsOneWidget);
 
-      // Return to Exam hub.
+      // Return, then open the Exam tab for chapter practice.
       await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      await pumpHome(ExamScreen(random: Random(7)));
       await tester.pumpAndSettle();
 
       // Run a chapter practice session (1 wrong, 1 right = 50%), exit, and verify trend on chapter row!

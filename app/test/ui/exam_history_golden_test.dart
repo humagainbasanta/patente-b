@@ -2,7 +2,6 @@
 library;
 
 import 'dart:convert';
-import 'dart:math';
 import 'dart:typed_data';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -14,7 +13,7 @@ import 'package:patente_italiano/app/providers.dart';
 import 'package:patente_italiano/core/content/content_repository.dart';
 import 'package:patente_italiano/core/content/official_quiz_repository.dart';
 import 'package:patente_italiano/core/db/exam_history_store.dart';
-import 'package:patente_italiano/features/exam/exam_screen.dart';
+import 'package:patente_italiano/features/progress/progress_screen.dart';
 import 'package:patente_italiano/ui/ui.dart';
 
 class _TolerantGoldenComparator extends LocalFileComparator {
@@ -166,7 +165,7 @@ void main() {
             supportedLocales: AppLocalizations.supportedLocales,
             localizationsDelegates: AppLocalizations.localizationsDelegates,
             theme: AppTheme.light(),
-            home: Scaffold(body: ExamScreen(random: Random(7))),
+            home: const Scaffold(body: ProgressScreen()),
           ),
         ),
       );

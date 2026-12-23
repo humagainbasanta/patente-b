@@ -16,9 +16,7 @@ import '../../core/content/official_quiz_repository.dart';
 import '../../core/content/signs_repository.dart';
 import '../../core/db/exam_history_store.dart';
 import '../../ui/ui.dart';
-import 'exam_history_detail_screen.dart';
 import 'exam_simulation_screen.dart';
-import 'exam_trend_chart.dart';
 import 'exam_word_helper.dart';
 import 'official_explanation_card.dart';
 import 'official_figure_view.dart';
@@ -183,8 +181,6 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
     final settings =
         ref.watch(appSettingsProvider).value ?? const AppSettings();
     final speech = ref.watch(uiSpeechControllerProvider);
-    final simulations =
-        ref.watch(examHistoryProvider).value ?? const <ExamSimulationRecord>[];
     final chapterHistory =
         ref.watch(chapterPracticeHistoryProvider).value ??
         const <String, List<ChapterPracticeRecord>>{};
@@ -207,7 +203,6 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
             content,
             progress,
             settings,
-            simulations,
             chapterHistory,
           ),
           _ExamPhase.chapterPractice => _buildChapterPractice(
@@ -231,7 +226,6 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
     ContentRepository content,
     LearnerProgressSnapshot? progress,
     AppSettings settings,
-    List<ExamSimulationRecord> simulations,
     Map<String, List<ChapterPracticeRecord>> chapterHistory,
   ) {
     final eventsByCard = progress?.eventsByCard ?? const {};
@@ -296,74 +290,6 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                 ),
               ),
             ),
-            if (simulations.isNotEmpty) ...[
-              const SizedBox(height: AppSpacing.space4),
-              Card(
-                key: const Key('exam_history_card'),
-                child: Padding(
-                  padding: const EdgeInsets.all(AppSpacing.space4),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Text(
-                        l10n.examHistoryCardTitle,
-                        style: context.appTypography.title,
-                        textHeightBehavior:
-                            AppTypography.devanagariTextHeightBehavior,
-                      ),
-                      const SizedBox(height: AppSpacing.space3),
-                      ExamTrendChart(simulationsNewestFirst: simulations),
-                      const SizedBox(height: AppSpacing.space3),
-                      const Divider(height: 1),
-                      for (final record in simulations) ...[
-                        ListTile(
-                          key: Key('exam_history_item_${record.id}'),
-                          contentPadding: EdgeInsets.zero,
-                          leading: Icon(
-                            record.passed
-                                ? Icons.check_circle_rounded
-                                : Icons.cancel_rounded,
-                            color: record.passed
-                                ? context.semanticColors.correct.ink
-                                : context.semanticColors.incorrect.ink,
-                          ),
-                          title: Text(
-                            '${record.passed ? l10n.examPassed : l10n.examNotPassed} · '
-                            '${record.correct}/${record.totalQuestions} '
-                            '(${record.roundedPercentCorrect}%)',
-                            style: AppTypography.tabular(
-                              context.appTypography.labelLarge,
-                            ),
-                            textHeightBehavior:
-                                AppTypography.devanagariTextHeightBehavior,
-                          ),
-                          subtitle: Text(
-                            '${formatSimulationDate(record.completedAtUtc)} · '
-                            '${formatSimulationDuration(record.duration)} · '
-                            '${l10n.examErrorCount(record.errors)}',
-                            style: AppTypography.tabular(
-                              context.appTypography.caption,
-                            ),
-                            textHeightBehavior:
-                                AppTypography.devanagariTextHeightBehavior,
-                          ),
-                          trailing: const Icon(Icons.chevron_right_rounded),
-                          onTap: () =>
-                              Navigator.of(context, rootNavigator: true).push(
-                                MaterialPageRoute<void>(
-                                  builder: (_) => ExamHistoryDetailScreen(
-                                    record: record,
-                                    officialQuiz: officialQuiz,
-                                  ),
-                                ),
-                              ),
-                        ),
-                      ],
-                    ],
-                  ),
-                ),
-              ),
-            ],
             const SizedBox(height: AppSpacing.space4),
             Text(
               l10n.examSignsGroupHeading(signsChapters.length),
