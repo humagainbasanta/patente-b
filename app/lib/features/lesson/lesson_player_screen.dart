@@ -16,6 +16,7 @@ import '../exam/exam_word_helper.dart';
 import '../exam/official_figure_view.dart';
 import '../exam/word_help_row.dart';
 import 'lesson_step_helpers.dart';
+import '../exam/tappable_question_text.dart';
 
 class _PlayableStep {
   const _PlayableStep({
@@ -931,10 +932,7 @@ class _LessonPlayerScreenState extends ConsumerState<LessonPlayerScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  question.text,
-                  style: context.appTypography.italianSentence,
-                ),
+                TappableQuestionText(text: question.text),
                 const SizedBox(height: AppSpacing.space3),
                 AudioControlBar(controller: speech, italianText: question.text),
               ],

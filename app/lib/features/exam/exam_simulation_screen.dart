@@ -15,6 +15,7 @@ import '../../ui/ui.dart';
 import 'exam_word_helper.dart';
 import 'official_figure_view.dart';
 import 'word_help_row.dart';
+import 'tappable_question_text.dart';
 
 /// Full-screen 30-question / 20-minute official Patente B exam simulation
 /// (`AG-010`, upgraded in `AG-011A`):
@@ -835,7 +836,10 @@ class ExamMistakeCard extends StatelessWidget {
               ),
             ],
             const SizedBox(height: AppSpacing.space2),
-            Text(question.text, style: context.appTypography.bodyLarge),
+            TappableQuestionText(
+              text: question.text,
+              style: context.appTypography.bodyLarge,
+            ),
             const SizedBox(height: AppSpacing.space1),
             Text(
               l10n.examYourAnswerLabel(answerText),

@@ -152,15 +152,19 @@ abstract final class LearnerProgressQueries {
       );
     }
 
+    final labelsByConcept = <String, List<MasteryLabel>>{};
+    for (final entry in masteryByCard.entries) {
+      final bar = entry.key.indexOf('|');
+      if (bar <= 0) continue;
+      labelsByConcept
+          .putIfAbsent(entry.key.substring(0, bar), () => [])
+          .add(entry.value);
+    }
     final masteryByConcept = <String, MasteryLabel>{};
     for (final concept in content.concepts) {
-      final labels = <MasteryLabel>[];
-      for (final entry in masteryByCard.entries) {
-        if (entry.key.startsWith('${concept.id}|')) {
-          labels.add(entry.value);
-        }
-      }
-      masteryByConcept[concept.id] = _aggregateConceptMastery(labels);
+      masteryByConcept[concept.id] = _aggregateConceptMastery(
+        labelsByConcept[concept.id] ?? const [],
+      );
     }
 
     final lessonSessions = <String, SessionState>{};

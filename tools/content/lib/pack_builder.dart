@@ -444,6 +444,13 @@ void syncOfficialQuizAssets(String repoRoot) {
       ..createSync(recursive: true)
       ..writeAsBytesSync(src.readAsBytesSync());
   }
+  for (final name in ['glossary.json']) {
+    final src = File('$repoRoot/content/official/$name');
+    if (!src.existsSync()) continue;
+    File('$repoRoot/app/assets/official/$name')
+      ..createSync(recursive: true)
+      ..writeAsBytesSync(src.readAsBytesSync());
+  }
   final explSrc = File('$repoRoot/content/official/explanations.json');
   if (explSrc.existsSync()) {
     final explDst = File('$repoRoot/app/assets/official/explanations.json');
@@ -553,6 +560,97 @@ ValidationReport validateOfficialExplanations(
         sha256Hex(bundled.readAsBytesSync())) {
       r.errors.add(
         'official_explanations: app/assets/official/explanations.json differs from content/official/explanations.json',
+      );
+    }
+  }
+  return r;
+}
+
+const _glossaryPos = {
+  'noun',
+  'verb',
+  'adjective',
+  'adverb',
+  'prep',
+  'art',
+  'pron',
+  'conj',
+  'num',
+  'other',
+};
+
+/// Validates the tap-a-word glossary data in memory: every form is
+/// `[lemma, pos, meaning_en, note]` with a known word type and a non-empty
+/// meaning, every lemma entry has a meaning, and every phrase has at least
+/// two words and a meaning.
+ValidationReport validateGlossaryData(Map<String, Object?> glossary) {
+  final r = ValidationReport();
+  final forms = glossary['forms'];
+  if (forms is! Map || forms.isEmpty) {
+    r.errors.add('glossary: forms must be a non-empty object');
+    return r;
+  }
+  for (final e in forms.entries) {
+    final v = e.value;
+    if (v is! List || v.length != 4 || v.any((x) => x is! String)) {
+      r.errors.add('glossary: form "${e.key}" must be [lemma, pos, en, note]');
+      continue;
+    }
+    if ((v[0] as String).trim().isEmpty || (v[2] as String).trim().isEmpty) {
+      r.errors.add('glossary: form "${e.key}" needs a lemma and meaning');
+    }
+    if (!_glossaryPos.contains(v[1])) {
+      r.errors.add('glossary: form "${e.key}" has unknown pos "${v[1]}"');
+    }
+  }
+  final lemmas = glossary['lemmas'];
+  if (lemmas is! Map) {
+    r.errors.add('glossary: lemmas must be an object');
+  } else {
+    for (final e in lemmas.entries) {
+      final v = e.value;
+      if (v is! Map || (v['en'] as String?)?.trim().isEmpty != false) {
+        r.errors.add('glossary: lemma "${e.key}" needs an English meaning');
+      }
+    }
+  }
+  final phrases = glossary['phrases'];
+  if (phrases is Map) {
+    for (final e in phrases.entries) {
+      final v = e.value;
+      if (!e.key.toString().contains(' ') ||
+          v is! List ||
+          v.isEmpty ||
+          (v.first as String?)?.trim().isEmpty != false) {
+        r.errors
+            .add('glossary: phrase "${e.key}" needs 2+ words and a meaning');
+      }
+    }
+  }
+  return r;
+}
+
+/// Validates optional `content/official/glossary.json` and its bundled copy.
+ValidationReport validateGlossary(String repoRoot,
+    {bool checkBundledCopy = true}) {
+  final src = File('$repoRoot/content/official/glossary.json');
+  final r = ValidationReport();
+  if (!src.existsSync()) return r;
+  final decoded = jsonDecode(src.readAsStringSync());
+  if (decoded is! Map<String, Object?>) {
+    r.errors.add('glossary: top-level JSON must be an object');
+    return r;
+  }
+  final data = validateGlossaryData(decoded);
+  r.errors.addAll(data.errors);
+  r.warnings.addAll(data.warnings);
+  if (checkBundledCopy) {
+    final bundled = File('$repoRoot/app/assets/official/glossary.json');
+    if (!bundled.existsSync() ||
+        sha256Hex(src.readAsBytesSync()) !=
+            sha256Hex(bundled.readAsBytesSync())) {
+      r.errors.add(
+        'glossary: app/assets/official/glossary.json missing or differs from content/official/glossary.json',
       );
     }
   }
