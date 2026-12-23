@@ -149,6 +149,9 @@ class _VocabularyQuizScreenState extends ConsumerState<VocabularyQuizScreen> {
         _missed.add(target);
       }
     });
+    ref
+        .read(appSettingsProvider.notifier)
+        .recordWordResult(target.id, correct: option.id == target.id);
   }
 
   Future<void> _nextOrFinish() async {
@@ -302,9 +305,7 @@ class _VocabularyQuizScreenState extends ConsumerState<VocabularyQuizScreen> {
                   controller: speech,
                   italianText: q.target.displayIt,
                   normalRate: settings.defaultSpeechRate,
-                  autoPlay:
-                      settings.autoPlayAudio &&
-                      q.kind == VocabQuizQuestionKind.pickWordFromAudio,
+                  autoPlay: settings.autoPlayAudio,
                   autoPlayKey: 'vocab_quiz:$_index:${q.target.id}',
                   playedKeys: _autoPlayedKeys,
                 ),

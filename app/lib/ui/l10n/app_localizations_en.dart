@@ -1062,4 +1062,94 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get practiceHubTitle => 'Practice words';
+
+  @override
+  String get practiceHubDesc =>
+      'Pick a list and word type. Words come in random order with the meaning shown.';
+
+  @override
+  String get practiceSourceNeedsReview => 'Needs review';
+
+  @override
+  String get practiceSourceMistakes => 'Mistakes';
+
+  @override
+  String get practiceSourceConfusing => 'Confusing words';
+
+  @override
+  String get practiceSourceLookedUp => 'Looked up in questions';
+
+  @override
+  String get practiceSourceSaved => 'Saved words';
+
+  @override
+  String get practiceSourceAll => 'All words (random)';
+
+  @override
+  String get wordTypeAll => 'All';
+
+  @override
+  String get wordTypeNouns => 'Nouns';
+
+  @override
+  String get wordTypeVerbs => 'Verbs';
+
+  @override
+  String get wordTypeAdjectives => 'Adjectives';
+
+  @override
+  String get wordTypeOther => 'Other';
+
+  @override
+  String get wordPracticeKnown => 'I knew it';
+
+  @override
+  String get wordPracticeMissed => 'Still learning';
+
+  @override
+  String get wordPracticeEmpty => 'No words in this list yet.';
+
+  @override
+  String wordPracticeDone(int count) {
+    return 'Practised $count words';
+  }
+
+  @override
+  String get wordPracticeMore => 'Practise more';
+
+  @override
+  String get wordPracticeFinish => 'Done';
+
+  @override
+  String wordPracticeProgress(int current, int total) {
+    return '$current / $total';
+  }
+
+  @override
+  String dictWordCount(int count) {
+    return '$count words';
+  }
+
+  @override
+  String get dictFilterMistakes => 'Mistakes';
+
+  @override
+  String get dictFilterConfusing => 'Confusing';
+
+  @override
+  String get dictFilterLookedUp => 'Looked up';
+
+  @override
+  String get dictClearAllFilters => 'Clear filters';
+
+  @override
+  String wordsCountShort(int count) {
+    return '$count';
+  }
+
+  @override
+  String get practiceSourcePhrases => 'Phrases';
 }

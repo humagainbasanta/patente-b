@@ -1061,4 +1061,94 @@ class AppLocalizationsIt extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get practiceHubTitle => 'Esercita le parole';
+
+  @override
+  String get practiceHubDesc =>
+      'Scegli una lista e un tipo di parola. Le parole arrivano in ordine casuale con il significato.';
+
+  @override
+  String get practiceSourceNeedsReview => 'Da ripassare';
+
+  @override
+  String get practiceSourceMistakes => 'Errori';
+
+  @override
+  String get practiceSourceConfusing => 'Parole che confondi';
+
+  @override
+  String get practiceSourceLookedUp => 'Cercate nelle domande';
+
+  @override
+  String get practiceSourceSaved => 'Parole salvate';
+
+  @override
+  String get practiceSourceAll => 'Tutte le parole (casuale)';
+
+  @override
+  String get wordTypeAll => 'Tutte';
+
+  @override
+  String get wordTypeNouns => 'Nomi';
+
+  @override
+  String get wordTypeVerbs => 'Verbi';
+
+  @override
+  String get wordTypeAdjectives => 'Aggettivi';
+
+  @override
+  String get wordTypeOther => 'Altro';
+
+  @override
+  String get wordPracticeKnown => 'La sapevo';
+
+  @override
+  String get wordPracticeMissed => 'Sto imparando';
+
+  @override
+  String get wordPracticeEmpty => 'Nessuna parola in questa lista.';
+
+  @override
+  String wordPracticeDone(int count) {
+    return 'Hai esercitato $count parole';
+  }
+
+  @override
+  String get wordPracticeMore => 'Continua';
+
+  @override
+  String get wordPracticeFinish => 'Fine';
+
+  @override
+  String wordPracticeProgress(int current, int total) {
+    return '$current / $total';
+  }
+
+  @override
+  String dictWordCount(int count) {
+    return '$count parole';
+  }
+
+  @override
+  String get dictFilterMistakes => 'Errori';
+
+  @override
+  String get dictFilterConfusing => 'Difficili';
+
+  @override
+  String get dictFilterLookedUp => 'Cercate';
+
+  @override
+  String get dictClearAllFilters => 'Azzera filtri';
+
+  @override
+  String wordsCountShort(int count) {
+    return '$count';
+  }
+
+  @override
+  String get practiceSourcePhrases => 'Frasi comuni';
 }

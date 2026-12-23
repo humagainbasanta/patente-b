@@ -1060,4 +1060,94 @@ class AppLocalizationsNe extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get practiceHubTitle => 'शब्द अभ्यास';
+
+  @override
+  String get practiceHubDesc =>
+      'सूची र शब्दको प्रकार छान्नुहोस्। शब्दहरू अर्थसहित अनियमित क्रममा आउँछन्।';
+
+  @override
+  String get practiceSourceNeedsReview => 'दोहोर्याउनुपर्ने';
+
+  @override
+  String get practiceSourceMistakes => 'गल्तीहरू';
+
+  @override
+  String get practiceSourceConfusing => 'अलमल्याउने शब्द';
+
+  @override
+  String get practiceSourceLookedUp => 'प्रश्नमा हेरिएका';
+
+  @override
+  String get practiceSourceSaved => 'सुरक्षित शब्द';
+
+  @override
+  String get practiceSourceAll => 'सबै शब्द (अनियमित)';
+
+  @override
+  String get wordTypeAll => 'सबै';
+
+  @override
+  String get wordTypeNouns => 'नाम';
+
+  @override
+  String get wordTypeVerbs => 'क्रिया';
+
+  @override
+  String get wordTypeAdjectives => 'विशेषण';
+
+  @override
+  String get wordTypeOther => 'अन्य';
+
+  @override
+  String get wordPracticeKnown => 'मलाई थाहा थियो';
+
+  @override
+  String get wordPracticeMissed => 'सिक्दैछु';
+
+  @override
+  String get wordPracticeEmpty => 'यो सूचीमा अहिले कुनै शब्द छैन।';
+
+  @override
+  String wordPracticeDone(int count) {
+    return '$count शब्द अभ्यास गरियो';
+  }
+
+  @override
+  String get wordPracticeMore => 'थप अभ्यास';
+
+  @override
+  String get wordPracticeFinish => 'सकियो';
+
+  @override
+  String wordPracticeProgress(int current, int total) {
+    return '$current / $total';
+  }
+
+  @override
+  String dictWordCount(int count) {
+    return '$count शब्द';
+  }
+
+  @override
+  String get dictFilterMistakes => 'गल्ती';
+
+  @override
+  String get dictFilterConfusing => 'अलमल';
+
+  @override
+  String get dictFilterLookedUp => 'हेरिएका';
+
+  @override
+  String get dictClearAllFilters => 'फिल्टर हटाउनुहोस्';
+
+  @override
+  String wordsCountShort(int count) {
+    return '$count';
+  }
+
+  @override
+  String get practiceSourcePhrases => 'वाक्यांश';
 }

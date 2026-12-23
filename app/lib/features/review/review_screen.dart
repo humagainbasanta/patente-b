@@ -3,11 +3,11 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/app_router.dart';
-import '../../app/app_settings.dart';
 import '../../app/providers.dart';
 import '../../core/content/content_repository.dart';
 import '../../core/content/official_quiz_repository.dart';
 import '../../ui/ui.dart';
+import 'practice_hub_card.dart';
 
 /// Review Hub tab (`docs/ui/DESIGN.md` S3, AG-006): live due queue across ALL
 /// lessons in the pack, per-lesson due breakdown, start due review session CTA,
@@ -20,8 +20,6 @@ class ReviewScreen extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final content = ref.watch(contentRepositoryProvider).value;
     final progressAsync = ref.watch(learnerProgressProvider);
-    final settings =
-        ref.watch(appSettingsProvider).value ?? const AppSettings();
     final progress = progressAsync.value;
     final dueCards = progress?.dueCards ?? const [];
     final dueCount = dueCards.length;
@@ -204,51 +202,7 @@ class ReviewScreen extends ConsumerWidget {
               ),
             ],
             const SizedBox(height: AppSpacing.space4),
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(AppSpacing.space4),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      l10n.reviewExtraPracticeTitle,
-                      style: context.appTypography.title,
-                      textHeightBehavior:
-                          AppTypography.devanagariTextHeightBehavior,
-                    ),
-                    const SizedBox(height: AppSpacing.space1),
-                    Text(
-                      l10n.reviewExtraPracticeDesc,
-                      style: context.appTypography.bodyMedium,
-                      textHeightBehavior:
-                          AppTypography.devanagariTextHeightBehavior,
-                    ),
-                    const SizedBox(height: AppSpacing.space3),
-                    OutlinedButton(
-                      key: const Key('review_extra_practice_button'),
-                      onPressed: () =>
-                          context.push('${AppRoutes.reviewSession}?extra=true'),
-                      child: Text(l10n.reviewStartExtraPractice),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-            if (settings.bookmarkedConceptIds.isNotEmpty) ...[
-              const SizedBox(height: AppSpacing.space4),
-              Card(
-                child: ListTile(
-                  leading: const Icon(Icons.bookmark_rounded),
-                  title: Text(
-                    l10n.reviewBookmarkedTitle(
-                      settings.bookmarkedConceptIds.length,
-                    ),
-                  ),
-                  trailing: const Icon(Icons.chevron_right_rounded),
-                  onTap: () => context.go(AppRoutes.dictionary),
-                ),
-              ),
-            ],
+            const PracticeHubCard(),
           ],
         ),
       ),

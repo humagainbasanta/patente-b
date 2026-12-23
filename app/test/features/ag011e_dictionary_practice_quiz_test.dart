@@ -9,9 +9,10 @@ import 'package:patente_italiano/app/app_settings.dart';
 import 'package:patente_italiano/app/providers.dart';
 import 'package:patente_italiano/core/content/content_repository.dart';
 import 'package:patente_italiano/core/db/exam_history_store.dart';
-import 'package:patente_italiano/features/dictionary/dictionary_practice_screen.dart';
 import 'package:patente_italiano/features/dictionary/dictionary_screen.dart';
 import 'package:patente_italiano/features/dictionary/vocabulary_quiz_screen.dart';
+import 'package:patente_italiano/features/review/practice_hub_card.dart';
+import 'package:patente_italiano/features/review/word_practice_screen.dart';
 import 'package:patente_italiano/ui/ui.dart';
 
 void main() {
@@ -48,7 +49,8 @@ void main() {
   });
 
   testWidgets(
-    'AG-011E Dictionary tab shows Practice and Vocabulary quiz buttons; Practice auto-plays, filters by picture/saved, reveals meaning, and feeds FSRS',
+    'Dictionary keeps only search, filters and the vocabulary quiz; Review '
+    'practice shows the meaning directly, auto-plays and feeds FSRS',
     (tester) async {
       final store = InMemoryLearnerStore();
       final speech = FakeUiSpeechController();
@@ -58,62 +60,70 @@ void main() {
           bookmarkedConceptIds: {'voc_veicolo'},
         ),
       );
-
-      await tester.pumpWidget(
-        ProviderScope(
-          overrides: [
-            learnerStoreProvider.overrideWithValue(store),
-            contentRepositoryProvider.overrideWith((ref) async => content),
-            appSettingsStoreProvider.overrideWithValue(settingsStore),
-            uiSpeechControllerProvider.overrideWithValue(speech),
-          ],
-          child: MaterialApp(
-            locale: const Locale('en'),
-            supportedLocales: AppLocalizations.supportedLocales,
-            localizationsDelegates: AppLocalizations.localizationsDelegates,
-            theme: AppTheme.light(),
-            home: const Scaffold(body: DictionaryScreen()),
-          ),
+      Widget app(Widget home) => ProviderScope(
+        key: UniqueKey(),
+        overrides: [
+          learnerStoreProvider.overrideWithValue(store),
+          contentRepositoryProvider.overrideWith((ref) async => content),
+          appSettingsStoreProvider.overrideWithValue(settingsStore),
+          uiSpeechControllerProvider.overrideWithValue(speech),
+        ],
+        child: MaterialApp(
+          locale: const Locale('en'),
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          theme: AppTheme.light(),
+          home: Scaffold(body: home),
         ),
       );
-      await tester.pumpAndSettle();
 
-      // Both top buttons exist on Dictionary tab.
-      expect(find.byKey(const Key('dict_practice_button')), findsOneWidget);
+      await tester.pumpWidget(app(const DictionaryScreen()));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('dict_practice_button')), findsNothing);
       expect(find.byKey(const Key('dict_vocab_quiz_button')), findsOneWidget);
+      expect(find.byKey(const Key('dict_clear_filters')), findsNothing);
 
-      // Open Practice -> filter by Saved (voc_veicolo, which has an approved picture!).
-      await tester.tap(find.byKey(const Key('dict_practice_button')));
+      // Word-type + list filters combine; Clear filters resets both.
+      await tester.tap(find.byKey(const Key('dict_type_noun')));
       await tester.pumpAndSettle();
-      expect(find.byType(DictionaryPracticeScreen), findsOneWidget);
-
-      await tester.tap(find.byKey(const Key('dict_practice_filter_saved')));
+      await tester.tap(find.byKey(const Key('dict_filter_saved')));
       await tester.pumpAndSettle();
+      expect(find.text('1 words'), findsOneWidget);
+      expect(find.byKey(const Key('dict_clear_filters')), findsOneWidget);
+      await tester.tap(find.byKey(const Key('dict_clear_filters')));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('dict_clear_filters')), findsNothing);
 
+      // Review hub lists the Saved words source with its count.
+      await tester.pumpWidget(
+        app(const SingleChildScrollView(child: PracticeHubCard())),
+      );
+      await tester.pumpAndSettle();
+      final saved = find.byKey(const Key('practice_source_saved'));
       expect(
-        find.byKey(const Key('dict_practice_word_voc_veicolo')),
+        find.descendant(of: saved, matching: find.text('1')),
         findsOneWidget,
       );
-      expect(find.byType(ConceptMediaFrame), findsOneWidget);
-      // Auto-play spoke il veicolo once automatically!
+
+      await tester.pumpWidget(
+        app(const WordPracticeScreen(source: WordPracticeSource.saved)),
+      );
+      await tester.pumpAndSettle();
+      expect(
+        find.byKey(const Key('word_practice_card_voc_veicolo')),
+        findsOneWidget,
+      );
+      // Meaning is shown straight away (no reveal button) and the word is
+      // read aloud automatically.
+      expect(find.byKey(const Key('word_practice_meaning')), findsOneWidget);
+      expect(find.text('vehicle'), findsOneWidget);
       expect(speech.spokenHistory.any((h) => h.text == 'il veicolo'), isTrue);
 
-      // Reveal meaning -> shows EN + NE meaning, then rate "I know this well" -> feeds FSRS!
-      await tester.tap(find.byKey(const Key('dict_practice_reveal_button')));
+      final known = find.byKey(const Key('word_practice_known'));
+      await tester.ensureVisible(known);
+      await tester.tap(known);
       await tester.pumpAndSettle();
-      expect(
-        find.byKey(const Key('dict_practice_answer_card')),
-        findsOneWidget,
-      );
-      expect(find.text('vehicle'), findsOneWidget);
-
-      final easyBtn = find.byKey(const Key('dict_practice_rate_easy'));
-      await tester.ensureVisible(easyBtn);
-      await tester.pumpAndSettle();
-      await tester.tap(easyBtn);
-      await tester.pumpAndSettle();
-
-      expect(find.byKey(const Key('dict_practice_done_text')), findsOneWidget);
+      expect(find.byKey(const Key('word_practice_done')), findsOneWidget);
       final cardId = CardKey(
         conceptId: 'voc_veicolo',
         skill: Skill.meaningRecall,
