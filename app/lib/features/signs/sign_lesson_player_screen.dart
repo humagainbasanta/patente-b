@@ -16,6 +16,7 @@ import '../exam/exam_word_helper.dart';
 import '../exam/official_explanation_card.dart';
 import '../exam/official_figure_view.dart';
 import '../exam/word_help_row.dart';
+import '../exam/tappable_question_text.dart';
 
 /// Lesson player for the Road-signs chapter in Learn (`AG-011F`):
 /// plays `discover`, `pick_name`, `pick_sign`, `listen_pick`, and 3 linked
@@ -712,10 +713,7 @@ class _SignLessonPlayerScreenState
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  question.text,
-                  style: context.appTypography.italianSentence,
-                ),
+                TappableQuestionText(text: question.text),
                 const SizedBox(height: AppSpacing.space2),
                 AudioControlBar(
                   controller: speech,

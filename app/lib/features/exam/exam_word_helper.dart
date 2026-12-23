@@ -82,6 +82,9 @@ abstract final class ExamWordHelper {
     String italianText,
     Iterable<ContentConcept> vocabulary,
   ) {
+    // Word help lists curated vocabulary only; glossary words are reached by
+    // tapping them in the question itself.
+    vocabulary = vocabulary.where((c) => !c.isFromGlossary);
     final normalizedText = _norm(italianText);
     if (normalizedText.isEmpty) return const [];
     final tokens = normalizedText
@@ -128,7 +131,7 @@ abstract final class ExamWordHelper {
     required Set<String> studiedConceptIds,
     Set<int> masteredQuestionIds = const {},
   }) {
-    final vocabList = vocabulary.toList();
+    final vocabList = vocabulary.where((c) => !c.isFromGlossary).toList();
     final scored = <(OfficialQuizQuestion, int, double, int)>[];
     for (var i = 0; i < questions.length; i++) {
       final q = questions[i];

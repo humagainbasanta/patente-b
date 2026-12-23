@@ -268,4 +268,31 @@ void main() {
       expect(r.warnings.last, contains('2 in review draft'));
     });
   });
+
+  test('validateGlossaryData accepts good data and flags bad entries', () {
+    final ok = validateGlossaryData({
+      'forms': {
+        'raffigurato': ['raffigurare', 'verb', 'depicted', 'past participle'],
+      },
+      'lemmas': {
+        'raffigurare': {'pos': 'verb', 'en': 'to depict'},
+      },
+      'phrases': {
+        'dare la precedenza': ['to give way', ''],
+      },
+    });
+    expect(ok.ok, isTrue);
+    final bad = validateGlossaryData({
+      'forms': {
+        'x': ['x', 'thing', '', ''],
+      },
+      'lemmas': {
+        'x': {'pos': 'noun'},
+      },
+      'phrases': {
+        'solo': ['alone'],
+      },
+    });
+    expect(bad.errors.length, 4);
+  });
 }

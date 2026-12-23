@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 import 'package:learning/learning.dart';
 
+import 'glossary_repository.dart';
+
 /// The selected support text and whether English was used as a fallback.
 class LocalizedText {
   const LocalizedText(this.text, {this.usedEnglishFallback = false});
@@ -43,6 +45,25 @@ class ContentConcept {
         'ne': data['meaning_ne'] as String?,
       };
 
+  /// Dictionary entry built from the official-question glossary (no lesson,
+  /// picture or Italian definition; meaning and example come from the
+  /// glossary).
+  ContentConcept.glossary({
+    required this.id,
+    required this.lemmaIt,
+    required this.pos,
+    required String meaningEn,
+    String? exampleIt,
+  }) : articleIt = null,
+       pluralIt = null,
+       definitionIt = '',
+       exampleIt = exampleIt ?? '',
+       exampleEn = null,
+       sourceIds = const ['official_question_glossary'],
+       imageId = null,
+       status = 'draft',
+       _meanings = {'en': meaningEn, 'ne': null};
+
   final String id;
   final String lemmaIt;
   final String pos;
@@ -68,9 +89,22 @@ class ContentConcept {
   }
 
   bool get isDraft => status != 'approved' && status != 'published';
+  bool get isFromGlossary => sourceIds.contains('official_question_glossary');
+
+  /// Word-type group used by the Dictionary filters and practice setup.
+  WordCategory get category => switch (pos) {
+    'noun' => WordCategory.noun,
+    'verb' => WordCategory.verb,
+    'adjective' || 'adj' => WordCategory.adjective,
+    _ => WordCategory.other,
+  };
+
   LocalizedText meaning(String supportLocale) =>
       _localized(_meanings, supportLocale);
 }
+
+/// Grammar groups learners can filter and practise by.
+enum WordCategory { noun, verb, adjective, other }
 
 class ContentImage {
   ContentImage._(Map<String, Object?> data)
@@ -262,6 +296,53 @@ class ContentRepository {
       Map.unmodifiable(images),
     );
   }
+
+  /// Returns a copy that also lists every base word of the official-question
+  /// glossary not already covered by a curated concept (same lemma). Proper
+  /// names, numbers, articles and single letters are left out.
+  ContentRepository withGlossaryWords(Iterable<GlossaryLemma> lemmas) {
+    final known = <String>{
+      for (final c in _concepts.values)
+        stripAccents(normaliseItalian(c.lemmaIt)),
+    };
+    final merged = Map<String, ContentConcept>.of(_concepts);
+    for (final g in lemmas) {
+      if (g.lemma.length < 2 || g.meaningEn.isEmpty) continue;
+      if (const {'other', 'num', 'art'}.contains(g.pos)) continue;
+      final key = stripAccents(normaliseItalian(g.lemma));
+      if (!known.add(key)) continue;
+      final id = 'gl_${key.replaceAll(RegExp('[^a-z0-9]+'), '_')}';
+      if (merged.containsKey(id)) continue;
+      merged[id] = ContentConcept.glossary(
+        id: id,
+        lemmaIt: g.lemma,
+        pos: g.pos,
+        meaningEn: g.meaningEn,
+        exampleIt: g.exampleIt,
+      );
+    }
+    return ContentRepository._(
+      packId,
+      version,
+      contentStatus,
+      Map.unmodifiable(merged),
+      _lessons,
+      _images,
+    );
+  }
+
+  /// Finds the Dictionary entry for an Italian base word (curated concept
+  /// first, then glossary entry).
+  ContentConcept? conceptForLemma(String lemma) {
+    final key = stripAccents(normaliseItalian(lemma));
+    _lemmaIndex ??= {
+      for (final c in _concepts.values.toList().reversed)
+        stripAccents(normaliseItalian(c.lemmaIt)): c,
+    };
+    return _lemmaIndex![key];
+  }
+
+  Map<String, ContentConcept>? _lemmaIndex;
 
   ContentConcept? getConcept(String id) => _concepts[id];
   ContentLesson? getLesson(String id) => _lessons[id];

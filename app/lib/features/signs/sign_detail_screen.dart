@@ -12,6 +12,7 @@ import '../../ui/ui.dart';
 import '../exam/exam_word_helper.dart';
 import '../exam/official_figure_view.dart';
 import '../exam/word_help_row.dart';
+import '../exam/tappable_question_text.dart';
 
 /// Road sign detail screen (`SIG-001`): large real road sign (tap to zoom),
 /// Italian name with TTS, EN/NE meaning, "Practise questions with this sign",
@@ -338,11 +339,7 @@ class _SignQuizPracticeScreenState
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
-                                  Text(
-                                    q.text,
-                                    style:
-                                        context.appTypography.italianSentence,
-                                  ),
+                                  TappableQuestionText(text: q.text),
                                   const SizedBox(height: AppSpacing.space3),
                                   AudioControlBar(
                                     controller: speech,

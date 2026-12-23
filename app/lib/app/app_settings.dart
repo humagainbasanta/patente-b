@@ -17,6 +17,9 @@ class AppSettings {
     this.reduceMotion = false,
     this.allowNewDespiteBacklog = false,
     this.bookmarkedConceptIds = const {},
+    this.wordLookups = const {},
+    this.wordMissesOpen = const {},
+    this.wordMissesTotal = const {},
     this.issueReports = const [],
     this.examHistory = const [],
   });
@@ -30,6 +33,28 @@ class AppSettings {
   final bool reduceMotion;
   final bool allowNewDespiteBacklog;
   final Set<String> bookmarkedConceptIds;
+
+  /// How often each Dictionary entry (concept id) was looked up by tapping a
+  /// word in a question.
+  final Map<String, int> wordLookups;
+
+  /// Word-practice misses not yet made up by a correct answer.
+  final Map<String, int> wordMissesOpen;
+
+  /// All word-practice misses ever (drives "Confusing words").
+  final Map<String, int> wordMissesTotal;
+
+  Set<String> get lookedUpIds => wordLookups.keys.toSet();
+  Set<String> get mistakeIds => {
+    for (final e in wordMissesOpen.entries)
+      if (e.value > 0) e.key,
+  };
+  Set<String> get confusingIds => {
+    for (final e in wordMissesTotal.entries)
+      if (e.value >= 2) e.key,
+    for (final e in wordLookups.entries)
+      if (e.value >= 3) e.key,
+  };
   final List<Map<String, Object?>> issueReports;
   final List<Map<String, Object?>> examHistory;
 
@@ -43,6 +68,9 @@ class AppSettings {
     bool? reduceMotion,
     bool? allowNewDespiteBacklog,
     Set<String>? bookmarkedConceptIds,
+    Map<String, int>? wordLookups,
+    Map<String, int>? wordMissesOpen,
+    Map<String, int>? wordMissesTotal,
     List<Map<String, Object?>>? issueReports,
     List<Map<String, Object?>>? examHistory,
   }) => AppSettings(
@@ -56,6 +84,9 @@ class AppSettings {
     allowNewDespiteBacklog:
         allowNewDespiteBacklog ?? this.allowNewDespiteBacklog,
     bookmarkedConceptIds: bookmarkedConceptIds ?? this.bookmarkedConceptIds,
+    wordLookups: wordLookups ?? this.wordLookups,
+    wordMissesOpen: wordMissesOpen ?? this.wordMissesOpen,
+    wordMissesTotal: wordMissesTotal ?? this.wordMissesTotal,
     issueReports: issueReports ?? this.issueReports,
     examHistory: examHistory ?? this.examHistory,
   );
@@ -71,6 +102,9 @@ class AppSettings {
     'reduce_motion': reduceMotion,
     'allow_new_despite_backlog': allowNewDespiteBacklog,
     'bookmarked_concept_ids': bookmarkedConceptIds.toList()..sort(),
+    'word_lookups': wordLookups,
+    'word_misses_open': wordMissesOpen,
+    'word_misses_total': wordMissesTotal,
     'issue_reports': issueReports,
     'exam_history': examHistory,
   };
@@ -85,6 +119,13 @@ class AppSettings {
     final bookmarks = (json['bookmarked_concept_ids'] as List?)
         ?.whereType<String>()
         .toSet();
+    Map<String, int> counts(Object? raw) => raw is Map
+        ? {
+            for (final e in raw.entries)
+              if (e.value is int && (e.value as int) > 0)
+                e.key.toString(): e.value as int,
+          }
+        : const {};
     final reports = (json['issue_reports'] as List?)
         ?.whereType<Map>()
         .map((e) => Map<String, Object?>.from(e))
@@ -108,6 +149,9 @@ class AppSettings {
       reduceMotion: json['reduce_motion'] == true,
       allowNewDespiteBacklog: json['allow_new_despite_backlog'] == true,
       bookmarkedConceptIds: bookmarks ?? const {},
+      wordLookups: counts(json['word_lookups']),
+      wordMissesOpen: counts(json['word_misses_open']),
+      wordMissesTotal: counts(json['word_misses_total']),
       issueReports: List.unmodifiable(reports ?? const []),
       examHistory: List.unmodifiable(exams ?? const []),
     );

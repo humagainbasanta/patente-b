@@ -21,6 +21,7 @@ import 'exam_word_helper.dart';
 import 'official_explanation_card.dart';
 import 'official_figure_view.dart';
 import 'word_help_row.dart';
+import 'tappable_question_text.dart';
 
 enum _ExamPhase { hub, chapterPractice }
 
@@ -464,9 +465,9 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text(
-                                q.text,
-                                style: context.appTypography.italianSentence,
+                              TappableQuestionText(
+                                key: Key('exam_question_text_${q.id}'),
+                                text: q.text,
                               ),
                               const SizedBox(height: AppSpacing.space3),
                               AudioControlBar(

@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:learning/learning.dart';
 
 import '../core/content/content_repository.dart';
+import '../core/content/glossary_repository.dart';
 import '../core/content/official_explanations_repository.dart';
 import '../core/content/official_quiz_repository.dart';
 import '../core/content/sign_lessons_repository.dart';
@@ -103,9 +104,19 @@ final learningServiceProvider = Provider<LearningService>(
   ),
 );
 
-final contentRepositoryProvider = FutureProvider<ContentRepository>(
-  (ref) => ContentRepository.load(),
+final glossaryRepositoryProvider = FutureProvider<GlossaryRepository>(
+  (ref) => GlossaryRepository.load(),
 );
+
+/// Curated pack concepts plus every base word from the official-question
+/// glossary, so the Dictionary covers all words learners meet in questions.
+final contentRepositoryProvider = FutureProvider<ContentRepository>((
+  ref,
+) async {
+  final pack = await ContentRepository.load();
+  final glossary = await ref.watch(glossaryRepositoryProvider.future);
+  return pack.withGlossaryWords(glossary.lemmas);
+});
 
 final officialQuizRepositoryProvider = FutureProvider<OfficialQuizRepository>(
   (ref) => OfficialQuizRepository.load(),
@@ -205,6 +216,36 @@ class AppSettingsNotifier extends AsyncNotifier<AppSettings> {
     return s.copyWith(bookmarkedConceptIds: next);
   });
 
+  /// Remembers that the learner tapped a question word to see its meaning.
+  Future<void> recordWordLookup(String conceptId) => _update(
+    (s) => s.copyWith(
+      wordLookups: {
+        ...s.wordLookups,
+        conceptId: (s.wordLookups[conceptId] ?? 0) + 1,
+      },
+    ),
+  );
+
+  /// Records a word-practice answer: a miss adds an open mistake, a correct
+  /// answer clears one.
+  Future<void> recordWordResult(String conceptId, {required bool correct}) =>
+      _update((s) {
+        final open = {...s.wordMissesOpen};
+        final total = {...s.wordMissesTotal};
+        if (correct) {
+          final left = (open[conceptId] ?? 0) - 1;
+          if (left > 0) {
+            open[conceptId] = left;
+          } else {
+            open.remove(conceptId);
+          }
+        } else {
+          open[conceptId] = (open[conceptId] ?? 0) + 1;
+          total[conceptId] = (total[conceptId] ?? 0) + 1;
+        }
+        return s.copyWith(wordMissesOpen: open, wordMissesTotal: total);
+      });
+
   Future<void> addIssueReport(Map<String, Object?> report) => _update(
     (s) => s.copyWith(
       issueReports: List.unmodifiable([...s.issueReports, report]),
@@ -222,7 +263,13 @@ class AppSettingsNotifier extends AsyncNotifier<AppSettings> {
     );
     await ref.read(examHistoryStoreProvider).clearAll();
     await _update(
-      (s) => s.copyWith(bookmarkedConceptIds: const {}, examHistory: const []),
+      (s) => s.copyWith(
+        bookmarkedConceptIds: const {},
+        examHistory: const [],
+        wordLookups: const {},
+        wordMissesOpen: const {},
+        wordMissesTotal: const {},
+      ),
     );
     ref.read(progressRevisionProvider.notifier).bump();
   }

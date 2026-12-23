@@ -28,6 +28,12 @@ void main(List<String> args) {
   );
   report.errors.addAll(explanationsReport.errors);
   report.warnings.addAll(explanationsReport.warnings);
+  final glossaryReport = validateGlossary(
+    repo,
+    checkBundledCopy: check || outIdx >= 0,
+  );
+  report.errors.addAll(glossaryReport.errors);
+  report.warnings.addAll(glossaryReport.warnings);
   final signsReport = validateSigns(
     repo,
     checkBundledCopies: check || outIdx >= 0,
