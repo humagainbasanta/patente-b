@@ -170,6 +170,68 @@ void main() {
     );
   });
 
+  test(
+      'importPictures keeps one picture per concept, preferring the declared image',
+      () {
+    final tmp = Directory.systemTemp.createTempSync('pictures_dupe_test_');
+    addTearDown(() => tmp.deleteSync(recursive: true));
+    final genDir = Directory('${tmp.path}/generated')..createSync();
+    for (final id in ['img_noun_veicolo', 'img_verb_veicolo']) {
+      File('${genDir.path}/$id.png').writeAsBytesSync([1, 2, 3, id.length]);
+    }
+    final imageList = File('${tmp.path}/image_list.json')
+      ..writeAsStringSync(jsonEncode({
+        'images': [
+          for (final id in ['img_noun_veicolo', 'img_verb_veicolo'])
+            {
+              'id': id,
+              'lemma': 'veicolo',
+              'pos': 'noun',
+              'meaning_en': 'vehicle',
+              'file': '$id.png',
+            },
+        ],
+      }));
+    final feedback = File('${tmp.path}/feedback.jsonl')
+      ..writeAsStringSync(
+        '{"id":"img_noun_veicolo","round":0,"decision":"approve"}\n'
+        '{"id":"img_verb_veicolo","round":0,"decision":"approve"}\n',
+      );
+    final overrides = File('${tmp.path}/prompt_overrides.json')
+      ..writeAsStringSync('{}');
+    final repo = Directory('${tmp.path}/repo')..createSync();
+    File('${repo.path}/content/seed/vocabulary.json')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(jsonEncode([
+        {
+          'id': 'voc_veicolo',
+          'lemma_it': 'veicolo',
+          'pos': 'noun',
+          'meaning_en': 'vehicle',
+          'image': 'img_noun_veicolo',
+        },
+      ]));
+    File('${repo.path}/content/media/manifest.json')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(jsonEncode({'images': []}));
+
+    final res = importPictures(
+      repoRoot: repo.path,
+      generatedDir: genDir.path,
+      imageListPath: imageList.path,
+      feedbackPath: feedback.path,
+      promptOverridesPath: overrides.path,
+      resizeWithSips: false,
+    );
+
+    expect(res.matched.map((m) => m.imageId).toList(), ['img_noun_veicolo']);
+    expect(res.unmatched.map((u) => u.imageId).toList(), ['img_verb_veicolo']);
+    final vocab = jsonDecode(
+      File('${repo.path}/content/seed/vocabulary.json').readAsStringSync(),
+    ) as List<dynamic>;
+    expect((vocab.single as Map<String, dynamic>)['image'], 'img_noun_veicolo');
+  });
+
   group('validateWordPictureSizes and validateWordPictures', () {
     test('accepts files within 150 KB each and 40 MB total', () {
       final report = validateWordPictureSizes({

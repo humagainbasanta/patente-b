@@ -32,7 +32,8 @@
     "source_ids": [
       "R24"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_carreggiata"
   },
   {
     "id": "voc_corsia",
@@ -67,7 +68,8 @@
     "source_ids": [
       "R24"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_marciapiede"
   },
   {
     "id": "voc_pedone",
@@ -120,7 +122,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_rotatoria"
   },
   {
     "id": "voc_semaforo",
@@ -191,7 +194,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_ciclista"
   },
   {
     "id": "voc_passeggero",
@@ -297,7 +301,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_dosso"
   },
   {
     "id": "voc_galleria",
@@ -314,7 +319,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_galleria"
   },
   {
     "id": "voc_passaggio_a_livello",
@@ -366,7 +372,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_banchina"
   },
   {
     "id": "voc_parcheggio",
@@ -436,7 +443,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_volante"
   },
   {
     "id": "voc_specchietto_retrovisore",
@@ -488,7 +496,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_proiettore"
   },
   {
     "id": "voc_cintura_di_sicurezza",
@@ -663,7 +672,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_verb_sostare"
   },
   {
     "id": "voc_dare_la_precedenza",
@@ -709,7 +719,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_verb_parcheggiare"
   },
   {
     "id": "voc_segnalare",
@@ -874,7 +885,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_adj_stretto"
   },
   {
     "id": "voc_massimo",
@@ -1447,7 +1459,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_distanza"
   },
   {
     "id": "voc_limite",
@@ -1684,7 +1697,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_inversione"
   },
   {
     "id": "voc_luce",
@@ -1961,7 +1975,8 @@
     "source_ids": [
       "draft_general_language"
     ],
-    "status": "draft"
+    "status": "draft",
+    "image": "img_noun_inquinamento"
   },
   {
     "id": "voc_abitato",
@@ -2492,5 +2507,4568 @@
     ],
     "status": "draft",
     "image": "img_verb_trasportare"
+  },
+  {
+    "id": "voc_abbagliante",
+    "lemma_it": "abbagliante",
+    "pos": "adj",
+    "meaning_en": "dazzling, high-beam",
+    "meaning_ne": "चर्को बत्ती (हाई-बिम)",
+    "definition_it": "Descrive luci intense che possono disturbare la visibilità degli altri.",
+    "example_it": "Quando la strada è buia, è importante accendere gli abbaglianti.",
+    "example_en": "When the road is dark, it's important to turn on the high beams.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_abbagliante"
+  },
+  {
+    "id": "voc_acceso",
+    "lemma_it": "acceso",
+    "pos": "adj",
+    "meaning_en": "switched on/illuminated",
+    "meaning_ne": "बलेको / चालु",
+    "definition_it": "Indica che un dispositivo elettrico è in funzione o che una luce è accesa.",
+    "example_it": "Ricorda di controllare se il motore è acceso prima di partire.",
+    "example_en": "Remember to check if the engine is switched on before leaving.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_acceso"
+  },
+  {
+    "id": "voc_agricolo",
+    "lemma_it": "agricolo",
+    "pos": "adj",
+    "meaning_en": "agricultural",
+    "meaning_ne": "कृषि सम्बन्धी",
+    "definition_it": "Riguarda attività legate all'agricoltura, come trattori e mietitrebbie.",
+    "example_it": "Attenzione, una macchina agricola potrebbe attraversare la strada.",
+    "example_en": "Be careful, an agricultural machine might cross the road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_agricolo"
+  },
+  {
+    "id": "voc_allacciato",
+    "lemma_it": "allacciato",
+    "pos": "adj",
+    "meaning_en": "fastened, secured, attached",
+    "meaning_ne": "बाँधिएको",
+    "definition_it": "Significa fissato o legato, importante per la sicurezza in auto.",
+    "example_it": "Ricorda di controllare che la cintura sia allacciata prima di partire.",
+    "example_en": "Remember to check that your seatbelt is fastened before you leave.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_allacciato"
+  },
+  {
+    "id": "voc_alzato",
+    "lemma_it": "alzato",
+    "pos": "adj",
+    "meaning_en": "raised, elevated",
+    "meaning_ne": "उठाइएको",
+    "definition_it": "Indica qualcosa che è stato sollevato o portato in alto.",
+    "example_it": "Il conducente ha segnalato una svolta con il braccio alzato.",
+    "example_en": "The driver signaled a turn with his arm raised.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_alzato"
+  },
+  {
+    "id": "voc_anabbagliante",
+    "lemma_it": "anabbagliante",
+    "pos": "adj",
+    "meaning_en": "dipped-beam headlights",
+    "meaning_ne": "मधुरो बत्ती (लो-बिम)",
+    "definition_it": "Si riferisce alle luci anteriori utilizzate di notte senza abbagliamento.",
+    "example_it": "Ricorda di accendere le luci anabbaglianti quando guidi di sera.",
+    "example_en": "Remember to turn on your dipped headlights when driving in the evening.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_anabbagliante"
+  },
+  {
+    "id": "voc_anteriore",
+    "lemma_it": "anteriore",
+    "pos": "adj",
+    "meaning_en": "front or forward",
+    "meaning_ne": "अगाडिको",
+    "definition_it": "Indica la parte davanti al veicolo, come il cofano o il parabrezza.",
+    "example_it": "Controlla sempre la parte anteriore del veicolo prima di partire.",
+    "example_en": "Always check the front of the vehicle before you leave.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_anteriore"
+  },
+  {
+    "id": "voc_appendice",
+    "lemma_it": "appendice",
+    "pos": "adj",
+    "meaning_en": "auxiliary, utility trailer",
+    "meaning_ne": "सानो ट्रेलर",
+    "definition_it": "Si usa per descrivere un piccolo rimorchio di utilità.",
+    "example_it": "Il carrello appendice è utile per trasportare attrezzature.",
+    "example_en": "The auxiliary trailer is useful for transporting equipment.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_appendice"
+  },
+  {
+    "id": "voc_attraversamento",
+    "lemma_it": "attraversamento",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "crossing",
+    "meaning_ne": "क्रसिङ / पार गर्ने ठाउँ",
+    "definition_it": "Un punto dove si incrocia una strada o si passa.",
+    "example_it": "Fai attenzione agli attraversamenti pedonali prima di accelerare.",
+    "example_en": "Pay attention to pedestrian crossings before accelerating.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_attraversamento"
+  },
+  {
+    "id": "voc_bagnato",
+    "lemma_it": "bagnato",
+    "pos": "adj",
+    "meaning_en": "wet",
+    "meaning_ne": "भिजेको",
+    "definition_it": "Indica una superficie ricoperta d'acqua, pericolosa per la guida.",
+    "example_it": "Attenzione, la strada è bagnata e potresti perdere aderenza.",
+    "example_en": "Be careful, the road is wet and you might lose grip.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_bagnato"
+  },
+  {
+    "id": "voc_blu",
+    "lemma_it": "blu",
+    "pos": "adj",
+    "meaning_en": "blue",
+    "meaning_ne": "निलो",
+    "definition_it": "Indica il colore di alcune luci di segnalazione o di dispositivi.",
+    "example_it": "Attenzione alla luce blu lampeggiante che indica un pericolo.",
+    "example_en": "Pay attention to the flashing blue light indicating a hazard.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_blu"
+  },
+  {
+    "id": "voc_carrabile",
+    "lemma_it": "carrabile",
+    "pos": "adj",
+    "meaning_en": "accessible to vehicles",
+    "meaning_ne": "सवारी जान मिल्ने",
+    "definition_it": "Indica un'area o una strada percorribile da veicoli.",
+    "example_it": "Il passo carrabile è segnalato con una targa specifica.",
+    "example_en": "The driveway is indicated by a specific sign.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_carrabile"
+  },
+  {
+    "id": "voc_centrale",
+    "lemma_it": "centrale",
+    "pos": "adj",
+    "meaning_en": "central or middle",
+    "meaning_ne": "बीचको",
+    "definition_it": "Indica il punto più interno di una strada o corsia.",
+    "example_it": "Mantieni la vettura nella corsia centrale per sicurezza.",
+    "example_en": "Keep the car in the central lane for safety.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_centrale"
+  },
+  {
+    "id": "voc_ciclabile",
+    "lemma_it": "ciclabile",
+    "pos": "adj",
+    "meaning_en": "for bicycles; cycle",
+    "meaning_ne": "साइकलका लागि",
+    "definition_it": "Indica una strada o una parte di strada riservata alle biciclette.",
+    "example_it": "La pista ciclabile è separata dal traffico automobilistico.",
+    "example_en": "The cycle path is separated from car traffic.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_ciclabile"
+  },
+  {
+    "id": "voc_continuo",
+    "lemma_it": "continuo",
+    "pos": "adj",
+    "meaning_en": "continuous or unbroken",
+    "meaning_ne": "निरन्तर / नटुटेको",
+    "definition_it": "Indica un flusso costante, senza interruzioni o pause.",
+    "example_it": "La striscia continua indica che non puoi sorpassare.",
+    "example_en": "The continuous line indicates you cannot overtake.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_continuo"
+  },
+  {
+    "id": "voc_discontinuo",
+    "lemma_it": "discontinuo",
+    "pos": "adj",
+    "meaning_en": "broken or dashed",
+    "meaning_ne": "टुक्रे / टुटेको",
+    "definition_it": "Indica un segnale interrotto, che richiede cautela o un'azione specifica.",
+    "example_it": "Attenzione alla striscia discontinua, potrebbe significare fermarsi.",
+    "example_en": "Pay attention to the dashed line, it might mean you need to stop.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_discontinuo"
+  },
+  {
+    "id": "voc_dissestato",
+    "lemma_it": "dissestato",
+    "pos": "adj",
+    "meaning_en": "uneven or damaged",
+    "meaning_ne": "बिग्रिएको / उबडखाबड",
+    "definition_it": "Indica una superficie stradale irregolare, danneggiata o con avvallamenti.",
+    "example_it": "Attenzione al fondo stradale dissestato, rallenta!",
+    "example_en": "Attention to the uneven road surface, slow down!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_dissestato"
+  },
+  {
+    "id": "voc_fangoso",
+    "lemma_it": "fangoso",
+    "pos": "adj",
+    "meaning_en": "muddy",
+    "meaning_ne": "हिलो भएको",
+    "definition_it": "Il terreno fangoso rende la guida difficile e pericolosa.",
+    "example_it": "Attenzione al fondo stradale fangoso dopo la pioggia.",
+    "example_en": "Be careful of the muddy road surface after the rain.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_fangoso"
+  },
+  {
+    "id": "voc_ferroviario",
+    "lemma_it": "ferroviario",
+    "pos": "adj",
+    "meaning_en": "railway-related",
+    "meaning_ne": "रेल सम्बन्धी",
+    "definition_it": "Riguarda infrastrutture e segnaletica relative alle ferrovie.",
+    "example_it": "Attenzione al segnale, si avvicina un passaggio ferroviario.",
+    "example_en": "Pay attention to the sign, a railway crossing is approaching.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_ferroviario"
+  },
+  {
+    "id": "voc_ghiacciato",
+    "lemma_it": "ghiacciato",
+    "pos": "adj",
+    "meaning_en": "icy or frozen",
+    "meaning_ne": "बरफ जमेको",
+    "definition_it": "Il ghiacciato indica una superficie ricoperta di ghiaccio o gelo.",
+    "example_it": "Attenzione, la strada è ghiacciata, guida lentamente!",
+    "example_en": "Be careful, the road is icy, drive slowly!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_ghiacciato"
+  },
+  {
+    "id": "voc_integrale",
+    "lemma_it": "integrale",
+    "pos": "adj",
+    "meaning_en": "full or complete",
+    "meaning_ne": "पूरा (फुल-फेस)",
+    "definition_it": "Descrive qualcosa di completo, come un casco che copre tutta la testa.",
+    "example_it": "Indossa sempre il casco integrale quando vai in moto.",
+    "example_en": "Always wear a full-face helmet when you ride a motorcycle.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_integrale"
+  },
+  {
+    "id": "voc_lampeggiante",
+    "lemma_it": "lampeggiante",
+    "pos": "adj",
+    "meaning_en": "flashing, blinking",
+    "meaning_ne": "झिम्किने",
+    "definition_it": "Descrive una luce che si accende e si spegne rapidamente.",
+    "example_it": "Attenzione al semaforo lampeggiante, significa che devi rallentare.",
+    "example_en": "Pay attention to the flashing traffic light, it means you must slow down.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_lampeggiante"
+  },
+  {
+    "id": "voc_parcheggiato",
+    "lemma_it": "parcheggiato",
+    "pos": "adj",
+    "meaning_en": "parked",
+    "meaning_ne": "पार्क गरिएको",
+    "definition_it": "Descrive un veicolo fermo in un luogo designato per il parcheggio.",
+    "example_it": "Attenzione, c'è un veicolo parcheggiato davanti al semaforo.",
+    "example_en": "Attention, there's a parked vehicle in front of the traffic light.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_parcheggiato"
+  },
+  {
+    "id": "voc_posteriore",
+    "lemma_it": "posteriore",
+    "pos": "adj",
+    "meaning_en": "rear or at the back",
+    "meaning_ne": "पछाडिको",
+    "definition_it": "Si riferisce alla parte di un veicolo che si trova dietro.",
+    "example_it": "Controlla sempre la parte posteriore del veicolo prima di invertire.",
+    "example_en": "Always check the rear of the vehicle before reversing.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_posteriore"
+  },
+  {
+    "id": "voc_retrovisore",
+    "lemma_it": "retrovisore",
+    "pos": "adj",
+    "meaning_en": "rear-view mirror",
+    "meaning_ne": "पछाडि हेर्ने ऐना",
+    "definition_it": "Il retrovisore mostra ciò che c'è dietro il veicolo.",
+    "example_it": "Controlla sempre lo specchio retrovisore prima di cambiare corsia.",
+    "example_en": "Always check the rear-view mirror before changing lanes.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_retrovisore"
+  },
+  {
+    "id": "voc_rettilineo",
+    "lemma_it": "rettilineo",
+    "pos": "adj",
+    "meaning_en": "straight",
+    "meaning_ne": "सीधा सडक खण्ड",
+    "definition_it": "Indica una strada o una porzione di strada senza curve.",
+    "example_it": "La macchina viaggia velocemente su un tratto in rettilineo.",
+    "example_en": "The car travels quickly on a straight stretch of road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_rettilineo"
+  },
+  {
+    "id": "voc_ribaltante",
+    "lemma_it": "ribaltante",
+    "pos": "adj",
+    "meaning_en": "tipping or tilting",
+    "meaning_ne": "उल्टाउन मिल्ने (डम्पर)",
+    "definition_it": "Descrive un veicolo che rischia di inclinarsi o ribaltarsi facilmente.",
+    "example_it": "Il cassone ribaltante deve essere fissato correttamente al camion.",
+    "example_en": "The tipping truck bed must be securely fastened to the truck.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_ribaltante"
+  },
+  {
+    "id": "voc_ripido",
+    "lemma_it": "ripido",
+    "pos": "adj",
+    "meaning_en": "steep; sharply inclined",
+    "meaning_ne": "ठाडो",
+    "definition_it": "Indica una pendenza elevata, pericolosa per la guida.",
+    "example_it": "La strada era ripida e ho dovuto usare il freno.",
+    "example_en": "The road was steep, and I had to use the brake.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_ripido"
+  },
+  {
+    "id": "voc_semaforico",
+    "lemma_it": "semaforico",
+    "pos": "adj",
+    "meaning_en": "relating to traffic lights",
+    "meaning_ne": "ट्राफिक बत्ती सम्बन्धी",
+    "definition_it": "Riguarda i segnali e le luci dei semafori durante la guida.",
+    "example_it": "Il conducente ha osservato attentamente il comportamento semaforico.",
+    "example_en": "The driver carefully observed the traffic light behavior.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_semaforico"
+  },
+  {
+    "id": "voc_sottopasso",
+    "lemma_it": "sottopasso",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "underpass, road tunnel",
+    "meaning_ne": "भूमिगत बाटो",
+    "definition_it": "Un sottopasso è una strada sotto un'altra, per evitare il traffico.",
+    "example_it": "Attenzione, c'è un sottopasso in vista, rallenta.",
+    "example_en": "Attention, there's an underpass ahead, slow down.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_sottopasso"
+  },
+  {
+    "id": "voc_sporco",
+    "lemma_it": "sporco",
+    "pos": "adj",
+    "meaning_en": "dirty, soiled, unclean",
+    "meaning_ne": "फोहोर",
+    "definition_it": "Indica una superficie, come una strada, coperta di sporcizia o detriti.",
+    "example_it": "La carreggiata era sporca a causa della polvere sollevata dal vento.",
+    "example_en": "The road was dirty because of the dust raised by the wind.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_sporco"
+  },
+  {
+    "id": "voc_telonato",
+    "lemma_it": "telonato",
+    "pos": "adj",
+    "meaning_en": "covered with tarpaulin",
+    "meaning_ne": "त्रिपालले ढाकिएको",
+    "definition_it": "Descrive un veicolo protetto da una copertura impermeabile, come un telone.",
+    "example_it": "Il camion era telonato per proteggere il carico dalla pioggia.",
+    "example_en": "The truck was covered with a tarpaulin to protect the load from the rain.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_telonato"
+  },
+  {
+    "id": "voc_tornante",
+    "lemma_it": "tornante",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "hairpin bend",
+    "meaning_ne": "घुम्ती मोड",
+    "definition_it": "Un tornante è una curva molto stretta, spesso in salita o discesa.",
+    "example_it": "Attenzione, in montagna ci sono molti tornanti pericolosi.",
+    "example_en": "Be careful, there are many dangerous hairpins in the mountains.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_tornante"
+  },
+  {
+    "id": "voc_tranviario",
+    "lemma_it": "tranviario",
+    "pos": "adj",
+    "meaning_en": "relating to trams",
+    "meaning_ne": "ट्राम सम्बन्धी",
+    "definition_it": "Riguarda o è connesso ai tram e alle loro linee.",
+    "example_it": "Attenzione, la svolta è vietata in prossimità di una linea tranviaria.",
+    "example_en": "Attention, the turn is prohibited near a tram line.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_tranviario"
+  },
+  {
+    "id": "voc_vagante",
+    "lemma_it": "vagante",
+    "pos": "adj",
+    "meaning_en": "stray or wandering",
+    "meaning_ne": "छाडा / घुमिरहेको",
+    "definition_it": "Descrive qualcosa che si muove senza una direzione precisa o controllo.",
+    "example_it": "Attenzione a un animale vagante che potrebbe attraversare la strada.",
+    "example_en": "Pay attention to a stray animal that might cross the road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adj_vagante"
+  },
+  {
+    "id": "voc_dietro",
+    "lemma_it": "dietro",
+    "pos": "adv",
+    "meaning_en": "behind",
+    "meaning_ne": "पछाडि",
+    "definition_it": "Indica una posizione posteriore rispetto a qualcos'altro sulla strada.",
+    "example_it": "Controlla sempre il veicolo che segue dietro di te.",
+    "example_en": "Always check the vehicle following behind you.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_adv_dietro"
+  },
+  {
+    "id": "voc_acqua",
+    "lemma_it": "acqua",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "water",
+    "meaning_ne": "पानी",
+    "definition_it": "L'acqua è un elemento che può rendere la strada scivolosa.",
+    "example_it": "Attenzione all'acqua sulla carreggiata, potrebbe essere pericolosa.",
+    "example_en": "Be careful of water on the road, it could be dangerous.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_acqua"
+  },
+  {
+    "id": "voc_aeroplano",
+    "lemma_it": "aeroplano",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "airplane",
+    "meaning_ne": "हवाईजहाज",
+    "definition_it": "Un aeroplano vola nel cielo, a volte vicino alle strade.",
+    "example_it": "Attenzione al passaggio di aeroplani in prossimità dell'aeroporto.",
+    "example_en": "Pay attention to airplane crossings near the airport.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_aeroplano"
+  },
+  {
+    "id": "voc_agente",
+    "lemma_it": "agente",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "traffic or police officer",
+    "meaning_ne": "प्रहरी / ट्राफिक अधिकारी",
+    "definition_it": "Un agente è una persona che controlla il traffico e fa rispettare le regole.",
+    "example_it": "Segui sempre le segnalazioni dell'agente per evitare multe.",
+    "example_en": "Always follow the traffic officer's instructions to avoid fines.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_agente"
+  },
+  {
+    "id": "voc_ambulanza",
+    "lemma_it": "ambulanza",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "ambulance (emergency vehicle)",
+    "meaning_ne": "एम्बुलेन्स",
+    "definition_it": "Un'ambulanza è un veicolo di emergenza che trasporta pazienti.",
+    "example_it": "Abbiamo dato la precedenza a un'ambulanza in arrivo.",
+    "example_en": "We gave way to an approaching ambulance.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ambulanza"
+  },
+  {
+    "id": "voc_animale",
+    "lemma_it": "animale",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "animal",
+    "meaning_ne": "जनावर",
+    "definition_it": "Un animale può attraversare improvvisamente la strada, fai attenzione.",
+    "example_it": "Attento, c'è un animale che attraversa la carreggiata!",
+    "example_en": "Be careful, there's an animal crossing the road!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_animale"
+  },
+  {
+    "id": "voc_aquaplaning",
+    "lemma_it": "aquaplaning",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "loss of road contact",
+    "meaning_ne": "पानीमा टायर चिप्लिनु",
+    "definition_it": "L'aquaplaning è quando le gomme perdono contatto con l'asfalto a causa dell'acqua.",
+    "example_it": "Durante la pioggia forte, fai attenzione al fenomeno dell'aquaplaning.",
+    "example_en": "During heavy rain, be aware of the aquaplaning phenomenon.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_aquaplaning"
+  },
+  {
+    "id": "voc_asfalto",
+    "lemma_it": "asfalto",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "asphalt road surface",
+    "meaning_ne": "पिच / अस्फाल्ट",
+    "definition_it": "L'asfalto è il manto stradale su cui guidiamo.",
+    "example_it": "Attenzione, l'asfalto è scivoloso quando è bagnato.",
+    "example_en": "Be careful, the asphalt is slippery when wet.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_asfalto"
+  },
+  {
+    "id": "voc_asino",
+    "lemma_it": "asino",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "donkey",
+    "meaning_ne": "गधा",
+    "definition_it": "Animali come l'asino possono trovarsi sulla strada, fai attenzione.",
+    "example_it": "Attenzione a non investire un asino che attraversa la strada!",
+    "example_en": "Be careful not to hit a donkey crossing the road!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_asino"
+  },
+  {
+    "id": "voc_asse",
+    "lemma_it": "asse",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "vehicle axle",
+    "meaning_ne": "एक्सल",
+    "definition_it": "L'asse è una barra che collega le ruote di un veicolo.",
+    "example_it": "Un asse rotto può compromettere la stabilità del veicolo.",
+    "example_en": "A broken axle can compromise the vehicle's stability.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_asse"
+  },
+  {
+    "id": "voc_auto",
+    "lemma_it": "auto",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "car",
+    "meaning_ne": "कार",
+    "definition_it": "L'auto è un veicolo a motore utilizzato per il trasporto su strada.",
+    "example_it": "Ho parcheggiato l'auto in un posto sicuro.",
+    "example_en": "I parked the car in a safe spot.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_auto"
+  },
+  {
+    "id": "voc_autoarticolato",
+    "lemma_it": "autoarticolato",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "articulated lorry/truck",
+    "meaning_ne": "आर्टिकुलेटेड ट्रक",
+    "definition_it": "Un autoarticolato è un camion composto da un trattore e un rimorchio semitrail.",
+    "example_it": "Gli autoarticolati richiedono più spazio per le manovre in autostrada.",
+    "example_en": "Articulated lorries require more space for maneuvers on the highway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_autoarticolato"
+  },
+  {
+    "id": "voc_autocaravan",
+    "lemma_it": "autocaravan",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "motorhome / Campervan",
+    "meaning_ne": "मोटरहोम",
+    "definition_it": "Un autocaravan è un veicolo che unisce un'auto e un camper.",
+    "example_it": "L'autocaravan è perfetto per un viaggio lungo in famiglia.",
+    "example_en": "The motorhome is perfect for a long family trip.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_autocaravan"
+  },
+  {
+    "id": "voc_autocisterna",
+    "lemma_it": "autocisterna",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "tanker vehicle",
+    "meaning_ne": "ट्याङ्कर गाडी",
+    "definition_it": "Un autocisterna è un veicolo progettato per trasportare liquidi o gas.",
+    "example_it": "Il camionista deve fare attenzione durante il trasporto con autocisterna.",
+    "example_en": "The truck driver must be careful during tanker transport.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_autocisterna"
+  },
+  {
+    "id": "voc_automobilista",
+    "lemma_it": "automobilista",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "car driver / motorist",
+    "meaning_ne": "कार चालक",
+    "definition_it": "Un automobilista è una persona che guida un'automobile.",
+    "example_it": "L'automobilista deve rispettare i limiti di velocità.",
+    "example_en": "The motorist must respect the speed limits.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_automobilista"
+  },
+  {
+    "id": "voc_autosnodato",
+    "lemma_it": "autosnodato",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "articulated bus",
+    "meaning_ne": "जोडिएको लामो बस",
+    "definition_it": "Un autobus articolato, composto da due o più sezioni collegate.",
+    "example_it": "Gli autosnodati richiedono più spazio per le manovre in città.",
+    "example_en": "Articulated buses require more space for maneuvering in the city.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_autosnodato"
+  },
+  {
+    "id": "voc_autospazzatrice",
+    "lemma_it": "autospazzatrice",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "road-sweeping vehicle",
+    "meaning_ne": "सडक सफा गर्ने गाडी",
+    "definition_it": "È un veicolo utilizzato per pulire le strade e rimuovere lo sporco.",
+    "example_it": "Attenzione, l'autospazzatrice sta procedendo lentamente in strada.",
+    "example_en": "Be careful, the road-sweeping vehicle is proceeding slowly on the road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_autospazzatrice"
+  },
+  {
+    "id": "voc_autotreno",
+    "lemma_it": "autotreno",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "truck with trailer",
+    "meaning_ne": "ट्रेलरसहितको ट्रक",
+    "definition_it": "Un autotreno è un veicolo composto da un camion e un rimorchio separato.",
+    "example_it": "Gli autotreni devono rispettare le normative sulla circolazione stradale.",
+    "example_en": "Truck towing trailers must respect road traffic regulations.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_autotreno"
+  },
+  {
+    "id": "voc_bagaglio",
+    "lemma_it": "bagaglio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "luggage",
+    "meaning_ne": "सामान / झोला",
+    "definition_it": "Il bagaglio sono gli oggetti che trasporti in macchina durante un viaggio.",
+    "example_it": "Fai attenzione a non sovraccaricare l'auto con troppo bagaglio.",
+    "example_en": "Be careful not to overload the car with too much luggage.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_bagaglio"
+  },
+  {
+    "id": "voc_bambino",
+    "lemma_it": "bambino",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "child",
+    "meaning_ne": "बच्चा",
+    "definition_it": "Un bambino è una persona giovane che richiede particolare attenzione sulla strada.",
+    "example_it": "Fai attenzione ai bambini che attraversano la strada improvvisamente.",
+    "example_en": "Pay attention to children crossing the road suddenly.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_bambino"
+  },
+  {
+    "id": "voc_barra",
+    "lemma_it": "barra",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "bar or barrier arm",
+    "meaning_ne": "डन्डा / अवरोध बार",
+    "definition_it": "È una sbarra che blocca il passaggio dei veicoli.",
+    "example_it": "La macchina si è fermata davanti alla barra abbassata.",
+    "example_en": "The car stopped in front of the lowered barrier.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_barra"
+  },
+  {
+    "id": "voc_barriera",
+    "lemma_it": "barriera",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "barrier, gate, obstacle",
+    "meaning_ne": "अवरोध / बार",
+    "definition_it": "Un barriera è un ostacolo che blocca il passaggio, come a un incrocio ferroviario.",
+    "example_it": "La barriera si è abbassata, dobbiamo fermarci immediatamente.",
+    "example_en": "The barrier lowered, we must stop immediately.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_barriera"
+  },
+  {
+    "id": "voc_bastone",
+    "lemma_it": "bastone",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "cane or walking stick",
+    "meaning_ne": "लौरो",
+    "definition_it": "Un bastone può essere usato per aiutare a mantenere l'equilibrio.",
+    "example_it": "Ho visto un anziano usare il bastone per attraversare la strada.",
+    "example_en": "I saw an elderly person use a cane to cross the road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_bastone"
+  },
+  {
+    "id": "voc_batteria",
+    "lemma_it": "batteria",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "vehicle battery",
+    "meaning_ne": "ब्याट्री",
+    "definition_it": "La batteria fornisce l'energia elettrica per avviare e far funzionare il veicolo.",
+    "example_it": "Controlla regolarmente la batteria del veicolo, soprattutto in inverno.",
+    "example_en": "Check the vehicle's battery regularly, especially in winter.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_batteria"
+  },
+  {
+    "id": "voc_battistrada",
+    "lemma_it": "battistrada",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "tyre tread",
+    "meaning_ne": "टायरको धर्सा",
+    "definition_it": "Il battistrada è la parte del pneumatico a contatto con l'asfalto.",
+    "example_it": "Controlla lo spessore del battistrada prima di affrontare il viaggio.",
+    "example_en": "Check the tyre tread depth before starting the journey.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_battistrada"
+  },
+  {
+    "id": "voc_biforcazione",
+    "lemma_it": "biforcazione",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "road fork or split",
+    "meaning_ne": "दुईतिर छुट्टिने बाटो",
+    "definition_it": "Una biforcazione indica dove la strada si divide in due o più percorsi.",
+    "example_it": "Attenzione alla biforcazione, scegli la strada giusta per la tua destinazione.",
+    "example_en": "Pay attention to the fork, choose the right road for your destination.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_biforcazione"
+  },
+  {
+    "id": "voc_bivio",
+    "lemma_it": "bivio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "fork or junction",
+    "meaning_ne": "दोबाटो",
+    "definition_it": "Un bivio è un punto stradale dove la strada si divide.",
+    "example_it": "Attenzione, rallenta in prossimità di un bivio.",
+    "example_en": "Attention, slow down near a fork in the road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_bivio"
+  },
+  {
+    "id": "voc_braccio",
+    "lemma_it": "braccio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "arm of a junction",
+    "meaning_ne": "पाखुरा / हात",
+    "definition_it": "In ambito stradale, può indicare un braccio di una rotonda o incrocio.",
+    "example_it": "L'auto ha svoltato a destra nel braccio della rotonda.",
+    "example_en": "The car turned right into the arm of the roundabout.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_braccio"
+  },
+  {
+    "id": "voc_brecciolino",
+    "lemma_it": "brecciolino",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "fine gravel",
+    "meaning_ne": "मसिनो गिट्टी",
+    "definition_it": "È una ghiaia fine, spesso presente sulle strade sterrate o poco asfaltate.",
+    "example_it": "Attenzione al brecciolino sulla carreggiata, potrebbe ridurre l'aderenza.",
+    "example_en": "Be careful of the fine gravel on the road, it could reduce grip.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_brecciolino"
+  },
+  {
+    "id": "voc_buca",
+    "lemma_it": "buca",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "pothole or hole",
+    "meaning_ne": "खाल्डो",
+    "definition_it": "Una buca è un avvallamento pericoloso nella superficie stradale.",
+    "example_it": "Attenzione, c'è una buca sulla carreggiata!",
+    "example_en": "Be careful, there's a pothole on the road!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_buca"
+  },
+  {
+    "id": "voc_caduta",
+    "lemma_it": "caduta",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "fall or falling",
+    "meaning_ne": "खस्नु / झर्नु",
+    "definition_it": "Indica un'improvvisa perdita di velocità o un ribaltamento del veicolo.",
+    "example_it": "Attenzione alla caduta improvvisa del carico durante la frenata.",
+    "example_en": "Pay attention to the sudden fall of the load during braking.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_caduta"
+  },
+  {
+    "id": "voc_calotta",
+    "lemma_it": "calotta",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "shell or outer casing",
+    "meaning_ne": "हेल्मेटको बाहिरी खोल",
+    "definition_it": "Protegge il veicolo o il conducente, come un guscio protettivo.",
+    "example_it": "Indossa sempre la calotta del casco quando vai in moto.",
+    "example_en": "Always wear your helmet shell when you ride a motorcycle.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_calotta"
+  },
+  {
+    "id": "voc_cambio",
+    "lemma_it": "cambio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "gearbox or change",
+    "meaning_ne": "गियरबक्स",
+    "definition_it": "Il cambio permette di cambiare le marce per adattarsi alla velocità.",
+    "example_it": "Devo fare un cambio di marcia per sorpassare l'auto.",
+    "example_en": "I need to change gear to overtake the car.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cambio"
+  },
+  {
+    "id": "voc_camper",
+    "lemma_it": "camper",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "camper van/motorhome",
+    "meaning_ne": "क्याम्पर गाडी",
+    "definition_it": "Un camper è un veicolo abitabile, spesso usato per viaggi e campeggio.",
+    "example_it": "Il camper è grande, quindi bisogna fare attenzione alle manovre.",
+    "example_en": "The camper is big, so you need to be careful with maneuvers.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_camper"
+  },
+  {
+    "id": "voc_cancello",
+    "lemma_it": "cancello",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "gate",
+    "meaning_ne": "गेट / ढोका",
+    "definition_it": "Un cancello delimita un'area e richiede attenzione durante la guida.",
+    "example_it": "Ho rallentato per uscire da un cancello sicuro.",
+    "example_en": "I slowed down to exit the gate safely.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cancello"
+  },
+  {
+    "id": "voc_cane",
+    "lemma_it": "cane",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "dog",
+    "meaning_ne": "कुकुर",
+    "definition_it": "Un cane può correre sulla strada e creare pericolo.",
+    "example_it": "Attenzione, c'è un cane sulla strada!",
+    "example_en": "Attention, there's a dog on the road!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cane"
+  },
+  {
+    "id": "voc_cantiere",
+    "lemma_it": "cantiere",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "roadworks site",
+    "meaning_ne": "निर्माण स्थल",
+    "definition_it": "Un cantiere è un'area dove si eseguono lavori sulla strada.",
+    "example_it": "Attenzione, rallenta in prossimità del cantiere stradale.",
+    "example_en": "Attention, slow down near the roadworks site.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cantiere"
+  },
+  {
+    "id": "voc_caravan",
+    "lemma_it": "caravan",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "caravan or travel trailer",
+    "meaning_ne": "क्याराभान ट्रेलर",
+    "definition_it": "È un rimorchio abitabile utilizzato per il trasporto di persone e bagagli.",
+    "example_it": "Devi fare attenzione quando traini una caravan in salita.",
+    "example_en": "You must be careful when towing a caravan uphill.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_caravan"
+  },
+  {
+    "id": "voc_carburante",
+    "lemma_it": "carburante",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "fuel",
+    "meaning_ne": "इन्धन",
+    "definition_it": "Il carburante è la sostanza che alimenta il motore dell'auto.",
+    "example_it": "Controlla sempre il livello del carburante prima di un lungo viaggio.",
+    "example_en": "Always check the fuel level before a long journey.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_carburante"
+  },
+  {
+    "id": "voc_carrello",
+    "lemma_it": "carrello",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "trailer or trolley",
+    "meaning_ne": "ट्रेलर / ठेला",
+    "definition_it": "Un carrello è un rimorchio utilizzato per trasportare merci o attrezzature.",
+    "example_it": "Attenzione, il carrello potrebbe ostruire la visibilità.",
+    "example_en": "Attention, the trailer might obstruct visibility.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_carrello"
+  },
+  {
+    "id": "voc_carrozzeria",
+    "lemma_it": "carrozzeria",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "vehicle bodywork",
+    "meaning_ne": "गाडीको बडी",
+    "definition_it": "La carrozzeria è la parte esterna e strutturale del veicolo.",
+    "example_it": "Dopo l'incidente, la carrozzeria dell'auto ha bisogno di riparazioni.",
+    "example_en": "After the accident, the car's bodywork needs repairs.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_carrozzeria"
+  },
+  {
+    "id": "voc_carrozzetta",
+    "lemma_it": "carrozzetta",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "sidecar for a motorcycle",
+    "meaning_ne": "साइडकार",
+    "definition_it": "È un veicolo a due ruote con un sedile laterale per il passeggero.",
+    "example_it": "Ho visto un motociclo con carrozzetta in città l'altro giorno.",
+    "example_en": "I saw a motorcycle with a sidecar in the city the other day.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_carrozzetta"
+  },
+  {
+    "id": "voc_carrozzina",
+    "lemma_it": "carrozzina",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "wheelchair or pushchair",
+    "meaning_ne": "ह्वीलचेयर / बच्चाको गाडा",
+    "definition_it": "È un veicolo per persone con mobilità ridotta o per bambini piccoli.",
+    "example_it": "Attenzione, c'è una persona su carrozzina che attraversa la strada.",
+    "example_en": "Attention, there's a person in a wheelchair crossing the road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_carrozzina"
+  },
+  {
+    "id": "voc_casco",
+    "lemma_it": "casco",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "protective helmet",
+    "meaning_ne": "हेल्मेट",
+    "definition_it": "Il casco protegge la testa in caso di incidente durante la guida.",
+    "example_it": "Indossa sempre il casco quando guidi un motorino o una moto.",
+    "example_en": "Always wear a helmet when riding a scooter or motorcycle.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_casco"
+  },
+  {
+    "id": "voc_casello",
+    "lemma_it": "casello",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "motorway toll booth",
+    "meaning_ne": "टोल बुथ",
+    "definition_it": "Il casello è il punto dove si paga per usare l'autostrada.",
+    "example_it": "Abbiamo fermato al casello per pagare il pedaggio.",
+    "example_en": "We stopped at the toll booth to pay the toll.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_casello"
+  },
+  {
+    "id": "voc_cassone",
+    "lemma_it": "cassone",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "cargo bed/container",
+    "meaning_ne": "मालबाकस",
+    "definition_it": "È la parte posteriore di un veicolo utilizzata per trasportare merci.",
+    "example_it": "Il cassone dell'autocarro è pieno di scatole.",
+    "example_en": "The cargo bed of the truck is full of boxes.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cassone"
+  },
+  {
+    "id": "voc_cassonetto",
+    "lemma_it": "cassonetto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "large rubbish container",
+    "meaning_ne": "फोहोर कन्टेनर",
+    "definition_it": "È un grande contenitore per i rifiuti che si trova spesso a bordo strada.",
+    "example_it": "Fai attenzione a non urtare il cassonetto mentre parcheggi.",
+    "example_en": "Be careful not to hit the bin while parking.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cassonetto"
+  },
+  {
+    "id": "voc_catadiottro",
+    "lemma_it": "catadiottro",
+    "pos": "noun",
+    "article_it": "i",
+    "meaning_en": "reflector",
+    "meaning_ne": "प्रतिबिम्बक (रिफ्लेक्टर)",
+    "definition_it": "Il catadiottro è un dispositivo che riflette la luce per aumentare la visibilità.",
+    "example_it": "Controlla sempre che i catadiottri posteriori siano puliti e funzionanti.",
+    "example_en": "Always check that the rear reflectors are clean and working.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_catadiottro"
+  },
+  {
+    "id": "voc_catena",
+    "lemma_it": "catena",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "snow chain",
+    "meaning_ne": "चेन / साङ्लो",
+    "definition_it": "Una catena serve per migliorare l'aderenza in condizioni di neve.",
+    "example_it": "Ricorda di montare le catene da neve prima di raggiungere la montagna.",
+    "example_en": "Remember to fit the snow chains before reaching the mountain.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_catena"
+  },
+  {
+    "id": "voc_cavalcavia",
+    "lemma_it": "cavalcavia",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "overpass or flyover",
+    "meaning_ne": "ओभरब्रिज",
+    "definition_it": "Un cavalcavia è una strada sopraelevata che permette di superare un ostacolo.",
+    "example_it": "Attenzione, in prossimità di un cavalcavia, riduci la velocità.",
+    "example_en": "Attention, near an overpass, reduce your speed.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cavalcavia"
+  },
+  {
+    "id": "voc_cavalletto",
+    "lemma_it": "cavalletto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "motorcycle stand",
+    "meaning_ne": "मोटरसाइकल स्ट्यान्ड",
+    "definition_it": "È un supporto che mantiene la motocicletta in posizione verticale quando è ferma.",
+    "example_it": "Ho dovuto abbassare il cavalletto per parcheggiare la moto.",
+    "example_en": "I had to lower the motorcycle stand to park the bike.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cavalletto"
+  },
+  {
+    "id": "voc_cavo",
+    "lemma_it": "cavo",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "cable",
+    "meaning_ne": "तार / केबल",
+    "definition_it": "Un cavo collega due veicoli o fornisce energia elettrica.",
+    "example_it": "Abbiamo usato un cavo di traino per spostare l'auto.",
+    "example_en": "We used a towing cable to move the car.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cavo"
+  },
+  {
+    "id": "voc_cellulare",
+    "lemma_it": "cellulare",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "mobile phone",
+    "meaning_ne": "मोबाइल फोन",
+    "definition_it": "Usalo con prudenza, il cellulare può distrarre durante la guida.",
+    "example_it": "Ho risposto al telefono cellulare al semaforo, ma non è sicuro.",
+    "example_en": "I answered the mobile phone at the traffic light, but it's not safe.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cellulare"
+  },
+  {
+    "id": "voc_cerchione",
+    "lemma_it": "cerchione",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "wheel rim",
+    "meaning_ne": "पाङ्ग्राको रिम",
+    "definition_it": "Il cerchione è la parte esterna del pneumatico che sostiene la gomma.",
+    "example_it": "Il cerchione è danneggiato, quindi dobbiamo sostituirlo.",
+    "example_en": "The wheel rim is damaged, so we need to replace it.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cerchione"
+  },
+  {
+    "id": "voc_ciclomotorista",
+    "lemma_it": "ciclomotorista",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "moped rider",
+    "meaning_ne": "मोपेड चालक",
+    "definition_it": "Un ciclomotorista guida un veicolo a due ruote di piccola cilindrata.",
+    "example_it": "Il ciclomotorista deve rispettare i limiti di velocità.",
+    "example_en": "The moped rider must respect the speed limits.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ciclomotorista"
+  },
+  {
+    "id": "voc_cintura",
+    "lemma_it": "cintura",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "seat belt",
+    "meaning_ne": "सिट बेल्ट",
+    "definition_it": "La cintura serve per tenere il conducente e i passeggeri al sicuro.",
+    "example_it": "Allacciate sempre la cintura prima di partire.",
+    "example_en": "Always fasten your seat belt before driving.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cintura"
+  },
+  {
+    "id": "voc_cisterna",
+    "lemma_it": "cisterna",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "tank or tanker",
+    "meaning_ne": "ट्याङ्की",
+    "definition_it": "È un serbatoio, spesso usato per trasportare liquidi o gas.",
+    "example_it": "Il camion cisterna trasportava carburante lungo l'autostrada.",
+    "example_en": "The tanker truck was transporting fuel along the highway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cisterna"
+  },
+  {
+    "id": "voc_citta",
+    "lemma_it": "città",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "city or town",
+    "meaning_ne": "सहर",
+    "definition_it": "La città è un luogo con traffico e pedoni, richiede attenzione.",
+    "example_it": "In città, è importante rispettare i limiti di velocità.",
+    "example_en": "In the city, it's important to respect speed limits.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_citta"
+  },
+  {
+    "id": "voc_coda",
+    "lemma_it": "coda",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "queue or tail end",
+    "meaning_ne": "लाम / पुच्छर",
+    "definition_it": "Una coda è un gruppo di veicoli fermi o che si muove lentamente.",
+    "example_it": "Abbiamo aspettato a lungo in coda per entrare in autostrada.",
+    "example_en": "We waited a long time in the queue to enter the highway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_coda"
+  },
+  {
+    "id": "voc_collisione",
+    "lemma_it": "collisione",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "A vehicle impact",
+    "meaning_ne": "ठक्कर",
+    "definition_it": "Una collisione è un impatto tra due o più veicoli.",
+    "example_it": "Il conducente ha frenato per evitare una collisione.",
+    "example_en": "The driver braked to avoid a collision.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_collisione"
+  },
+  {
+    "id": "voc_colonna",
+    "lemma_it": "colonna",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "queue or column",
+    "meaning_ne": "सवारीको लामो लाम",
+    "definition_it": "Indica una fila di veicoli che si muovono insieme, spesso lentamente.",
+    "example_it": "Abbiamo trovato veicoli in colonna sull'autostrada a causa dell'incidente.",
+    "example_en": "We found vehicles in a queue on the highway due to the accident.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_colonna"
+  },
+  {
+    "id": "voc_colonnina",
+    "lemma_it": "colonnina",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "charging post/small post",
+    "meaning_ne": "सानो खम्बा / चार्जिङ स्टेसन",
+    "definition_it": "È un piccolo palo, spesso per la ricarica di veicoli elettrici.",
+    "example_it": "Ho parcheggiato vicino alla colonnina di ricarica per il mio scooter.",
+    "example_en": "I parked near the charging station for my scooter.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_colonnina"
+  },
+  {
+    "id": "voc_complesso",
+    "lemma_it": "complesso",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "vehicle combination/assembly",
+    "meaning_ne": "सवारी संयोजन (गाडी+ट्रेलर)",
+    "definition_it": "Un complesso di veicoli è un insieme di mezzi che viaggiano insieme.",
+    "example_it": "Il complesso di veicoli ha creato un ingorgo sulla strada.",
+    "example_en": "The combination of vehicles caused a traffic jam on the road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_complesso"
+  },
+  {
+    "id": "voc_cono",
+    "lemma_it": "cono",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "roadwork cone",
+    "meaning_ne": "कोन",
+    "definition_it": "Un cono indica un'area di lavoro o un percorso alternativo.",
+    "example_it": "Attenzione, rallenta vicino ai coni di delimitazione.",
+    "example_en": "Attention, slow down near the boundary cones.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cono"
+  },
+  {
+    "id": "voc_coperta",
+    "lemma_it": "coperta",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "blanket",
+    "meaning_ne": "कम्बल",
+    "definition_it": "Una coperta può proteggere qualcuno dal freddo in caso di incidente.",
+    "example_it": "Abbiamo una coperta nel bagagliaio per emergenze.",
+    "example_en": "We have a blanket in the trunk for emergencies.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_coperta"
+  },
+  {
+    "id": "voc_cordolo",
+    "lemma_it": "cordolo",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "kerb or edging",
+    "meaning_ne": "सडक किनाराको उठेको भाग",
+    "definition_it": "È il bordo rialzato che delimita la strada dal marciapiede.",
+    "example_it": "Fai attenzione a non urtare il cordolo durante la manovra.",
+    "example_en": "Be careful not to hit the kerb while maneuvering.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cordolo"
+  },
+  {
+    "id": "voc_crocevia",
+    "lemma_it": "crocevia",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "crossroads",
+    "meaning_ne": "चौबाटो",
+    "definition_it": "Un crocevia è un punto dove due o più strade si incontrano.",
+    "example_it": "Fai attenzione in prossimità di un crocevia, controlla sempre la precedenza.",
+    "example_en": "Pay attention near a crossroads, always check the right of way.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_crocevia"
+  },
+  {
+    "id": "voc_cruscotto",
+    "lemma_it": "cruscotto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "dashboard",
+    "meaning_ne": "ड्यासबोर्ड",
+    "definition_it": "Il cruscotto contiene indicatori e comandi importanti per la guida.",
+    "example_it": "Controlla sempre le spie sul cruscotto prima di partire.",
+    "example_en": "Always check the dashboard lights before setting off.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_cruscotto"
+  },
+  {
+    "id": "voc_danno",
+    "lemma_it": "danno",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "damage or harm",
+    "meaning_ne": "क्षति",
+    "definition_it": "Il danno è un'alterazione negativa di un bene, spesso causata da un incidente.",
+    "example_it": "L'incidente ha causato danni ai veicoli coinvolti.",
+    "example_en": "The accident caused damage to the vehicles involved.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_danno"
+  },
+  {
+    "id": "voc_discesa",
+    "lemma_it": "discesa",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "downhill slope",
+    "meaning_ne": "ओरालो",
+    "definition_it": "Una discesa è una parte della strada che scende verso il basso.",
+    "example_it": "Attenzione, la strada in discesa richiede una frenata più dolce.",
+    "example_en": "Be careful, the downhill road requires a gentler braking.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_discesa"
+  },
+  {
+    "id": "voc_distributore",
+    "lemma_it": "distributore",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "fuel pump/filling station",
+    "meaning_ne": "इन्धन पम्प",
+    "definition_it": "Un distributore è una stazione dove si fa il pieno di carburante.",
+    "example_it": "Devo fermarmi al distributore per fare il pieno.",
+    "example_en": "I need to stop at the gas station to fill up.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_distributore"
+  },
+  {
+    "id": "voc_escavatore",
+    "lemma_it": "escavatore",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "excavator, digger, machine",
+    "meaning_ne": "खन्ने मेसिन",
+    "definition_it": "Un escavatore è una macchina pesante usata per scavare e spostare terra.",
+    "example_it": "Attenzione, l'escavatore potrebbe attraversare la strada in un cantiere.",
+    "example_en": "Be careful, the excavator might cross the road in a construction site.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_escavatore"
+  },
+  {
+    "id": "voc_estintore",
+    "lemma_it": "estintore",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "fire extinguisher",
+    "meaning_ne": "आगो निभाउने यन्त्र",
+    "definition_it": "Un estintore serve per spegnere piccoli incendi in caso di emergenza.",
+    "example_it": "In caso di incendio, è importante sapere dove si trova l'estintore.",
+    "example_en": "In case of fire, it's important to know where the fire extinguisher is.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_estintore"
+  },
+  {
+    "id": "voc_fango",
+    "lemma_it": "fango",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "mud",
+    "meaning_ne": "हिलो",
+    "definition_it": "Il fango è terra bagnata e appiccicosa che rende difficile la guida.",
+    "example_it": "Attenzione al fango sulla strada, potresti perdere il controllo.",
+    "example_en": "Be careful of the mud on the road, you might lose control.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fango"
+  },
+  {
+    "id": "voc_fascio",
+    "lemma_it": "fascio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "beam of light",
+    "meaning_ne": "बत्तीको किरण",
+    "definition_it": "Un fascio di luce può abbagliare, quindi fai attenzione.",
+    "example_it": "Il fascio di luce del faro illuminava la strada davanti a noi.",
+    "example_en": "The headlight beam illuminated the road ahead of us.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fascio"
+  },
+  {
+    "id": "voc_fendinebbia",
+    "lemma_it": "fendinebbia",
+    "pos": "noun",
+    "article_it": "i",
+    "meaning_en": "fog lights",
+    "meaning_ne": "कुहिरो बत्ती",
+    "definition_it": "Le luci fendinebbia illuminano la strada in condizioni di fitta nebbia.",
+    "example_it": "Ho attivato i fendinebbia per migliorare la visibilità.",
+    "example_en": "I switched on the fog lights to improve visibility.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fendinebbia"
+  },
+  {
+    "id": "voc_ferito",
+    "lemma_it": "ferito",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "injured person",
+    "meaning_ne": "घाइते",
+    "definition_it": "Una persona ferita ha bisogno di assistenza medica dopo un incidente.",
+    "example_it": "Abbiamo trovato una persona ferita vicino al cartello stradale.",
+    "example_en": "We found an injured person near the road sign.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ferito"
+  },
+  {
+    "id": "voc_fiamma",
+    "lemma_it": "fiamma",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "flame; fire; burning",
+    "meaning_ne": "आगोको ज्वाला",
+    "definition_it": "Indica una fiamma visibile, spesso segnalando un guasto o un incendio.",
+    "example_it": "Controlla subito se noti la presenza di fiamme sotto il cofano.",
+    "example_en": "Immediately check if you notice flames under the hood.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fiamma"
+  },
+  {
+    "id": "voc_fila",
+    "lemma_it": "fila",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "queue or line",
+    "meaning_ne": "लाम / पङ्क्ति",
+    "definition_it": "La fila indica una serie di veicoli che procedono uno dietro l'altro.",
+    "example_it": "Abbiamo aspettato a lungo in fila per il pedaggio.",
+    "example_en": "We waited a long time in line for the toll.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fila"
+  },
+  {
+    "id": "voc_filobus",
+    "lemma_it": "filobus",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "trolleybus",
+    "meaning_ne": "ट्रली बस",
+    "definition_it": "Un filobus è un autobus alimentato da energia elettrica tramite cavi aerei.",
+    "example_it": "Attenzione, i filobus attraversano spesso le intersezioni stradali.",
+    "example_en": "Attention, trolleybuses often cross road intersections.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_filobus"
+  },
+  {
+    "id": "voc_finestrino",
+    "lemma_it": "finestrino",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "vehicle window",
+    "meaning_ne": "गाडीको झ्याल",
+    "definition_it": "Il finestrino è una parte della finestra di un'auto, che si può aprire.",
+    "example_it": "Ho aperto il finestrino per sentire meglio l'aria fresca.",
+    "example_en": "I opened the window to hear the fresh air better.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_finestrino"
+  },
+  {
+    "id": "voc_fischietto",
+    "lemma_it": "fischietto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "whistle (official)",
+    "meaning_ne": "सिट्ठी",
+    "definition_it": "Un fischietto può essere usato dall'agente per segnalare un'infrazione.",
+    "example_it": "Ho sentito il fischietto dell'agente mentre parcheggiavo in divieto.",
+    "example_en": "I heard the officer's whistle while I was parking in a no-parking zone.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fischietto"
+  },
+  {
+    "id": "voc_fiume",
+    "lemma_it": "fiume",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "river",
+    "meaning_ne": "नदी",
+    "definition_it": "Un fiume è un corso d'acqua che può richiedere ponti per attraversarlo.",
+    "example_it": "Abbiamo attraversato il ponte sul fiume in sicurezza.",
+    "example_en": "We crossed the bridge over the river safely.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fiume"
+  },
+  {
+    "id": "voc_foglia",
+    "lemma_it": "foglia",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "leaf",
+    "meaning_ne": "पात",
+    "definition_it": "Una foglia può ridurre l'aderenza degli pneumatici.",
+    "example_it": "Attenzione alle foglie sulla carreggiata, possono essere scivolose.",
+    "example_en": "Be careful of the leaves on the road, they can be slippery.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_foglia"
+  },
+  {
+    "id": "voc_fogliame",
+    "lemma_it": "fogliame",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "foliage, fallen leaves",
+    "meaning_ne": "झरेका पातहरू",
+    "definition_it": "Il fogliame è le foglie degli alberi, spesso cadute sulla strada.",
+    "example_it": "Attenzione al fogliame sulla strada, può essere scivoloso.",
+    "example_en": "Be careful of the foliage on the road, it can be slippery.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fogliame"
+  },
+  {
+    "id": "voc_fondo",
+    "lemma_it": "fondo",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "road surface",
+    "meaning_ne": "सडकको सतह",
+    "definition_it": "Il fondo indica la superficie su cui si viaggia con il veicolo.",
+    "example_it": "Attenzione, il fondo era bagnato e scivoloso dopo la pioggia.",
+    "example_en": "Be careful, the road surface was wet and slippery after the rain.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fondo"
+  },
+  {
+    "id": "voc_frana",
+    "lemma_it": "frana",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "landslide",
+    "meaning_ne": "पहिरो",
+    "definition_it": "Una frana è un movimento di terra che può bloccare la strada o essere pericoloso.",
+    "example_it": "Attenzione, in montagna c'è pericolo di frana, rallenta!",
+    "example_en": "Attention, there's a risk of landslide in the mountains, slow down!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_frana"
+  },
+  {
+    "id": "voc_fumo",
+    "lemma_it": "fumo",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "smoke",
+    "meaning_ne": "धुवाँ",
+    "definition_it": "Il fumo indica un problema al motore o al sistema di scarico del veicolo.",
+    "example_it": "Abbiamo visto del fumo uscire dal veicolo davanti a noi.",
+    "example_en": "We saw some smoke coming from the vehicle in front of us.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fumo"
+  },
+  {
+    "id": "voc_fune",
+    "lemma_it": "fune",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "rope or cable",
+    "meaning_ne": "डोरी",
+    "definition_it": "Una fune può essere usata per trainare un veicolo o fissare un oggetto.",
+    "example_it": "Attenzione alla fune di traino, potrebbe essere pericolosa.",
+    "example_en": "Be careful of the tow rope, it could be dangerous.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fune"
+  },
+  {
+    "id": "voc_fuoristrada",
+    "lemma_it": "fuoristrada",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "off-road vehicle",
+    "meaning_ne": "अफ-रोड गाडी",
+    "definition_it": "Un veicolo fuoristrada è progettato per guidare su terreni accidentati.",
+    "example_it": "Non usare il veicolo fuoristrada su strade asfaltate.",
+    "example_en": "Don't use the off-road vehicle on paved roads.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_fuoristrada"
+  },
+  {
+    "id": "voc_furgone",
+    "lemma_it": "furgone",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "van",
+    "meaning_ne": "भ्यान",
+    "definition_it": "Un furgone è un veicolo commerciale, spesso usato per il trasporto di merci.",
+    "example_it": "Devo fare il trasporto con furgone per la ditta.",
+    "example_en": "I need to do a delivery with the van for the company.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_furgone"
+  },
+  {
+    "id": "voc_gabbia",
+    "lemma_it": "gabbia",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "cage",
+    "meaning_ne": "पिँजडा",
+    "definition_it": "Una gabbia serve per trasportare animali in sicurezza durante il viaggio.",
+    "example_it": "Il gatto viaggiava nella sua gabbia durante il lungo tragitto.",
+    "example_en": "The cat traveled in its cage during the long journey.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_gabbia"
+  },
+  {
+    "id": "voc_gancio",
+    "lemma_it": "gancio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "hook or tow hitch",
+    "meaning_ne": "हुक / टो-हिच",
+    "definition_it": "Un gancio serve per trainare un rimorchio o un'altra auto.",
+    "example_it": "Controlla che il gancio di traino sia ben fissato.",
+    "example_en": "Check that the tow hitch is securely attached.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_gancio"
+  },
+  {
+    "id": "voc_garage",
+    "lemma_it": "garage",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "car storage building",
+    "meaning_ne": "ग्यारेज",
+    "definition_it": "Un garage è un edificio o spazio per riparare o parcheggiare le auto.",
+    "example_it": "Ho fatto manovra per entrare nell'entrata del garage.",
+    "example_en": "I maneuvered to enter the garage entrance.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_garage"
+  },
+  {
+    "id": "voc_gas",
+    "lemma_it": "gas",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "exhaust gases",
+    "meaning_ne": "ग्यास / धुवाँ",
+    "definition_it": "Il gas indica i fumi di scarico prodotti dal motore.",
+    "example_it": "Controlla i livelli di gas di scarico con l'apposita strumentazione.",
+    "example_en": "Check the exhaust gas levels with the appropriate equipment.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_gas"
+  },
+  {
+    "id": "voc_ghiaccio",
+    "lemma_it": "ghiaccio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "ice",
+    "meaning_ne": "बरफ",
+    "definition_it": "Il ghiaccio rende la strada scivolosa e pericolosa da percorrere.",
+    "example_it": "Fai attenzione, c'è presenza di ghiaccio sulla strada!",
+    "example_en": "Be careful, there's ice on the road!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ghiaccio"
+  },
+  {
+    "id": "voc_giacca",
+    "lemma_it": "giacca",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "jacket",
+    "meaning_ne": "ज्याकेट",
+    "definition_it": "Una giacca può proteggere dal freddo o dagli agenti atmosferici durante la guida.",
+    "example_it": "Indossa una giacca di protezione quando vai in moto.",
+    "example_en": "Wear a protective jacket when you ride your motorcycle.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_giacca"
+  },
+  {
+    "id": "voc_giubbotto",
+    "lemma_it": "giubbotto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "jacket or vest",
+    "meaning_ne": "ज्याकेट / भेस्ट",
+    "definition_it": "È un indumento che si indossa sopra altri vestiti, spesso per proteggersi.",
+    "example_it": "Indossa il giubbotto per essere più visibile in caso di emergenza.",
+    "example_en": "Wear the jacket to be more visible in case of an emergency.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_giubbotto"
+  },
+  {
+    "id": "voc_gomma",
+    "lemma_it": "gomma",
+    "pos": "noun",
+    "article_it": "le",
+    "meaning_en": "tyre or rubber",
+    "meaning_ne": "टायर / रबर",
+    "definition_it": "La gomma è la parte del veicolo che entra in contatto con l'asfalto.",
+    "example_it": "Devo controllare la pressione delle gomme prima di un lungo viaggio.",
+    "example_en": "I need to check the tyre pressure before a long journey.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_gomma"
+  },
+  {
+    "id": "voc_gonfiaggio",
+    "lemma_it": "gonfiaggio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "tyre inflation",
+    "meaning_ne": "हावा भर्ने काम",
+    "definition_it": "Gonfiaggio indica l'aria inserita nei pneumatici per la corretta pressione.",
+    "example_it": "Controlla il gonfiaggio dei pneumatici prima di un lungo viaggio.",
+    "example_en": "Check the tyre inflation before a long journey.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_gonfiaggio"
+  },
+  {
+    "id": "voc_grandine",
+    "lemma_it": "grandine",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "hail",
+    "meaning_ne": "असिना",
+    "definition_it": "La grandine è pioggia di ghiaccio che può danneggiare l'auto e ridurre la visibilità.",
+    "example_it": "In autunno, la grandine può rendere pericolosa la guida.",
+    "example_en": "Hail can make driving dangerous in autumn.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_grandine"
+  },
+  {
+    "id": "voc_guanto",
+    "lemma_it": "guanto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "glove",
+    "meaning_ne": "पन्जा",
+    "definition_it": "Un guanto protegge le mani durante la guida o la manutenzione del veicolo.",
+    "example_it": "Indossa i guanti di protezione quando cambi una gomma.",
+    "example_en": "Wear protective gloves when you change a tire.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_guanto"
+  },
+  {
+    "id": "voc_guardrail",
+    "lemma_it": "guardrail",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "road safety barrier",
+    "meaning_ne": "सडक सुरक्षा बार",
+    "definition_it": "È una barriera di protezione lungo la strada per evitare uscite di strada.",
+    "example_it": "La macchina ha urtato leggermente la guardrail durante la curva.",
+    "example_en": "The car lightly bumped the guardrail during the curve.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_guardrail"
+  },
+  {
+    "id": "voc_guinzaglio",
+    "lemma_it": "guinzaglio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "leash",
+    "meaning_ne": "पट्टा (कुकुरको)",
+    "definition_it": "Serve per tenere sotto controllo un animale durante una passeggiata.",
+    "example_it": "Il cane deve essere sempre al guinzaglio in città.",
+    "example_en": "The dog must always be on a leash in the city.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_guinzaglio"
+  },
+  {
+    "id": "voc_imbocco",
+    "lemma_it": "imbocco",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "road or tunnel entrance",
+    "meaning_ne": "प्रवेशद्वार (सुरुङ/सडक)",
+    "definition_it": "Indica l'inizio di una strada o di un tunnel.",
+    "example_it": "Attenzione all'imbocco della galleria, rallenta!",
+    "example_en": "Pay attention to the tunnel entrance, slow down!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_imbocco"
+  },
+  {
+    "id": "voc_imbottitura",
+    "lemma_it": "imbottitura",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "padding",
+    "meaning_ne": "गद्दा / प्याडिङ",
+    "definition_it": "L'imbottitura fornisce comfort e protezione all'interno di un oggetto.",
+    "example_it": "Controlla l'imbottitura del casco prima di ogni viaggio.",
+    "example_en": "Check the helmet padding before each trip.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_imbottitura"
+  },
+  {
+    "id": "voc_incendio",
+    "lemma_it": "incendio",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "fire",
+    "meaning_ne": "आगलागी",
+    "definition_it": "Un incendio è una fiamma pericolosa che può danneggiare un veicolo.",
+    "example_it": "In caso di incendio del veicolo, fermati subito e chiama i soccorsi.",
+    "example_en": "In case of a vehicle fire, stop immediately and call for help.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_incendio"
+  },
+  {
+    "id": "voc_infortunato",
+    "lemma_it": "infortunato",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "injured person/casualty",
+    "meaning_ne": "दुर्घटनामा घाइते",
+    "definition_it": "Una persona che ha subito un danno fisico durante un incidente stradale.",
+    "example_it": "Dobbiamo soccorrere l'infortunato e chiamare i soccorsi.",
+    "example_en": "We must help the injured person and call for assistance.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_infortunato"
+  },
+  {
+    "id": "voc_ingorgo",
+    "lemma_it": "ingorgo",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "traffic jam",
+    "meaning_ne": "ट्राफिक जाम",
+    "definition_it": "Un ingorgo è una situazione di traffico intenso che blocca la circolazione.",
+    "example_it": "Siamo rimasti bloccati in un lungo ingorgo sull'autostrada.",
+    "example_en": "We were stuck in a long traffic jam on the highway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ingorgo"
+  },
+  {
+    "id": "voc_ingresso",
+    "lemma_it": "ingresso",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "entrance or entry",
+    "meaning_ne": "प्रवेश",
+    "definition_it": "Indica l'apertura o il punto di accesso a un'area o una strada.",
+    "example_it": "Segui le indicazioni per la corsia di ingresso all'autostrada.",
+    "example_en": "Follow the signs for the entrance lane to the highway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ingresso"
+  },
+  {
+    "id": "voc_innaffiatrice",
+    "lemma_it": "innaffiatrice",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "road-watering vehicle",
+    "meaning_ne": "पानी छर्किने गाडी",
+    "definition_it": "È un veicolo utilizzato per bagnare le strade e la vegetazione.",
+    "example_it": "Ho visto una macchina innaffiatrice rallentare nel traffico.",
+    "example_en": "I saw a road-watering vehicle slowing down in traffic.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_innaffiatrice"
+  },
+  {
+    "id": "voc_interruttore",
+    "lemma_it": "interruttore",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "switch",
+    "meaning_ne": "स्विच",
+    "definition_it": "Serve per accendere o spegnere luci o altri dispositivi.",
+    "example_it": "Ho dimenticato di spegnere l'interruttore delle luci.",
+    "example_en": "I forgot to turn off the light switch.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_interruttore"
+  },
+  {
+    "id": "voc_isola",
+    "lemma_it": "isola",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "traffic island",
+    "meaning_ne": "ट्राफिक टापु",
+    "definition_it": "Un'isola di traffico separa le carreggiate o protegge i pedoni.",
+    "example_it": "Attenzione, svolta a destra dopo l'isola di traffico.",
+    "example_en": "Be careful, turn right after the traffic island.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_isola"
+  },
+  {
+    "id": "voc_lampada",
+    "lemma_it": "lampada",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "lamp or bulb",
+    "meaning_ne": "बल्ब / बत्ती",
+    "definition_it": "Una lampada illumina la strada per migliorare la visibilità.",
+    "example_it": "La lampada del proiettore mostra chiaramente il cartello stradale.",
+    "example_en": "The projector lamp clearly shows the road sign.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_lampada"
+  },
+  {
+    "id": "voc_lavoro",
+    "lemma_it": "lavoro",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "work; roadworks",
+    "meaning_ne": "काम / सडक निर्माण",
+    "definition_it": "Indica attività di costruzione o manutenzione sulla strada.",
+    "example_it": "Attenzione, ci sono lavori sulla carreggiata in questo tratto.",
+    "example_en": "Attention, there are roadworks on this section.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_lavoro"
+  },
+  {
+    "id": "voc_leva",
+    "lemma_it": "leva",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "lever, control stick",
+    "meaning_ne": "लिभर",
+    "definition_it": "La leva è un comando che permette di azionare una funzione nel veicolo.",
+    "example_it": "Per cambiare marcia, devi azionare la leva di comando.",
+    "example_en": "To change gear, you must operate the gear lever.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_leva"
+  },
+  {
+    "id": "voc_linea",
+    "lemma_it": "linea",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "road line or marking",
+    "meaning_ne": "रेखा",
+    "definition_it": "Indica una striscia sulla strada che segnala limiti o direzioni.",
+    "example_it": "Rimani nella corsia, rispettando la linea.",
+    "example_en": "Stay in your lane, respecting the line.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_linea"
+  },
+  {
+    "id": "voc_lunotto",
+    "lemma_it": "lunotto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "rear window",
+    "meaning_ne": "पछाडिको सिसा",
+    "definition_it": "Il lunotto è il finestrino posteriore dell'auto, utile per la visibilità.",
+    "example_it": "Ho dovuto pulire il lunotto per via della pioggia forte.",
+    "example_en": "I had to clean the rear window because of the heavy rain.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_lunotto"
+  },
+  {
+    "id": "voc_macchina",
+    "lemma_it": "macchina",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "car or vehicle",
+    "meaning_ne": "गाडी / मेसिन",
+    "definition_it": "Un'auto o un veicolo a motore per il trasporto.",
+    "example_it": "Ho parcheggiato la macchina vicino al supermercato.",
+    "example_en": "I parked the car near the supermarket.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_macchina"
+  },
+  {
+    "id": "voc_mano",
+    "lemma_it": "mano",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "hand",
+    "meaning_ne": "हात",
+    "definition_it": "La mano serve per segnalare le manovre e per tenere il volante.",
+    "example_it": "Devi segnalare la svolta a destra con la mano.",
+    "example_en": "You need to signal the right turn with your hand.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_mano"
+  },
+  {
+    "id": "voc_manubrio",
+    "lemma_it": "manubrio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "handlebar",
+    "meaning_ne": "ह्यान्डल",
+    "definition_it": "Il manubrio serve per controllare la direzione del veicolo.",
+    "example_it": "Ho stretto forte il manubrio per evitare l'ostacolo.",
+    "example_en": "I gripped the handlebars tightly to avoid the obstacle.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_manubrio"
+  },
+  {
+    "id": "voc_marmitta",
+    "lemma_it": "marmitta",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "exhaust silencer/muffler",
+    "meaning_ne": "साइलेन्सर",
+    "definition_it": "La marmitta riduce il rumore prodotto dal motore durante l'espulsione dei gas.",
+    "example_it": "Il meccanico ha sostituito la marmitta del veicolo perché era arrugginita.",
+    "example_en": "The mechanic replaced the vehicle's exhaust silencer because it was rusty.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_marmitta"
+  },
+  {
+    "id": "voc_martinetto",
+    "lemma_it": "martinetto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "vehicle jack",
+    "meaning_ne": "ज्याक (गाडी उठाउने)",
+    "definition_it": "Il martinetto serve per sollevare un veicolo in caso di necessità.",
+    "example_it": "Ho usato il martinetto per cambiare la gomma a terra.",
+    "example_en": "I used the jack to change the flat tire.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_martinetto"
+  },
+  {
+    "id": "voc_masso",
+    "lemma_it": "masso",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "large rock or boulder",
+    "meaning_ne": "ठूलो ढुङ्गा",
+    "definition_it": "Un masso è una grande roccia che può rotolare sulla strada.",
+    "example_it": "Attenzione, in montagna c'è il rischio di caduta di massi.",
+    "example_en": "Attention, there's a risk of falling rocks in the mountains.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_masso"
+  },
+  {
+    "id": "voc_merce",
+    "lemma_it": "merce",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "goods or cargo",
+    "meaning_ne": "माल / सामान",
+    "definition_it": "La merce è la roba che viene trasportata in un veicolo.",
+    "example_it": "Il furgone trasporta merce pesante per il magazzino.",
+    "example_en": "The van transports heavy goods to the warehouse.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_merce"
+  },
+  {
+    "id": "voc_minibus",
+    "lemma_it": "minibus",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "passenger transport vehicle",
+    "meaning_ne": "मिनिबस",
+    "definition_it": "Un minibus è un veicolo più grande di un'auto, usato per trasportare molte persone.",
+    "example_it": "Il conducente deve fare attenzione al raggio di sterzata del minibus.",
+    "example_en": "The driver must pay attention to the minibus's turning radius.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_minibus"
+  },
+  {
+    "id": "voc_montagna",
+    "lemma_it": "montagna",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "mountain",
+    "meaning_ne": "पहाड",
+    "definition_it": "Una montagna è un rilievo naturale, spesso ripida, che influenza la guida.",
+    "example_it": "La strada di montagna richiede molta attenzione e prudenza.",
+    "example_en": "The mountain road requires a lot of attention and caution.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_montagna"
+  },
+  {
+    "id": "voc_moto",
+    "lemma_it": "moto",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "motorcycle or motion",
+    "meaning_ne": "मोटरसाइकल",
+    "definition_it": "Può riferirsi a un motociclo o al movimento di un veicolo.",
+    "example_it": "Il conducente di moto deve fare attenzione al traffico.",
+    "example_en": "The motorcycle rider must pay attention to traffic.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_moto"
+  },
+  {
+    "id": "voc_motociclista",
+    "lemma_it": "motociclista",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "motorcyclist",
+    "meaning_ne": "मोटरसाइकल चालक",
+    "definition_it": "Un motociclista è una persona che guida una motocicletta.",
+    "example_it": "Il motociclista deve fare attenzione alle auto in arrivo.",
+    "example_en": "The motorcyclist must pay attention to approaching cars.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_motoveicolo",
+    "lemma_it": "motoveicolo",
+    "pos": "noun",
+    "article_it": "i",
+    "meaning_en": "motorcycle vehicle",
+    "meaning_ne": "मोटरसाइकल वर्गको सवारी",
+    "definition_it": "Un motoveicolo è un veicolo a motore appartenente alla categoria motocicli.",
+    "example_it": "La segnaletica regola la circolazione dei motoveicoli in città.",
+    "example_en": "The road signs regulate the circulation of motor vehicles.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_motoveicolo"
+  },
+  {
+    "id": "voc_motrice",
+    "lemma_it": "motrice",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "tractor unit, towing vehicle",
+    "meaning_ne": "तान्ने गाडी (ट्रक हेड)",
+    "definition_it": "Unità motrice è il veicolo che traina un rimorchio o un semirimorchio.",
+    "example_it": "Il camionista controlla la potenza della motrice prima di partire.",
+    "example_en": "The truck driver checks the power of the tractor unit before leaving.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_motrice"
+  },
+  {
+    "id": "voc_nave",
+    "lemma_it": "nave",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "ship",
+    "meaning_ne": "पानीजहाज",
+    "definition_it": "Una nave trasporta persone o merci via mare, lontano dalla strada.",
+    "example_it": "Abbiamo visto una nave grande mentre eravamo vicino al porto.",
+    "example_en": "We saw a large ship while we were near the port.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_nave"
+  },
+  {
+    "id": "voc_nebbia",
+    "lemma_it": "nebbia",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "fog",
+    "meaning_ne": "कुहिरो",
+    "definition_it": "La nebbia riduce la visibilità e rende la guida pericolosa.",
+    "example_it": "In autostrada, rallenta in caso di nebbia.",
+    "example_en": "On the highway, slow down in case of fog.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_nebbia"
+  },
+  {
+    "id": "voc_neve",
+    "lemma_it": "neve",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "snow",
+    "meaning_ne": "हिउँ",
+    "definition_it": "La neve può rendere la strada scivolosa e pericolosa da guidare.",
+    "example_it": "In montagna, guida lentamente in caso di neve.",
+    "example_en": "In the mountains, drive slowly in case of snow.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_neve"
+  },
+  {
+    "id": "voc_nevicata",
+    "lemma_it": "nevicata",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "snowfall",
+    "meaning_ne": "हिमपात",
+    "definition_it": "Una nevicata rende la strada scivolosa e pericolosa da guidare.",
+    "example_it": "In caso di nevicata, guida lentamente e con prudenza.",
+    "example_en": "In case of snowfall, drive slowly and carefully.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_nevicata"
+  },
+  {
+    "id": "voc_notte",
+    "lemma_it": "notte",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "night",
+    "meaning_ne": "रात",
+    "definition_it": "La notte è il periodo buio in cui la visibilità è ridotta.",
+    "example_it": "Guidare durante la notte richiede maggiore attenzione.",
+    "example_en": "Driving during the night requires more attention.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_notte"
+  },
+  {
+    "id": "voc_occhiale",
+    "lemma_it": "occhiale",
+    "pos": "noun",
+    "article_it": "gli",
+    "meaning_en": "glasses or goggles",
+    "meaning_ne": "चस्मा",
+    "definition_it": "Servono per proteggere gli occhi da polvere, detriti o raggi solari.",
+    "example_it": "Indossa gli occhiali di protezione quando lavori sotto l'auto.",
+    "example_en": "Wear protective goggles when you work under the car.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_occhiale"
+  },
+  {
+    "id": "voc_officina",
+    "lemma_it": "officina",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "repair workshop/garage",
+    "meaning_ne": "मर्मत कार्यशाला",
+    "definition_it": "Un'officina è un luogo dove riparano la tua auto.",
+    "example_it": "Ho portato la macchina in officina per un controllo.",
+    "example_en": "I took the car to the workshop for a check.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_officina"
+  },
+  {
+    "id": "voc_olio",
+    "lemma_it": "olio",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "oil",
+    "meaning_ne": "तेल",
+    "definition_it": "L'olio serve per lubrificare il motore e mantenerlo in buone condizioni.",
+    "example_it": "Devo controllare il livello dell'olio motore prima di partire.",
+    "example_en": "I need to check the engine oil level before I leave.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_olio"
+  },
+  {
+    "id": "voc_operaio",
+    "lemma_it": "operaio",
+    "pos": "noun",
+    "article_it": "gli",
+    "meaning_en": "worker, labourer",
+    "meaning_ne": "मजदुर",
+    "definition_it": "Un operaio è una persona che lavora, spesso in cantieri stradali.",
+    "example_it": "Gli operai sulla strada devono fare attenzione al traffico.",
+    "example_en": "The workers on the road must pay attention to traffic.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_operaio"
+  },
+  {
+    "id": "voc_ostacolo",
+    "lemma_it": "ostacolo",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "obstacle or obstruction",
+    "meaning_ne": "अवरोध",
+    "definition_it": "Un oggetto o elemento che impedisce il passaggio sulla strada.",
+    "example_it": "Attenzione, c'è un ostacolo sulla carreggiata, rallenta!",
+    "example_en": "Attention, there's an obstacle on the road, slow down!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ostacolo"
+  },
+  {
+    "id": "voc_pala",
+    "lemma_it": "pala",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "shovel or blade",
+    "meaning_ne": "बेल्चा / हिउँ फाल्ने ब्लेड",
+    "definition_it": "La pala è un utensile usato per rimuovere la neve o la terra.",
+    "example_it": "La pala sgombraneve aiuta a togliere la neve dal vialetto.",
+    "example_en": "The snowplow blade helps remove snow from the driveway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pala"
+  },
+  {
+    "id": "voc_paletto",
+    "lemma_it": "paletto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "small post/bollard",
+    "meaning_ne": "सानो खम्बा",
+    "definition_it": "Un paletto segnala un limite o un'area da non invadere.",
+    "example_it": "Attento ai paletti, potresti graffiare la macchina!",
+    "example_en": "Be careful of the posts, you might scratch the car!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_paletto"
+  },
+  {
+    "id": "voc_pallone",
+    "lemma_it": "pallone",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "ball",
+    "meaning_ne": "बल",
+    "definition_it": "Un pallone rotola sulla strada può creare un pericolo per gli automobilisti.",
+    "example_it": "Attenzione, c'è un pallone sulla strada, rallenta!",
+    "example_en": "Attention, there's a ball in the road, slow down!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pallone"
+  },
+  {
+    "id": "voc_parabrezza",
+    "lemma_it": "parabrezza",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "windscreen or windshield",
+    "meaning_ne": "अगाडिको सिसा",
+    "definition_it": "Il parabrezza è il vetro anteriore dell'auto che protegge il conducente.",
+    "example_it": "Controlla sempre la pulizia del parabrezza prima di partire.",
+    "example_en": "Always check the windscreen cleanliness before setting off.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_parabrezza"
+  },
+  {
+    "id": "voc_passeggino",
+    "lemma_it": "passeggino",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "pushchair or stroller",
+    "meaning_ne": "बच्चाको गाडा",
+    "definition_it": "È un veicolo per bambini, bisogna fare attenzione quando lo si trasporta.",
+    "example_it": "Devo fare attenzione a non bloccare il traffico con il passeggino.",
+    "example_en": "I need to be careful not to block traffic with the pushchair.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_passeggino"
+  },
+  {
+    "id": "voc_passo",
+    "lemma_it": "passo",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "driveway or access",
+    "meaning_ne": "बाटो / पहुँच",
+    "definition_it": "Indica l'attraversamento o l'accesso a un'area privata.",
+    "example_it": "Il passo carrabile è segnalato con apposita indicazione.",
+    "example_en": "The driveway is marked with a specific sign.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_passo"
+  },
+  {
+    "id": "voc_pavimentazione",
+    "lemma_it": "pavimentazione",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "road surface/pavement",
+    "meaning_ne": "सडकको सतह",
+    "definition_it": "La pavimentazione è la superficie stradale su cui si viaggia.",
+    "example_it": "La pavimentazione era scivolosa a causa della pioggia.",
+    "example_en": "The road pavement was slippery because of the rain.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pavimentazione"
+  },
+  {
+    "id": "voc_pedale",
+    "lemma_it": "pedale",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "pedal",
+    "meaning_ne": "पेडल",
+    "definition_it": "Un pedale serve per controllare l'accelerazione o la frenata del veicolo.",
+    "example_it": "Ho premuto il pedale del freno per evitare l'incidente.",
+    "example_en": "I pressed the brake pedal to avoid the accident.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pedale"
+  },
+  {
+    "id": "voc_pedivella",
+    "lemma_it": "pedivella",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "crank or pedal lever",
+    "meaning_ne": "साइकलको पेडल डन्डी",
+    "definition_it": "È una leva che si usa per far girare qualcosa, come una ruota.",
+    "example_it": "Il meccanico ha controllato la pedivella della bicicletta.",
+    "example_en": "The mechanic checked the bicycle's pedal lever.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pedivella"
+  },
+  {
+    "id": "voc_pendenza",
+    "lemma_it": "pendenza",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "slope or gradient",
+    "meaning_ne": "भिरालोपन",
+    "definition_it": "Indica l'inclinazione di una strada, in salita o in discesa.",
+    "example_it": "Attenzione alla pendenza della strada, rallenta!",
+    "example_en": "Pay attention to the slope of the road, slow down!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pendenza"
+  },
+  {
+    "id": "voc_pietra",
+    "lemma_it": "pietra",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "stone",
+    "meaning_ne": "ढुङ्गा",
+    "definition_it": "Una pietra può essere un pericolo per la sicurezza della guida.",
+    "example_it": "Attenzione alle pietre sulla carreggiata, potrebbero danneggiare l'auto.",
+    "example_en": "Pay attention to the stones on the road, they could damage the car.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pietra"
+  },
+  {
+    "id": "voc_pietrisco",
+    "lemma_it": "pietrisco",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "loose gravel/crushed stone",
+    "meaning_ne": "खुकुलो गिट्टी",
+    "definition_it": "Il pietrisco è ghiaia sciolta o frammenti di roccia sulla strada.",
+    "example_it": "Attenzione al pietrisco, la strada potrebbe essere scivolosa.",
+    "example_en": "Be careful of the gravel, the road might be slippery.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pietrisco"
+  },
+  {
+    "id": "voc_pioggia",
+    "lemma_it": "pioggia",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "rain",
+    "meaning_ne": "पानी परेको / वर्षा",
+    "definition_it": "La pioggia riduce la visibilità e rende l'asfalto scivoloso.",
+    "example_it": "In autostrada, rallenta in caso di pioggia.",
+    "example_en": "On the highway, slow down in case of rain.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pioggia"
+  },
+  {
+    "id": "voc_pista",
+    "lemma_it": "pista",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "track or path",
+    "meaning_ne": "मार्ग / ट्र्याक",
+    "definition_it": "La pista è una superficie destinata al passaggio di veicoli o ciclisti.",
+    "example_it": "Attenzione, la pista è scivolosa a causa della pioggia.",
+    "example_en": "Be careful, the track is slippery because of the rain.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pista"
+  },
+  {
+    "id": "voc_poggiatesta",
+    "lemma_it": "poggiatesta",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "head restraint/headrest",
+    "meaning_ne": "टाउको अड्याउने",
+    "definition_it": "Il poggiatesta serve a proteggere la testa in caso di urto.",
+    "example_it": "Ricorda di regolare il poggiatesta all'altezza giusta.",
+    "example_en": "Remember to adjust the headrest to the correct height.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_poggiatesta"
+  },
+  {
+    "id": "voc_polizia",
+    "lemma_it": "polizia",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "police",
+    "meaning_ne": "प्रहरी",
+    "definition_it": "La polizia controlla il traffico e assicura la sicurezza stradale.",
+    "example_it": "Un agente di polizia ha fermato la macchina per un controllo.",
+    "example_en": "A police officer stopped the car for a check.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_polizia"
+  },
+  {
+    "id": "voc_ponte",
+    "lemma_it": "ponte",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "bridge",
+    "meaning_ne": "पुल",
+    "definition_it": "Un ponte permette di attraversare un fiume o una valle.",
+    "example_it": "Attenzione, riduci la velocità al transito sul ponte.",
+    "example_en": "Attention, reduce your speed when crossing the bridge.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ponte"
+  },
+  {
+    "id": "voc_porta",
+    "lemma_it": "porta",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "door",
+    "meaning_ne": "ढोका",
+    "definition_it": "La porta serve per entrare e uscire dal veicolo in sicurezza.",
+    "example_it": "Ho aperto la porta per far uscire il passeggero.",
+    "example_en": "I opened the door to let the passenger out.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_porta"
+  },
+  {
+    "id": "voc_portapacco",
+    "lemma_it": "portapacco",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "luggage rack",
+    "meaning_ne": "सामान राख्ने र्‍याक",
+    "definition_it": "È una griglia o struttura per trasportare bagagli o oggetti sul tetto dell'auto.",
+    "example_it": "Il portapacco era pieno di sci durante le vacanze.",
+    "example_en": "The luggage rack was full of skis during the holidays.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_portapacco"
+  },
+  {
+    "id": "voc_portiera",
+    "lemma_it": "portiera",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "vehicle door",
+    "meaning_ne": "गाडीको ढोका",
+    "definition_it": "La portiera è una parte della macchina che permette l'accesso all'interno.",
+    "example_it": "Per favore, apri la portiera prima di scendere dall'auto.",
+    "example_en": "Please open the door before getting out of the car.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_portiera"
+  },
+  {
+    "id": "voc_posto",
+    "lemma_it": "posto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "place or location",
+    "meaning_ne": "ठाउँ / सिट",
+    "definition_it": "Indica un punto specifico, come un segnale o una barriera lungo la strada.",
+    "example_it": "Attenzione, c'è una barriera posta sulla strada davanti a noi.",
+    "example_en": "Attention, there's a barrier placed on the road ahead of us.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_posto"
+  },
+  {
+    "id": "voc_pozzanghera",
+    "lemma_it": "pozzanghera",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "puddle",
+    "meaning_ne": "पानीको खाल्डो",
+    "definition_it": "Una pozzanghera è una pozza d'acqua sulla strada.",
+    "example_it": "Attento, c'è una pozzanghera sulla strada, potresti schizzare!",
+    "example_en": "Be careful, there's a puddle on the road, you might splash!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "voc_pressione",
+    "lemma_it": "pressione",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "pressure (tyre pressure)",
+    "meaning_ne": "दबाब (टायरको)",
+    "definition_it": "La pressione è la forza esercitata su una superficie, importante per gli pneumatici.",
+    "example_it": "Controlla regolarmente la pressione degli pneumatici per la sicurezza.",
+    "example_en": "Regularly check the tyre pressure for safety.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_pressione"
+  },
+  {
+    "id": "voc_quadriciclo",
+    "lemma_it": "quadriciclo",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "four-wheeled vehicle",
+    "meaning_ne": "चारपाङ्ग्रे सानो सवारी",
+    "definition_it": "Un quadriciclo è un veicolo a quattro ruote con specifiche caratteristiche tecniche.",
+    "example_it": "Il quadriciclo può essere utilizzato su strade urbane e extraurbane.",
+    "example_en": "The quadricycle can be used on urban and extra-urban roads.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_quadriciclo"
+  },
+  {
+    "id": "voc_quadro",
+    "lemma_it": "quadro",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "panel or dashboard",
+    "meaning_ne": "प्यानल / ड्यासबोर्ड",
+    "definition_it": "Il quadro indica i comandi e le informazioni del veicolo.",
+    "example_it": "Controlla sempre il quadro strumenti prima di partire.",
+    "example_en": "Always check the dashboard before starting.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_quadro"
+  },
+  {
+    "id": "voc_radiatore",
+    "lemma_it": "radiatore",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "engine radiator",
+    "meaning_ne": "रेडिएटर",
+    "definition_it": "Il radiatore serve a raffreddare il motore durante la guida.",
+    "example_it": "Controlla regolarmente il livello del liquido del radiatore.",
+    "example_en": "Check the radiator fluid level regularly.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_radiatore"
+  },
+  {
+    "id": "voc_rampa",
+    "lemma_it": "rampa",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "ramp or slip road",
+    "meaning_ne": "र्‍याम्प / जोड्ने बाटो",
+    "definition_it": "Una rampa è una strada inclinata per entrare o uscire da un'autostrada.",
+    "example_it": "Abbiamo preso la rampa di accesso per evitare il traffico.",
+    "example_en": "We took the slip road to avoid the traffic.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_rampa"
+  },
+  {
+    "id": "voc_recinzione",
+    "lemma_it": "recinzione",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "fence or enclosure",
+    "meaning_ne": "बार / घेरा",
+    "definition_it": "Una recinzione delimita un'area, spesso per sicurezza o per lavori.",
+    "example_it": "Attenzione alla recinzione del cantiere, rallenta!",
+    "example_en": "Attention to the construction site fence, slow down!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_recinzione"
+  },
+  {
+    "id": "voc_restringimento",
+    "lemma_it": "restringimento",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "narrowing",
+    "meaning_ne": "साँघुरो हुनु",
+    "definition_it": "Indica una riduzione della larghezza della strada o della corsia.",
+    "example_it": "Attenzione al restringimento della carreggiata, rallenta!",
+    "example_en": "Pay attention to the lane narrowing, slow down!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_restringimento"
+  },
+  {
+    "id": "voc_retromarcia",
+    "lemma_it": "retromarcia",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "reverse gear/reversing",
+    "meaning_ne": "रिभर्स गियर",
+    "definition_it": "La retromarcia permette di muovere il veicolo all'indietro.",
+    "example_it": "Devo effettuare la retromarcia per uscire dal parcheggio.",
+    "example_en": "I need to reverse to exit the parking space.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_retromarcia"
+  },
+  {
+    "id": "voc_ribaltamento",
+    "lemma_it": "ribaltamento",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "overturning or rollover",
+    "meaning_ne": "पल्टिनु",
+    "definition_it": "Il ribaltamento è quando un veicolo ruota su se stesso, perdendo il controllo.",
+    "example_it": "Attenzione alle curve strette, c'è rischio di ribaltamento con i SUV.",
+    "example_en": "Be careful on tight curves, there's a rollover risk with SUVs.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ribaltamento"
+  },
+  {
+    "id": "voc_rifornimento",
+    "lemma_it": "rifornimento",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "refuelling or replenishment",
+    "meaning_ne": "इन्धन भर्नु",
+    "definition_it": "È l'azione di fare il pieno di carburante o di rabboccare il serbatoio.",
+    "example_it": "Fermati al rifornimento per controllare la pressione dei pneumatici.",
+    "example_en": "Stop at the refuelling station to check the tire pressure.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_rifornimento"
+  },
+  {
+    "id": "voc_ritenuta",
+    "lemma_it": "ritenuta",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "restraint or device",
+    "meaning_ne": "सुरक्षा बन्धन (बच्चाको सिट)",
+    "definition_it": "Dispositivo che trattiene o limita il movimento di persone o oggetti nel veicolo.",
+    "example_it": "Controlla che il sistema di ritenuta sia correttamente installato.",
+    "example_en": "Check that the restraint system is correctly installed.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ritenuta"
+  },
+  {
+    "id": "voc_rotaie",
+    "lemma_it": "rotaie",
+    "pos": "noun",
+    "article_it": "le",
+    "meaning_en": "railway or tram rail",
+    "meaning_ne": "रेल लाइन",
+    "definition_it": "Sono i binari su cui viaggiano treni e tram.",
+    "example_it": "Attenzione, non attraversare le rotaie se non è permesso.",
+    "example_en": "Be careful, don't cross the rails if it's not allowed.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_rotaie"
+  },
+  {
+    "id": "voc_ruotino",
+    "lemma_it": "ruotino",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "temporary spare wheel",
+    "meaning_ne": "अस्थायी स्पेयर टायर",
+    "definition_it": "È una ruota di piccole dimensioni usata temporaneamente in caso di foratura.",
+    "example_it": "Ho dovuto montare il ruotino dopo aver bucato una gomma.",
+    "example_en": "I had to fit the temporary spare wheel after a flat tire.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_ruotino"
+  },
+  {
+    "id": "voc_salita",
+    "lemma_it": "salita",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "uphill slope",
+    "meaning_ne": "उकालो",
+    "definition_it": "Una salita è una parte di strada che sale.",
+    "example_it": "Attenzione, la strada in salita richiede più potenza.",
+    "example_en": "Attention, the uphill road requires more power.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_salita"
+  },
+  {
+    "id": "voc_sbandamento",
+    "lemma_it": "sbandamento",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "loss of directional control",
+    "meaning_ne": "गाडी चिप्लिनु / नियन्त्रण गुम्नु",
+    "definition_it": "Perdita temporanea di controllo della direzione del veicolo, spesso causata da condizioni avverse.",
+    "example_it": "In caso di pioggia, bisogna evitare lo sbandamento del veicolo.",
+    "example_en": "In case of rain, avoid vehicle skidding.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_sbandamento"
+  },
+  {
+    "id": "voc_scarico",
+    "lemma_it": "scarico",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "exhaust or unloading",
+    "meaning_ne": "धुवाँ निकास / सामान झार्नु",
+    "definition_it": "Lo scarico è il sistema che fa uscire i gas dal motore.",
+    "example_it": "Il fumo dallo scarico è un segnale di possibile problema.",
+    "example_en": "The smoke from the exhaust is a sign of a possible problem.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_scarico"
+  },
+  {
+    "id": "voc_schienale",
+    "lemma_it": "schienale",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "seat backrest",
+    "meaning_ne": "सिटको ढाड",
+    "definition_it": "Lo schienale è la parte posteriore del sedile che sostiene la schiena.",
+    "example_it": "Ho regolato lo schienale del sedile per una guida più comoda.",
+    "example_en": "I adjusted the seat backrest for a more comfortable drive.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_schienale"
+  },
+  {
+    "id": "voc_scorta",
+    "lemma_it": "scorta",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "spare or reserve",
+    "meaning_ne": "जगेडा",
+    "definition_it": "Una scorta è una riserva, ad esempio una ruota di ricambio in caso di problemi.",
+    "example_it": "Controlla sempre di avere una scorta di acqua in macchina.",
+    "example_en": "Always check you have a supply of water in the car.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_scorta"
+  },
+  {
+    "id": "voc_scuola",
+    "lemma_it": "scuola",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "school",
+    "meaning_ne": "विद्यालय",
+    "definition_it": "Luogo dove si impara a guidare o si ricevono istruzioni.",
+    "example_it": "Attenzione alla vicinanza di una scuola, potrebbero esserci bambini.",
+    "example_en": "Pay attention to the proximity of a school, there might be children.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_scuola"
+  },
+  {
+    "id": "voc_scuolabus",
+    "lemma_it": "scuolabus",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "school bus",
+    "meaning_ne": "स्कुल बस",
+    "definition_it": "Lo scuolabus è un autobus utilizzato per trasportare bambini a scuola.",
+    "example_it": "Devi rallentare quando vedi lo scuolabus fermo.",
+    "example_en": "You must slow down when you see a school bus stopped.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_scuolabus"
+  },
+  {
+    "id": "voc_sedile",
+    "lemma_it": "sedile",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "seat",
+    "meaning_ne": "सिट",
+    "definition_it": "Il sedile è la superficie dove si siede il conducente o i passeggeri.",
+    "example_it": "Regola bene il sedile del conducente per una guida sicura.",
+    "example_en": "Adjust the driver's seat properly for safe driving.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_sedile"
+  },
+  {
+    "id": "voc_seggiolino",
+    "lemma_it": "seggiolino",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "child car seat",
+    "meaning_ne": "बच्चाको कार सिट",
+    "definition_it": "Il seggiolino protegge i bambini durante i viaggi in auto.",
+    "example_it": "Ricorda di fissare correttamente il seggiolino per bambini.",
+    "example_en": "Remember to properly secure the child car seat.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_seggiolino"
+  },
+  {
+    "id": "voc_sella",
+    "lemma_it": "sella",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "motorcycle seat/saddle",
+    "meaning_ne": "मोटरसाइकलको सिट",
+    "definition_it": "La sella è il sedile di una moto, dove il guidatore si siede.",
+    "example_it": "Ho controllato la pressione della sella del motociclo prima di partire.",
+    "example_en": "I checked the motorcycle seat pressure before leaving.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_sella"
+  },
+  {
+    "id": "voc_semibarriere",
+    "lemma_it": "semibarriere",
+    "pos": "noun",
+    "article_it": "le",
+    "meaning_en": "half railway barriers",
+    "meaning_ne": "आधा बार (रेल क्रसिङ)",
+    "definition_it": "Sono barriere parziali che segnalano l'inizio di un passaggio a livello ferroviario.",
+    "example_it": "Attenzione alle semibarriere, potrebbero nascondere un treno in arrivo.",
+    "example_en": "Pay attention to the half barriers, a train might be approaching.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_semibarriere"
+  },
+  {
+    "id": "voc_semirimorchio",
+    "lemma_it": "semirimorchio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "semitrailer",
+    "meaning_ne": "सेमी-ट्रेलर",
+    "definition_it": "Un semirimorchio è la parte posteriore di un veicolo composto da un trattore.",
+    "example_it": "Il trattore traina il semirimorchio lungo l'autostrada.",
+    "example_en": "The tractor pulls the semitrailer along the highway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_semirimorchio"
+  },
+  {
+    "id": "voc_sidecar",
+    "lemma_it": "sidecar",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "motorcycle sidecar",
+    "meaning_ne": "साइडकार",
+    "definition_it": "Un sidecar è un veicolo a tre ruote, con una carrozzina laterale.",
+    "example_it": "Attenzione, il motociclo con sidecar è più largo del solito.",
+    "example_en": "Be careful, the motorcycle with a sidecar is wider than usual.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_sidecar"
+  },
+  {
+    "id": "voc_soccorso",
+    "lemma_it": "soccorso",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "assistance or rescue",
+    "meaning_ne": "उद्धार / सहायता",
+    "definition_it": "Aiuta chi ha bisogno, come in caso di incidente o guasto.",
+    "example_it": "Dobbiamo prestare soccorso ai feriti dopo l'incidente.",
+    "example_en": "We must provide assistance to the injured after the accident.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_soccorso"
+  },
+  {
+    "id": "voc_sole",
+    "lemma_it": "sole",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "sun",
+    "meaning_ne": "घाम",
+    "definition_it": "Il sole può abbagliare, quindi usa il parasole o gli occhiali.",
+    "example_it": "Guidare con il sole basso può ridurre la visibilità.",
+    "example_en": "Driving with the low sun can reduce visibility.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_sole"
+  },
+  {
+    "id": "voc_sottopassaggio",
+    "lemma_it": "sottopassaggio",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "underpass",
+    "meaning_ne": "भूमिगत पैदल बाटो",
+    "definition_it": "Un sottopassaggio permette di attraversare la strada sotto il traffico.",
+    "example_it": "Attenzione, c'è un sottopassaggio pedonale in vista!",
+    "example_en": "Attention, there's a pedestrian underpass ahead!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_sottopassaggio"
+  },
+  {
+    "id": "voc_sovrappasso",
+    "lemma_it": "sovrappasso",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "overpass or overbridge",
+    "meaning_ne": "ओभरब्रिज",
+    "definition_it": "Un sovrappasso permette di superare il traffico o un fiume.",
+    "example_it": "Attenzione, c'è un sovrappasso in costruzione davanti a noi.",
+    "example_en": "Attention, there's an overpass under construction ahead of us.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_sovrappasso"
+  },
+  {
+    "id": "voc_specchietto",
+    "lemma_it": "specchietto",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "rear-view mirror",
+    "meaning_ne": "सानो ऐना (साइड मिरर)",
+    "definition_it": "Lo specchietto serve per controllare ciò che c'è dietro al veicolo.",
+    "example_it": "Regola lo specchietto retrovisore prima di partire.",
+    "example_en": "Adjust the rearview mirror before you start.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_specchietto"
+  },
+  {
+    "id": "voc_specchio",
+    "lemma_it": "specchio",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "mirror",
+    "meaning_ne": "ऐना",
+    "definition_it": "Lo specchio permette di vedere ciò che c'è dietro o lateralmente.",
+    "example_it": "Controlla sempre lo specchio retrovisore prima di cambiare corsia.",
+    "example_en": "Always check the rearview mirror before changing lanes.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_specchio"
+  },
+  {
+    "id": "voc_sporgenza",
+    "lemma_it": "sporgenza",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "projection or protrusion",
+    "meaning_ne": "बाहिर निस्केको भाग",
+    "definition_it": "È una parte che si estende fuori dalla superficie, come un elemento sporgente.",
+    "example_it": "Attenzione alla sporgenza del tetto in questo tunnel basso.",
+    "example_en": "Be careful of the roof projection in this low tunnel.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_sporgenza"
+  },
+  {
+    "id": "voc_sportello",
+    "lemma_it": "sportello",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "door or flap",
+    "meaning_ne": "सानो ढोका",
+    "definition_it": "Lo sportello è una parte del veicolo che si apre e si chiude.",
+    "example_it": "Ho lasciato le chiavi nello sportello dell'auto.",
+    "example_en": "I left the keys in the car door.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_sportello"
+  },
+  {
+    "id": "voc_stallo",
+    "lemma_it": "stallo",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "parking space/stall",
+    "meaning_ne": "पार्किङ ठाउँ",
+    "definition_it": "Uno stallo è un'area delimitata dove si può parcheggiare l'auto.",
+    "example_it": "Ho trovato finalmente uno stallo libero vicino al supermercato.",
+    "example_en": "I finally found a free parking space near the supermarket.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_stallo"
+  },
+  {
+    "id": "voc_stazione",
+    "lemma_it": "stazione",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "station (e.g., service)",
+    "meaning_ne": "स्टेसन",
+    "definition_it": "Una stazione è un luogo dove i treni o gli autobus si fermano.",
+    "example_it": "Devo fare rifornimento alla prossima stazione di servizio.",
+    "example_en": "I need to refuel at the next service station.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_stazione"
+  },
+  {
+    "id": "voc_sterzo",
+    "lemma_it": "sterzo",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "steering system/wheel",
+    "meaning_ne": "स्टेयरिङ",
+    "definition_it": "Lo sterzo permette di controllare la direzione del veicolo.",
+    "example_it": "Ho controllato il funzionamento degli organi dello sterzo.",
+    "example_en": "I checked the operation of the steering system.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_sterzo"
+  },
+  {
+    "id": "voc_stivale",
+    "lemma_it": "stivale",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "protective riding boot",
+    "meaning_ne": "बुट",
+    "definition_it": "Uno stivale protegge il piede durante la guida o la manutenzione del veicolo.",
+    "example_it": "Indossa gli stivali protettivi quando cambi una gomma.",
+    "example_en": "Wear protective boots when you change a tire.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_stivale"
+  },
+  {
+    "id": "voc_strettoia",
+    "lemma_it": "strettoia",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "road narrowing",
+    "meaning_ne": "साँघुरो सडक",
+    "definition_it": "Una strettoia è un tratto di strada più stretto del solito.",
+    "example_it": "Attenzione, in prossimità di una strettoia, rallenta!",
+    "example_en": "Attention, slow down near a road narrowing!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_strettoia"
+  },
+  {
+    "id": "voc_svincolo",
+    "lemma_it": "svincolo",
+    "pos": "noun",
+    "article_it": "lo",
+    "meaning_en": "interchange/junction/ramp",
+    "meaning_ne": "इन्टरचेन्ज (जोड्ने बाटो)",
+    "definition_it": "Un svincolo permette di entrare o uscire da un'autostrada con rampe di collegamento.",
+    "example_it": "Presta attenzione al segnale prima dello svincolo autostradale.",
+    "example_en": "Pay attention to the sign before the motorway interchange.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_svincolo"
+  },
+  {
+    "id": "voc_tamponamento",
+    "lemma_it": "tamponamento",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "rear-end collision",
+    "meaning_ne": "पछाडिबाट ठक्कर",
+    "definition_it": "Un tamponamento è una collisione tra veicoli, solitamente posteriore.",
+    "example_it": "Attenzione, c'è il rischio di tamponamento in questa coda.",
+    "example_en": "Pay attention, there's a risk of rear-end collision in this queue.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_tamponamento"
+  },
+  {
+    "id": "voc_tandem",
+    "lemma_it": "tandem",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "tandem bicycle",
+    "meaning_ne": "दुईजना चढ्ने साइकल",
+    "definition_it": "Un tandem è una bicicletta a due posti, con due persone che pedalano.",
+    "example_it": "Attenzione alla circolazione di un tandem, può essere più largo del solito.",
+    "example_en": "Pay attention to the movement of a tandem, it can be wider than usual.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_tandem"
+  },
+  {
+    "id": "voc_telefono",
+    "lemma_it": "telefono",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "telephone or mobile phone",
+    "meaning_ne": "टेलिफोन",
+    "definition_it": "Il telefono è un dispositivo per comunicare, ma distrae alla guida.",
+    "example_it": "Non usare il telefono mentre guidi, è pericoloso.",
+    "example_en": "Do not use the phone while driving, it's dangerous.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_telefono"
+  },
+  {
+    "id": "voc_telo",
+    "lemma_it": "telo",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "sheet or tarpaulin",
+    "meaning_ne": "त्रिपाल",
+    "definition_it": "Un telo può proteggere il carico o coprire un'area durante i lavori.",
+    "example_it": "Ho fissato il telo sul rimorchio per proteggere i mobili.",
+    "example_en": "I secured the sheet to the trailer to protect the furniture.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_telo"
+  },
+  {
+    "id": "voc_tetto",
+    "lemma_it": "tetto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "vehicle roof",
+    "meaning_ne": "छाना",
+    "definition_it": "Il tetto dell'auto protegge dai fenomeni atmosferici e sostiene il carico.",
+    "example_it": "Attenzione, non sovraccaricare il tetto durante il trasporto.",
+    "example_en": "Be careful not to overload the roof during transport.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_tetto"
+  },
+  {
+    "id": "voc_tombino",
+    "lemma_it": "tombino",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "drain or manhole cover",
+    "meaning_ne": "ढलको ढकनी",
+    "definition_it": "È un pozzetto o griglia che permette il deflusso dell'acqua dalla strada.",
+    "example_it": "Attenzione, c'è un tombino sulla carreggiata, rallenta!",
+    "example_en": "Be careful, there's a manhole cover on the road, slow down!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_tombino"
+  },
+  {
+    "id": "voc_traforo",
+    "lemma_it": "traforo",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "mountain tunnel",
+    "meaning_ne": "पहाड छेड्ने सुरुङ",
+    "definition_it": "Un traforo è una galleria scavata attraverso una montagna per permettere il passaggio.",
+    "example_it": "Attenzione, stiamo per attraversare un traforo, riduci la velocità.",
+    "example_en": "Attention, we are about to drive through a tunnel, reduce your speed.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_traforo"
+  },
+  {
+    "id": "voc_traghetto",
+    "lemma_it": "traghetto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "ferry",
+    "meaning_ne": "फेरी (डुङ्गा)",
+    "definition_it": "Un traghetto è una nave che trasporta veicoli e persone attraverso l'acqua.",
+    "example_it": "Dobbiamo aspettare il traghetto per attraversare il fiume.",
+    "example_en": "We need to wait for the ferry to cross the river.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_traghetto"
+  },
+  {
+    "id": "voc_traino",
+    "lemma_it": "traino",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "towing; pulling",
+    "meaning_ne": "तान्नु (टोइङ)",
+    "definition_it": "Il traino è l'azione di tirare un veicolo o un oggetto.",
+    "example_it": "Il camion effettuava il traino di un rimorchio pesante.",
+    "example_en": "The truck was towing a heavy trailer.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_traino"
+  },
+  {
+    "id": "voc_tram",
+    "lemma_it": "tram",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "tram, streetcar",
+    "meaning_ne": "ट्राम",
+    "definition_it": "Un tram è un veicolo ferroviario che viaggia sui binari in città.",
+    "example_it": "Attenzione al tram quando si svolta a sinistra!",
+    "example_en": "Be careful of the tram when turning left!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_tram"
+  },
+  {
+    "id": "voc_trattore",
+    "lemma_it": "trattore",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "tractor or tractor unit",
+    "meaning_ne": "ट्र्याक्टर",
+    "definition_it": "Un trattore è un veicolo agricolo o industriale trainante.",
+    "example_it": "Il trattore stradale deve rispettare i limiti di velocità.",
+    "example_en": "The road tractor must respect speed limits.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_trattore"
+  },
+  {
+    "id": "voc_trattrice",
+    "lemma_it": "trattrice",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "tractor or towing vehicle",
+    "meaning_ne": "ट्र्याक्टर / तान्ने गाडी",
+    "definition_it": "Un trattrice è un veicolo usato per trainare o lavorare in agricoltura.",
+    "example_it": "Attenzione, una trattrice può attraversare la strada improvvisamente.",
+    "example_en": "Be careful, a tractor might cross the road suddenly.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_trattrice"
+  },
+  {
+    "id": "voc_treno",
+    "lemma_it": "treno",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "train",
+    "meaning_ne": "रेल",
+    "definition_it": "Un treno può attraversare i binari, presta attenzione al segnale.",
+    "example_it": "Ho rallentato per il passaggio del treno.",
+    "example_en": "I slowed down for the train crossing.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_treno"
+  },
+  {
+    "id": "voc_triciclo",
+    "lemma_it": "triciclo",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "three-wheeled vehicle",
+    "meaning_ne": "तीनपाङ्ग्रे सवारी",
+    "definition_it": "Un triciclo è un veicolo con tre ruote, spesso usato dai bambini.",
+    "example_it": "Un triciclo a motore non è permesso su strade pubbliche.",
+    "example_en": "A motorized tricycle is not allowed on public roads.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_triciclo"
+  },
+  {
+    "id": "voc_urto",
+    "lemma_it": "urto",
+    "pos": "noun",
+    "article_it": "l'",
+    "meaning_en": "impact or collision",
+    "meaning_ne": "ठक्कर",
+    "definition_it": "Un urto è un impatto improvviso tra due o più veicoli.",
+    "example_it": "L'urto ha danneggiato il paraurti della mia auto.",
+    "example_en": "The impact damaged the bumper of my car.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_urto"
+  },
+  {
+    "id": "voc_usura",
+    "lemma_it": "usura",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "wear and deterioration",
+    "meaning_ne": "खियाउनु / घिसिनु",
+    "definition_it": "L'usura indica il deterioramento graduale di un componente, come una gomma.",
+    "example_it": "L'usura degli pneumatici è un problema da controllare regolarmente.",
+    "example_en": "The wear of the tires is a problem to check regularly.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_usura"
+  },
+  {
+    "id": "voc_vagone",
+    "lemma_it": "vagone",
+    "pos": "noun",
+    "article_it": "i",
+    "meaning_en": "railway carriage/wagon",
+    "meaning_ne": "रेलको डिब्बा",
+    "definition_it": "Un vagone è un compartimento di un treno, non ha a che fare con la guida.",
+    "example_it": "Ho visto i vagoni del treno mentre ero fermo al passaggio a livello.",
+    "example_en": "I saw the train carriages while I was stopped at the level crossing.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_vagone"
+  },
+  {
+    "id": "voc_velocipede",
+    "lemma_it": "velocipede",
+    "pos": "noun",
+    "article_it": "i",
+    "meaning_en": "cycle or pedal bike",
+    "meaning_ne": "साइकल",
+    "definition_it": "Un velocipede è un veicolo a pedali, spesso usato per brevi spostamenti.",
+    "example_it": "Attenzione alla circolazione dei velocipedi, soprattutto in città.",
+    "example_en": "Pay attention to the movement of cycles, especially in the city.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_velocipede"
+  },
+  {
+    "id": "voc_vento",
+    "lemma_it": "vento",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "wind",
+    "meaning_ne": "हावा",
+    "definition_it": "Il vento può ridurre la visibilità e rendere la guida più pericolosa.",
+    "example_it": "Attenzione, la velocità deve essere ridotta in presenza di vento forte.",
+    "example_en": "Attention, speed must be reduced in strong wind conditions.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_vento"
+  },
+  {
+    "id": "voc_vettura",
+    "lemma_it": "vettura",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "car or passenger vehicle",
+    "meaning_ne": "कार",
+    "definition_it": "La vettura è un veicolo per il trasporto di persone.",
+    "example_it": "Il conducente ha parcheggiato la vettura in doppia fila.",
+    "example_en": "The driver parked the car illegally double-parked.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_vettura"
+  },
+  {
+    "id": "voc_viadotto",
+    "lemma_it": "viadotto",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "elevated road bridge",
+    "meaning_ne": "भायाडक्ट (अग्लो पुल)",
+    "definition_it": "Un viadotto è una strada sopraelevata, spesso su piloni.",
+    "example_it": "Attenzione, il transito sul viadotto è limitato a 80 km/h.",
+    "example_en": "Attention, the speed limit on the viaduct is 80 km/h.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_viadotto"
+  },
+  {
+    "id": "voc_vigile",
+    "lemma_it": "vigile",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "traffic officer",
+    "meaning_ne": "ट्राफिक प्रहरी",
+    "definition_it": "Il vigile è un agente che controlla il traffico e fa rispettare le regole.",
+    "example_it": "Il conducente ha salutato il vigile mentre superava l'incrocio.",
+    "example_en": "The driver greeted the traffic officer while crossing the intersection.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_vigile"
+  },
+  {
+    "id": "voc_visiera",
+    "lemma_it": "visiera",
+    "pos": "noun",
+    "article_it": "la",
+    "meaning_en": "helmet visor",
+    "meaning_ne": "हेल्मेटको सिसा",
+    "definition_it": "La visiera protegge gli occhi dal sole, dal vento e dagli insetti durante la guida.",
+    "example_it": "Ho pulito la visiera del casco prima di partire per il viaggio.",
+    "example_en": "I cleaned the helmet visor before starting the trip.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_noun_visiera"
+  },
+  {
+    "id": "voc_allacciare",
+    "lemma_it": "allacciare",
+    "pos": "verb",
+    "meaning_en": "to fasten, secure, buckle",
+    "meaning_ne": "बाँध्नु",
+    "definition_it": "Allacciare significa fissare una cintura di sicurezza o un oggetto al suo posto.",
+    "example_it": "Ricordate di allacciare le cinture prima di partire.",
+    "example_en": "Remember to fasten your seatbelts before you leave.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_allacciare"
+  },
+  {
+    "id": "voc_aprire",
+    "lemma_it": "aprire",
+    "pos": "verb",
+    "meaning_en": "to open",
+    "meaning_ne": "खोल्नु",
+    "definition_it": "Aprire significa sbloccare o rendere accessibile qualcosa.",
+    "example_it": "Devo aprire la portiera per far uscire il passeggero.",
+    "example_en": "I need to open the door to let the passenger out.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_aprire"
+  },
+  {
+    "id": "voc_gonfiare",
+    "lemma_it": "gonfiare",
+    "pos": "verb",
+    "meaning_en": "to inflate",
+    "meaning_ne": "हावा भर्नु",
+    "definition_it": "Gonfiare significa riempire di aria un oggetto, come una gomma.",
+    "example_it": "Devo gonfiare gli pneumatici prima di un lungo viaggio.",
+    "example_en": "I need to inflate the tires before a long journey.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_gonfiare"
+  },
+  {
+    "id": "voc_immettersi",
+    "lemma_it": "immettersi",
+    "pos": "verb",
+    "meaning_en": "to enter traffic",
+    "meaning_ne": "मिसिनु (ट्राफिकमा)",
+    "definition_it": "Significa entrare o unirsi al flusso del traffico esistente.",
+    "example_it": "Immettendosi nella circolazione, controlla sempre gli specchietti.",
+    "example_en": "While merging into traffic, always check your mirrors.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_immettersi"
+  },
+  {
+    "id": "voc_indossare",
+    "lemma_it": "indossare",
+    "pos": "verb",
+    "meaning_en": "to wear or put on",
+    "meaning_ne": "लगाउनु",
+    "definition_it": "Indossare significa mettere un indumento o un accessorio per la sicurezza.",
+    "example_it": "Ricorda di indossare il casco prima di salire in moto.",
+    "example_en": "Remember to wear your helmet before getting on the motorbike.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_indossare"
+  },
+  {
+    "id": "voc_premere",
+    "lemma_it": "premere",
+    "pos": "verb",
+    "meaning_en": "to press",
+    "meaning_ne": "थिच्नु",
+    "definition_it": "Significa spingere un pulsante o un pedale per farlo funzionare.",
+    "example_it": "Devi premere il pedale del freno per fermare l'auto.",
+    "example_en": "You must press the brake pedal to stop the car.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_premere"
+  },
+  {
+    "id": "voc_scendere",
+    "lemma_it": "scendere",
+    "pos": "verb",
+    "meaning_en": "to get out/descend",
+    "meaning_ne": "ओर्लनु",
+    "definition_it": "Significa uscire dal veicolo o scendere da un luogo più alto.",
+    "example_it": "Devo scendere dal veicolo prima di attraversare la strada.",
+    "example_en": "I need to get out of the vehicle before crossing the road.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_scendere"
+  },
+  {
+    "id": "voc_sgombraneve",
+    "lemma_it": "sgombraneve",
+    "pos": "noun",
+    "article_it": "il",
+    "meaning_en": "snowplough",
+    "meaning_ne": "हिउँ फाल्ने गाडी",
+    "definition_it": "Un sgombraneve è un veicolo che rimuove la neve dalle strade.",
+    "example_it": "Ho visto un veicolo sgombraneve lavorare sulla strada statale.",
+    "example_en": "I saw a snowplough working on the highway.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_sgombraneve"
+  },
+  {
+    "id": "voc_spingere",
+    "lemma_it": "spingere",
+    "pos": "verb",
+    "meaning_en": "to push, shove, propel",
+    "meaning_ne": "धकेल्नु",
+    "definition_it": "Spingere significa applicare forza per muovere un veicolo.",
+    "example_it": "In caso di guasto, potresti dover spingere il veicolo.",
+    "example_en": "In case of a breakdown, you might have to push the vehicle.",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_spingere"
+  },
+  {
+    "id": "voc_sporgere",
+    "lemma_it": "sporgere",
+    "pos": "verb",
+    "meaning_en": "to protrude, stick out",
+    "meaning_ne": "बाहिर निस्कनु",
+    "definition_it": "Significa sporgere, estendersi oltre il bordo o la superficie.",
+    "example_it": "Attenzione al carico che sporga dal furgone!",
+    "example_en": "Attention to the load protruding from the van!",
+    "image_brief": "",
+    "source_ids": [
+      "draft_general_language"
+    ],
+    "status": "draft",
+    "image": "img_verb_sporgere"
   }
 ]

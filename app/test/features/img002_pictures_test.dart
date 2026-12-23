@@ -18,11 +18,17 @@ void main() {
     content = await ContentRepository.load();
   });
 
-  test('IMG-002/IMG-003 links all 64 approved JPEG word pictures to matching vocabulary concepts in pack.json', () {
+  test('IMG-002/IMG-003 links every approved JPEG word picture to exactly one vocabulary concept in pack.json', () {
     final wordImages = content.images
         .where((img) => img.assetPath.startsWith('assets/media/words/'))
         .toList();
-    expect(wordImages.length, 64);
+    expect(wordImages.length, greaterThanOrEqualTo(300));
+    // One picture per concept, and every picture's concept points back to it.
+    final conceptIds = wordImages.map((img) => img.conceptId).toList();
+    expect(conceptIds.toSet().length, conceptIds.length);
+    for (final img in wordImages) {
+      expect(content.getConcept(img.conceptId)?.imageId, img.id);
+    }
     expect(wordImages.every((img) => img.assetPath.endsWith('.jpg')), isTrue);
 
     final veicolo = content.getConcept('voc_veicolo')!;
@@ -40,8 +46,8 @@ void main() {
     );
 
     // Concepts without an approved word picture cleanly remain null (fallback).
-    final ciclista = content.getConcept('voc_ciclista')!;
-    expect(ciclista.imageId, isNull);
+    final arresto = content.getConcept('voc_arresto')!;
+    expect(arresto.imageId, isNull);
   });
 
   testWidgets(
@@ -116,7 +122,7 @@ void main() {
         findsOneWidget,
       );
 
-      // 3. Fallback: concept without image (voc_ciclista) uses no-image layout on choice card.
+      // 3. Fallback: concept without image (voc_arresto) uses no-image layout on choice card.
       await tester.pumpWidget(
         ProviderScope(
           key: UniqueKey(),
@@ -140,14 +146,14 @@ void main() {
             home: const LessonPlayerScreen(
               reviewMode: true,
               voluntaryExtraPractice: true,
-              conceptFilterId: 'voc_ciclista',
+              conceptFilterId: 'voc_arresto',
             ),
           ),
         ),
       );
       await tester.pumpAndSettle();
       expect(
-        find.byKey(const Key('lesson_concept_image_voc_ciclista')),
+        find.byKey(const Key('lesson_concept_image_voc_arresto')),
         findsNothing,
       );
     },
