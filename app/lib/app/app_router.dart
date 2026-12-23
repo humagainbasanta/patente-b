@@ -169,11 +169,8 @@ class _AppShellScaffold extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final contentAsync = ref.watch(contentRepositoryProvider);
     final progressAsync = ref.watch(learnerProgressProvider);
     final dueCount = progressAsync.value?.dueCount ?? 0;
-    final isDraft = contentAsync.value?.isDraft ?? false;
-
     return AppShell(
       selectedDestination: AppDestination.values[navigationShell.currentIndex],
       onDestinationSelected: (dest) => navigationShell.goBranch(
@@ -182,7 +179,6 @@ class _AppShellScaffold extends ConsumerWidget {
       ),
       onOpenSettings: () => context.push(AppRoutes.settings),
       dueCount: dueCount,
-      showDraftBadge: isDraft,
       body: navigationShell,
     );
   }

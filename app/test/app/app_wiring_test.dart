@@ -105,7 +105,7 @@ void main() {
       // Now inside AppShell on Learn tab with bundled Lesson 1 loaded.
       expect(find.byType(AppShell), findsOneWidget);
       expect(find.text('La strada e le sue parti'), findsOneWidget);
-      expect(find.byType(DraftBadge), findsOneWidget);
+      expect(find.byType(DraftBadge), findsNothing);
 
       // Switch to Dictionary tab and open Settings.
       await tester.tap(find.text('Dictionary'));

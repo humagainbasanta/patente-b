@@ -141,10 +141,6 @@ class _SignDetailScreenState extends ConsumerState<SignDetailScreen> {
                                   AppTypography.devanagariTextHeightBehavior,
                             ),
                           ],
-                          if (sign.isDraft) ...[
-                            const SizedBox(height: AppSpacing.space2),
-                            const DraftBadge(),
-                          ],
                         ],
                       ),
                     ),

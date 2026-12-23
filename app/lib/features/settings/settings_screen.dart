@@ -313,8 +313,6 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                             style: context.appTypography.bodyMedium,
                           ),
                         const SizedBox(height: AppSpacing.space2),
-                        const DraftBadge(),
-                        const SizedBox(height: AppSpacing.space2),
                         Text(
                           l10n.settingsOfflinePromise,
                           style: context.appTypography.bodyMedium,

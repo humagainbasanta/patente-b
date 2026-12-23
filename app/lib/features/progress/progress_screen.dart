@@ -6,6 +6,7 @@ import '../../app/app_settings.dart';
 import '../../app/providers.dart';
 import '../../ui/ui.dart';
 import '../lesson/lesson_step_helpers.dart';
+import 'exam_history_card.dart';
 
 /// Evidence-based Progress & Readiness dashboard (`docs/ui/DESIGN.md` S7).
 class ProgressScreen extends ConsumerWidget {
@@ -75,6 +76,7 @@ class ProgressScreen extends ConsumerWidget {
                     ),
                   ],
                 ),
+                const ExamHistoryCard(),
                 const SizedBox(height: AppSpacing.space4),
                 Card(
                   child: Padding(
