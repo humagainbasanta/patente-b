@@ -248,5 +248,24 @@ void main() {
       expect(emptyFieldReport.ok, isFalse);
       expect(emptyFieldReport.errors.single, contains('why_en'));
     });
+
+    test('why_ne is optional and summarised as one warning', () {
+      final r = validateOfficialExplanationsData(
+        explanations: {
+          '101': {'why_it': 'a', 'why_en': 'b', 'review': 'draft'},
+          '102': {
+            'why_it': 'c',
+            'why_en': 'd',
+            'why_ne': ' ',
+            'review': 'draft',
+          },
+        },
+        validQuestionIds: {101, 102},
+      );
+      expect(r.ok, isTrue, reason: r.errors.join('\n'));
+      expect(r.warnings, hasLength(2));
+      expect(r.warnings.first, contains('2 without why_ne'));
+      expect(r.warnings.last, contains('2 in review draft'));
+    });
   });
 }

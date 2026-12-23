@@ -455,12 +455,17 @@ void syncOfficialQuizAssets(String repoRoot) {
 
 /// Validates optional `content/official/explanations.json` in memory:
 /// - every key must parse as an integer question id present in [validQuestionIds];
-/// - every entry must be a JSON object with non-empty `why_it`, `why_en`, `why_ne`.
+/// - every entry must be a JSON object with non-empty `why_it` and `why_en`;
+/// - `why_ne` is optional (the app falls back to English); entries without it
+///   and entries still in `review: draft` are reported as one summary warning
+///   each, so a full set of drafts does not flood the report.
 ValidationReport validateOfficialExplanationsData({
   required Map<String, Object?> explanations,
   required Set<int> validQuestionIds,
 }) {
   final r = ValidationReport();
+  var missingNepali = 0;
+  var drafts = 0;
   for (final entry in explanations.entries) {
     final rawKey = entry.key;
     final qid = int.tryParse(rawKey);
@@ -473,7 +478,7 @@ ValidationReport validateOfficialExplanationsData({
       r.errors.add('official_explanations $rawKey: expected an object');
       continue;
     }
-    for (final field in ['why_it', 'why_en', 'why_ne']) {
+    for (final field in ['why_it', 'why_en']) {
       final text = value[field];
       if (text is! String || text.trim().isEmpty) {
         r.errors.add(
@@ -481,9 +486,21 @@ ValidationReport validateOfficialExplanationsData({
         );
       }
     }
-    if (value['review'] == 'draft') {
-      r.warnings.add('official_explanations $rawKey: review draft');
+    final ne = value['why_ne'];
+    if (ne != null && ne is! String) {
+      r.errors.add('official_explanations $rawKey: "why_ne" must be a string');
+    } else if (ne == null || (ne as String).trim().isEmpty) {
+      missingNepali++;
     }
+    if (value['review'] == 'draft') drafts++;
+  }
+  if (missingNepali > 0) {
+    r.warnings.add(
+      'official_explanations: $missingNepali without why_ne (English shown)',
+    );
+  }
+  if (drafts > 0) {
+    r.warnings.add('official_explanations: $drafts in review draft');
   }
   return r;
 }
