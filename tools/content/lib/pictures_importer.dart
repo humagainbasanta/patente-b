@@ -183,6 +183,26 @@ PictureImportResult importPictures({
     ..sort((a, b) =>
         (a['id']?.toString() ?? '').compareTo(b['id']?.toString() ?? ''));
 
+  // One picture per concept: when several approved pictures match the same
+  // concept, keep the one the concept already declares in `image`, else the
+  // first by image id. The others stay listed as unmatched.
+  final winnerByConceptId = <String, String>{};
+  for (final raw in sortedRaw) {
+    final id = (raw['id'] as String?)?.trim() ?? '';
+    if (id.isEmpty || !approvedIds.contains(id)) continue;
+    final srcName = (raw['file'] as String?)?.trim() ?? '$id.png';
+    if (!File('$generatedDir/$srcName').existsSync()) continue;
+    final key = normalizeLemmaKey((raw['lemma'] as String?)?.trim() ?? '');
+    final concept =
+        conceptByLemma[key] ?? conceptByFoldedLemma[foldItalian(key)];
+    if (concept == null) continue;
+    final cid = concept['id'] as String;
+    final declared = concept['image'] as String?;
+    if (declared == id || !winnerByConceptId.containsKey(cid)) {
+      winnerByConceptId[cid] = id;
+    }
+  }
+
   for (final raw in sortedRaw) {
     final id = (raw['id'] as String?)?.trim() ?? '';
     if (id.isEmpty || !approvedIds.contains(id)) continue;
@@ -215,6 +235,18 @@ PictureImportResult importPictures({
     }
 
     final conceptId = concept['id'] as String;
+    if (winnerByConceptId[conceptId] != id) {
+      unmatched.add(
+        UnmatchedPictureRecord(
+          imageId: id,
+          lemma: lemma,
+          pos: pos,
+          meaningEn: meaningEn,
+          file: srcName,
+        ),
+      );
+      continue;
+    }
     final outFileName = '$id.jpg';
     final contentDst = File('${contentWordsDir.path}/$outFileName');
     final appDst = File('${appWordsDir.path}/$outFileName');
